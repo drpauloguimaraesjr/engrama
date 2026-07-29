@@ -1,0 +1,57 @@
+═══════════════════════════════════════════════════════════════
+  ENGRAMA · Regras de segurança do Firestore
+  Projeto: engrama-65782
+═══════════════════════════════════════════════════════════════
+
+  Onde colar:
+    Firebase Console → Firestore Database → aba "Regras" → Publicar
+
+  ⚠️  SEM ISSO, QUALQUER PESSOA LÊ E ESCREVE NOS SEUS DADOS.
+      O Firestore em "modo teste" fica aberto por 30 dias.
+
+───────────────────────────────────────────────────────────────
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // O cérebro de cada pessoa: só o dono do UID lê e escreve.
+    match /usuarios/{uid}/{documento=**} {
+      allow read, write: if request.auth != null
+                         && request.auth.uid == uid;
+    }
+
+    // Cadastros de acesso: qualquer visitante cria o seu próprio
+    // registro, mas só você consegue ler a lista.
+    match /acessos/{doc} {
+      allow create: if true;
+      allow read, update, delete:
+        if request.auth != null
+        && request.auth.token.email == 'drpauloguimaraesjr@gmail.com';
+    }
+
+    // Conteúdo da mentoria: você escreve, alunos autenticados leem.
+    match /mentoria/{documento=**} {
+      allow read:  if request.auth != null;
+      allow write: if request.auth != null
+                   && request.auth.token.email == 'drpauloguimaraesjr@gmail.com';
+    }
+
+    // Tudo o mais fica fechado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
+───────────────────────────────────────────────────────────────
+
+  Além das regras, ative também:
+
+  1. Authentication → Sign-in method → Google  (ATIVAR)
+  2. Firestore Database → Criar banco → modo PRODUÇÃO
+  3. Authentication → Settings → Domínios autorizados:
+       adicione  medicina-do-esporte.vercel.app
+       (e o domínio novo, se você registrar um para o ENGRAMA)
+
+═══════════════════════════════════════════════════════════════

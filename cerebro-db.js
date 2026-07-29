@@ -15,14 +15,19 @@
 (function () {
   if (window.cerebroDB) return;
 
-  // ── 1. CONFIG (preencher) ──────────────────────────────────────────
+  // ── 1. CONFIG ──────────────────────────────────────────────────────
+  // Projeto: engrama-65782
+  // FALTAM 3 VALORES — pegue em: Firebase Console → ⚙️ Configurações do
+  // projeto → Seus apps → app Web → "Configuração do SDK".
+  // (Estas chaves são públicas por design no Firebase Web; quem protege os
+  //  dados são as Regras do Firestore — veja FIREBASE.md.)
   var FIREBASE = {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+    apiKey: "",                                   // ← COLAR (começa com AIza...)
+    authDomain: "engrama-65782.firebaseapp.com",
+    projectId: "engrama-65782",
+    storageBucket: "engrama-65782.appspot.com",
+    messagingSenderId: "",                        // ← COLAR (só números)
+    appId: ""                                     // ← COLAR (1:...:web:...)
   };
 
   var LIGADO = !!FIREBASE.projectId;
