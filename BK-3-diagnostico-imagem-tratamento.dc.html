@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 3 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Diagnóstico, imagem<br>e tratamento</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da avaliação clínica aos princípios de tratamento</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Antes de qualquer região do corpo, o livro estabelece o <strong style="font-weight:600">método</strong>: como colher uma história dirigida, como examinar de forma sistemática, quando e por que solicitar imagem — e o menu de tratamentos disponível, com o nível de evidência de cada um. Este resumo integra os <strong style="font-weight:600">capítulos 8, 9 e 10</strong> da 3ª edição: diagnóstico clínico, investigações incluindo imagem, e tratamentos das condições musculoesqueléticas.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">08</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Avaliação</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">A história é a pedra angular; o exame confirma. O diagnóstico preciso vem primeiro.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">09</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Imagem</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">RX, US, RM, cintilografia, TC — cada tecido pede um método. A imagem não diagnostica sozinha.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">10</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Tratamento</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Do RICE às injeções e à cirurgia — mais opções, mais evidência, mais dúvida.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este é o <strong style="font-weight:600">método</strong> que se repete em cada capítulo regional do livro: <strong style="font-weight:600">história → exame → diagnóstico diferencial → investigação seletiva → tratamento e reabilitação</strong>. Nos próximos capítulos (BK-4 em diante) esse esqueleto é aplicado a ombro, cotovelo, quadril, joelho, tornozelo e coluna. O princípio-mestre é de Khan e cols.: <em>"trate o paciente, não a radiografia"</em>.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>A história como pedra angular</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>O exame sistemático</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Investigações: sete princípios</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Qual imagem para qual tecido</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Manejo agudo: RICE e mobilização</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Fármacos e injeções: o debate</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Modalidades e terapia manual</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Cirurgia e a escada de decisão</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte A · Princípios fundamentais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Do diagnóstico ao tratamento</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação clínica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">A história como pedra angular</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A história continua sendo a <strong style="font-weight:600">pedra angular do diagnóstico preciso</strong> — fornece o diagnóstico na maioria dos casos. Exige tempo: o livro recomenda no mínimo <strong style="font-weight:600">30 minutos</strong> para uma lesão nova e até <strong style="font-weight:600">1 hora</strong> em casos crônicos complexos. O clínico deve ser um bom ouvinte, deixar a história se desenrolar e conhecer as demandas técnicas do esporte, pois a biomecânica ajuda tanto no diagnóstico primário quanto na descoberta dos fatores predisponentes.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A primeira tarefa é determinar as <strong style="font-weight:600">circunstâncias exatas da lesão</strong>. Nas lesões agudas, o <strong style="font-weight:600">mecanismo é a pista isolada mais importante</strong>: uma inversão do tornozelo sugere lesão do ligamento lateral; um estresse em valgo no joelho, lesão do colateral medial; um trauma em pivô com "estalo" e edema rápido sugere lesão do ligamento cruzado anterior.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 150" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo do raciocínio clínico da história ao tratamento">
+        <defs><marker id="mA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">O raciocínio clínico — a sequência que se repete em cada região</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="8" y="44" width="104" height="52" rx="3" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="60" y="66" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">História</text>
+          <text x="60" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">mecanismo, dor</text>
+          <rect x="140" y="44" width="104" height="52" rx="3" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="192" y="66" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Exame</text>
+          <text x="192" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">rotina + testes</text>
+          <rect x="272" y="44" width="112" height="52" rx="3" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="328" y="63" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Hipótese</text>
+          <text x="328" y="79" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">dx diferencial</text>
+          <rect x="412" y="44" width="104" height="52" rx="3" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+          <text x="464" y="63" text-anchor="middle" font-size="11.5" font-weight="600" fill="#3b5bdb">Investigação</text>
+          <text x="464" y="79" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">se muda conduta</text>
+          <rect x="544" y="44" width="68" height="52" rx="3" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+          <text x="578" y="66" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff">Trata-</text>
+          <text x="578" y="80" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff">mento</text>
+          <line x1="112" y1="70" x2="138" y2="70" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mA)"/>
+          <line x1="244" y1="70" x2="270" y2="70" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mA)"/>
+          <line x1="384" y1="70" x2="410" y2="70" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mA)"/>
+          <line x1="516" y1="70" x2="542" y2="70" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mA)"/>
+        </g>
+        <text x="10" y="138" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">A investigação é opcional e seletiva; a história e o exame são obrigatórios e conduzem toda a cadeia.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A imagem entra só quando pode confirmar/excluir e mudar a conduta — nunca substitui história e exame.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A descrição da <strong style="font-weight:600">dor</strong> deve ser sistematizada em torno de características: <strong style="font-weight:600">localização</strong> (a anatomia de superfície aponta a estrutura; dor mal localizada sugere dor referida), <strong style="font-weight:600">início</strong> (agudo vs. sobrecarga), <strong style="font-weight:600">gravidade</strong>, <strong style="font-weight:600">irritabilidade</strong> (quanto de atividade provoca e quanto tempo leva para acalmar — define a intensidade do exame e do tratamento), natureza, comportamento, irradiação, fatores agravantes e de alívio, e sintomas associados. Ainda se registram <strong style="font-weight:600">edema, instabilidade e função</strong>, além de lesão prévia semelhante — a lesão anterior é um dos maiores fatores de risco de recorrência.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A recorrência só é evitada <strong style="font-weight:600">eliminando a causa subjacente</strong>. Por isso os fatores predisponentes devem ser buscados não apenas nas lesões por sobrecarga, mas também nas condições clínicas e nas lesões agudas — treino, calçado, técnica, equipamento, biomecânica e coluna entram sempre na anamnese.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Exame físico</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O exame sistemático</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exame segue uma <strong style="font-weight:600">rotina</strong> por articulação/região — isso libera a atenção para os achados em vez de "o que fazer a seguir". Princípios gerais: <strong style="font-weight:600">examinar o lado contralateral</strong> como controle; buscar a causa examinando estruturas <strong style="font-weight:600">proximais e distais</strong> à área dolorosa; tentar <strong style="font-weight:600">reproduzir os sintomas</strong>; avaliar dor referida, tensão neural e a coluna (muitas lesões têm componente espinhal); e incluir avaliação biomecânica e de técnica nas lesões por sobrecarga.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componente</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que avalia</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Inspeção</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Deformidade, assimetria, equimose, edema, atrofia — observando já a marcha até o consultório.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">ADM ativa</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Restrição, ponto de início da dor e padrões anormais de movimento (crítico em ombro/patelofemoral).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">ADM passiva</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Rigidez articular e muscular; sobrepressão no fim da amplitude para provocar sintomas.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Palpação</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Dor focal vs. difusa (ajuda a diferenciar fratura de estresse de periostite); movimentos acessórios.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Testes ligamentares</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Frouxidão graduada +1/+2/+3 e dor ao estresse; vários testes por ligamento (Lachman, gaveta, pivot shift no LCA).</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Força</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Fraqueza como consequência ou fator predisponente da lesão; comparar com o lado são.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Tensão neural</td><td style="padding:7px 10px;color:#2e2e2b">SLR, slump, Thomas neural e ULTT — positivos se reproduzem o sintoma e variam com a manobra.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Dor <strong style="font-weight:600">ao estressar o ligamento sem frouxidão</strong> pode indicar entorse grau I (lesão leve).</li>
+        <li style="margin-bottom:6px">Um <strong style="font-weight:600">teste de tensão neural anormal</strong> sugere componente espinhal — mas um teste normal <em>não</em> o exclui.</li>
+        <li style="margin-bottom:0">Ao fim do exame, formule o diferencial e os fatores predisponentes; só então decida se — e qual — investigação é necessária.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Investigações</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Investigações: sete princípios</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As investigações <strong style="font-weight:600">confirmam ou excluem</strong> uma hipótese já levantada — nunca substituem história e exame cuidadosos. O clínico deve saber interpretar o resultado, e não confiar cegamente no laudo: quem sabe que <strong style="font-weight:600">fraturas de estresse raramente aparecem no RX simples</strong> conduz melhor um atleta com dor óssea e RX normal; quem sabe que cerca de <strong style="font-weight:600">um quarto</strong> de saltadores de elite assintomáticos tem alterações ultrassonográficas no tendão patelar sabe tranquilizar o paciente — é o <strong style="font-weight:600">falso-positivo</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="os sete princípios das investigações">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Sete princípios para tirar o máximo de uma investigação</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <circle cx="24" cy="42" r="9" fill="#c0872e"/><text x="24" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">1</text>
+          <text x="42" y="46" font-weight="600">Entender o significado do resultado (falsos-positivos existem).</text>
+          <circle cx="24" cy="72" r="9" fill="#c0872e"/><text x="24" y="76" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">2</text>
+          <text x="42" y="76">Saber em quanto tempo a alteração se torna detectável (o <tspan font-style="italic">timing</tspan> importa).</text>
+          <circle cx="24" cy="102" r="9" fill="#c0872e"/><text x="24" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">3</text>
+          <text x="42" y="106" font-weight="600">Só pedir o exame que vai influenciar a conduta.</text>
+          <circle cx="24" cy="132" r="9" fill="#c0872e"/><text x="24" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4</text>
+          <text x="42" y="136">Fornecer os achados clínicos e o diferencial na requisição.</text>
+          <circle cx="24" cy="162" r="9" fill="#c0872e"/><text x="24" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">5</text>
+          <text x="42" y="166">Não aceitar exame de má qualidade (confunde mais que ausência de exame).</text>
+          <circle cx="24" cy="192" r="9" fill="#c0872e"/><text x="24" y="196" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">6</text>
+          <text x="42" y="196">Cultivar relação próxima com o radiologista/investigador.</text>
+          <circle cx="24" cy="222" r="9" fill="#c0872e"/><text x="24" y="226" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">7</text>
+          <text x="42" y="226">Explicar a investigação ao paciente (por que, o que envolve, quando revisar).</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">É inapropriado fazer exames extensos (e caros) para confirmar um diagnóstico já óbvio.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O princípio <strong style="font-weight:600">"só investigue se mudar a conduta"</strong> é operacional: se uma fratura de estresse já é vista no RX simples, raramente há ganho em cintilografia, TC ou RM; mas se o RX mostra uma fratura do domo do tálus, novos exames podem ser indicados para <strong style="font-weight:600">estadiar</strong> a lesão — porque isso altera o tratamento.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">"Trate o paciente, não a radiografia."</strong> Tanto a RM quanto o ultrassom podem ser hipersensíveis a sinais teciduais e revelar "anormalidades" em atletas de elite <em>assintomáticos</em> que não predizem dor. Isso exige seleção adequada do paciente e correlação clínica-imagem cuidadosa — idealmente com laudo de radiologista musculoesquelético experiente.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Imagem</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Qual imagem para qual tecido</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cada método enxerga um tecido: <strong style="font-weight:600">RX</strong> para osso (fraturas, luxações, calcificação — mínimo de duas incidências perpendiculares); <strong style="font-weight:600">cintilografia</strong> para informação fisiológica (fluxo e <em>turnover</em> ósseo — muito sensível, pouco específica); <strong style="font-weight:600">TC</strong> para detalhe ósseo e regiões complexas; <strong style="font-weight:600">RM</strong> para partes moles e alterações ósseas ocultas; <strong style="font-weight:600">ultrassom</strong> para tendões e músculos, em tempo real.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Método</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Melhor indicação</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Vantagem</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Limite / risco</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">RX simples</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Osso: fratura, luxação, displasia, calcificação. Incidências com carga p/ artrose.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Amplamente disponível, barato, rápido.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Radiação; frequentemente <strong style="font-weight:600">normal na fratura de estresse</strong>.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Ultrassom</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tendões e músculos (Aquiles, patelar, manguito); ruptura vs. tendinopatia; guiar injeção.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dinâmico, sem radiação, rápido; guia injeção em tempo real.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Operador-dependente; não penetra estruturas profundas (labrum, LCA, menisco).</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">RM</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Partes moles, disco/raiz, necrose avascular, medula óssea, derrame interno articular.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sem radiação, multiplanar, alta resolução de contraste; revela osso oculto.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Menos detalhe ósseo/calcificação que TC; <strong style="font-weight:600">hipersensível</strong> (falso-positivo).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Cintilografia óssea</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura de estresse, lesão osteocondral; SPECT p/ pars interarticularis lombar.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Muito <strong style="font-weight:600">sensível</strong>; trifásica separa osso de partes moles.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Pouco <strong style="font-weight:600">específica</strong>; radiação; pouca info de partes moles.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;vertical-align:top;color:#1c1c1a;font-weight:600">TC</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Coluna, ossos pequenos, regiões anatomicamente complexas (tornozelo, pé, pelve).</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Corte transversal; reconstrução em qualquer plano (multidetector).</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Dose de <strong style="font-weight:600">radiação significativa</strong>, sobretudo em crianças.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="matriz de qual método de imagem para qual tecido">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Matriz tecido × método — onde cada exame é forte</text>
+        <g font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">
+          <text x="150" y="40" text-anchor="middle">RX</text>
+          <text x="242" y="40" text-anchor="middle">US</text>
+          <text x="334" y="40" text-anchor="middle">RM</text>
+          <text x="426" y="40" text-anchor="middle">Cintilo.</text>
+          <text x="518" y="40" text-anchor="middle">TC</text>
+        </g>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b" font-weight="600">
+          <text x="12" y="66">Osso cortical / fratura</text>
+          <text x="12" y="96">Fratura de estresse</text>
+          <text x="12" y="126">Tendão / músculo</text>
+          <text x="12" y="156">Cartilagem / partes moles</text>
+          <text x="12" y="186">Coluna / osso complexo</text>
+        </g>
+        <!-- helper -->
+        <g>
+          <!-- rows y: 62,92,122,152,182 ; cols x:150,242,334,426,518 -->
+          <!-- osso cortical -->
+          <circle cx="150" cy="62" r="7" fill="#4e8a6b"/><circle cx="518" cy="62" r="7" fill="#4e8a6b"/><circle cx="334" cy="62" r="5" fill="#c0872e"/>
+          <!-- fratura estresse -->
+          <circle cx="242" cy="92" r="5" fill="#c0872e"/><circle cx="334" cy="92" r="7" fill="#4e8a6b"/><circle cx="426" cy="92" r="7" fill="#4e8a6b"/><circle cx="518" cy="92" r="5" fill="#c0872e"/>
+          <!-- tendao musculo -->
+          <circle cx="242" cy="122" r="7" fill="#4e8a6b"/><circle cx="334" cy="122" r="7" fill="#4e8a6b"/>
+          <!-- cartilagem partes moles -->
+          <circle cx="334" cy="152" r="7" fill="#4e8a6b"/><circle cx="242" cy="152" r="5" fill="#c0872e"/>
+          <!-- coluna complexo -->
+          <circle cx="334" cy="182" r="5" fill="#c0872e"/><circle cx="426" cy="182" r="5" fill="#c0872e"/><circle cx="518" cy="182" r="7" fill="#4e8a6b"/>
+        </g>
+        <g font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">
+          <circle cx="470" cy="205" r="5.5" fill="#4e8a6b"/><text x="480" y="208">método de escolha</text>
+          <circle cx="570" cy="205" r="4" fill="#c0872e"/><text x="578" y="208">útil</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Ex.: fratura oculta do domo talar — RX e TC podem ser normais e só a RM demonstra a lesão.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px">Investigações complementares descritas no capítulo incluem <strong style="font-weight:600">EMG e estudos de condução nervosa</strong> (nervo periférico), <strong style="font-weight:600">medida de pressão intracompartimental</strong> (síndrome compartimental), e exames cardiovasculares/respiratórios (ECG, ecocardiograma, provas de função pulmonar e broncoprovocação). A regra final: com avaliação cuidadosa e uso <strong style="font-weight:600">criterioso</strong> das investigações, o diagnóstico deve ficar evidente.</p>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE 2 ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte A · cap. 10</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Princípios de tratamento</h2>
+  </div>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Manejo agudo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Manejo agudo: RICE e mobilização</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O momento mais importante no tratamento das lesões agudas de partes moles são as <strong style="font-weight:600">primeiras 24 horas</strong>. Como o sangue acumulado comprime tecidos vizinhos e causa lesão hipóxica secundária, todo esforço deve reduzir o sangramento — resumido em <strong style="font-weight:600">RICE</strong>: <strong style="font-weight:600">R</strong>epouso, <strong style="font-weight:600">I</strong>ce (gelo), <strong style="font-weight:600">C</strong>ompressão, <strong style="font-weight:600">E</strong>levação. Nas primeiras 24 h, evitam-se calor, álcool, atividade intensa e terapia manual vigorosa.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo do manejo agudo e migração de RICE para POLICE">
+        <defs><marker id="mB" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Linha do tempo do manejo agudo — de RICE ao carregamento ótimo (POLICE)</text>
+        <line x1="30" y1="150" x2="600" y2="150" stroke="#e7e6e2" stroke-width="1.4"/>
+        <g font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">
+          <text x="90" y="172" text-anchor="middle">0–24 h</text>
+          <text x="300" y="172" text-anchor="middle">24–48 h</text>
+          <text x="510" y="172" text-anchor="middle">após 48 h</text>
+        </g>
+        <!-- RICE box -->
+        <rect x="34" y="46" width="150" height="86" rx="4" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="109" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c25646" letter-spacing=".08em">RICE — MINIMIZAR</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">
+          <text x="46" y="84">Rest · Ice (15 min/1–2 h)</text>
+          <text x="46" y="100">Compression · Elevation</text>
+          <text x="46" y="120" font-style="italic" fill="#c25646">reduzir sangramento</text>
+        </g>
+        <!-- transição -->
+        <rect x="224" y="46" width="152" height="86" rx="4" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1.2"/>
+        <text x="300" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#6e6e68" letter-spacing=".05em">TRANSIÇÃO</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">
+          <text x="236" y="84">Imobilização breve (≤48 h)</text>
+          <text x="236" y="100">só se dor/edema intensos</text>
+          <text x="236" y="120" font-style="italic" fill="#57564e">evitar imobilização longa</text>
+        </g>
+        <!-- POLICE box -->
+        <rect x="416" y="46" width="186" height="86" rx="4" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+        <text x="509" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#4e8a6b" letter-spacing=".05em">MOBILIZAÇÃO PROTEGIDA</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">
+          <text x="428" y="84">Optimal Loading (carga ótima)</text>
+          <text x="428" y="100">taping/órtese protege a estrutura</text>
+          <text x="428" y="120" font-style="italic" fill="#4e8a6b">move o que não está lesado</text>
+        </g>
+        <line x1="184" y1="90" x2="222" y2="90" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mB)"/>
+        <line x1="376" y1="90" x2="414" y2="90" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mB)"/>
+        <line x1="90" y1="132" x2="90" y2="150" stroke="#c25646" stroke-width="1"/>
+        <line x1="300" y1="132" x2="300" y2="150" stroke="#6e6e68" stroke-width="1"/>
+        <line x1="509" y1="132" x2="509" y2="150" stroke="#4e8a6b" stroke-width="1"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O livro fundamenta a mudança de paradigma: a imobilização longa prejudica; a mobilização protegida com carga ótima favorece a cicatrização.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">imobilização</strong> é benéfica na fase inicial da regeneração muscular e essencial na consolidação de fraturas, mas a imobilização <em>prolongada</em> causa rigidez, degeneração da cartilagem, atrofia e fraqueza. A alternativa é a <strong style="font-weight:600">mobilização protegida</strong>: taping/órtese impedem o movimento nocivo (ex.: joelheira articulada bloqueia o valgo em lesão grau II do colateral medial) enquanto o resto do membro continua a funcionar. A mobilização precoce reduz dor e edema e melhora o resultado funcional frente à imobilização em gesso.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O próprio <strong style="font-weight:600">exercício é tratamento</strong>, não só reabilitação. No tendão, protocolos de carga (ex.: <em>heel drops</em> excêntricos) estimulam a síntese de colágeno por <strong style="font-weight:600">mecanotransdução</strong> — a carga desliza as fibras, ativa junções comunicantes e sinaliza ao núcleo para aumentar a produção de proteínas. Daí o conceito de "carga ótima" no lugar do repouso absoluto.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fármacos</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fármacos e injeções: o debate</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os <strong style="font-weight:600">analgésicos</strong> (paracetamol, codeína) controlam a dor; o paracetamol é seguro na fase aguda por não afetar a coagulação, enquanto a <strong style="font-weight:600">aspirina é desaconselhada na lesão aguda</strong> porque inibe a agregação plaquetária e pode aumentar o sangramento. Sobre os <strong style="font-weight:600">AINEs</strong>, o livro é explícito: apesar do uso difundido, <strong style="font-weight:600">não há dados convincentes</strong> provando eficácia no tratamento de lesões agudas de partes moles, e não parecem superiores aos analgésicos simples nas lesões musculares agudas. Os critérios de uso permanecem "objeto de debate".</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Cuidado — o debate dos AINEs e corticoides</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Coxibes (rofecoxibe, valdecoxibe) foram <strong style="font-weight:600">retirados do mercado em 2004</strong> por risco cardiovascular; o bloqueio de COX-2 promove trombose.</li>
+        <li style="margin-bottom:6px">Corticoides <strong style="font-weight:600">inibem a síntese de colágeno e o reparo</strong>; efeito dose-dependente — injeções repetidas são desencorajadas.</li>
+        <li style="margin-bottom:0">Como a tendinopatia <em>não</em> é inflamatória, o corticoide vem caindo em desuso para tendão; injeção intratendínea foi tradicionalmente contraindicada pelo risco de ruptura.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">injeção de corticoide</strong> deve ser vista como tratamento-"ponte": alívio sintomático imediato enquanto a causa é tratada com terapia definitiva. É particularmente eficaz na <strong style="font-weight:600">bursite</strong> (subacromial, olecraniana, pré-patelar, retrocalcânea) resistente. Injeções intra-articulares, sobretudo em articulações de carga, exigem cautela pelo dano à cartilagem, e só após falha de fisioterapia/AINEs. O texto também descreve terapias mais novas com foco em cicatrização — <strong style="font-weight:600">GTN</strong> (doador de óxido nítrico, evidência nível 2 na tendinopatia de Aquiles, supraespinhal e cotovelo), <strong style="font-weight:600">escleroterapia</strong> de neovasos com polidocanol, proloterapia, e <strong style="font-weight:600">ácido hialurônico</strong> intra-articular na artrose de joelho.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 4px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Agente injetável</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Alvo / evidência no livro</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Corticoide local</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Bursite, tenossinovite, sinovite; "ponte". Evita reparo do colágeno; não repetir em &lt;3–4 semanas.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">GTN transdérmico</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Óxido nítrico estimula fibroblastos; nível 2 em tendinopatia de cotovelo, supraespinhal e Aquiles.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Escleroterapia (polidocanol)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Neovasos em tendinose de Aquiles/patelar; reduz dor guiado por Doppler.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Ácido hialurônico intra-articular</td><td style="padding:7px 10px;color:#2e2e2b">Artrose de joelho; benefício em 3–5 injeções semanais em alguns estudos.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;color:#6e6e68;margin:6px 0 0;font-style:italic">Nota de fidelidade: os capítulos 8–10 desta edição descrevem estas injeções; não abordam PRP (plasma rico em plaquetas), que não é citado nas fontes deste resumo.</p>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Modalidades</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Modalidades e terapia manual</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As <strong style="font-weight:600">modalidades eletroterapêuticas</strong> (ultrassom terapêutico, TENS, estimulação interferencial, galvânica de alta voltagem, laser, campo magnético) variam muito entre terapeutas e apoiam-se mais na experiência clínica do que em evidência científica: <strong style="font-weight:600">não devem ser a única forma de tratamento</strong>. Há pouca evidência para o ultrassom terapêutico em lesões por sobrecarga — mas o <strong style="font-weight:600">LIPUS</strong> (ultrassom pulsado de baixa intensidade) tem uso crescente para acelerar a consolidação de fraturas agudas e de estresse com tendência a retardo/não-consolidação (navicular, córtex anterior da tíbia).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">terapia manual</strong> divide-se em articular (mobilização, manipulação, tração) e muscular (terapia de tecidos moles, técnicas de energia muscular) e para o nervo (alongamento neural). A <strong style="font-weight:600">manipulação</strong> — thrust súbito de pequena amplitude além da amplitude fisiológica — deve ser feita só por profissionais bem treinados. Vale registrar o contraste do livro: ensaios randomizados <strong style="font-weight:600">confirmaram</strong> várias terapias "estabelecidas" (manual em cervical/lombar, treino de força e equilíbrio pós-entorse, mobilização precoce) e <strong style="font-weight:600">refutaram</strong> outras (corticoide na epicondilite lateral inicial, AINEs na tendinopatia de Aquiles, laser infravermelho na fascite plantar).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 200" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="modalidades confirmadas e refutadas por ensaios randomizados">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">O que os ensaios randomizados mostraram — evidência a favor × contra</text>
+        <rect x="20" y="34" width="282" height="150" rx="4" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+        <rect x="318" y="34" width="282" height="150" rx="4" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="34" y="54" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#4e8a6b" letter-spacing=".06em">EFICAZ (RCT a favor)</text>
+        <text x="332" y="54" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c25646" letter-spacing=".06em">INEFICAZ (RCT contra)</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="34" y="76">✓ Terapia manual na cervicalgia e lombalgia</text>
+          <text x="34" y="96">✓ Força para tendinopatia do adutor</text>
+          <text x="34" y="116">✓ Programa McConnell (patelofemoral, artrose)</text>
+          <text x="34" y="136">✓ Força e equilíbrio após entorse de tornozelo</text>
+          <text x="34" y="156">✓ Mobilização precoce após lesão</text>
+          <text x="34" y="176">✓ Força/equilíbrio p/ prevenir quedas em idosos</text>
+          <text x="332" y="76">✗ Corticoide na epicondilite lateral inicial</text>
+          <text x="332" y="96">✗ AINEs na tendinopatia de Aquiles</text>
+          <text x="332" y="116">✗ Laser infravermelho na fascite plantar</text>
+          <text x="332" y="136">✗ CPM/slider extra após artroplastia de joelho</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A tendência: exercício e terapia manual bem indicados ganham suporte; modalidades passivas isoladas, nem sempre.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px">O capítulo ainda cobre <strong style="font-weight:600">acupuntura</strong> e <strong style="font-weight:600">agulhamento seco</strong> (mediados por endorfinas, úteis em pontos-gatilho), crioterapia e calor superficial na fase de tratamento, banhos de contraste, e o <strong style="font-weight:600">oxigênio hiperbárico</strong> (evidência anedótica). Regra de ouro: avaliar cada modalidade comparando sinais e sintomas antes e depois, escolhendo a mais apropriada para <em>aquela</em> lesão e <em>aquele</em> indivíduo.</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cirurgia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cirurgia e a escada de decisão</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Apesar dos avanços do manejo não-operatório, a <strong style="font-weight:600">cirurgia tem papel maior</strong> em lesões agudas e por sobrecarga — usada para <strong style="font-weight:600">remover, reparar, reconstruir ou realinhar</strong> tecido. Classifica-se em <strong style="font-weight:600">artroscópica</strong> (telescópio de fibra óptica em espaço articular; baixa taxa de complicações; remoção de corpos livres, meniscectomia parcial, reparo labral, reconstrução de LCA e do manguito) e <strong style="font-weight:600">aberta</strong> (recriar a anatomia pré-lesão — fixação de fratura instável, reparo de ligamentos/tendões, ou reconstrução quando o reparo é impossível).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada de decisão do conservador à cirurgia">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Escada de decisão — do conservador à cirurgia</text>
+        <!-- steps ascending -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="20" y="188" width="200" height="42" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+          <text x="120" y="206" text-anchor="middle" font-size="12" font-weight="600" fill="#2e2e2b">1 · Conservador</text>
+          <text x="120" y="221" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">carga, exercício, terapia manual</text>
+
+          <rect x="150" y="140" width="200" height="42" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1.2"/>
+          <text x="250" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#2e2e2b">2 · Adjuvantes/fármacos</text>
+          <text x="250" y="173" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">analgésico, GTN, modalidades</text>
+
+          <rect x="280" y="92" width="200" height="42" fill="#fdf6e3" stroke="#ecdca8" stroke-width="1.2"/>
+          <text x="380" y="110" text-anchor="middle" font-size="12" font-weight="600" fill="#2e2e2b">3 · Injeção</text>
+          <text x="380" y="125" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#8a5a1e">corticoide "ponte", esclerose (se refratário)</text>
+
+          <rect x="400" y="44" width="200" height="42" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+          <text x="500" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#c25646">4 · Cirurgia</text>
+          <text x="500" y="77" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">falha do conservador / instabilidade</text>
+        </g>
+        <line x1="20" y1="234" x2="600" y2="234" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="596" y="248" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10" font-style="italic" fill="#57564e">a cada degrau: mais invasivo, reservado à falha do anterior</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Lesões por sobrecarga que falham ao tratamento conservador podem exigir liberação, secção ou excisão cirúrgica.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Há nuances importantes: existe <strong style="font-weight:600">evidência nível 2 de que o desbridamento de lesões artríticas não tem valor no joelho</strong> — a cirurgia não é neutra. Fraturas de estresse que não consolidam são tratadas por fixação ou enxerto. E, em <em>toda</em> intervenção, artroscópica ou aberta, a <strong style="font-weight:600">cirurgia é apenas parte do tratamento</strong>: a reabilitação pós-operatória é tão importante quanto o próprio procedimento.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O livro lembra, com humor, que não há ensaio randomizado mostrando que usar <strong style="font-weight:600">paraquedas</strong> ao saltar de avião é superior a não usar — só evidência nível 4 (relatos de caso). A lição: ausência de RCT não é ausência de eficácia. Devemos valorizar a evidência disponível, mas celebrar que a arte clínica continua tão importante quanto a ciência.</p>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">História é a pedra angular</strong> — dá o diagnóstico na maioria dos casos; nas lesões agudas, o mecanismo é a pista isolada mais importante.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Exame por rotina</strong> — inspeção, ADM ativa/passiva, palpação, testes ligamentares, força e tensão neural; sempre buscar a causa e a coluna.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Investigue só se mudar a conduta</strong> — trate o paciente, não a radiografia; RM e US têm falsos-positivos em assintomáticos.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Cada tecido, um método</strong> — RX/TC osso · US/RM partes moles · cintilografia (sensível, inespecífica) e SPECT para pars.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">RICE nas primeiras 24 h</strong>; evitar imobilização longa; mobilização protegida com carga ótima favorece a cicatrização.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">AINEs sem evidência convincente</strong> em lesão aguda; corticoide é "ponte" e inibe reparo — não repetir; aspirina evitada por sangramento.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Escada conservador → injeção → cirurgia</strong>; a cirurgia é só parte — a reabilitação é igualmente decisiva.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Fixado o <strong style="font-weight:600">método</strong>, o <strong style="font-weight:600">BK-4</strong> começa a aplicá-lo região a região — a partir do membro superior. Cada quadro seguirá a mesma cadeia: visão clínica → avaliação → diagnóstico diferencial ranqueado em <em>comum / menos comum / não pode passar</em> → tratamento e reabilitação.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill; cap. 8 — Princípios de diagnóstico: avaliação clínica (história e exame).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill; cap. 9 — Princípios de diagnóstico: investigações incluindo imagem.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill; cap. 10 — Tratamentos usados nas condições musculoesqueléticas.</li>
+      <li style="margin-bottom:8px">Khan K, Tress B, Hare W, et al. "Treat the patient, not the X-ray": advances in diagnostic imaging do not replace the need for clinical interpretation. <em>Clin J Sport Med</em> 1998;8:1-4.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 3 — Diagnóstico, imagem e tratamento</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

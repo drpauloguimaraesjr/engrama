@@ -1,0 +1,830 @@
+{
+ "versao": 1,
+ "palacio": {
+  "nome": "Palácio da Medicina do Esporte",
+  "lema": "Todo fato mora em algum lugar.",
+  "regra": "O percurso é sempre o mesmo: entra-se pelo Pátio, sobe-se ao Motor, atravessa-se a Galeria do Corpo e termina-se na Biblioteca. A ordem fixa é o que torna a lembrança confiável.",
+  "como_usar": [
+   "1. Cada módulo é um CÔMODO. Entre sempre pela mesma porta e ande na mesma ordem.",
+   "2. Cada lição é um MÓVEL/OBJETO dentro do cômodo, na ordem em que aparece.",
+   "3. Pendure suas próprias imagens nos objetos — use os post-its como 'o que eu deixei naquele canto'.",
+   "4. Para recuperar na prova: não tente lembrar do fato. Volte ao cômodo e olhe em volta."
+  ],
+  "regra_lugares": "Dentro de todo cômodo a rota é a mesma: Porta → Capacho → Cabideiro → Corredor → Tapete → Mesa → Cadeira → Janela… Cada lição mora num lugar fixo. Você não decora a lição: você lembra ONDE ela estava."
+ },
+ "alas": [
+  {
+   "id": "patio",
+   "nome": "O Pátio de Entrada",
+   "frente": "PHSLS · Emergências",
+   "guia": "PHSLS-Interativo.html",
+   "cor": "#c25646",
+   "sentido": "Onde o corpo chega antes de qualquer diagnóstico. É a rua, o campo, o acidente. Tudo que é minuto, não hora.",
+   "comodos": [
+    {
+     "ordem": 1,
+     "ref": "PHSLS-1",
+     "modulo": "Bases do APH Esportivo",
+     "comodo": "A Guarita",
+     "icone": "🚧",
+     "imagem": "O porteiro do palácio com colete e rádio: decide quem entra, em que ordem, e chama a ambulância. XABCDE está escrito na cancela.",
+     "mnemonica": "Beira de campo é parada até prova em contrário → C-A-B (compressões, via aérea, ventilação).",
+     "historia": "O porteiro grita 'C-A-B!' antes de deixar entrar: aperta o peito (compressões), abre a boca (via aérea), sopra (ventilação). Beira de campo é parada até prova em contrário."
+    },
+    {
+     "ordem": 2,
+     "ref": "PHSLS-2",
+     "modulo": "Concussão Cerebral",
+     "comodo": "O Sino Rachado",
+     "icone": "🔔",
+     "imagem": "Um sino de bronze com uma trinca fina: badalou forte, o som ficou estranho — mas por fora quase não se vê. Ninguém volta a tocá-lo no mesmo dia.",
+     "mnemonica": "Pode não ter perda de consciência. TC/RM normais. Nunca volta no mesmo dia.",
+     "historia": "Bato o sino: o som sai esquisito, mas por fora nenhuma trinca à vista (TC/RM normais). Um cartaz: 'não toca de novo hoje' — nunca volta no mesmo dia; e às vezes nem chega a desmaiar."
+    },
+    {
+     "ordem": 3,
+     "ref": "PHSLS-3",
+     "modulo": "Ambientes Extremos",
+     "comodo": "O Descampado",
+     "icone": "🌡️",
+     "imagem": "Um pátio sem sombra: de um lado o sol de rachar (bulbo úmido), do outro a nevasca. O termômetro de globo fincado no meio.",
+     "mnemonica": "≥30 °C bulbo úmido = risco alto · ≥32,3 °C = cancela tudo.",
+     "historia": "No termômetro de globo cravado no chão, o ponteiro passa de 30 °C (risco alto) e chega a 32,3 — aí uma sirene cancela tudo."
+    },
+    {
+     "ordem": 4,
+     "ref": "PHSLS-4",
+     "modulo": "Afogamento",
+     "comodo": "O Espelho d'Água",
+     "icone": "🌊",
+     "imagem": "Um tanque raso na entrada, com uma escada de 6 degraus numerados — do grau 1 ao 6. No degrau 2, uma placa: 'daqui, pronto-socorro'.",
+     "mnemonica": "Cianose = grau 3 · a partir do grau 2 vai ao pronto-socorro.",
+     "historia": "Subo a escada de 6 degraus: no degrau 3 a água me deixa roxo (cianose = grau 3); no degrau 2, uma placa: 'a partir daqui, pronto-socorro'."
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "nome": "A Ala do Motor",
+   "frente": "Cardiopulmonar · Curso ilustrado",
+   "guia": "Medicina-do-Esporte-Aprender.html",
+   "cor": "#c0872e",
+   "sentido": "As entranhas do palácio: onde a energia é feita, medida, prescrita e vigiada. Desce-se ao subsolo e sobe-se até a torre.",
+   "andares": [
+    {
+     "nome": "Subsolo · Casa de Máquinas",
+     "parte": "I · Fundamentos fisiológicos",
+     "comodos": [
+      {
+       "ordem": 5,
+       "ref": "M01",
+       "modulo": "Sistemas energéticos e bioenergética",
+       "comodo": "A Caldeira",
+       "icone": "🔥",
+       "imagem": "Três fornalhas lado a lado: a primeira acende num estalo e apaga em 10s (ATP-CP), a segunda queima suja e fumaça ácida (glicólise), a terceira é enorme e lenta e nunca apaga (oxidativa). Na parede, o quadro do crossover.",
+       "mnemonica": "ATPs por fornalha: 1 · 2–3 · 36 (carbo) / 129 (gordura). R 0,70 gordura → 1,00 carbo."
+      },
+      {
+       "ordem": 6,
+       "ref": "M02",
+       "modulo": "Respostas agudas ao exercício",
+       "comodo": "A Casa de Bombas",
+       "icone": "💨",
+       "imagem": "Canos tremendo no primeiro minuto: a bomba acelera, o fole respira mais fundo antes de mais rápido, e o sangue é desviado dos cômodos de dentro para os músculos.",
+       "mnemonica": "Q̇ = FC × VS · V̇O₂ = FC × VS × C(a−v̄)O₂. Primeiro sobe o volume corrente, depois a frequência."
+      },
+      {
+       "ordem": 7,
+       "ref": "M03",
+       "modulo": "Adaptações ao treinamento e coração de atleta",
+       "comodo": "A Forja",
+       "icone": "⚒️",
+       "imagem": "O martelo bate no mesmo ponto todo dia e o metal engrossa — mas há um limite: passou de 15 mm, não é mais forja, é defeito. Zona cinzenta pintada no chão.",
+       "mnemonica": "Septo: ≤12 fisiológico · 13–15 zona cinzenta · ≥15 favorece CMH."
+      }
+     ]
+    },
+    {
+     "nome": "Térreo · Ala dos Instrumentos",
+     "parte": "II · Avaliação do atleta",
+     "comodos": [
+      {
+       "ordem": 8,
+       "ref": "M04",
+       "modulo": "Avaliação pré-participação e morte súbita",
+       "comodo": "A Portaria",
+       "icone": "🚪",
+       "imagem": "A catraca do palácio: 14 perguntas na parede (7+3+4), um ECG pendurado na Itália e não nos EUA, e a lista dos que não podem passar (CMH, DAVD, canalopatias).",
+       "mnemonica": "AHA 14 pontos = 7 + 3 + 4 · exame = S-F-M-PA · família = 3 × 50. Europa/FIFA/UEFA exigem ECG; EUA não."
+      },
+      {
+       "ordem": 9,
+       "ref": "M05",
+       "modulo": "Teste ergométrico",
+       "comodo": "A Esteira",
+       "icone": "📈",
+       "imagem": "Uma esteira em rampa subindo para o nada; no painel, o duplo produto piscando e o segmento ST desenhado no chão — horizontal é perigo, ascendente é sossego.",
+       "mnemonica": "Duplo produto = FC × PAS (consumo de O₂ do miocárdio). Infra HORIZONTAL ≥0,2 mV = isquemia; ascendente não."
+      },
+      {
+       "ordem": 10,
+       "ref": "M06",
+       "modulo": "Ergoespirometria",
+       "comodo": "O Laboratório de Gases",
+       "icone": "🫁",
+       "imagem": "A maior sala do subsolo (24 objetos): máscaras, dois portais numerados LV1 e LV2, e um relógio de pulso de oxigênio. Aqui o ar entra e conta a verdade.",
+       "mnemonica": "Pulso de O₂ = V̇O₂/FC (eficiência do VE). VE/VO₂ → 1º limiar · VE/VCO₂ → 2º limiar (PCR)."
+      }
+     ]
+    },
+    {
+     "nome": "1º andar · Ala do Treino",
+     "parte": "III · Prescrição & performance",
+     "comodos": [
+      {
+       "ordem": 11,
+       "ref": "M07",
+       "modulo": "Prescrição de exercício",
+       "comodo": "O Receituário",
+       "icone": "📋",
+       "imagem": "Um balcão de farmácia onde a receita é exercício: quatro frascos na prateleira (F-I-T-T) e, atrás, dois livros de registro (Volume e Progressão).",
+       "mnemonica": "FITT-VP: F-I-T-T definem a sessão; Volume = F × I × T; Progressão é como o volume sobe."
+      },
+      {
+       "ordem": 12,
+       "ref": "M08",
+       "modulo": "Performance, periodização e treinamento",
+       "comodo": "A Arena",
+       "icone": "🏟️",
+       "imagem": "Um pequeno coliseu interno com o calendário do ano no chão: blocos de carga e descarga, e o duelo HIIT × volume nas arquibancadas.",
+       "mnemonica": "Rampa: incrementos individualizados e contínuos, alvo de 8–12 minutos."
+      }
+     ]
+    },
+    {
+     "nome": "2º andar · Ala Clínica",
+     "parte": "IV · Temas especiais & clínica",
+     "comodos": [
+      {
+       "ordem": 13,
+       "ref": "M09",
+       "modulo": "Populações especiais",
+       "comodo": "O Solário",
+       "icone": "☀️",
+       "imagem": "Uma sala envidraçada com três cadeiras: a mulher atleta (tríade/RED-S), a criança (maturação) e o master. O sol entra diferente em cada uma.",
+       "mnemonica": "RED-S: 30 kcal/kg de massa magra = limiar crítico; >45 = ótimo. Afeta os dois sexos."
+      },
+      {
+       "ordem": 14,
+       "ref": "M10",
+       "modulo": "Exercício na doença crônica e reabilitação cardíaca",
+       "comodo": "A Enfermaria",
+       "icone": "🛏️",
+       "imagem": "Leitos com pacientes que treinam: o coronariopata, o diabético, o hipertenso — o exercício pendurado como soro.",
+       "mnemonica": "2.200 kcal/semana → regressão de placa · 1.500 → estabiliza · 1.000 → progride."
+      },
+      {
+       "ordem": 15,
+       "ref": "M11",
+       "modulo": "Ambiente e performance",
+       "comodo": "A Estufa",
+       "icone": "🏔️",
+       "imagem": "Quatro portas numa sala só: calor, frio, altitude e água. Cada porta muda o corpo antes de mudar o desempenho.",
+       "mnemonica": "Frio (<20 °C) perde calor por RADIAÇÃO · calor com esforço, por EVAPORAÇÃO."
+      },
+      {
+       "ordem": 16,
+       "ref": "M12",
+       "modulo": "Doping e recursos ergogênicos",
+       "comodo": "O Cofre",
+       "icone": "🔒",
+       "imagem": "Uma adega trancada: numa prateleira o que é permitido (cafeína, creatina, beta-alanina, nitrato); atrás da grade, a lista da WADA, atualizada todo 1º de janeiro.",
+       "mnemonica": "Beta-2 permitidos por inalação: S-F-V (Salbutamol, Salmeterol, Formoterol, Vilanterol). Fenoterol NÃO. Corticoide: oral/retal/injetável proibidos; inalatório e tópico liberados."
+      },
+      {
+       "ordem": 17,
+       "ref": "M13",
+       "modulo": "Lesões musculoesqueléticas no esporte",
+       "comodo": "A Oficina",
+       "icone": "🔧",
+       "imagem": "Bancada com tecidos em conserto e um relógio grande de cicatrização; na parede, a placa: 'procure a CAUSA, não só a dor'.",
+       "mnemonica": "Toda lesão por overuse tem uma CAUSA — procure o erro de treino nas semanas anteriores."
+      },
+      {
+       "ordem": 18,
+       "ref": "M14",
+       "modulo": "Concussão e emergências no esporte",
+       "comodo": "O Pronto-Socorro",
+       "icone": "🚑",
+       "imagem": "Portas vaivém, DEA na parede, e o corredor de 6 etapas do retorno ao jogo — cada etapa com uma catraca de 24 horas.",
+       "mnemonica": "Retorno em 6 etapas, ≥24 h cada. Nunca no mesmo dia. Cefaleia é o sintoma mais comum."
+      },
+      {
+       "ordem": 19,
+       "ref": "M15",
+       "modulo": "Arritmias cardíacas",
+       "comodo": "A Sala do Relógio",
+       "icone": "⏱️",
+       "imagem": "Dezenas de pêndulos: uns batem certo, um adianta (taqui), um atrasa (bradi), um treme sem ritmo (FA) e um simplesmente para. Ritmo é tudo aqui.",
+       "mnemonica": "TV instável → cardioversão elétrica. Amiodarona só na estável."
+      },
+      {
+       "ordem": 20,
+       "ref": "M16",
+       "modulo": "Programa de reabilitação cardíaca",
+       "comodo": "O Jardim de Convalescença",
+       "icone": "🌱",
+       "imagem": "Um pátio interno onde se anda em fases (I a IV), com bancos para descansar e um monitor discreto em cada canteiro.",
+       "mnemonica": "Quanto maior a assiduidade, maior o benefício. Pós-revascularização: sem rotação ampla de MMSS por 4 semanas."
+      },
+      {
+       "ordem": 21,
+       "ref": "M17",
+       "modulo": "Nutrição esportiva",
+       "comodo": "A Cozinha",
+       "icone": "🍽️",
+       "imagem": "Despensa com sacos de carboidrato marcados 6–10 g/kg, garrafas de isotônico 6–8%, e a balança do RED-S com o limiar de 30 kcal/kg.",
+       "mnemonica": "Prova longa: 30–60 g de carboidrato/hora (glicose + frutose = vias distintas). Dia a dia: 6–10 g/kg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corpo",
+   "nome": "A Galeria do Corpo",
+   "frente": "Ortopedia · Brukner & Khan",
+   "guia": "Ortopedia-Aprender.html",
+   "cor": "#4e8a6b",
+   "sentido": "Um corredor de estátuas percorrido SEMPRE de cima para baixo — da cabeça ao pé. É a ala mais fácil de decorar, porque o mapa é o próprio corpo.",
+   "andares": [
+    {
+     "nome": "Vestíbulo · Fundamentos",
+     "parte": "Fundamentos",
+     "comodos": [
+      {
+       "ordem": 22,
+       "ref": "BK01",
+       "modulo": "Princípios das lesões esportivas",
+       "comodo": "A Pedra Fundamental",
+       "icone": "🧱",
+       "imagem": "A pedra na entrada com a frase gravada: 'toda lesão por overuse tem uma causa — procure-a'. Aguda × sobrecarga esculpidas nos dois lados.",
+       "mnemonica": "Aguda × sobrecarga. 'Uma causa deve ser buscada para toda lesão por overuse.'"
+      },
+      {
+       "ordem": 23,
+       "ref": "BK02",
+       "modulo": "Biomecânica, prevenção e recuperação",
+       "comodo": "A Sala das Alavancas",
+       "icone": "⚙️",
+       "imagem": "Engrenagens e roldanas mostrando o gesto esportivo; num canto, o caderno de carga de treino aberto nas semanas anteriores à dor.",
+       "mnemonica": "O erro de treino está nas semanas ANTERIORES à dor, não no dia em que doeu."
+      },
+      {
+       "ordem": 24,
+       "ref": "BK03",
+       "modulo": "Diagnóstico, imagem e tratamento",
+       "comodo": "A Câmara Escura",
+       "icone": "🔎",
+       "imagem": "Negatoscópios acesos e um aviso pregado: 'trate o paciente, não a radiografia'. Achados de imagem em atleta assintomático pendurados como armadilhas.",
+       "mnemonica": "Trate o paciente, não a radiografia — atleta assintomático tem 'achado' que não prediz dor."
+      },
+      {
+       "ordem": 25,
+       "ref": "BK04",
+       "modulo": "Core stability e reabilitação",
+       "comodo": "A Coluna Mestra",
+       "icone": "🏛️",
+       "imagem": "O pilar central que sustenta a galeria inteira: ativação antes de força, e a escada de volta ao esporte enrolada nele.",
+       "mnemonica": "Ativação vem antes de força. Ordem: ativação → força → potência → endurance."
+      }
+     ]
+    },
+    {
+     "nome": "Galeria Regional · da cabeça ao pé",
+     "parte": "Regional",
+     "comodos": [
+      {
+       "ordem": 26,
+       "ref": "BK05",
+       "modulo": "Concussão, cabeça, face e pescoço",
+       "comodo": "O Busto",
+       "icone": "🗿",
+       "imagem": "A cabeça de mármore no primeiro nicho, com uma trinca invisível e o colar cervical apoiado no pedestal.",
+       "mnemonica": "Concussão pode não ter perda de consciência; imagem normal não exclui."
+      },
+      {
+       "ordem": 27,
+       "ref": "BK06",
+       "modulo": "Ombro, cotovelo e braço",
+       "comodo": "A Armadura",
+       "icone": "🛡️",
+       "imagem": "Uma armadura pendurada pelos ombros: o manguito puído por dentro, e os epicôndilos marcados a fogo nos cotovelos.",
+       "mnemonica": "Instabilidade causa tendinopatia do manguito. Lata vazia com escápula retraída: melhorou = discinesia."
+      },
+      {
+       "ordem": 28,
+       "ref": "BK07",
+       "modulo": "Punho, mão e dedos",
+       "comodo": "A Vitrine das Mãos",
+       "icone": "🖐️",
+       "imagem": "Luvas em exposição; uma tem o escafoide destacado com uma luz vermelha — a fratura que o raio-X não mostra no primeiro dia.",
+       "mnemonica": "Escafoide: raio-X normal não exclui — imobilize 12 dias e repita."
+      },
+      {
+       "ordem": 29,
+       "ref": "BK08",
+       "modulo": "Tórax, coluna lombar e glúteo",
+       "comodo": "O Tronco",
+       "icone": "🌳",
+       "imagem": "Um tronco de árvore esculpido: a dor torácica que na verdade vem das costas, e as raízes (lombar/glúteo) saindo pelo chão.",
+       "mnemonica": "Dor torácica no atleta <35 anos: pense na coluna torácica (dor referida)."
+      },
+      {
+       "ordem": 30,
+       "ref": "BK09",
+       "modulo": "Quadril, virilha e coxa",
+       "comodo": "O Arco",
+       "icone": "🏹",
+       "imagem": "Um arco de pedra sustentando a galeria; na chave do arco, a virilha do atleta — e o iliopsoas sempre envolvido.",
+       "mnemonica": "Não existe quadril lesionado sem iliopsoas envolvido. Examine também lombar e sacroilíaca."
+      },
+      {
+       "ordem": 31,
+       "ref": "BK10",
+       "modulo": "Joelho",
+       "comodo": "A Dobradiça",
+       "icone": "🚪",
+       "imagem": "Uma porta enorme com uma só dobradiça: se ela gira torto (valgo dinâmico), tudo range. Hemartrose = sangue na dobradiça = cruzado anterior.",
+       "mnemonica": "Hemartrose aguda pós-entorse = cruzado anterior. Lachman a 30°."
+      },
+      {
+       "ordem": 32,
+       "ref": "BK11",
+       "modulo": "Perna e tendão de Aquiles",
+       "comodo": "A Corda",
+       "icone": "🪢",
+       "imagem": "Uma corda grossa presa do calcanhar ao teto, com fios se rompendo; ao lado, a canela marcada de canelite.",
+       "mnemonica": "Tendinopatia responde a CARGA (excêntrico), não a repouso nem infiltração."
+      },
+      {
+       "ordem": 33,
+       "ref": "BK12",
+       "modulo": "Tornozelo e pé",
+       "comodo": "O Alicerce",
+       "icone": "🦶",
+       "imagem": "O chão da galeria: a entorse em inversão desenhada na pedra, o talofibular anterior como a primeira lasca a quebrar, e a fáscia plantar esticada como um tapete.",
+       "mnemonica": "Entorse em INVERSÃO → talofibular anterior é o primeiro a romper. Fase 1 = PRICE."
+      }
+     ]
+    },
+    {
+     "nome": "Anexo · Performance & populações",
+     "parte": "Performance & populações",
+     "comodos": [
+      {
+       "ordem": 34,
+       "ref": "BK13",
+       "modulo": "Nutrição, suplementos e psicologia",
+       "comodo": "A Copa",
+       "icone": "☕",
+       "imagem": "Uma copa anexa à Cozinha da Ala do Motor — mesma despensa, mas aqui também se senta o psicólogo do atleta.",
+       "mnemonica": "Proteína 1,6–2,2 g/kg/dia, em doses de 0,25–0,30 g/kg a cada 3–4 h."
+      },
+      {
+       "ordem": 35,
+       "ref": "BK14",
+       "modulo": "Populações especiais",
+       "comodo": "O Salão das Idades",
+       "icone": "👥",
+       "imagem": "Retratos em fila: o jovem, a mulher, o idoso e o atleta com deficiência — cada um com sua própria regra.",
+       "mnemonica": "O idoso perde MAIS fibra tipo 2 (força/rápida). Senescência é fisiológica; senilidade é patológica."
+      }
+     ]
+    },
+    {
+     "nome": "Anexo · Medicina & prática",
+     "parte": "Medicina & prática",
+     "comodos": [
+      {
+       "ordem": 36,
+       "ref": "BK15",
+       "modulo": "Emergências e sintomas cardiorrespiratórios",
+       "comodo": "O Posto Médico",
+       "icone": "🩺",
+       "imagem": "O posto que dá para o Pátio: aqui o sintoma de esforço é levado a sério antes de virar emergência.",
+       "mnemonica": "Emergência = risco de morte iminente (minutos). Urgência = horas/dias."
+      },
+      {
+       "ordem": 37,
+       "ref": "BK16",
+       "modulo": "Problemas médicos do atleta",
+       "comodo": "O Consultório",
+       "icone": "🗂️",
+       "imagem": "Uma sala de fichas: diabetes, epilepsia, infecção, o atleta cansado — o que não é ortopédico mas senta na mesma cadeira.",
+       "mnemonica": "Retinopatia: evitar Valsalva. Glicemia 150–250 = pode iniciar; >250 = estabilizar antes."
+      },
+      {
+       "ordem": 38,
+       "ref": "BK17",
+       "modulo": "Ambiente e prescrição de exercício",
+       "comodo": "A Varanda",
+       "icone": "🌤️",
+       "imagem": "A varanda que olha para a Estufa da Ala do Motor: mesmo clima, outra janela — e a placa 'exercício é remédio'.",
+       "mnemonica": "Adulto: 150–300 min/sem moderado OU 75 min vigoroso · força 2×/sem em dias não consecutivos."
+      },
+      {
+       "ordem": 39,
+       "ref": "BK18",
+       "modulo": "Medicina esportiva na prática",
+       "comodo": "A Sala do Conselho",
+       "icone": "⚖️",
+       "imagem": "Mesa de reunião com o código de ética aberto, a pasta do doping e a escala de cobertura de equipe.",
+       "mnemonica": "Responsabilidade estrita: o atleta responde por tudo que estiver no organismo dele."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biblioteca",
+   "nome": "A Biblioteca",
+   "frente": "Preparatório TEME 2026",
+   "guia": "TEME-Aprender.html",
+   "cor": "#3b5bdb",
+   "sentido": "O último cômodo do percurso: aqui não se aprende, se REVISA. Cada estante é uma aula condensada; ao fundo, a sala onde se faz a prova.",
+   "comodos": [
+    {
+     "ordem": 40,
+     "ref": "TEME-A01",
+     "modulo": "Aula 1 · Fundamentos clínicos e fisiológicos",
+     "comodo": "Estante I",
+     "icone": "📕",
+     "imagem": "A primeira estante, com o gene economizador e a curva em J da imunidade nas lombadas.",
+     "mnemonica": "Thrifty gene: selecionado para a PRIVAÇÃO, não para o excesso. Curva em J da imunidade.",
+     "pagina": "TEME-Revisao-Aula01.clareza.html",
+     "historia": "Puxo o livro do gene economizador: guardado para a FOME, não para a fartura. Ao lado, uma curva em J — exercício demais abre a janela das infecções."
+    },
+    {
+     "ordem": 41,
+     "ref": "TEME-A02",
+     "modulo": "Aula 2 · Fisiologia do exercício & RED-S",
+     "comodo": "Estante II",
+     "icone": "📗",
+     "imagem": "Estante com a balança do RED-S e a irisina numa redoma.",
+     "mnemonica": "RED-S: 30 kcal/kg de massa magra. Irisina faz o browning do tecido adiposo.",
+     "pagina": "TEME-Revisao-Aula02.clareza.html",
+     "historia": "A balança do RED-S marca 30 kcal/kg como linha vermelha; numa redoma, a irisina 'doura' a gordura branca."
+    },
+    {
+     "ordem": 42,
+     "ref": "TEME-A03",
+     "modulo": "Aula 3 · Avaliação física e motora",
+     "comodo": "Estante III",
+     "icone": "📘",
+     "imagem": "Fitas métricas, o Wingate de 30 s e o índice de fadiga escritos na madeira.",
+     "mnemonica": "Wingate: 30 s, carga 7,5% do peso. Índice de fadiga = (Pmáx − Pmín)/Pmáx.",
+     "pagina": "TEME-Revisao-Aula03.clareza.html",
+     "historia": "Uma fita métrica e o Wingate de 30 s cravados na estante: índice de fadiga = (potência máx − mín) / máx."
+    },
+    {
+     "ordem": 43,
+     "ref": "TEME-A04",
+     "modulo": "Aula 4 · Avaliação pré-participação e risco CV",
+     "comodo": "Estante IV",
+     "icone": "📙",
+     "imagem": "Um eco da Portaria: os 14 pontos da AHA copiados à mão.",
+     "mnemonica": "14 pontos da AHA (7+3+4). Sem ECG de rotina nos EUA.",
+     "pagina": "TEME-Revisao-Aula04.clareza.html",
+     "historia": "Um eco da Portaria: os 14 pontos copiados à mão (7+3+4) — e o carimbo 'sem ECG obrigatório nos EUA'."
+    },
+    {
+     "ordem": 44,
+     "ref": "TEME-A05",
+     "modulo": "Aula 5 · Ergoespirometria e adaptações CV",
+     "comodo": "Estante V",
+     "icone": "📓",
+     "imagem": "Gráficos de LV1/LV2 pregados; o débito de 5,6 para 25 L/min desenhado.",
+     "mnemonica": "Débito: 5,6 L/min repouso → 25 L/min máximo. Músculo passa de ~20% para ~84%.",
+     "pagina": "TEME-Revisao-Aula05.clareza.html",
+     "historia": "O débito salta de 5,6 para 25 L/min; o músculo, que levava 20% do sangue, agora leva 84%."
+    },
+    {
+     "ordem": 45,
+     "ref": "TEME-A06",
+     "modulo": "Aula 6 · Doença arterial coronariana",
+     "comodo": "Estante VI",
+     "icone": "📔",
+     "imagem": "O FITT da DAC e a angiogênese colateral ilustrada como raízes contornando o entulho.",
+     "mnemonica": "DAC é a principal causa de morte súbita >35 anos. FITT: 50–80% da FC de reserva.",
+     "pagina": "TEME-Revisao-Aula06.clareza.html",
+     "historia": "O FITT da DAC na lombada; raízes (angiogênese colateral) contornam o entulho da coronária."
+    },
+    {
+     "ordem": 46,
+     "ref": "TEME-A07",
+     "modulo": "Aula 7 · Morte súbita em atletas",
+     "comodo": "Estante VII",
+     "icone": "📒",
+     "imagem": "O mapa do Vêneto pregado, com a queda de 3,6 → 0,4 marcada a lápis.",
+     "mnemonica": "<35 anos: CMH. No Vêneto: DAVD. >35 anos: DAC. Corrado (JAMA 2006): 3,6 → 0,4 (−89%).",
+     "pagina": "TEME-Revisao-Aula07.clareza.html",
+     "historia": "O mapa do Vêneto pregado: a curva desaba de 3,6 para 0,4 (−89%). <35 anos = CMH; >35 = DAC."
+    },
+    {
+     "ordem": 47,
+     "ref": "TEME-A08",
+     "modulo": "Aula 8 · Emergências e urgências no esporte",
+     "comodo": "Estante VIII",
+     "icone": "📚",
+     "imagem": "A cinética da rabdomiólise: CPK primeiro, mioglobina depois, urina cor de Coca-Cola num frasco.",
+     "mnemonica": "Rabdomiólise: CPK primeiro (pico até 72 h), mioglobina depois (rim). Urina cor de Coca-Cola.",
+     "pagina": "TEME-Revisao-Aula08.clareza.html",
+     "historia": "Um cano pinga por 72 h (CPK primeiro), depois vem a mioglobina; num frasco, urina cor de Coca-Cola."
+    },
+    {
+     "ordem": 48,
+     "ref": "TEME-A10",
+     "modulo": "Aula 10 · Concussão no esporte",
+     "comodo": "Estante X",
+     "icone": "🧠",
+     "imagem": "SCAT6 e BESS nas lombadas; ao lado, o aviso da síndrome do segundo impacto.",
+     "mnemonica": "SCAT6 + BESS. 6 etapas, ≥24 h cada. Segundo impacto = edema difuso.",
+     "pagina": "TEME-Revisao-Aula10.clareza.html",
+     "historia": "SCAT6 e BESS nas lombadas; um aviso vermelho: síndrome do segundo impacto. Retorno em 6 etapas, 24 h cada."
+    },
+    {
+     "ordem": 49,
+     "ref": "TEME-A11",
+     "modulo": "Aula 11 · Bioquímica aplicada e integração",
+     "comodo": "Estante XI",
+     "icone": "🧪",
+     "imagem": "Ciclo de Krebs desenhado no vidro: acetil-CoA + oxaloacetato = citrato.",
+     "mnemonica": "Krebs: acetil-CoA + oxaloacetato = citrato.",
+     "pagina": "TEME-Revisao-Aula11.clareza.html",
+     "historia": "No vidro da estante, o ciclo de Krebs desenhado: acetil-CoA + oxaloacetato = citrato."
+    },
+    {
+     "ordem": 50,
+     "ref": "TEME-UPS",
+     "modulo": "Under Performance Syndrome",
+     "comodo": "A Escrivaninha",
+     "icone": "📉",
+     "imagem": "Um diário de treino aberto: FOR → NFOR → OTS, e a razão testosterona/cortisol caindo página a página.",
+     "mnemonica": "FOR (dias) → NFOR (semanas) → OTS (meses). UPS = queda >2 semanas sem causa = exclusão.",
+     "pagina": "TEME-Revisao-UPS.clareza.html",
+     "historia": "Um diário de treino aberto: FOR (dias) → NFOR (semanas) → OTS (meses); a razão testosterona/cortisol despencando página a página."
+    },
+    {
+     "ordem": 51,
+     "ref": "TEME-CARDIO",
+     "modulo": "Cardio-Esporte (Dr. Nabil)",
+     "comodo": "Estante do Convidado I",
+     "icone": "❤️",
+     "imagem": "Estante emprestada, com o septo e a zona cinzenta em régua.",
+     "mnemonica": "Zona cinzenta do septo — o divisor entre coração de atleta e CMH.",
+     "pagina": "TEME-Revisao-CardioEsporte.clareza.html",
+     "historia": "Uma régua mede o septo na lombada: ≤12 ok · 13–15 zona cinzenta · ≥15 doença."
+    },
+    {
+     "ordem": 52,
+     "ref": "TEME-DOPING",
+     "modulo": "Doping no esporte (Dr. Solera)",
+     "comodo": "Estante do Convidado II",
+     "icone": "🚫",
+     "imagem": "Um eco do Cofre: a mesma lista da WADA, agora em papel.",
+     "mnemonica": "Lista da WADA sai em set/out e vale de 1º de janeiro. Tramadol entrou em 2024.",
+     "pagina": "TEME-Revisao-Doping.clareza.html",
+     "historia": "Eco do Cofre: a lista da WADA em papel, carimbada 'vale a partir de 1º de janeiro'; o tramadol acabou de entrar."
+    },
+    {
+     "ordem": 53,
+     "ref": "TEME-ERGO",
+     "modulo": "Ergogênicos e suplementação",
+     "comodo": "Estante do Convidado III",
+     "icone": "💊",
+     "imagem": "Potes rotulados por nível de evidência; a creatina sintetizada de 3 aminoácidos escrita no rótulo.",
+     "mnemonica": "Creatina NÃO é tripeptídeo: é sintetizada de 3 aminoácidos (glicina, arginina, metionina).",
+     "pagina": "TEME-Revisao-Ergogenicos.clareza.html",
+     "historia": "Potes enfileirados por nível de evidência; no rótulo da creatina: '3 aminoácidos — glicina, arginina, metionina', não tripeptídeo."
+    },
+    {
+     "ordem": 54,
+     "ref": "TEME-SEMIO",
+     "modulo": "Semiologia ortopédica e neurológica",
+     "comodo": "Estante do Convidado IV",
+     "icone": "🖐️",
+     "imagem": "Um eco da Galeria do Corpo: Thompson, Lachman, Finkelstein — as manobras em fichas.",
+     "mnemonica": "Reflexos: C5-C6 bicipital · C7-C8 tricipital · L3-L4 patelar · S1 aquileu.",
+     "pagina": "TEME-Revisao-Semiologia.clareza.html",
+     "historia": "Fichas de manobras (Lachman, Thompson, Finkelstein) e a régua dos reflexos: C5-6 bíceps · C7-8 tríceps · L3-4 patelar · S1 Aquiles."
+    },
+    {
+     "ordem": 55,
+     "ref": "TEME-ANALISE",
+     "modulo": "Análise das provas 2022–2024",
+     "comodo": "O Atlas",
+     "icone": "🗺️",
+     "imagem": "Um atlas aberto no centro da biblioteca mostrando quais cômodos a banca mais visita.",
+     "mnemonica": "Fisiologia + Ortopedia + Emergências ≈ 46% da prova. Doping ≈ 11% e é o mais 'decorável'.",
+     "pagina": "TEME-Revisao-Analise.clareza.html",
+     "historia": "Um atlas aberto mostra onde a banca mais pisa: Fisiologia + Ortopedia + Emergências ≈ 46%; Doping ≈ 11%."
+    },
+    {
+     "ordem": 56,
+     "ref": "TEME-QUESTOES",
+     "modulo": "Banco de questões (70 simuladas)",
+     "comodo": "A Mesa de Estudo",
+     "icone": "✍️",
+     "imagem": "Mesa com 70 fichas viradas para baixo.",
+     "mnemonica": "Grife sempre: correta / incorreta / exceto. É onde a banca derruba.",
+     "pagina": "TEME-Revisao-Questoes.clareza.html",
+     "historia": "70 fichas viradas para baixo; num bilhete colado: 'grife sempre — correta / incorreta / exceto'."
+    }
+   ]
+  },
+  {
+   "id": "salao",
+   "nome": "O Salão de Provas",
+   "frente": "Provas & Simulado",
+   "guia": "TEME-Provas.html",
+   "cor": "#1c1c1a",
+   "sentido": "A última porta. Aqui não há estante: só a mesa, o relógio e o professor que comenta depois.",
+   "comodos": [
+    {
+     "ordem": 57,
+     "ref": "PROVA-2022",
+     "modulo": "Prova 2022 comentada (100 questões)",
+     "comodo": "A Mesa de 2022",
+     "icone": "📄",
+     "imagem": "Cem cadeiras numeradas; o professor caminha entre elas comentando cada gabarito.",
+     "mnemonica": "100 questões. Reabilitação cardíaca teve 10 aqui e ZERO em 2024."
+    },
+    {
+     "ordem": 58,
+     "ref": "PROVA-2024",
+     "modulo": "Prova 2024 comentada (91 questões)",
+     "comodo": "A Mesa de 2024",
+     "icone": "📄",
+     "imagem": "Noventa e uma cadeiras; o tramadol entrou na lista pregada na parede.",
+     "mnemonica": "91 questões. Cresceram prescrição/ACSM, populações especiais e doping."
+    },
+    {
+     "ordem": 59,
+     "ref": "SIMULADO",
+     "modulo": "Simulado interativo",
+     "comodo": "O Relógio do Salão",
+     "icone": "⏳",
+     "imagem": "Um relógio grande: você contra o tempo, em blocos de 10.",
+     "mnemonica": "Calma, respire, leia a prova inteira: uma questão lá na frente responde uma anterior."
+    }
+   ]
+  }
+ ],
+ "lugares": [
+  {
+   "n": 1,
+   "nome": "A Porta",
+   "icone": "🚪",
+   "gancho": "a primeira coisa ao entrar"
+  },
+  {
+   "n": 2,
+   "nome": "O Capacho",
+   "icone": "🧹",
+   "gancho": "onde se limpa o pé, a base"
+  },
+  {
+   "n": 3,
+   "nome": "O Cabideiro",
+   "icone": "🧥",
+   "gancho": "o que fica pendurado"
+  },
+  {
+   "n": 4,
+   "nome": "O Corredor",
+   "icone": "🕯️",
+   "gancho": "a passagem, o caminho"
+  },
+  {
+   "n": 5,
+   "nome": "O Tapete",
+   "icone": "🧶",
+   "gancho": "o que está no chão, sob os pés"
+  },
+  {
+   "n": 6,
+   "nome": "A Mesa",
+   "icone": "🪑",
+   "gancho": "plana como uma placa, onde se apoia"
+  },
+  {
+   "n": 7,
+   "nome": "A Cadeira",
+   "icone": "💺",
+   "gancho": "onde se senta e descansa"
+  },
+  {
+   "n": 8,
+   "nome": "A Janela",
+   "icone": "🪟",
+   "gancho": "o que se vê lá fora"
+  },
+  {
+   "n": 9,
+   "nome": "O Peitoril",
+   "icone": "🪴",
+   "gancho": "a borda, o limite da janela"
+  },
+  {
+   "n": 10,
+   "nome": "A Cortina",
+   "icone": "🎭",
+   "gancho": "o que cobre e revela"
+  },
+  {
+   "n": 11,
+   "nome": "A Estante",
+   "icone": "📚",
+   "gancho": "onde as coisas se empilham em ordem"
+  },
+  {
+   "n": 12,
+   "nome": "O Livro Aberto",
+   "icone": "📖",
+   "gancho": "a página onde está escrito"
+  },
+  {
+   "n": 13,
+   "nome": "A Lareira",
+   "icone": "🔥",
+   "gancho": "o fogo, o calor, a energia"
+  },
+  {
+   "n": 14,
+   "nome": "O Espelho",
+   "icone": "🪞",
+   "gancho": "o reflexo, o que se vê de si"
+  },
+  {
+   "n": 15,
+   "nome": "O Quadro",
+   "icone": "🖼️",
+   "gancho": "a imagem na parede"
+  },
+  {
+   "n": 16,
+   "nome": "A Poltrona",
+   "icone": "🛋️",
+   "gancho": "o assento fundo, o conforto"
+  },
+  {
+   "n": 17,
+   "nome": "O Abajur",
+   "icone": "💡",
+   "gancho": "a luz que acende sobre o ponto"
+  },
+  {
+   "n": 18,
+   "nome": "O Baú",
+   "icone": "🧰",
+   "gancho": "o que está guardado/trancado"
+  },
+  {
+   "n": 19,
+   "nome": "A Gaveta",
+   "icone": "🗄️",
+   "gancho": "o que se abre e esconde"
+  },
+  {
+   "n": 20,
+   "nome": "O Vaso",
+   "icone": "🏺",
+   "gancho": "o que cresce, a forma que contém"
+  },
+  {
+   "n": 21,
+   "nome": "O Relógio de Parede",
+   "icone": "🕰️",
+   "gancho": "o tempo, o ritmo"
+  },
+  {
+   "n": 22,
+   "nome": "A Escada",
+   "icone": "🪜",
+   "gancho": "os degraus, subir e descer níveis"
+  },
+  {
+   "n": 23,
+   "nome": "O Lustre",
+   "icone": "✨",
+   "gancho": "o que ilumina de cima, o destaque"
+  },
+  {
+   "n": 24,
+   "nome": "A Saída",
+   "icone": "🚶",
+   "gancho": "a última coisa, a conclusão"
+  }
+ ]
+}

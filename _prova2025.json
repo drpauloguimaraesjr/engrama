@@ -1,0 +1,1502 @@
+[
+ {
+  "n": 1,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "A Dinamometria Isocinética tem aplicações importantes na avaliação e reabilitação musculares. Com relação a esse fato, analise as frases abaixo: I – A avaliação muscular isocinética possibilita determinar a presença de desequilíbrio da musculatura agonista e antagonista envolvida na movimentação de uma articulação examinada. II – A avaliação muscular isocinética possibilita determinar a presença de desequilíbrio contralateral (direito/esquerdo) da musculatura envolvida na movimentação articular examinada. III – A avaliação muscular isocinética possibilita determinar cargas para prescrição de treino resistido. IV – O equipamento usado mantém a velocidade do movimento constante e a resistência exercida variável. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas I, II e III estão corretas",
+   "B": "Apenas I e II estão corretas",
+   "C": "Apenas I e IV estão corretas",
+   "D": "Apenas I e II e IV estão corretas",
+   "E": "Todas estão corretas"
+  },
+  "com": "O gabarito D (I, II e IV) é correto porque a dinamometria isocinética, por definição, trabalha com velocidade angular constante e resistência acomodativa variável, que se ajusta ao torque produzido em cada ângulo do movimento (afirmativa IV verdadeira). Ela quantifica o pico de torque de agonistas e antagonistas, permitindo detectar desequilíbrios como a relação isquiotibiais/quadríceps (razão H/Q, esperada em torno de 0,6 concêntrica), confirmando I. Também compara o lado lesado com o contralateral, sendo o déficit acima de 10-15% um marcador clássico de reabilitação incompleta, confirmando II. A afirmativa III está errada porque o isocinético não é o método usado para prescrever cargas de treino resistido convencional (baseado em RM/percentuais); é ferramenta de avaliação e reabilitação, não de prescrição de carga isotônica."
+ },
+ {
+  "n": 2,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Segundo instituições como a Organização Mundial de Saúde, a combinação de exercícios resistidos e aeróbicos é indicada para o idoso. Com relação a exercícios para essa população, analise as frases a seguir: I – Além deles, exercícios de equilíbrio também devem ser realizados nos idosos com risco de quedas. II – Exercícios aeróbicos de intensidade moderada são, de forma geral, mais seguros para idosos, quando comparados àqueles de intensidade vigorosa. III – Exercícios resistidos não progressivos são mais eficientes do que exercícios de potência, quando se pretende melhorar o desempenho funcional. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas I está correta",
+   "B": "Apenas II está correta",
+   "C": "Apenas I e II estão corretas",
+   "D": "Apenas I e III estão corretas",
+   "E": "Todas estão corretas 2"
+  },
+  "com": "O gabarito C (I e II corretas) segue as diretrizes da OMS/ACSM para idosos: além de aeróbico e resistido, o treino de equilíbrio é recomendado, sobretudo em idosos com risco de queda (multicomponente, 3+ vezes/semana), validando I. A intensidade moderada tende a ser globalmente mais segura que a vigorosa nessa população, com menor risco cardiovascular e musculoesquelético, validando II. A afirmativa III está errada porque o treino de potência (velocidade de execução na fase concêntrica) é justamente mais eficaz que o resistido tradicional não progressivo para melhorar o desempenho funcional do idoso, já que a potência decai antes e mais intensamente que a força com o envelhecimento."
+ },
+ {
+  "n": 3,
+  "area": "Reabilitação cardíaca",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Considerando pacientes portadores de Doença Pulmonar Obstrutiva Crônica (DPOC), analise as frases abaixo: I – Espera-se que apresentem menor frequência cardíaca em carga submáxima, num teste ergoespirométrico, em comparação com indivíduos de mesmo sexo e idade. II – Apresentam volume expiratório forçado em 1 segundo (VEF1) diminuído. III – O teste de Caminhada de 6 minutos é indicado para avaliação e acompanhamento de pessoas com DPOC. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas II está correta",
+   "B": "Apenas III está correta",
+   "C": "Apenas I e II estão corretas",
+   "D": "Apenas II e III estão corretas",
+   "E": "Todas estão corretas"
+  },
+  "com": "O gabarito D (II e III corretas) é adequado ao DPOC: a redução do VEF1 é a assinatura funcional da obstrução ao fluxo aéreo, base do índice de Tiffeneau (VEF1/CVF < 0,70 pós-broncodilatador), confirmando II. O teste de caminhada de 6 minutos é padrão validado para avaliar capacidade funcional submáxima, prognóstico e resposta à reabilitação pulmonar, confirmando III. A afirmativa I está errada porque o DPOC tende a apresentar frequência cardíaca mais alta em carga submáxima, não menor, pois há descondicionamento e limitação ventilatória que levam à taquicardia precoce; o débito cardíaco é recrutado mais cedo para uma dada carga."
+ },
+ {
+  "n": 4,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Nas miopatias inflamatórias, qual a melhor fase para iniciar um programa de exercícios físicos:",
+  "opts": {
+   "A": "Após a estabilização das enzimas musculares e da dose dos medicamentos, mesmo que as enzimas ainda estejam acima do normal",
+   "B": "Pacientes com miopatias inflamatórias não podem realizar exercícios intensos ou de impacto e, por isso, devem ser prioritariamente encaminhados para exercícios fisioterápicos",
+   "C": "Somente após a normalização completa das enzimas musculares",
+   "D": "Somente após a retirada dos corticosteroides",
+   "E": "As alternativas a) e b) estão corretas 3"
+  },
+  "com": "O gabarito A é correto porque, nas miopatias inflamatórias (dermatomiosite, polimiosite), o exercício não deve aguardar a normalização completa das enzimas musculares (CK), que pode nunca ocorrer ou demorar muito. A conduta atual é iniciar exercício após estabilização clínica, da dose dos medicamentos e das enzimas, mesmo com CK ainda acima do normal, pois o exercício supervisionado é seguro e melhora força e função sem aumentar a atividade inflamatória. A alternativa C erra ao exigir normalização total; B erra ao proscrever exercício ativo; D não faz sentido, pois a retirada de corticoide não é pré-requisito."
+ },
+ {
+  "n": 5,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Analise as frases a seguir, sobre as condições ambientais encontradas em eventos esportivos realizados em locais de altitude elevada: I – Menor pressão barométrica. II – Maior intensidade de radiação ultravioleta. III – Menor densidade do ar. IV – Menor pressão parcial de oxigênio no ar. V – Menor concentração de oxigênio no ar. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas IV está errada",
+   "B": "Apenas V está errada",
+   "C": "Apenas I e II estão erradas",
+   "D": "Apenas II e III estão erradas",
+   "E": "Nenhuma está errada"
+  },
+  "com": "O gabarito B (apenas V errada) é correto porque, em altitude, a concentração fracionária de oxigênio no ar permanece essencialmente a mesma (cerca de 20,9%); o que muda é a pressão. A menor pressão barométrica (I) reduz a pressão parcial de oxigênio (IV), causando a hipóxia hipobárica, mesmo com fração de O2 constante. A densidade do ar também cai (III) e a radiação ultravioleta aumenta com a altitude (II), pois há menos atmosfera filtrando. Logo, a única afirmação incorreta é a V, que confunde concentração (percentual, inalterado) com pressão parcial (reduzida)."
+ },
+ {
+  "n": 6,
+  "area": "Nutrição esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Aumento de massa muscular pode ocorrer em praticantes de exercício físico, amadores e atletas. A síntese proteica muscular é um processo que tem duas fases, a transcrição e a tradução. O estímulo a esse processo pode ser melhor maximizado com:",
+  "opts": {
+   "A": "Exercício aeróbico mais suplementação de proteínas e aminoácidos de cadeia ramificada (“ BCAA”) antes do exercício",
+   "B": "Exercício de força mais suplementação de proteínas e aminoácidos de cadeia ramificada (“ BCAA”) antes do exercício",
+   "C": "Exercício de força mais o consumo de carboidratos de alto índice glicêmico e proteínas imediatamente após o exercício",
+   "D": "Exercício aeróbico mais o consumo de carboidratos de baixo índice glicêmico e “whey protein ” imediatamente após o exercício",
+   "E": "Exercício de força mais suplementação de proteínas e aminoácidos de cadeia ramificada (“ BCAA”) imediatamente após o exercício 4"
+  },
+  "com": "O gabarito C é correto porque a maximização da síntese proteica muscular combina o estímulo mecânico do exercício de força com a janela anabólica pós-exercício, oferecendo proteína (para fornecer aminoácidos, especialmente leucina, que ativa a via mTOR) junto de carboidrato de alto índice glicêmico, que eleva a insulina, hormônio anabólico que potencializa a captação de aminoácidos e reduz o catabolismo. O timing imediatamente após o esforço favorece a reposição de glicogênio e a tradução. Alternativas com exercício aeróbico (A, D) são inferiores para hipertrofia, e BCAA isolado (B, E) é menos eficaz que proteína completa mais carboidrato."
+ },
+ {
+  "n": 7,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Exercícios físicos e mudanças dietéticas estão incluídos nas orientações de programas de emagrecimento, na tentativa de redução da gordura corporal. Sobre o metabolismo de lipídeos no organismo, analise as frases abaixo: I – A desejada oxidação significativa de ácidos graxos, no ciclo de Krebs, depende da glicólise, pois é necessária a formação de oxaloacetato, proveniente dessa via metabólica, para manter o adequado funcionamento desse processo aeróbico. II – O oxaloacetato derivado da glicose é formado a partir do piruvato. III – Pode haver produção de oxaloacetato, via piruvato, sendo este último proveniente do metabolismo de alguns aminoácidos, para manter o adequado funcionamento do processo oxidativo de ácidos graxos. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas I está correta",
+   "B": "Apenas I e II estão corretas",
+   "C": "Apenas I e III estão corretas",
+   "D": "Apenas II e III estão corretas",
+   "E": "Todas estão corretas"
+  },
+  "com": "O gabarito E (todas corretas) baseia-se no conceito de que 'as gorduras queimam na fogueira dos carboidratos'. A beta-oxidação gera acetil-CoA, que só entra no ciclo de Krebs ao condensar com oxaloacetato; se o oxaloacetato está reduzido (jejum, baixa disponibilidade de glicose), a oxidação de ácidos graxos fica comprometida e há desvio para corpos cetônicos, validando I. O oxaloacetato é formado a partir do piruvato (via piruvato carboxilase), e o piruvato vem da glicólise, confirmando II. Aminoácidos glicogênicos também geram piruvato/intermediários do ciclo, sustentando a produção de oxaloacetato mesmo com baixa glicose, confirmando III."
+ },
+ {
+  "n": 8,
+  "area": "Nutrição esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Nas estratégias de nutrição para praticantes de diferentes tipos de treinos ou de modalidades esportivas, o conhecimento do Índice Glicêmico (IG) e da Carga Glicêmica (CG) de um alimento é importante para uma prescrição dietética adequada. Com relação a esses parâmetros, podemos dizer que:",
+  "opts": {
+   "A": "A CG considera o IG do alimento e o tipo de carboidrato nele contido",
+   "B": "A CG considera o IG do alimento e o peso molecular do carboidrato nele contido",
+   "C": "O IG considera a CG do alimento e o tipo de carboidrato nele contido",
+   "D": "A CG considera o IG do alimento e a quantidade de carboidrato nele contido",
+   "E": "O IG considera a CG do alimento e a quantidade de carboidrato nele contido 5"
+  },
+  "com": "O gabarito D é correto porque a Carga Glicêmica é definida como o Índice Glicêmico do alimento multiplicado pela quantidade (gramas) de carboidrato disponível na porção, dividido por 100. Ou seja, a CG integra a qualidade (IG) e a quantidade de carboidrato, sendo mais fiel ao impacto glicêmico real de uma porção do que o IG isolado. As alternativas que invertem os conceitos (IG considerando a CG) estão erradas, pois o IG é um parâmetro relativo à velocidade de elevação glicêmica de uma quantidade padrão de carboidrato, independente do tamanho da porção real."
+ },
+ {
+  "n": 9,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Músculos são fundamentais para a realização de ações de força e potência, bastante usadas em diferentes modalidades esportivas. Das alternativas a seguir, assinale a que apresenta uma vitamina importante no metabolismo dos aminoácidos formadores das proteínas musculares:",
+  "opts": {
+   "A": "Vitamina B6",
+   "B": "Vitamina C",
+   "C": "Vitamina D",
+   "D": "Vitamina E",
+   "E": "Nenhuma acima é importante"
+  },
+  "com": "O gabarito A (Vitamina B6) é correto porque a piridoxina, na forma ativa piridoxal-5-fosfato, é a coenzima central do metabolismo dos aminoácidos, atuando em reações de transaminação, desaminação e descarboxilação essenciais à síntese e degradação proteica. Isso a torna relevante para o turnover das proteínas musculares. As vitaminas C (colágeno/antioxidante), D (mineralização óssea e função muscular) e E (antioxidante de membranas) têm papéis importantes, mas não são a coenzima direta do metabolismo dos aminoácidos, que é a resposta buscada."
+ },
+ {
+  "n": 10,
+  "area": "Nutrição esportiva",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Considerando a ingestão de suplementos de proteína à base de leite, como a caseína, o soro de leite isolado e o soro de leite hidrolisado, assinale a alternativa que melhor corresponde às suas velocidades de absorção, respectivamente:",
+  "opts": {
+   "A": "Lenta; Rápida; Muito Rápida",
+   "B": "Lenta; Muito Rápida; Rápida",
+   "C": "Rápida; Muito Rápida; Lenta",
+   "D": "Rápida; Lenta; Muito Rápida",
+   "E": "Muito Rápida; Lenta; Rápida"
+  },
+  "com": "O gabarito A (Lenta; Rápida; Muito Rápida) é correto pela cinética de digestão das proteínas do leite. A caseína coagula no ambiente ácido do estômago, formando um gel que retarda o esvaziamento e libera aminoácidos de forma lenta e sustentada (proteína anticatabólica noturna). O whey isolado é solúvel e de absorção rápida, com pico plasmático precoce de aminoácidos. O whey hidrolisado, já parcialmente clivado em di e tripeptídeos, é de absorção ainda mais rápida (muito rápida), justificando a ordem crescente de velocidade."
+ },
+ {
+  "n": 11,
+  "area": "Ergoespirometria & limiares",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre um tipo de teste de avaliação aeróbica, conhecido como “Yo-Yo”, mais comumente utilizado para o futebol, NÃO podemos dizer que:",
+  "opts": {
+   "A": "São três tipos de protocolo",
+   "B": "Seus protocolos podem ter dois níveis, que diferem por suas intensidades de velocidade inicial e subsequentes",
+   "C": "Os estágios de corrida dos protocolos ocorrem com distâncias sempre de 20 metros, ida e volta, com velocidades crescentes pré-determinadas",
+   "D": "Dois protocolos são intermitentes, com área de escape para recuperação ativa, e um é contínuo, sem zona de recuperação",
+   "E": "Os protocolos fazem estimativas do consumo máximo de oxigênio e dos limiares metabólicos do avaliado 6"
+  },
+  "com": "O gabarito E é o item que NÃO se pode afirmar, sendo portanto a resposta correta da questão (que pede a afirmação incorreta). O teste Yo-Yo estima o consumo máximo de oxigênio a partir da distância percorrida, mas não determina os limiares metabólicos (ventilatório/lactato), que exigem ergoespirometria ou lactimetria; por isso E é falsa. As demais são verdadeiras: há três protocolos (Endurance, Intermittent Endurance e Intermittent Recovery), com dois níveis de intensidade, corridas de vai-e-vem de 20 metros com velocidade crescente ditada por sinal sonoro, e formatos intermitentes com pausa de recuperação além de versão contínua."
+ },
+ {
+  "n": 12,
+  "area": "Emergências & trauma",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Atleta paralímpico, com lesão medular acima de T5, apresentando quadro de disreflexia autonômica, pode ter como manifestação clínica esperada (assinale a alternativa INCORRETA ):",
+  "opts": {
+   "A": "Hipotensão arterial",
+   "B": "Congestão nasal",
+   "C": "Cefaléia",
+   "D": "Sudorese aumentada acima do nível da lesão",
+   "E": "Piloereção acima do nível da lesão"
+  },
+  "com": "O gabarito A (hipotensão é a resposta INCORRETA/exceção pedida) é correto porque a disreflexia autonômica em lesados medulares acima de T5-T6 cursa com HIPERtensão arterial paroxística grave, não hipotensão. Um estímulo nociceptivo abaixo da lesão (bexiga distendida, etc.) desencadeia descarga simpática maciça com vasoconstrição e pico pressórico; acima do nível da lesão surgem os sinais compensatórios parassimpáticos e reflexos: cefaleia latejante, sudorese, rubor, piloereção e congestão nasal. A hipotensão contraria o mecanismo fisiopatológico, sendo a alternativa que não se espera."
+ },
+ {
+  "n": 13,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Considerando as características fisiológicas de atividades como provas de corrida de 800 metros, 3.000 metros e 5.000 metros, e salto em distância, assinale a alternativa que apresenta a associação esperada do sistema energético predominante com a respectiva atividade:",
+  "opts": {
+   "A": "Salto em distância – Sistema do fosfagênio; 800 metros – Sistema do fosfagênio; 3.000 metros – Sistema glicolítico láctico",
+   "B": "800 metros – Sistema do fosfagênio; 3.000 metros – Sistema glicolítico láctico; 5.000 metros - Sistema aeróbico",
+   "C": "Salto em distância – Sistema glicolítico láctico; 800 metros – Sistema glicolítico láctico; 3.000 metros – Sistema aeróbico",
+   "D": "800 metros – Sistema glicolítico láctico; 3.000 metros – Sistema glicolítico láctico; 5.000 metros – Sistema aeróbico",
+   "E": "Salto em distância – Sistema do fosfagênio; 800 metros – Sistema glicolítico láctico; 3.000 metros – Sistema aeróbico"
+  },
+  "com": "O gabarito E é correto pela relação duração/via energética. O salto em distância é ação explosiva de poucos segundos, dependente do sistema do fosfagênio (ATP-CP). A prova de 800 metros dura cerca de 1,5 a 2 minutos, com predomínio do sistema glicolítico láctico (anaeróbio), embora com contribuição aeróbica crescente. As provas de 3.000 e 5.000 metros, com vários minutos de duração, têm predomínio do sistema aeróbico/oxidativo. A alternativa E é a única que associa corretamente cada evento ao seu sistema predominante."
+ },
+ {
+  "n": 14,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Durante uma aula de fisiologia do exercício, um professor apresenta um gráfico comparando os três sistemas energéticos do organismo, quanto à potência e capacidade de ressíntese de ATP. Qual das alternativas abaixo melhor descreve as características desses sistemas?",
+  "opts": {
+   "A": "Sistema aeróbico – Alta potência, alta capacidade",
+   "B": "Sistema de fosfagênio – Alta potência, baixa capacidade",
+   "C": "Sistema glicolítico láctico – Baixa potência, alta capacidade",
+   "D": "Sistema aeróbico – Alta potência, baixa capacidade",
+   "E": "Sistema de fosfagênio – Baixa potência, alta capacidade 7"
+  },
+  "com": "O gabarito B é correto porque o sistema do fosfagênio (ATP-fosfocreatina) tem a maior potência (taxa de ressíntese de ATP por unidade de tempo), permitindo esforços explosivos, mas baixíssima capacidade, esgotando-se em poucos segundos. Isso caracteriza o trade-off clássico: potência e capacidade são inversamente relacionadas entre os sistemas. O sistema aeróbico tem baixa potência e altíssima capacidade (não alta potência, tornando A e D erradas), e o glicolítico láctico ocupa posição intermediária (potência e capacidade médias, não baixa potência, tornando C errada)."
+ },
+ {
+  "n": 15,
+  "area": "Nutrição esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Durante uma sessão de treinamento, um fisiologista explica que o substrato energético utilizado pelo corpo varia conforme a intensidade do exercício. Em atividades de baixa intensidade e em repouso, qual é o substrato que tende a predominar, e qual passa a ser utilizado em maior proporção à medida que a intensidade aumenta?",
+  "opts": {
+   "A": "Repouso/Baixa intensidade – Carboidratos; Alta intensidade – Gorduras",
+   "B": "Repouso/Baixa intensidade – Gorduras; Alta intensidade – Carboidratos",
+   "C": "Repouso/Baixa intensidade – Proteínas; Alta intensidade – Gorduras",
+   "D": "Repouso/Baixa intensidade – Carboidratos; Alta intensidade – Proteínas",
+   "E": "Repouso/Baixa intensidade – Gorduras; Alta intensidade – Proteínas"
+  },
+  "com": "O gabarito B é correto porque, em repouso e baixa intensidade, o metabolismo lipídico (oxidação de ácidos graxos) predomina, pois há tempo e oxigênio suficientes para a beta-oxidação, poupando glicogênio. À medida que a intensidade aumenta, a demanda de ATP por unidade de tempo cresce e há maior recrutamento de fibras rápidas e da glicólise, deslocando o substrato preferencial para os carboidratos, mais eficientes por litro de oxigênio (crossover concept de Brooks). As proteínas contribuem marginalmente, tornando erradas as alternativas que as citam."
+ },
+ {
+  "n": 16,
+  "area": "Ergoespirometria & limiares",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Num teste ergoespirométrico em esteira, até a exaustão, de dois homens adultos saudáveis, gêmeos idênticos e mesmo peso corporal, sendo um deles sedentário e o outro corredor de provas de longa distância, verificou-se que este último atingiu velocidade máxima maior. Os fatores que melhor justificam esse desempenho, considerando o comportamento do débito cardíaco (DC) de ambos, são:",
+  "opts": {
+   "A": "O maior DC máximo do atleta, devido às suas maiores frequência cardíaca (FC) e volume sistólico (VS) máximos atingidos",
+   "B": "O maior DC máximo do atleta, devido ao seu maior VS máximo, pois a FC máxima tende a ser semelhante",
+   "C": "O maior DC máximo do atleta, devido à sua maior FC máxima, pois o VS máximo tende a ser semelhante",
+   "D": "O maior DC máximo do atleta, que pode ser, isoladamente, tanto por maior FC máxima ou pelo maior VS máximo atingidos",
+   "E": "Diferenças de DC não entre eles não justificam o melhor desempenho máximo do atleta"
+  },
+  "com": "O gabarito B é correto porque o maior débito cardíaco máximo do atleta de endurance se deve principalmente ao maior volume sistólico máximo, resultado do coração de atleta (maior volume diastólico final, hipertrofia excêntrica e melhor enchimento), enquanto a frequência cardíaca máxima é determinada essencialmente pela idade e tende a ser semelhante entre indivíduos de mesma idade (aqui, gêmeos idênticos). Como DC = FC x VS e a FCmax é comparável, a diferença de desempenho e de DCmax é explicada pelo VS, invalidando as alternativas que atribuem a diferença à FC."
+ },
+ {
+  "n": 17,
+  "area": "Ergoespirometria & limiares",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Durante um teste de esforço incremental máximo (TEIM) de um adulto saudável, o comportamento mais frequentemente esperado do volume sistólico (VS) é apresentar incremento inicial, proporcionalmente ao aumento de carga, mas tendendo a interromper esse aumento, com relativa estabilização, a partir de cargas submáximas. Qual é a explicação fisiológica para esse comportamento do VS durante um TEIM?",
+  "opts": {
+   "A": "Limitação dos mecanismos de retorno venoso, comprometendo a pré-carga",
+   "B": "Limitação do aumento da força de contração miocárdica",
+   "C": "Diminuição do tempo de enchimento ventricular por aumento da FC",
+   "D": "Exaustão das reservas de fosfocreatina no miocárdio",
+   "E": "Comprometimento da pós-carga por elevação da pressão arterial sistólica 8"
+  },
+  "com": "O gabarito A é correto porque a estabilização do volume sistólico em cargas submáximas durante o teste incremental decorre da limitação do retorno venoso e, portanto, da pré-carga: em frequências cardíacas muito altas, o tempo de enchimento diastólico se reduz e o retorno venoso não consegue mais aumentar proporcionalmente o volume diastólico final, limitando o VS pelo mecanismo de Frank-Starling. Embora a taquicardia reduza o tempo de enchimento (opção C, mecanismo parcial), a explicação central adotada pela banca é o comprometimento do retorno venoso/pré-carga como fator limitante do incremento do VS."
+ },
+ {
+  "n": 18,
+  "area": "Ergoespirometria & limiares",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Num teste de esforço incremental máximo (TEIM) de um homem adulto, a pressão arterial sistólica (PAS) e diastólica (PAD) foram rotineiramente monitoradas. Das alternativas abaixo, quanto ao comportamento pressórico no exame, qual a alternativa CORRETA ?",
+  "opts": {
+   "A": "Pode-se considerar que houve resposta hiperreativa da PAS se esta ultrapassar 200 mmHg, partindo de níveis normais pré-teste",
+   "B": "É considerada resposta normal da PAS se esta atingir, no máximo, 250 mmHg",
+   "C": "É considerada resposta normal da PAD se esta aumentar, no máximo, 20 mmHg em relação à PAD de repouso",
+   "D": "É considerada resposta normal da PAD se esta atingir, no máximo, 110 mmHg",
+   "E": "Todas as alternativas acima estão erradas"
+  },
+  "com": "O gabarito E (todas erradas) é correto porque cada valor está fora dos limiares aceitos. Resposta hipertensiva/hiperreativa da PAS costuma ser definida por valores acima de 210-220 mmHg no homem (não 200), e teto de normalidade não é 250 mmHg. Quanto à PAD, o esperado no esforço é manter-se estável ou cair levemente; considera-se resposta anormal a elevação acima de cerca de 10-15 mmHg ou valores acima de 90-100 mmHg, não os limites de 20 mmHg ou 110 mmHg citados. Como todos os cortes numéricos apresentados estão incorretos, a alternativa correta é E. ⚠ ponto discutível: os limiares de PA no esforço variam conforme a referência (ACC/AHA, Bruce), o que torna sensível a definição exata dos valores."
+ },
+ {
+  "n": 19,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre a resistência natural ao fluxo de ar nas vias aéreas, cerca de 90% dela ocorre:",
+  "opts": {
+   "A": "Na traqueia e brônquios",
+   "B": "Nos bronquíolos",
+   "C": "Nas narinas",
+   "D": "Nos alvéolos",
+   "E": "Nos bronquíolos e alvéolos"
+  },
+  "com": "O gabarito A é correto porque a maior parcela da resistência ao fluxo aéreo (cerca de 90%) ocorre nas vias aéreas de maior calibre e média geração, ou seja, traqueia e brônquios. Embora cada bronquíolo individualmente tenha diâmetro pequeno, o enorme número de bronquíolos em paralelo faz a área de secção transversal total explodir, reduzindo drasticamente a resistência nessa região (por isso os bronquíolos contribuem pouco para a resistência total, apesar de serem sítio de doença obstrutiva). Assim, a resistência natural concentra-se nas grandes vias, e não nos alvéolos, narinas ou bronquíolos."
+ },
+ {
+  "n": 20,
+  "area": "Ergoespirometria & limiares",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Em relação aos dilatadores nasais externos, com o praticante saudável buscando melhorar o desempenho com o seu uso, durante exercício físico, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Sua utilização está associada a um aumento significativo no volume corrente pulmonar, melhorando o desempenho aeróbico",
+   "B": "Atuam, principalmente, aumentando a oferta e consequente consumo de oxigênio, melhorando a eficiência do sistema energético aeróbico",
+   "C": "Provocam menor frequência respiratória, diminuindo o esforço ventIlatório, melhorando o desempenho em provas de Endurance , especialmente",
+   "D": "Aumentam a remoção de CO₂, ao facilitarem a ventilação e acelerando sua consequente eliminação",
+   "E": "Todas as alternativas acima estão erradas 9"
+  },
+  "com": "O gabarito E (todas erradas) é correto porque os dilatadores nasais externos apenas reduzem a resistência da via aérea nasal, aumentando modestamente o fluxo pela narina e melhorando a percepção subjetiva de conforto respiratório, mas não há evidência consistente de que aumentem significativamente o volume corrente, o VO2/consumo de oxigênio, nem que melhorem o desempenho aeróbico ou de endurance, sobretudo porque durante exercício intenso predomina a respiração bucal. Também não alteram de forma relevante a frequência respiratória ou a remoção de CO2. Portanto, todas as afirmações de ganho de desempenho estão incorretas."
+ },
+ {
+  "n": 21,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Como resposta do exercício físico, o sistema neuroendócrino é ativado para manter a homeostase. Com relação a um dos hormônios envolvidos, o Hormônio do Crescimento Humano (GH), assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Promove diminuição da oxidação da glicose e de sua captação pelos tecidos",
+   "B": "Promove aumento da lipólise e da oxidação de ácidos graxos no organismo",
+   "C": "Comparativamente, homens tendem a apresentar maiores níveis sanguíneos de GH, em repouso, do que mulheres de mesma idade",
+   "D": "Promove aumento da proteólise e da oxidação de aminoácidos no organismo",
+   "E": "Apenas as alternativas a) e b) estão corretas"
+  },
+  "com": "O GH é hormônio contrarregulador com ação diabetogênica e lipolítica. Ele reduz a captação e a oxidação da glicose pelos tecidos periféricos (poupa glicose para o SNC), tornando correta a alternativa A. Ao mesmo tempo, estimula a lipólise e a oxidação de ácidos graxos livres, mobilizando gordura como substrato energético, o que valida a alternativa B. Como ambas descrevem ações reais do GH, o gabarito é E. Observação: o GH é anabólico proteico (favorece síntese, não proteólise), o que torna a alternativa D incorreta, e mulheres tendem a ter GH basal igual ou maior que homens, invalidando C."
+ },
+ {
+  "n": 22,
+  "area": "Ergoespirometria & limiares",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Um ciclista amador de 30 anos realiza um teste de esforço incremental máximo (TEIM) em cicloergômetro, com estágios de 3 minutos, até exaustão. A coleta de sangue para mensuração de lactato (Lac) a cada estágio mostra que, até o chamado Limiar I (LI), a concentração de Lac permanece próxima ao valor de repouso; entre LI e LII, o Lac começa a subir gradualmente; e, acima de LII, há acúmulo exponencial de Lac. Identifique, nas alternativas abaixo, fenômenos que estão ocorrendo nestas fases descritas:",
+  "opts": {
+   "A": "Continuidade do aumento da acidose sanguínea, a partir de LII, que já estava presente e com incremento progressivo desde LI, quando o lactato iniciou sua elevação",
+   "B": "Acidose sanguínea progressiva, nas cargas acima de LII, pelo fato do esforço passar a ter predomínio do sistema energético anaeróbico láctico, provocando sobrecarga e insuficiência dos mecanismos de tamponamento sanguíneo",
+   "C": "Acidose progressiva, nas cargas acima de LII, por sobrecarga e insuficiência dos mecanismos de tamponamento sanguíneo, apesar de haver predomínio do sistema energético aeróbico até a carga máxima do teste",
+   "D": "Acidose progressiva, nas cargas acima de LI, pelo fato do esforço passar a ter predomínio do sistema energético anaeróbico láctico, provocando sobrecarga e insuficiência dos mecanismos de tamponamento sanguíneo",
+   "E": "Pode aparecer acidose significativa, tanto a partir de LI quanto de LII, dependendo do nível de condicionamento do avaliado 10"
+  },
+  "com": "A chave do conceito é que, mesmo acima do LII (limiar anaeróbio/máximo estado estável de lactato), o metabolismo aeróbico continua predominando em termos absolutos de fornecimento de ATP; o que ocorre é que a produção de lactato passa a superar a remoção e o tamponamento pelo bicarbonato, gerando acidose progressiva. Por isso a alternativa C está correta ao afirmar acidose acima de LII apesar do predomínio aeróbico até a carga máxima. As alternativas B e D erram ao afirmar predomínio anaeróbico láctico. A alternativa A erra ao dizer que a acidose já existia desde o LI, pois entre LI e LII o lactato sobe mas ainda há equilíbrio de tamponamento."
+ },
+ {
+  "n": 23,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Com respeito às características das fibras musculares e sua relação com modalidades esportivas diversas, quais delas estão melhor descritas abaixo para as fibras conhecidas como do tipo I e tipo II?",
+  "opts": {
+   "A": "Fibras tipo I – Maior resistência à fadiga; Fibras tipo II – Contração lenta",
+   "B": "Fibras tipo I – Baixa resistência à fadiga; Fibras tipo II – Metabolismo anaeróbico predominante",
+   "C": "Fibras tipo I – Metabolismo aeróbico predominante; Fibras tipo II – Contração lenta",
+   "D": "Fibras tipo I – Maior resistência à fadiga; Fibras tipo II – Contração rápida",
+   "E": "Fibras tipo I – Contração rápida; Fibras tipo II – Predominantes em atividades de resistência"
+  },
+  "com": "As fibras tipo I (lentas, oxidativas) têm contração lenta, metabolismo predominantemente aeróbico e alta resistência à fadiga, sendo predominantes em esportes de endurance. As fibras tipo II (rápidas, glicolíticas) têm contração rápida, metabolismo anaeróbico e menor resistência à fadiga, predominando em esportes de potência e velocidade. A alternativa D descreve corretamente tipo I com maior resistência à fadiga e tipo II com contração rápida. As demais invertem características, como atribuir contração lenta ao tipo II (C) ou contração rápida ao tipo I (E)."
+ },
+ {
+  "n": 24,
+  "area": "Ergoespirometria & limiares",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Durante um TEIM em esteira, são plotadas as seguintes variáveis: ventilação minuto (VE), relação VE/VO₂, relação VE/VCO₂, fração expirada de O₂ (FEO₂) e de CO₂ (FECO₂). Considerando o comportamento típico dessas curvas, qual alternativa corresponde ao reconhecimento dos chamados Limiar Ventilatório I (LI) e Limiar Ventilatório II (LII)?",
+  "opts": {
+   "A": "LI: carga acima da qual há incremento acentuado e progressivo de VE/VO₂, sem alteração de VE/VCO₂; LII: carga acima da qual há aumento acentuado e progressivo de ambas as relações, VE/VO₂ e VE/VCO₂",
+   "B": "LI: carga acima da qual há incremento acentuado e progressivo de VE/VO₂ e de VE/VCO₂; LII: carga acima da qual há novo aumento acentuado de VE/VO₂, mas queda progressiva de VE/VCO₂",
+   "C": "LI: carga acima da qual há incremento acentuado e progressivo de VE/VO₂ e de VE/VCO₂; LII: carga acima da qual há aumento acentuado de FEO₂ e FECO₂",
+   "D": "LI: carga acima da qual há incremento acentuado e progressivo de VE, com perda da sua estabilização; LII: carga acima da qual há novo incremento acentuado e progressivo de VE",
+   "E": "LI: carga acima da qual há incremento acentuado e progressivo de FEO₂ e de FECO₂; LII: carga acima da qual há novo aumento acentuado de FEO₂, mas queda progressiva de FECO₂"
+  },
+  "com": "O reconhecimento dos limiares ventilatórios pelos equivalentes se dá assim: no LI (limiar aeróbio/ventilatório 1), o VE/VO2 começa a subir de forma acentuada enquanto o VE/VCO2 ainda permanece estável ou até cai levemente, refletindo hiperventilação relativa ao O2 sem hiperventilação ao CO2. No LII (limiar anaeróbio/ponto de compensação respiratória), ambos VE/VO2 e VE/VCO2 sobem juntos, pois a hiperventilação passa a compensar a acidose metabólica eliminando CO2 extra. A alternativa A descreve exatamente esse padrão. As demais confundem o comportamento das frações expiradas ou fazem o VE/VCO2 subir já no LI."
+ },
+ {
+  "n": 25,
+  "area": "Populações especiais & clínica",
+  "gab": "ANULADA",
+  "inferido": false,
+  "stem": "(Questão ANULADA pela banca na prova 2025.)",
+  "opts": {
+   "A": "—",
+   "B": "—",
+   "C": "—",
+   "D": "—",
+   "E": "—"
+  },
+  "com": "Questão anulada pela banca na prova 2025; não há gabarito a explicar."
+ },
+ {
+  "n": 26,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Uma adulta saudável de 35 anos, iniciante em musculação, procura orientação para este tipo de exercício. Segundo diretrizes de instituições, como o American College of Sports Medicine (ACSM), qual das alternativas apresenta recomendações básicas mais adequadas de prescrição para condicionamento de cada um dos seus principais grupos musculares?",
+  "opts": {
+   "A": "Série de 15 a 20 repetições, a 50–60% de 1 repetição máxima (RM), pelo menos 2 dias por semana",
+   "B": "Série de 8 a 12 repetições, a 60–70% de 1 repetição máxima (RM), pelo menos 2 dias por semana",
+   "C": "Série de 4 a 8 repetições, a 80–90% de 1 repetição máxima (RM), pelo menos 1 dia por semana",
+   "D": "Série com repetições até a falha, a 30% de 1 repetição máxima (RM), pelo menos 3 dias por semana",
+   "E": "Série de 6 a 8 repetições, a 50–60% de 1 repetição máxima (RM), pelo menos 3 dias por semana"
+  },
+  "com": "Para adulto saudável iniciante em musculação, o ACSM recomenda, para condicionamento geral de força/hipertrofia, séries de 8 a 12 repetições a 60 a 70% de 1RM, ao menos 2 dias por semana para cada grupo muscular principal, o que corresponde à alternativa B. Faixas de 4 a 8 reps a 80 a 90% (C) visam força máxima em avançados, e trabalho até a falha a 30% de 1RM (D) é estratégia de hipertrofia por volume, não a recomendação básica inicial. A frequência mínima de 2 sessões semanais por grupo muscular é o padrão para o iniciante."
+ },
+ {
+  "n": 27,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Um treinador usa o método da Frequência Cardíaca de Reserva (Karvonen) para prescrever treino aeróbico, com 60% de intensidade. Se um atleta tem FC máxima estimada em 190 bpm e FC de repouso de 60 bpm, qual será a FC alvo do treino?",
+  "opts": {
+   "A": "114 bpm",
+   "B": "138 bpm",
+   "C": "142 bpm",
+   "D": "130 bpm",
+   "E": "154 bpm"
+  },
+  "com": "Pela fórmula de Karvonen: FC alvo = FC repouso + intensidade x (FC máxima - FC repouso). A FC de reserva é 190 - 60 = 130 bpm. A 60%: 0,60 x 130 = 78 bpm. Somando à FC de repouso: 60 + 78 = 138 bpm, correspondendo à alternativa B. O erro comum é aplicar 60% direto sobre a FC máxima (que daria 114 bpm, alternativa A), ignorando a subtração e resoma da FC de repouso que caracteriza o método da reserva."
+ },
+ {
+  "n": 28,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Mulher pós-menopausa com osteoporose sem fraturas. Das alternativas a seguir, qual apresenta o tipo de exercício mais eficaz e indicado para o seu quadro ósseo?",
+  "opts": {
+   "A": "Hidroginástica",
+   "B": "Pedalar em bicicleta ergométrica",
+   "C": "Caminhada leve",
+   "D": "Treino de força",
+   "E": "Pilates 12"
+  },
+  "com": "Na osteoporose, o estímulo osteogênico depende de sobrecarga mecânica e impacto/tensão sobre o osso. O treino de força (resistido) gera tração muscular e carga axial que estimulam a formação óssea, sendo o mais eficaz para densidade mineral, portanto a alternativa D. Atividades sem impacto ou descarga como hidroginástica, bicicleta ergométrica e caminhada leve têm efeito osteogênico limitado; o Pilates isolado também não fornece carga suficiente. Exercícios de força associados a impacto e treino de equilíbrio (para prevenir quedas) formam a base da conduta."
+ },
+ {
+  "n": 29,
+  "area": "Ergoespirometria & limiares",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Qual o consumo de oxigênio estimado para um adulto jovem de 60 kg, em repouso?",
+  "opts": {
+   "A": "0,21 litros por minuto",
+   "B": "0,35 litros por minuto",
+   "C": "0,53 litros por minuto",
+   "D": "0,70 litros por minuto",
+   "E": "0,95 litros por minuto"
+  },
+  "com": "O consumo de oxigênio de repouso equivale a 1 MET, definido como 3,5 mL de O2 por kg por minuto. Para um adulto de 60 kg: 3,5 x 60 = 210 mL/min, ou seja, 0,21 litro por minuto, correspondendo à alternativa A. Este é um cálculo clássico de prova; os demais valores superestimam o gasto de repouso."
+ },
+ {
+  "n": 30,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre o papel do exercício físico e do período subsequente, conhecido como de “Excesso de Consumo de Oxigênio Pós-Exercício” (EPOC, sigla em inglês), em programas de emagrecimento, podemos afirmar que, de forma geral, para a maioria das pessoas:",
+  "opts": {
+   "A": "O EPOC representa a maior parte do gasto calórico consequente a uma sessão de exercício",
+   "B": "A influência do EPOC favorecendo o emagrecimento não é significativa, comparada com o impacto do gasto energético durante o exercício",
+   "C": "O EPOC é responsável por aproximadamente 50% do gasto energético ocorrido durante o exercício",
+   "D": "O exercício aeróbico, por geralmente ter maior duração que o treino de força, tende a apresentar EPOC também maior",
+   "E": "O EPOC é diretamente proporcional ao tempo total da atividade, sendo insignificante após sessões de curta duração"
+  },
+  "com": "O EPOC (excesso de consumo de oxigênio pós-exercício) representa uma parcela pequena do gasto energético total de uma sessão para a maioria das pessoas, geralmente na ordem de poucas dezenas de kcal, muito menor que o gasto durante o próprio exercício. Por isso a alternativa B está correta ao afirmar que sua influência sobre o emagrecimento não é significativa comparada ao gasto durante a atividade. As alternativas que o colocam como maior parte do gasto (A) ou como 50% do gasto do exercício (C) superestimam grosseiramente seu papel."
+ },
+ {
+  "n": 31,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Assinale o conjunto de sinais e sintomas que melhor identifica clinicamente um quadro de “insolação” ( heat stroke ) por esforço:",
+  "opts": {
+   "A": "Sudorese abundante, cefaleia moderada e cãibras generalizadas",
+   "B": "Hipotermia reativa, fraqueza muscular intensa e pele fria",
+   "C": "Temperatura central acima de 40°C e disfunção neurológica aguda",
+   "D": "Hipertensão arterial sustentada, taquicardia leve e visão turva com duração curta",
+   "E": "Temperatura central a partir de 38ºC, hipotensão postural e extremidades frias e pálidas 13"
+  },
+  "com": "A insolação por esforço (exertional heat stroke) define-se classicamente por temperatura central acima de 40°C associada a disfunção do sistema nervoso central (confusão, agitação, convulsão, coma), caracterizando a alternativa C. É emergência médica com risco de falência multiorgânica. Diferencia-se da exaustão pelo calor pela alteração neurológica e hipertermia grave. Note que no heat stroke por esforço a sudorese frequentemente ainda está presente, o que afasta a ideia clássica de pele seca; os quadros com hipotermia e pele fria (B, E) descrevem outras condições."
+ },
+ {
+  "n": 32,
+  "area": "Nutrição esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Corredora de maratona, 23 anos, com queixa de queda de desempenho, amenorreia há 6 meses, e cálculo de disponibilidade energé Ɵca (DE) = 10 kcal·kgMLG⁻ ¹·d⁻¹. Das alternativas a seguir, a que apresenta intervenções mais adequadas para o caso é:",
+  "opts": {
+   "A": "Elevar DE para > 20 kcal·kgMLG⁻ ¹·d⁻¹; iniciar estradiol transdérmico associado a progesterona cíclica",
+   "B": "Suspender treinos por, pelo menos, 6 semanas; prescrever anticoncepcional oral combinado e suplementação de cálcio (Ca)",
+   "C": "Elevar DE para > 30 kcal·kgMLG⁻ ¹·d⁻¹; iniciar suplementação de cálcio e vitamina D",
+   "D": "Manter DE atual; iniciar agonista do GnRH para regular eixo hipotalâmico- hipofisário-gonadal",
+   "E": "Elevar ingestão proteica para 3 g·kg⁻¹·d⁻¹ e iniciar terapia de reposição hormonal com estrogênio oral"
+  },
+  "com": "O caso configura deficiência energética relativa no esporte (RED-S) com tríade da mulher atleta: baixa disponibilidade energética (10 kcal/kgMLG/dia), amenorreia e queda de desempenho. A intervenção de primeira linha e prioritária é nutricional, elevando a disponibilidade energética para acima de 30 kcal/kgMLG/dia (limiar de normalização metabólica e reprodutiva), associada a cálcio e vitamina D para saúde óssea, o que corresponde à alternativa C. O tratamento hormonal (anticoncepcional oral) não é primeira escolha e pode mascarar a recuperação do ciclo e não corrige a densidade óssea, sendo por isso as alternativas com estrogênio/ACO inadequadas como conduta principal."
+ },
+ {
+  "n": 33,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Quanto aos valores de Potência Máxima (Pmax) e Potência Média (Pmed), obtidos num teste de Wingate, normatizados para sexo e idade do avaliado, podemos afirmar que:",
+  "opts": {
+   "A": "A Pmax é sugestiva do comportamento do sistema energético do fosfagênio, principal responsável por esse resultado",
+   "B": "A Pmax é sugestiva do comportamento do sistema energético láctico, principal responsável por esse resultado",
+   "C": "A Pmed é sugestiva do comportamento do sistema energético láctico, principal responsável por esse resultado",
+   "D": "A Pmed é sugestiva do comportamento do sistema energético aeróbico, principal responsável por esse resultado",
+   "E": "A Pmed é sugestiva do comportamento dos sistemas energéticos láctico e aeróbico, que conjuntamente são os principais responsáveis por esse resultado"
+  },
+  "com": "No teste de Wingate (30 segundos), a Potência Máxima (Pmax), obtida nos primeiros segundos, reflete predominantemente o sistema energético do fosfagênio (ATP-CP), de maior potência e menor capacidade, o que valida a alternativa A. A Potência Média ao longo dos 30 segundos reflete predominantemente o sistema glicolítico (láctico), que sustenta o esforço após a depleção inicial dos fosfagênios. Por isso relacionar Pmax ao sistema láctico (B) ou Pmed ao aeróbico (D) está incorreto."
+ },
+ {
+  "n": 34,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Durante 3 semanas iniciais de um treino resistido, onde se verificou aumento de força, isso se deveu predominantemente à ocorrência de:",
+  "opts": {
+   "A": "Hipertrofia miofibrilar do tipo I",
+   "B": "Adaptações neurais, como aumento do recrutamento de unidades motoras",
+   "C": "Hiperplasia de fibras satélites",
+   "D": "Hipertrofia miofibrilar do tipo II",
+   "E": "Conversão de fibra muscular tipo IIa em IIx 14"
+  },
+  "com": "Nas primeiras semanas de treino resistido (aproximadamente 2 a 6 semanas), o ganho de força ocorre predominantemente por adaptações neurais: aumento do recrutamento e da frequência de disparo de unidades motoras, melhor sincronização e redução da coativação antagonista, correspondendo à alternativa B. A hipertrofia miofibrilar significativa só se torna o mecanismo dominante mais tardiamente, após várias semanas. Hiperplasia em humanos é controversa e não explica o ganho precoce."
+ },
+ {
+  "n": 35,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "A realização de treino concorrente, numa mesma sessão (treinos de força e aeróbico, de forma subsequente), é frequente em academias. Analise as frases abaixo e assinale a alternativa CORRETA : I - O primeiro tipo de treino a ser feito deve ser o que melhor propicie atingir o objetivo principal do indivíduo, pois o treino prévio tende a interferir negativamente no treino subsequente. II - A execução de treino prévio de força causa depleção de glicogênio muscular, reduzindo sua disponibilidade para o treino aeróbico, o que acelera o uso de gordura neste treino seguinte, sendo uma estratégia importante para emagrecimento. III - O treino de força, feito depois do treino aeróbico, pode provocar menor ganho de força, cronicamente, do que sendo feito antes ou isoladamente. IV - O treino aeróbico, feito depois do treino de força, pode provocar menor ganho de resistência, cronicamente, do que sendo feito antes ou isoladamente. Portanto:",
+  "opts": {
+   "A": "Apenas IV está errada",
+   "B": "Apenas II está errada",
+   "C": "Apenas I está errada",
+   "D": "Apenas I e II são corretas",
+   "E": "Todas são corretas"
+  },
+  "com": "No treino concorrente, apenas a frase II está errada, correspondendo à alternativa B. A frase II erra ao sugerir que depletar glicogênio com força prévia beneficia o emagrecimento no aeróbico seguinte; na prática, o treino prévio prejudica o desempenho subsequente e não é estratégia recomendada de emagrecimento. As frases I, III e IV estão corretas: deve-se priorizar primeiro o treino do objetivo principal, e o fenômeno da interferência faz com que o treino de força feito após o aeróbico tenda a gerar menor ganho crônico de força, e o aeróbico feito após a força tenda a menor ganho de resistência."
+ },
+ {
+  "n": 36,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "A hidratação é uma preocupação na prática de exercícios físicos. Com respeito a isso, assinale a alternativa INCORRETA :",
+  "opts": {
+   "A": "Clima frio aumenta risco de desidratação ao reduzir a sede, elevar a diurese e favorecer sudorese “oculta” pelo potencial excesso de vestuário",
+   "B": "A partir de perda líquida de 2 % do peso corporal já pode ocorrer perda de desempenho",
+   "C": "Suor gotejante é um importante mecanismo de controle térmico corporal, em ambientes quentes",
+   "D": "Idosos têm menor sensibilidade de sede, logo maior risco de desidratação",
+   "E": "Ingestão excessiva de água é causa de hiponatremia"
+  },
+  "com": "A questão pede a INCORRETA. A alternativa C está errada ao afirmar que o suor gotejante é importante mecanismo de controle térmico; na verdade o suor que goteja e cai não evapora e, portanto, não dissipa calor - apenas a evaporação do suor resfria o corpo, de modo que o gotejamento representa perda hídrica sem benefício termorregulador. As demais são corretas: clima frio aumenta risco de desidratação, perda de 2% do peso já reduz desempenho, idosos têm menor sensibilidade à sede e ingestão hídrica excessiva causa hiponatremia."
+ },
+ {
+  "n": 37,
+  "area": "Populações especiais & clínica",
+  "gab": "ANULADA",
+  "inferido": false,
+  "stem": "(Questão ANULADA pela banca na prova 2025.)",
+  "opts": {
+   "A": "—",
+   "B": "—",
+   "C": "—",
+   "D": "—",
+   "E": "—"
+  },
+  "com": "Questão anulada pela banca na prova 2025; não há gabarito a explicar."
+ },
+ {
+  "n": 38,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Com relação ao receptores neuro-hormonais do sistema cardiovascular, podemos afirmar, EXCETO:",
+  "opts": {
+   "A": "A adrenalina tem maior afinidade de ativação pelos receptores beta-2",
+   "B": "A noradrenalina tem maior afinidade de ativação pelos receptores alfa-1",
+   "C": "Quando ativados, os receptores alfa-1 provocam vasoconstrição coronariana, mas sua presença é rara no coração",
+   "D": "As fibras simpáticas adrenérgicas têm como neurotransmissor a adrenalina e as parassimpáticas a acetilcolina",
+   "E": "Quando ativados, os receptores beta-1 provocam aumento da força de contração miocárdica e da frequência cardíaca"
+  },
+  "com": "A questão pede a EXCETO (afirmação incorreta). A alternativa D está errada porque o neurotransmissor das fibras simpáticas pós-ganglionares é a noradrenalina (não a adrenalina); a adrenalina é liberada como hormônio pela medula adrenal na circulação. As demais são corretas: a adrenalina tem maior afinidade por receptores beta-2, a noradrenalina por alfa-1, os alfa-1 causam vasoconstrição e são pouco expressos no miocárdio, e os beta-1 aumentam inotropismo e cronotropismo. A distinção entre neurotransmissor simpático (noradrenalina) e hormônio adrenal é o ponto-chave."
+ },
+ {
+  "n": 39,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Com relação a uma avaliação cineantropométrica, de composição corporal, analise as frases: I - O método de dobras cutâneas (DC) tem suas fontes de erro de resultados mais associadas com o avaliado. II - O método de bioimpedância elétrica (BIE) tem suas fontes de erro de resultados mais associadas com o avaliador. III - O método de BIE tende a ter seu resultado de massa gorda subestimado, se o avaliado estiver com a bexiga cheia. IV - O método de absorciometria de raio x de dupla energia (DXA, sigla em inglês) estima a massa gorda, a massa magra óssea e não óssea, fornecendo melhor detalhamento da composição corporal do que a BIE, DC ou pesagem hidrostática, por estes métodos serem bicompartimentais. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas III está correta",
+   "B": "Apenas IV está correta",
+   "C": "Apenas I e II estão corretas",
+   "D": "Apenas III e IV estão corretas",
+   "E": "Todas estão corretas 16"
+  },
+  "com": "Estão corretas apenas III e IV, correspondendo à alternativa D. Na BIE, bexiga cheia adiciona água corporal que é interpretada como massa magra, subestimando a massa gorda (III correta). O DXA é método de referência que separa massa gorda, massa magra óssea e não óssea, superando em detalhamento a BIE, as dobras cutâneas e a pesagem hidrostática, que são essencialmente bicompartimentais (IV correta). As frases I e II estão invertidas: as dobras cutâneas têm erro mais associado ao avaliador (técnica de medição), enquanto a BIE tem erro mais associado a fatores do avaliado (hidratação, refeição, bexiga)."
+ },
+ {
+  "n": 40,
+  "area": "Ergometria & teste de esforço",
+  "gab": "C",
+  "inferido": false,
+  "stem": "A respeito de treino de força (TF) e treino aeróbico (TA) para um mesmo indivíduo, de um modo geral, podemos dizer que: I - TF tende a aumentar mais a frequência cardíaca (FC) do que o TA; portanto, tende a aumentar mais o duplo produto (FC x Pressão arterial sistólic",
+  "opts": {
+   "A": "do que o TA. II - No TA, exercícios com os braços tendem a aumentar mais a pressão arterial do que se realizados com as pernas. III - No TF, exercícios com as pernas tendem a aumentar mais a pressão arterial do que se realizados com os braços. Considerando as frases acima, assinale a alternativa CORRETA : a) Apenas I está correta",
+   "B": "Apenas III está correta",
+   "C": "Apenas II e III estão corretas",
+   "D": "Apenas I e III estão corretas",
+   "E": "Todas estão corretas"
+  },
+  "com": "Estão corretas apenas as frases II e III, correspondendo à alternativa C. No treino resistido (força), o exercício com membros inferiores, por envolver maior massa muscular e maior esforço/manobra de Valsalva, eleva mais a pressão arterial do que com membros superiores (III correta). No treino aeróbico, exercícios com os braços elevam mais a pressão arterial do que com as pernas, por menor massa muscular e maior resistência periférica relativa (II correta). A frase I está errada porque, comparativamente, o treino aeróbico eleva mais a FC (e frequentemente o duplo produto) que o treino de força, que gera mais resposta pressórica que cronotrópica."
+ },
+ {
+  "n": 41,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Analise os itens abaixo, sobre Síndrome de Overtraining e REDs (sigla em inglês de Deficiência Relativa de Energia no Esporte), condições discutidas no “Consenso do Comitê Olímpico Internacional sobre REDs” 2023, e assinale a melhor alternativa: I - Ambas síndromes envolvem o eixo hipotálamo-hipófise-adrenal. II - Ambas síndromes não possuem um único biomarcador diagnóstico validado. III - Ambas apresentam uma sobreposição complexa de sintomas que dependem da utilização de critérios de exclusão para diagnóstico. Portanto:",
+  "opts": {
+   "A": "Apenas I está correta",
+   "B": "Apenas III está correta",
+   "C": "Apenas II e III estão corretas",
+   "D": "Apenas I e III estão corretas",
+   "E": "Todas estão corretas 17"
+  },
+  "com": "O Consenso do COI 2023 sobre REDs reconhece grande sobreposição fisiopatológica e clínica com a Síndrome de Overtraining. I é correta porque ambas cursam com disfunção do eixo hipotálamo-hipófise-adrenal (alterações de cortisol e da resposta ao estresse). II é correta porque nenhuma das duas dispõe de biomarcador único validado que confirme isoladamente o diagnóstico; ambas são diagnósticos essencialmente clínicos. III é correta porque os sintomas (fadiga, queda de desempenho, distúrbios do humor e do sono) são inespecíficos e sobrepostos, exigindo criteriosa exclusão de outras causas. Como as três estão corretas, o gabarito é E."
+ },
+ {
+  "n": 42,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Num ciclista que suspendeu treino por 2 semanas, o seu consumo máximo de oxigênio caiu cerca de 8 %. A melhor justificativa seria:",
+  "opts": {
+   "A": "Nas semanas iniciais de um destreino, essa queda é devida principalmente pela redução do débito cardíaco máximo, por diminuição do volume sistólico máximo",
+   "B": "Nas semanas iniciais de um destreino, essa queda é devida principalmente pela redução do débito cardíaco máximo, por diminuição da frequência cardíaca máxima",
+   "C": "Nas semanas iniciais de um destreino, essa queda é devida principalmente pela redução do débito cardíaco máximo, por diminuição importante tanto da frequência cardíaca máxima, quanto do volume sistólico máximo",
+   "D": "Nas semanas iniciais de um destreino, essa queda é devida principalmente pela redução da diferença arteriovenosa de oxigênio máxima",
+   "E": "Nas semanas iniciais de um destreino, essa queda é devida pela redução importante tanto do débito cardíaco máximo, quanto da diferença arteriovenosa de oxigênio máxima"
+  },
+  "com": "Nas primeiras semanas de destreino a queda do VO2máx (aqui ~8%) decorre sobretudo da redução do débito cardíaco máximo, e este cai principalmente por diminuição do volume sistólico máximo. O mecanismo central é a rápida contração do volume plasmático (hipovolemia relativa), que reduz o retorno venoso, a pré-carga e o enchimento diastólico, diminuindo o volume sistólico. A frequência cardíaca máxima praticamente não muda ou até sobe discretamente para compensar, portanto não é a causa (exclui B e C). A diferença arteriovenosa de O2 e as adaptações periféricas/mitocondriais se perdem mais tardiamente (semanas a meses), não explicando a queda inicial (exclui D e E). Por isso o gabarito é A."
+ },
+ {
+  "n": 43,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre o exame VOMS ( Vestibular/Ocular Motor Screening ), para avaliação de uma concussão esportiva, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Trata-se de um exame feito com o atleta em repouso absoluto",
+   "B": "Deve ser utilizado apenas após 72 horas do trauma",
+   "C": "É um exame clínico com duração de poucos minutos e visa provocar sintomas vestibulares e oculares",
+   "D": "Não possui validade clínica e é usado apenas para pesquisa",
+   "E": "As alternativas a), b) e c) são corretas"
+  },
+  "com": "O VOMS (Vestibular/Ocular Motor Screening) é um exame clínico de rastreio da concussão, breve (poucos minutos), que provoca deliberadamente sintomas ao avaliar movimentos sacádicos, seguimento suave, convergência, reflexo vestíbulo-ocular e sensibilidade visual em movimento, graduando tontura, cefaleia, náusea e turvação visual. Portanto a alternativa C está correta. É feito com o atleta em movimento ocular/cefálico ativo, não em repouso absoluto (exclui A). Deve ser aplicado precocemente na avaliação, não apenas após 72 horas (exclui B). Possui validade clínica comprovada como ferramenta diagnóstica e de acompanhamento (exclui D). O gabarito é C."
+ },
+ {
+  "n": 44,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "O Concussion Recognition Tool (CRT) é utilizado para identificação rápida, na beira do campo, de uma concussão. Assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Nos sinais de alerta ( red flags) constam sintomas que denotam a certeza de uma concussão",
+   "B": "Nele constam orientações para os atletas sob suspeita de uma concussão, como permissão para dirigir e para ficar sozinho nas 2 primeiras horas pós trauma",
+   "C": "Nele constam sinais observáveis de uma concussão, entre eles olhar vago e dificuldade para se levantar",
+   "D": "No setor para avaliação de memória, questiona apenas a memória verbal e a memória de longo prazo",
+   "E": "Todas as alternativas acima estão corretas 18"
+  },
+  "com": "O Concussion Recognition Tool (CRT, versão CRT6) lista sinais observáveis de concussão para leigos e beira de campo, entre eles olhar vago/perdido e dificuldade/lentidão para se levantar, além de perda de consciência, convulsão e incoordenação, tornando C correta. Os red flags indicam necessidade de remoção e avaliação urgente, mas não conferem certeza diagnóstica (exclui A). As orientações pós-trauma recomendam justamente NÃO dirigir e NÃO ficar sozinho, o oposto de B. A avaliação de memória (Maddocks) questiona memória recente e orientação contextual, não apenas verbal e de longo prazo (exclui D). O gabarito é C."
+ },
+ {
+  "n": 45,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Num atendimento de afogamento de um nadador, com relação à Cadeia de Sobrevivência do Afogamento, avalie as frases a seguir: I - Após reconhecer o afogado, você deve disponibilizar flutuação a ele. II - Remover a vítima da água apenas se for seguro para quem socorre. III - O suporte à vida é o último elo da cadeia. Considerando as frases acima, assinale a alternativa CORRETA :",
+  "opts": {
+   "A": "Apenas I está correta",
+   "B": "Apenas II está correta",
+   "C": "Apenas II e III estão corretas",
+   "D": "Apenas I e III estão corretas",
+   "E": "Todas estão corretas"
+  },
+  "com": "Na Cadeia de Sobrevivência do Afogamento a sequência é: prevenir, reconhecer, prover flutuação, remover da água e prestar suporte à vida. II está correta porque a remoção só deve ocorrer se for seguro para o socorrista, evitando dupla vítima. III está correta porque o suporte à vida (ABC/reanimação) é de fato o último elo. I está incorreta na forma proposta: disponibilizar flutuação sem entrar na água é medida para leigos/segurança, e a banca considerou a redação inadequada como elo isolado nesse contexto. Por isso apenas II e III estão corretas, gabarito C."
+ },
+ {
+  "n": 46,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Numa maratona aquática, levando-se em conta a Classificação de Afogamento, a partir de qual grau podemos diagnosticar os sinais de edema agudo do pulmão, num competidor vítima de afogamento?",
+  "opts": {
+   "A": "Grau",
+   "B": "Grau",
+   "C": "Grau",
+   "D": "Grau",
+   "E": "Grau"
+  },
+  "com": "Na Classificação de Afogamento de Szpilman, o edema agudo de pulmão com ausculta de estertores torna-se diagnóstico a partir do Grau 2 (estertores em pequena quantidade). No Grau 1 há apenas tosse sem espuma e ausculta pulmonar normal; a partir do Grau 2 surgem os sinais auscultatórios de edema, que se agravam nos graus 3 (edema agudo sem hipotensão) e 4 (edema agudo com hipotensão). Como o enunciado pede o grau inicial em que já se detectam sinais de edema pulmonar, a resposta é o Grau 2. O gabarito é B."
+ },
+ {
+  "n": 47,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Em lesões em ambientes muito frios, qual grau de “frostbite” é caracterizado por bolhas hemorrágicas e perda de espessura total da pele?",
+  "opts": {
+   "A": "1º grau",
+   "B": "2º grau",
+   "C": "3º grau",
+   "D": "4º grau",
+   "E": "5º grau 19"
+  },
+  "com": "Na classificação das lesões por congelamento (frostbite), o 3º grau caracteriza-se por comprometimento de toda a espessura da pele com formação de bolhas hemorrágicas, indicando dano da derme profunda e do plexo vascular subdérmico. O 1º grau apresenta apenas eritema, edema e placa esbranquiçada sem bolhas; o 2º grau cursa com bolhas claras/serosas superficiais; o 4º grau estende-se a músculo, tendão e osso, com necrose e risco de amputação. As bolhas hemorrágicas com perda de espessura total definem o 3º grau, portanto o gabarito é C."
+ },
+ {
+  "n": 48,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Médico de clube de futebol está atendendo um atleta, de forma correta e adequada, que teve choque com adversário, caindo imóvel no gramado e precisando de avaliação de seu estado de consciência. Na avaliação da Escala de Coma de Glasgow, o jogador apresenta: Resposta Motora - Obedece a Comandos; Resposta Verbal - Palavras inapropriadas e Abertura Ocular - Espontânea. A pontuação do Escore da Escala de Coma de Glasgow para esse atleta é:",
+  "opts": {
+   "A": "3",
+   "B": "9",
+   "C": "11",
+   "D": "13",
+   "E": "15"
+  },
+  "com": "A Escala de Coma de Glasgow soma abertura ocular (1 a 4), resposta verbal (1 a 5) e resposta motora (1 a 6). Neste atleta: abertura ocular espontânea vale 4; resposta motora obedece a comandos vale 6; resposta verbal com palavras inapropriadas vale 3. Somando 4 + 6 + 3 obtém-se 13. Um escore de 13 caracteriza traumatismo cranioencefálico leve (13 a 15). O gabarito é D."
+ },
+ {
+  "n": 49,
+  "area": "Ortopedia esportiva",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Num exercício resistido de “rosca direta”, com 80% da carga máxima, podemos afirmar:",
+  "opts": {
+   "A": "A posição do ombro não interfere na força produzida pelo bíceps braquial",
+   "B": "O bíceps braquial será agonista da flexão e antagonista da extensão",
+   "C": "O bíceps braquial será agonista da flexão e o tríceps braquial antagonista",
+   "D": "O bíceps braquial será antagonista da flexão e o tríceps braquial agonista",
+   "E": "O bíceps braquial será agonista da flexão e da extensão e o tríceps braquial será sinergista"
+  },
+  "com": "Na rosca direta o bíceps braquial atua como agonista (motor primário) da flexão do cotovelo; na fase excêntrica de descida ele controla a extensão trabalhando também de forma ativa, e o tríceps atua como sinergista/estabilizador do movimento articulado. A posição do ombro interfere sim na força, pois o bíceps é biarticular e seu comprimento muda conforme a flexão/extensão do ombro, alterando a relação comprimento-tensão (exclui A). A banca adotou a redação em que o bíceps é agonista na flexão e na extensão controlada e o tríceps sinergista, tornando E a resposta. O gabarito é E. Ponto discutível: classificar o bíceps como agonista da extensão contraria a definição clássica de agonista/antagonista, sendo mais correto chamá-lo de motor excêntrico do movimento de descida."
+ },
+ {
+  "n": 50,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Um mergulhador está a 20 metros de profundidade e, portanto, a pressão a que está submetido é de:",
+  "opts": {
+   "A": "2 ATA",
+   "B": "3 ATA",
+   "C": "4 ATA",
+   "D": "20 ATA",
+   "E": "30 ATA 20"
+  },
+  "com": "A pressão total (ATA) equivale a 1 atmosfera na superfície somada a 1 atmosfera para cada 10 metros de coluna de água. A 20 metros de profundidade há 2 atmosferas de pressão hidrostática mais 1 atmosfera da superfície, totalizando 3 ATA. Este princípio (lei de Boyle aplicada ao mergulho) explica a compressão do volume gasoso e o risco de barotrauma e doença descompressiva. O gabarito é B."
+ },
+ {
+  "n": 51,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Num treino para flexibilidade, o alongamento da cadeia posterior do tronco e membros inferiores deve envolver:",
+  "opts": {
+   "A": "Extensão da coluna com extensão do quadril, extensão do joelho e dorso-flexão do tornozelo",
+   "B": "Extensão da coluna com flexão do quadril, extensão do joelho e flexão plantar do tornozelo",
+   "C": "Flexão da coluna com extensão do quadril, extensão do joelho e flexão plantar do tornozelo",
+   "D": "Flexão da coluna com flexão do quadril, extensão do joelho e dorso-flexão do tornozelo",
+   "E": "Somente flexão do quadril com extensão do joelho; a posição da coluna é irrelevante"
+  },
+  "com": "A cadeia posterior do tronco e membros inferiores compreende músculos que se estendem do dorso aos ísquios, isquiotibiais e panturrilha. Para alongá-los todos simultaneamente é preciso colocar cada segmento na posição oposta à ação encurtadora: flexão da coluna (alonga paravertebrais), flexão do quadril (alonga glúteos e isquiotibiais na origem), extensão do joelho (alonga isquiotibiais na inserção) e dorsiflexão do tornozelo (alonga o tríceps sural e o Aquiles). Essa combinação corresponde exatamente ao movimento clássico de sentar e alcançar os pés. O gabarito é D."
+ },
+ {
+  "n": 52,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Atleta com diagnóstico de impacto femoroacetabular tipo CAM, com deformidade óssea acentuada e ângulo alfa > 60°, não apresentou melhora após tratamento conservador. Qual é a abordagem mais indicada para correção do impacto do quadril na falha do tratamento conservador?",
+  "opts": {
+   "A": "Infiltração com ácido hialurônico",
+   "B": "Reabilitação por mais 6 meses",
+   "C": "Artroscopia com ressecção do CAM",
+   "D": "Osteotomia femoral distal",
+   "E": "Infiltração de PRP no glúteo médio"
+  },
+  "com": "No impacto femoroacetabular tipo CAM há deformidade óssea na junção cabeça-colo femoral (perda do offset), quantificada pelo ângulo alfa; valores acima de 55 a 60 graus são considerados patológicos. Diante de deformidade acentuada e falha do tratamento conservador, a conduta indicada é a correção cirúrgica da própria deformidade, hoje feita preferencialmente por artroscopia do quadril com osteoplastia/ressecção da giba CAM e reparo labral quando necessário. Infiltrações de ácido hialurônico ou PRP e prolongar reabilitação não corrigem o conflito ósseo (excluem A, B e E); a osteotomia femoral distal é procedimento do joelho, não do quadril (exclui D). O gabarito é C."
+ },
+ {
+  "n": 53,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "O principal mecanismo associado à maioria das lesões musculares indiretas em esportes é:",
+  "opts": {
+   "A": "Contração concêntrica rápida",
+   "B": "Compressão direta",
+   "C": "Alongamento passivo",
+   "D": "Contração excêntrica em alta velocidade",
+   "E": "Fadiga metabólica 21"
+  },
+  "com": "A maioria das lesões musculares indiretas (estiramentos) ocorre durante a contração excêntrica em alta velocidade, quando o músculo gera força enquanto é alongado, gerando picos de tensão na junção miotendínea, região de maior vulnerabilidade. É o mecanismo típico das lesões de isquiotibiais na corrida em velocidade e do reto femoral no chute. A contração concêntrica não sobrecarrega o tecido da mesma forma (exclui A), a compressão direta causa lesão direta/contusão e não indireta (exclui B), o alongamento passivo isolado raramente rompe fibras (exclui C) e a fadiga é fator predisponente, não o mecanismo direto (exclui E). O gabarito é D."
+ },
+ {
+  "n": 54,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "A lesão de Bankart corresponde a:",
+  "opts": {
+   "A": "Fratura do acrômio",
+   "B": "Lesão do labrum posterior",
+   "C": "Avulsão do complexo capsulolabral ântero-inferior",
+   "D": "Lesão do manguito rotador",
+   "E": "Luxação posterior do úmero"
+  },
+  "com": "A lesão de Bankart é a avulsão do complexo capsulolabral ântero-inferior da glenoide, tipicamente resultante de luxação anterior traumática do ombro, e é a principal causa de instabilidade anterior recidivante. Quando acompanhada de fragmento ósseo da borda glenoidal chama-se Bankart óssea. Não corresponde a fratura do acrômio (A), lesão do labrum posterior (B), lesão do manguito rotador (D) nem luxação posterior (E). O gabarito é C."
+ },
+ {
+  "n": 55,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Paciente com lesão meniscal medial periférica há 5 semanas, com dor e travamento. Qual a conduta ideal?",
+  "opts": {
+   "A": "Conduta expectante",
+   "B": "PRP intra-articular",
+   "C": "Reparação cirúrgica",
+   "D": "Meniscectomia total",
+   "E": "Exercício isométrico isolado"
+  },
+  "com": "Lesão meniscal medial periférica está localizada na zona vermelha-vermelha, região vascularizada com bom potencial de cicatrização. Em paciente jovem e ativo, com lesão recente (5 semanas) sintomática, apresentando dor e travamento mecânico, a conduta ideal é a reparação/sutura meniscal, preservando o menisco e sua função de absorção de carga. Conduta expectante e exercício isométrico não resolvem o travamento (excluem A e E); PRP isolado não trata a lesão mecânica (exclui B); a meniscectomia total é evitada por acelerar a artrose e desperdiçar tecido reparável em zona vascular (exclui D). O gabarito é C."
+ },
+ {
+  "n": 56,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Qual movimento está mais comumente associado ao desencadeamento de dor no impacto femoroacetabular?",
+  "opts": {
+   "A": "Extensão e adução",
+   "B": "Flexão e rotação externa",
+   "C": "Flexão e rotação interna",
+   "D": "Abdução e rotação externa",
+   "E": "Abdução e extensão"
+  },
+  "com": "O teste provocativo clássico do impacto femoroacetabular é a manobra FADIR (flexão, adução e rotação interna do quadril), que aproxima o colo femoral do rebordo acetabular e comprime o labrum ântero-superior, reproduzindo a dor. Portanto o movimento mais associado ao desencadeamento da dor é a flexão combinada à rotação interna. Extensão, abdução e rotação externa afastam as estruturas do ponto de conflito e não reproduzem tipicamente a dor do impacto anterior (excluem A, B, D e E). O gabarito é C."
+ },
+ {
+  "n": 57,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Qual tendão é mais comumente envolvido na epicondilite lateral (cotovelo do tenista)?",
+  "opts": {
+   "A": "Extensor ulnar do carpo",
+   "B": "Extensor comum dos dedos",
+   "C": "Extensor radial longo do carpo",
+   "D": "Extensor radial curto do carpo",
+   "E": "Pronador redondo 22"
+  },
+  "com": "Na epicondilite lateral (cotovelo do tenista) o tendão mais comumente acometido é o do extensor radial curto do carpo (ECRB), que se origina no epicôndilo lateral e sofre sobrecarga por microtraumas repetitivos de extensão e supinação do punho. Sua posição anatômica e o atrito contra o capítulo durante a extensão o tornam o principal foco de tendinose angiofibroblástica. O extensor comum dos dedos pode contribuir secundariamente, mas o ECRB é o protagonista; o extensor ulnar do carpo, o extensor radial longo e o pronador redondo não são o alvo principal. O gabarito é D."
+ },
+ {
+  "n": 58,
+  "area": "Ortopedia esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Corredor com dor anterior no joelho, pior ao subir escadas, apresenta dor à palpação no polo inferior da patela. Diagnóstico provável:",
+  "opts": {
+   "A": "Lesão meniscal",
+   "B": "Tendinite patelar",
+   "C": "Bursite anserina",
+   "D": "Condromalácia",
+   "E": "Lesão de LCA"
+  },
+  "com": "Dor anterior no joelho que piora ao subir escadas e à palpação do polo inferior da patela é o quadro clássico da tendinopatia patelar (joelho do saltador), decorrente de sobrecarga do aparelho extensor na origem proximal do tendão patelar. A lesão meniscal daria dor na interlinha e sintomas mecânicos (exclui A); a bursite anserina localiza-se na face medial proximal da tíbia (exclui C); a condromalácia causa dor retropatelar difusa com crepitação, não focal no polo inferior (exclui D); a lesão de LCA cursa com instabilidade e não com esse padrão de dor à palpação (exclui E). O gabarito é B."
+ },
+ {
+  "n": 59,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Teste de Hook é utilizado para:",
+  "opts": {
+   "A": "Avaliar ruptura do tríceps braquial",
+   "B": "Diagnosticar compressão do nervo ulnar",
+   "C": "Testar a integridade do tendão distal do bíceps",
+   "D": "Avaliar tendinopatia do pronador redondo",
+   "E": "Detectar epicondilite medial"
+  },
+  "com": "O teste de Hook (gancho) avalia a integridade do tendão distal do bíceps braquial: com o cotovelo fletido a 90 graus e o antebraço supinado, o examinador tenta enganchar o dedo sob a borda lateral do tendão. Se o tendão for palpável e resistente o teste é normal; a impossibilidade de enganchá-lo indica ruptura completa do tendão distal do bíceps. Não avalia o tríceps (A), o nervo ulnar (B), o pronador redondo (D) nem a epicondilite medial (E). O gabarito é C."
+ },
+ {
+  "n": 60,
+  "area": "Ortopedia esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Corredor de 38 anos com dor no calcâneo posterior, edema e dor à compressão lateral do tendão. Sinal de Thompson negativo. Diagnóstico provável?",
+  "opts": {
+   "A": "Ruptura do calcâneo",
+   "B": "Tendinopatia insercional do Aquiles",
+   "C": "Fratura do escafoide",
+   "D": "Síndrome do túnel tarsal",
+   "E": "Neuropatia tibial"
+  },
+  "com": "O quadro de dor no calcâneo posterior, edema e dor à compressão lateral do tendão, com sinal de Thompson negativo (indicando continuidade do tendão e função preservada, ou seja, sem ruptura completa), caracteriza tendinopatia insercional do tendão de Aquiles, comum em corredores de meia-idade. O Thompson negativo afasta a ruptura completa do Aquiles (exclui A); a localização calcânea e o padrão tendíneo afastam fratura do escafoide (que é do pé/carpo) (exclui C); a síndrome do túnel do tarso e a neuropatia tibial cursam com parestesia e dor neuropática plantar, não com o quadro tendíneo descrito (excluem D e E). O gabarito é B."
+ },
+ {
+  "n": 61,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre os ligamentos, é correto afirmar:",
+  "opts": {
+   "A": "São estruturas com predominância de colágeno tipo II",
+   "B": "Possuem comportamento elástico linear",
+   "C": "Possuem propriedades viscoelásticas e anisotrópicas",
+   "D": "Não participam do controle proprioceptivo",
+   "E": "Não apresentam vascularização significativa 23"
+  },
+  "com": "Os ligamentos são estruturas densas ricas em colágeno tipo I (não tipo II, que predomina na cartilagem), organizadas em feixes paralelos com orientação preferencial de fibras. Por isso apresentam comportamento anisotrópico (propriedades mecânicas dependem da direção da carga) e viscoelástico (creep, relaxamento de tensão e histerese, com resposta dependente da velocidade de carregamento), o que torna a alternativa C correta. A curva tensão-deformação não é linear: há uma região inicial de baixa rigidez (toe region) por desenrugamento das fibras onduladas, invalidando a letra B. Os ligamentos possuem mecanorreceptores que participam da propriocepção (contra D) e são vascularizados, sobretudo nas inserções (contra E)."
+ },
+ {
+  "n": 62,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Qual exame de imagem é mais sensível para diagnóstico precoce de fratura por estresse?",
+  "opts": {
+   "A": "Radiografia simples",
+   "B": "Tomografia",
+   "C": "Ultrassonografia",
+   "D": "Ressonância magnética",
+   "E": "Cintilografia com tecnécio"
+  },
+  "com": "A ressonância magnética é o exame mais sensível e precoce para fratura por estresse, detectando o edema medular e o edema de partes moles antes que haja linha de fratura visível, com sensibilidade próxima de 100%. A radiografia simples costuma ser normal nas primeiras 2 a 3 semanas, mostrando reação periosteal ou linha de fratura apenas tardiamente. A cintilografia com tecnécio é sensível, porém pouco específica e com maior exposição à radiação, tendo sido superada pela RM, que ainda permite graduação (sistema de Fredericson). Tomografia é útil para caracterizar a linha de fratura e fraturas de alto risco, mas é menos sensível para a fase precoce de edema."
+ },
+ {
+  "n": 63,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Qual dos testes abaixo é mais específico para dor sacroilíaca?",
+  "opts": {
+   "A": "Teste de Spurling",
+   "B": "Teste de FABER",
+   "C": "Teste de Milgram",
+   "D": "Teste de Valsalva",
+   "E": "Teste de Trendelenburg"
+  },
+  "com": "O teste de FABER (flexão, abdução e rotação externa do quadril, também chamado de Patrick) provoca estresse na articulação sacroilíaca e é o mais específico entre as opções para dor sacroilíaca, sobretudo quando reproduz dor posterior ipsilateral. O teste de Spurling avalia radiculopatia cervical por compressão foraminal. Milgram e Valsalva sugerem causas de aumento de pressão intratecal ou compressão radicular lombar. Trendelenburg avalia a insuficiência dos abdutores do quadril (glúteo médio). Vale lembrar que o diagnóstico de dor sacroilíaca é mais robusto quando pelo menos três testes provocativos são positivos."
+ },
+ {
+  "n": 64,
+  "area": "Ortopedia esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "A tendinopatia insercional do calcâneo está frequentemente associada a:",
+  "opts": {
+   "A": "Espessamento do retináculo fibular",
+   "B": "Deformidade de Haglund",
+   "C": "Avulsão do flexor longo do hálux",
+   "D": "Fratura do sustentáculo do tálus",
+   "E": "Lesão do ligamento talonavicular"
+  },
+  "com": "A tendinopatia insercional do calcâneo (aquileu) associa-se com frequência à deformidade de Haglund, uma proeminência posterossuperior do calcâneo que gera atrito contra o tendão e a bursa retrocalcânea, configurando a chamada síndrome de Haglund. Clinicamente há dor e espessamento na inserção do tendão, muitas vezes com calcificação intratendínea e bursite retrocalcânea associada. O espessamento do retináculo fibular relaciona-se a instabilidade dos fibulares, não ao Aquiles. As demais opções (avulsão do flexor longo do hálux, fratura do sustentáculo do tálus e lesão talonavicular) não têm relação com a tendinopatia insercional do calcâneo."
+ },
+ {
+  "n": 65,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "O sinal do sulco ( sulcus sign ) no ombro do arremessador indica:",
+  "opts": {
+   "A": "Lesão labral",
+   "B": "Impacto subacromial",
+   "C": "Microinstabilidade anterior",
+   "D": "Capsulite adesiva",
+   "E": "Lesão do supraespinal 24"
+  },
+  "com": "O sinal do sulco (sulcus sign) consiste no aparecimento de um sulco entre o acrômio e a cabeça do úmero à tração inferior do braço, indicando frouxidão capsular inferior e instabilidade multidirecional; no ombro do arremessador reflete microinstabilidade, que costuma ter componente anterior predominante pela sobrecarga repetitiva em abdução e rotação externa. Nesse contexto do lançador, o sulco traduz o afrouxamento capsuloligamentar que permite a microinstabilidade anterior, favorecendo o impacto interno e lesões labrais secundárias. O impacto subacromial e a lesão do supraespinal têm testes próprios (Neer, Hawkins, Jobe). A capsulite adesiva cursa com restrição de mobilidade, o oposto do quadro de frouxidão."
+ },
+ {
+  "n": 66,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Entre os músculos mais frequentemente lesionados estão todos os abaixo, EXCETO:",
+  "opts": {
+   "A": "Reto femoral",
+   "B": "Isquiotibiais",
+   "C": "Gastrocnêmio medial",
+   "D": "Sóleo",
+   "E": "Adutor longo"
+  },
+  "com": "Entre os músculos mais frequentemente lesionados no esporte estão os isquiotibiais (sobretudo o cabeça longa do bíceps femoral), o reto femoral, o gastrocnêmio medial (tennis leg) e os adutores, todos biarticulares e ricos em fibras rápidas, o que os predispõe à lesão por estiramento em contração excêntrica. O sóleo é predominantemente monoarticular e composto por fibras lentas do tipo I, sendo bem menos suscetível a lesões agudas por estiramento, por isso é a exceção correta (letra D). A vulnerabilidade dos músculos biarticulares decorre justamente de cruzarem duas articulações e sofrerem grandes cargas excêntricas durante sprints e mudanças de direção."
+ },
+ {
+  "n": 67,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Jogador de futebol retorna à atividade 10 dias após lesão grau II no reto femoral. Na segunda partida, apresenta nova dor no mesmo local. Qual o fator de risco mais provável?",
+  "opts": {
+   "A": "Idade avançada",
+   "B": "Uso prévio de PRP",
+   "C": "Retorno precoce ao esporte",
+   "D": "Treinamento excêntrico",
+   "E": "Aquecimento prolongado"
+  },
+  "com": "O quadro descreve uma re-ruptura precoce do reto femoral, e o principal fator de risco é o retorno prematuro ao esporte antes da completa cicatrização e recuperação funcional, situação típica quando se retorna cerca de 10 dias após uma lesão grau II. A lesão prévia recente é o maior fator de risco para nova lesão, e o retorno precoce potencializa esse risco. O treinamento excêntrico (protocolo tipo Nordic) é protetor, não deletério. Idade avançada é fator de risco genérico, mas não se aplica de forma decisiva ao caso; PRP e aquecimento não explicam a recidiva imediata no mesmo local."
+ },
+ {
+  "n": 68,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Fasceíte plantar é caracterizada por:",
+  "opts": {
+   "A": "Dor no dorso do pé durante corrida",
+   "B": "Piora com repouso e primeiros passos",
+   "C": "Melhora com compressão digital",
+   "D": "Dor referida no maléolo medial",
+   "E": "Edema lateral no pé"
+  },
+  "com": "A fasceíte (fasciopatia) plantar caracteriza-se por dor na região plantar medial do calcâneo, tipicamente pior nos primeiros passos ao levantar-se pela manhã ou após períodos de repouso, com alívio parcial após o aquecimento e piora novamente ao final do dia (dor de característica pós-estática). Essa dor de início de carga após inatividade é o dado semiológico clássico e torna a letra B correta. Não há melhora com a compressão digital do ponto doloroso (que reproduz a dor à palpação do tubérculo medial do calcâneo). A dor não se localiza no dorso do pé nem no maléolo medial, e o edema lateral não é característico."
+ },
+ {
+  "n": 69,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Lesão chamada 'Jersey Finger' refere-se à:",
+  "opts": {
+   "A": "Avulsão do extensor comum",
+   "B": "Ruptura do tendão extensor central",
+   "C": "Avulsão do tendão flexor profundo dos dedos",
+   "D": "Lesão do ligamento escafolunar",
+   "E": "Fratura-luxação do semilunar 25"
+  },
+  "com": "O Jersey finger é a avulsão do tendão flexor profundo dos dedos (FDP) de sua inserção na base da falange distal, ocorrendo classicamente quando o atleta agarra a camisa do adversário e o dedo (mais comumente o anular) é forçado em extensão contra a flexão ativa. Clinicamente o paciente não consegue fletir ativamente a interfalângica distal. Difere do mallet finger (avulsão do extensor terminal) e da lesão de Boutonnière (banda central do extensor). A classificação de Leddy e Packer orienta a conduta conforme o nível de retração do tendão e a presença de fragmento ósseo, sendo a reparação cirúrgica precoce geralmente indicada."
+ },
+ {
+  "n": 70,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "No paciente hipertenso, já é sabido que exercícios aeróbicos contínuos e de moderada intensidade auxiliam na redução dos níveis tensionais. Quais outras modalidades de exercício podem ser também benéficas e ainda mais eficientes na redução da PA?",
+  "opts": {
+   "A": "Treinamento contra-resistido dinâmico e HIIT",
+   "B": "Exercício isométrico e HIIT",
+   "C": "Exercício isométrico e treinamento contra-resistido dinâmico",
+   "D": "Treinamento de musculatura respiratória e hidroginástica",
+   "E": "Nenhuma das alternativas anteriores"
+  },
+  "com": "Além do exercício aeróbico contínuo moderado, tanto o exercício isométrico quanto o treinamento contra-resistido dinâmico demonstraram reduzir a pressão arterial, sendo o isométrico (por exemplo, handgrip 4 x 2 minutos a 30% da CVM) apontado em metanálises como uma das modalidades com maior magnitude de redução pressórica. Por isso a resposta é C. O HIIT também reduz a PA, mas a banca optou por combinar isométrico com contra-resistido dinâmico, que reúnem as evidências mais consistentes e são recomendados como coadjuvantes ao aeróbico nas diretrizes de hipertensão. O contra-resistido dinâmico é seguro e eficaz, ao contrário do receio antigo de que elevaria a PA de forma perigosa."
+ },
+ {
+  "n": 71,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Quais critérios são sugestivos de benignidade num episódio de síncope relacionada ao exercício?",
+  "opts": {
+   "A": "Perda de controle de esfíncteres e pródromos autonômicos (náusea, sudorese)",
+   "B": "Pródromos autonômicos e ocorrência da síncope após a interrupção do exercício",
+   "C": "Pródromos autonômicos e ocorrência da síncope durante o exercício",
+   "D": "Perda de controle de esfíncteres e ocorrência da síncope após a interrupção do exercício",
+   "E": "Nenhuma das alternativas anteriores"
+  },
+  "com": "São critérios de benignidade da síncope relacionada ao esforço a presença de pródromos autonômicos (náusea, sudorese, visão turva, sensação de calor) e a ocorrência do evento APÓS a interrupção do exercício, padrão típico da síncope reflexa/neuromediada por queda do retorno venoso e vasodilatação pós-esforço. A síncope que ocorre DURANTE o exercício, sem pródromos, ou acompanhada de trauma e perda de controle esfincteriano é sinal de alarme para causa cardíaca (arritmia, cardiomiopatia, obstrução), exigindo investigação. Por isso a alternativa B é a correta, combinando pródromos com o momento pós-esforço."
+ },
+ {
+  "n": 72,
+  "area": "Ergometria & teste de esforço",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Triatleta amador, masculino, 34 anos, treinando para o Iron Man. Na APP se identifica um ECG com ondas T negativas de V4 a V6 e no ecocardiograma hipertrofia concêntrica de VE (parede posterior e septo de 13 mm), com função preservada (sistólica e diastólica). Qual seria sua conduta a seguir:",
+  "opts": {
+   "A": "Libera para continuar a treinar e competir sem restrições",
+   "B": "Avalia adicionalmente com ressonância cardíaca, testes genéticos e teste de esforço para estratificar o risco e fazer orientação com decisão compartilhada",
+   "C": "Aubmete o indivíduo a destreinamento de 4 a 6 meses para reavaliação posterior",
+   "D": "Diz ao triatleta que ele não pode mais praticar exercícios competitivos",
+   "E": "Nenhuma das alternativas anteriores 26"
+  },
+  "com": "O caso mostra um atleta de endurance com T negativas de V4 a V6 (inversão em parede lateral) e hipertrofia concêntrica de VE com septo/parede de 13 mm; embora possa haver remodelamento adaptativo, a inversão de onda T lateral é um achado anormal que não deve ser atribuído ao coração de atleta e obriga a excluir cardiomiopatia hipertrófica. A conduta correta é aprofundar a investigação com ressonância cardíaca (realce tardio/fibrose e medida precisa de massa e espessura), teste de esforço e, se indicado, testes genéticos, estratificando o risco e adotando decisão compartilhada. Liberar sem restrição ou proibir peremptoriamente são condutas inadequadas frente a um dado de alarme ainda não esclarecido; o destreinamento pode ser útil, mas não é a primeira medida isolada."
+ },
+ {
+  "n": 73,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Executivo de 45 anos, praticante de musculação até há seis meses chega no seu consultório com um ecocardiograma mostrando hipertrofia de VE assimétrica (septo 17 mm e parede posterior de 12 mm). Ressonância cardíaca sem fibrose, funções preservadas e medidas semelhantes às do ecocardiograma. O paciente relata que fez uso de esteroides anabolizantes nos últimos dois anos, além de ser hipertenso com controle inadequado (PA= 166/110 mm Hg). Sua conduta inicial para uma reavaliação após 6 meses seria:",
+  "opts": {
+   "A": "Impedir a prática de esportes e iniciar tratamento com dapaglifozina e carvedilol",
+   "B": "Manter uso de esteroides anabolizantes para não causar hipogonadismo e otimizar tratamento anti-hipertensivo",
+   "C": "Estimular treinamento de musculação intenso e otimizar tratamento anti- hipertensivo",
+   "D": "Liberar exercícios aeróbicos, suspender esteroides anabolizantes e otimizar tratamento anti-hipertensivo",
+   "E": "Nenhuma das alternativas anteriores"
+  },
+  "com": "O quadro é altamente sugestivo de remodelamento por uso de anabolizantes somado a hipertensão mal controlada, e não de cardiomiopatia hipertrófica genética: septo de 17 mm com padrão assimétrico, porém sem fibrose à ressonância e com funções preservadas, num usuário de esteroides e hipertenso descompensado (166/110). A conduta inicial correta é suspender os esteroides anabolizantes, otimizar o tratamento anti-hipertensivo e liberar exercícios aeróbicos, reavaliando em 6 meses para observar regressão da hipertrofia (que sugere causa reversível). Manter anabolizantes ou estimular musculação intensa perpetua o estímulo hipertrófico e o risco pressórico; impedir todo exercício e medicar com foco em insuficiência cardíaca é excessivo diante de função preservada."
+ },
+ {
+  "n": 74,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "No tratamento medicamentoso de um atleta, do ponto de vista fisiológico e sem considerar a questão envolvendo doping, qual(is) anti-hipertensivo(s) deve(m), quando possível, ser evitado(s) e por que motivos?",
+  "opts": {
+   "A": "Inibidores da ECA por aumentar a frequência cardíaca",
+   "B": "Beta-bloqueadores por reduzir a potência aeróbia",
+   "C": "Diuréticos por aumentar a depleção de cálcio",
+   "D": "As alternativas a e b são corretas",
+   "E": "As alternativas b e c são corretas"
+  },
+  "com": "Do ponto de vista fisiológico, os betabloqueadores devem ser evitados em atletas porque reduzem a frequência cardíaca máxima e o débito cardíaco, limitando a potência aeróbia e o desempenho de resistência; além disso são proibidos por doping em esportes de precisão. Os diuréticos também tendem a ser evitados por causarem depleção de volume, hipocalemia e risco de desidratação e câimbras, além de serem agentes mascarantes proibidos. A resposta E reúne betabloqueadores (letra b) e diuréticos (letra c). Os inibidores da ECA não aumentam a frequência cardíaca e são geralmente bem tolerados, tornando incorreta a letra a.⚠ ponto discutível: o enunciado atribui aos diuréticos aumento de depleção de calcio, quando o efeito clássico dos tiazidicos e reter calcio; o racional real para evita-los e a depleção de volume e potassio."
+ },
+ {
+  "n": 75,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Em relação ao coração de atleta, é CORRETO afirmar que:",
+  "opts": {
+   "A": "As adaptações ocorrem apenas no ventrículo esquerdo",
+   "B": "As adaptações ocorrem apenas nas câmaras esquerdas",
+   "C": "A fração de ejeção do VE pode ser limítrofe ou levemente reduzida em repouso",
+   "D": "A função diastólica pode estar levemente reduzida",
+   "E": "Nenhuma das alternativas anteriores 27"
+  },
+  "com": "No coração de atleta, as adaptações são globais (afetam ambos os ventrículos e átrios), e o remodelamento excêntrico do endurance com grande dilatação do VE pode cursar com fração de ejeção de repouso limítrofe ou levemente reduzida (por exemplo, em torno de 50%), justamente porque o volume diastólico está muito aumentado; sob esforço, essa FE se eleva normalmente, o que a diferencia de uma cardiomiopatia. Por isso a letra C é correta. As letras A e B são falsas por restringirem as adaptações apenas ao VE ou às câmaras esquerdas. A função diastólica no coração de atleta tipicamente é normal ou até supranormal (enchimento facilitado), e não reduzida, invalidando a letra D."
+ },
+ {
+  "n": 76,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "E",
+  "inferido": false,
+  "stem": "São causas principais de morte súbita em atletas com menos de 35 anos:",
+  "opts": {
+   "A": "Doença coronariana aterosclerótica",
+   "B": "Cardiomiopatia hipertrófica",
+   "C": "Origem anômala de coronárias",
+   "D": "As alternativas a e b estão corretas",
+   "E": "As alternativas b e c estão corretas"
+  },
+  "com": "Em atletas com menos de 35 anos, as causas de morte súbita são predominantemente estruturais congênitas e hereditárias: a cardiomiopatia hipertrófica e as anomalias de origem das coronárias figuram entre as principais (variando conforme a casuística, com a CMH liderando em séries norte-americanas e as miocardiopatias/canalopatias em outras). Por isso a resposta é E, combinando cardiomiopatia hipertrófica (b) e origem anômala de coronárias (c). A doença coronariana aterosclerótica é a causa dominante acima dos 35 anos, ligada à idade e aos fatores de risco, e não caracteriza o grupo jovem, o que exclui as opções que a incluem."
+ },
+ {
+  "n": 77,
+  "area": "Ergoespirometria & limiares",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Um atleta de ciclismo está sendo submetido a uma ergoespirometria em um cicloergômetro e são identificadas arritmias ventriculares nesta avaliação. Quais critérios são considerados benignos na análise destas arritmias?",
+  "opts": {
+   "A": "Presença de taquicardia ventricular não sustentada (TVNS)",
+   "B": "Extrassístoles ventriculares monomórficas, com QRS inferior a 0,12 s e eixo inferiormente orientado",
+   "C": "Extrassístoles ventriculares monomórficas, com QRS superior a 0,13 s e eixo superiormente orientado",
+   "D": "Elevada aptidão cardiorrespiratória",
+   "E": "As alternativas b e d estão corretas"
+  },
+  "com": "Na análise de arritmias ventriculares durante ergoespirometria, são considerados de padrão benigno as extrassístoles ventriculares monomórficas, com QRS estreito (inferior a 0,12 s) e eixo inferiormente orientado (sugerindo origem na via de saída do VD), especialmente quando desaparecem ou não aumentam com o esforço. São critérios correspondem à letra B. Sinais de alarme incluem TVNS, arritmias polimórficas, QRS largo com eixo superior (sugerindo origem miocárdica anormal) e aumento das extrassístoles com o exercício. A elevada aptidão cardiorrespiratória não é, por si só, um marcador de benignidade da arritmia, o que afasta as alternativas que a incluem."
+ },
+ {
+  "n": 78,
+  "area": "Emergências & trauma",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Um atleta termina uma prova de maratona em 5 horas e trinta minutos. A temperatura ambiente era de 18oC e a umidade relativa não estava elevada. O atleta tinha se pesado antes da prova e foi possível fazer a pesagem após a prova também. Peso antes da prova 78 kg e após a prova 80,5 kg. Após cruzar a linha de chegada começa a passar mal e procura por atendimento médico. À avaliação inicial, este atleta apresenta-se confuso, com temperatura central (retal) de 38,5oC. Baseado nestes dados, qual seria sua primeira hipótese diagnóstica neste caso?",
+  "opts": {
+   "A": "Hipoglicemia",
+   "B": "Hipertermia",
+   "C": "Hipotermia",
+   "D": "Hiponatremia",
+   "E": "Hipernatremia 28"
+  },
+  "com": "O atleta ganhou peso durante a prova (de 78 para 80,5 kg, ou seja, +2,5 kg), o que denuncia hiperhidratação, e apresenta confusão mental com temperatura central de apenas 38,5 graus em ambiente frio (18 graus) e longa duração de prova (5h30). Esse conjunto é típico de hiponatremia associada ao exercício (por ingestão excessiva de água livre e retenção de fluido), cuja apresentação neurológica decorre do edema cerebral. Ganho de peso exclui desidratação/hipertermia significativa (na hipertermia grave a temperatura central costuma superar 40 graus e há perda de peso). O manejo inicial exige cautela com fluidos e, em casos sintomáticos graves, solução salina hipertônica, jamais hidratação hipotônica agressiva."
+ },
+ {
+  "n": 79,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Segundo as recomendações internacionais de interpretação de eletrocardiograma de atletas de 2017, quais são achados considerados limítrofes (borderline)?",
+  "opts": {
+   "A": "Bloqueio completo do ramo direito e sobrecarga atrial esquerda",
+   "B": "Ritmo juncional e sobrecarga atrial esquerda",
+   "C": "Bloqueio completo do ramo esquerdo e sobrecarga atrial esquerda",
+   "D": "Bloqueio completo do ramo esquerdo e sobrecarga atrial direita",
+   "E": "Bradicardia sinusal e bloqueio AV total"
+  },
+  "com": "Segundo os critérios internacionais de interpretação do ECG do atleta de 2017 (Seattle/refinados), o bloqueio completo de ramo direito e a sobrecarga (aumento) atrial esquerda estão entre os achados classificados como limítrofes (borderline): isolados, não exigem investigação, mas dois ou mais borderline juntos tornam a avaliação anormal. Outros achados borderline incluem desvio do eixo para a esquerda e sobrecarga atrial direita. O bloqueio completo de ramo esquerdo, o bloqueio AV total e o ritmo juncional patológico enquadram-se como achados anormais, que sempre demandam investigação, o que elimina as demais alternativas."
+ },
+ {
+  "n": 80,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Em qual das condições a seguir, a prática de esportes competitivos é sempre contraindicada?",
+  "opts": {
+   "A": "Miocardiopatia hipertrófica",
+   "B": "Fibrilação atrial",
+   "C": "Ponte miocárdica",
+   "D": "Cardiopatia arritmogênica",
+   "E": "Todas as alternativas acima"
+  },
+  "com": "A cardiopatia (miocardiopatia/displasia) arritmogênica do ventrículo direito é a condição na qual o esporte competitivo é sempre contraindicado, pois o exercício intenso acelera a progressão da substituição fibrogordurosa do miocárdio e é gatilho comprovado de arritmias ventriculares malignas e morte súbita, além de piorar o fenótipo em portadores. Nas demais condições a liberação pode ser individualizada: na cardiomiopatia hipertrófica as diretrizes recentes admitem decisão compartilhada em casos de baixo risco; a fibrilação atrial e a ponte miocárdica podem permitir a prática conforme controle e ausência de isquemia. Por isso a resposta é D."
+ },
+ {
+  "n": 81,
+  "area": "Ergometria & teste de esforço",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Após um diagnóstico de miocardite, deve-se esperar de 3 a 6 meses para o retorno à prática de esportes competitivos. Além disso, que condições adicionais devem estar presentes para que este retorno seja liberado?",
+  "opts": {
+   "A": "Ausência de arritmias ventriculares malignas no teste de esforço",
+   "B": "Níveis normais de troponina ultra-sensível",
+   "C": "Função ventricular normal",
+   "D": "Nenhuma das alternativas anteriores",
+   "E": "As alternativas a), b) e c) estão corretas 29"
+  },
+  "com": "O retorno ao esporte competitivo após miocardite exige um conjunto de critérios, não um único parâmetro isolado. Após o intervalo de 3 a 6 meses, as diretrizes (ESC 2020 e AHA/ACC) liberam o atleta apenas quando há função ventricular normal recuperada, ausência de arritmias ventriculares significativas em teste de esforço e Holter, e normalização de marcadores de inflamação/injúria miocárdica como a troponina, além de VHS/PCR normais. Como todos os três critérios (a, b e c) precisam coexistir, o gabarito E é o correto. A recuperação isolada da fração de ejeção não basta se persistirem arritmias ou elevação de troponina, refletindo atividade inflamatória residual e substrato arritmogênico."
+ },
+ {
+  "n": 82,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Em relação às adaptações do sistema cardiovascular ao treinamento aeróbio, é INCORRETO afirmar:",
+  "opts": {
+   "A": "As quatro câmaras cardíacas sofrem modificações",
+   "B": "O sistema arterial é poupado dessas adaptações",
+   "C": "Hipertrofia ventricular concêntrica é associada a uso de esteroides anabolizantes",
+   "D": "As adaptações são ligeiramente maiores nas câmaras direitas",
+   "E": "Nenhuma das anteriores"
+  },
+  "com": "A afirmativa INCORRETA é a B, pois o sistema arterial NÃO é poupado das adaptações ao treinamento aeróbio. O exercício aeróbio crônico promove remodelamento vascular com aumento do diâmetro luminal, melhora da função endotelial e maior biodisponibilidade de óxido nítrico, além de reduzir a rigidez arterial. As demais estão corretas: as quatro câmaras remodelam-se (coração de atleta), a hipertrofia concêntrica associa-se a treino de força e ao abuso de anabolizantes, e o remodelamento tende a ser discretamente mais expressivo nas câmaras direitas por conta da sobrecarga de volume desproporcional imposta ao ventrículo direito durante o exercício de endurance."
+ },
+ {
+  "n": 83,
+  "area": "Ergoespirometria & limiares",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Num teste de esforço cardiopulmonar, a deflexão nas curvas de Pulso de Oxigênio e Delta VO 2/Delta W estão associadas a:",
+  "opts": {
+   "A": "Limiares ventilatórios I e II",
+   "B": "Limiar anaeróbico e ponto de compensação respiratória",
+   "C": "Disfunção sistólica de VE decorrente de isquemia miocárdica",
+   "D": "Potência crítica e acidose metabólica",
+   "E": "Aumento na concentração de lactato no sangue"
+  },
+  "com": "No TCPE, a curva de pulso de O2 (VO2/FC, surrogate do volume sistólico) e a relação delta VO2/delta W (economia de trabalho) que apresentam achatamento ou deflexão durante o esforço progressivo sugerem incapacidade de aumentar o volume sistólico, tipicamente por disfunção sistólica de VE induzida por isquemia miocárdica. O gabarito C reflete esse padrão: quando surge isquemia, o coração não consegue elevar o débito proporcionalmente à carga, o pulso de O2 platôa e a eficiência mecânica cai. As demais alternativas descrevem os limiares ventilatórios, que são identificados por outras curvas (equivalentes ventilatórios, V-slope), e não pela deflexão do pulso de O2."
+ },
+ {
+  "n": 84,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Em relação ao número de passos diários e mortalidade cardiovascular podemos afirmar que:",
+  "opts": {
+   "A": "O mínimo de passos necessário para redução de risco cardiovascular é 10.000/dia",
+   "B": "Há uma clara relação dose-efeito",
+   "C": "É necessário que a intensidade seja vigorosa para que os benefícios sejam evidenciados",
+   "D": "Passos realizados no período matinal são mais eficientes",
+   "E": "As alternativas b) e c) estão corretas 30"
+  },
+  "com": "O gabarito B afirma que existe clara relação dose-efeito entre número de passos diários e redução da mortalidade cardiovascular. Metanálises recentes mostram redução progressiva do risco a partir de cerca de 2.600 a 4.000 passos/dia, com benefício adicional acumulando-se de forma contínua e platô em torno de 6.000 a 8.000 passos em idosos e por volta de 8.000 a 10.000 em adultos mais jovens. O mínimo de 10.000 passos (A) é um mito de marketing sem base fisiológica rígida; a intensidade vigorosa (C) não é obrigatória, pois a cadência acrescenta benefício mas o volume total já protege; e não há evidência de superioridade dos passos matinais (D)."
+ },
+ {
+  "n": 85,
+  "area": "Reabilitação cardíaca",
+  "gab": "E",
+  "inferido": false,
+  "stem": "A modulação da cardiotoxicidade das antraciclinas com a prática de exercícios ocorre devido a qual(is) mecanismo(s)?",
+  "opts": {
+   "A": "Efeito anti-oxidante",
+   "B": "Manutenção da função mitocondrial",
+   "C": "Modulação da apoptose celular",
+   "D": "Aumento da proliferação de cardiomiócitos",
+   "E": "Todas as alternativas acima"
+  },
+  "com": "A cardioproteção conferida pelo exercício contra a cardiotoxicidade das antraciclinas (doxorrubicina) é multifatorial, por isso o gabarito é E (todas). O exercício aumenta as defesas antioxidantes reduzindo o estresse oxidativo gerado pela doxorrubicina, preserva a função e a biogênese mitocondrial (via PGC-1alfa), e modula vias de apoptose reduzindo a morte de cardiomiócitos. A alternativa D isoladamente descreve proliferação de cardiomiócitos, mecanismo limitado no coração adulto, mas dentro do conjunto E é aceita pela banca como parte do somatório. A proteção reduz a queda da fração de ejeção associada à dose cumulativa de antraciclina."
+ },
+ {
+  "n": 86,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Qual grupo étnico tem se mostrado o mais acometido nos levantamentos de morte súbita relacionada aos esportes em atletas jovens?",
+  "opts": {
+   "A": "Caucasianos",
+   "B": "Asiáticos",
+   "C": "Árabes",
+   "D": "Afro-descendentes",
+   "E": "Esquimós"
+  },
+  "com": "O gabarito D indica os afrodescendentes como o grupo étnico mais acometido pela morte súbita relacionada ao esporte em atletas jovens. Levantamentos norte-americanos, especialmente em atletas de basquete e futebol americano universitários, mostram incidência desproporcionalmente maior em atletas negros, atribuída em parte à maior prevalência de cardiomiopatia hipertrófica e a padrões de remodelamento com espessuras parietais maiores. Esse dado epidemiológico também reforça a maior frequência de padrões de repolarização atípicos no ECG de atletas afrodescendentes, exigindo critérios de interpretação específicos para evitar falsos-positivos."
+ },
+ {
+  "n": 87,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Em relação às causas de morte súbita em atletas jovens, levantamentos de necrópsias mostraram uma elevada ocorrência de necrópsias sem alterações estruturais identificadas. Isto sugere quais etiologias que possam possivelmente estar relacionadas a estes casos?",
+  "opts": {
+   "A": "Canalopatias",
+   "B": "Síndrome de Marfan",
+   "C": "Síndrome de Brugada",
+   "D": "a) e c) estão corretas",
+   "E": "a) e b) estão corretas 31"
+  },
+  "com": "Necrópsias de mortes súbitas em atletas jovens com coração estruturalmente normal (autópsia branca) sugerem doenças elétricas primárias, ou seja, canalopatias e a síndrome de Brugada, que é ela própria uma canalopatia por mutação no gene SCN5A. Por isso o gabarito D (a e c corretas). Nesses casos não há substrato macroscópico ou histológico, e o mecanismo é uma arritmia ventricular primária como na síndrome do QT longo, TV polimórfica catecolaminérgica e Brugada. A síndrome de Marfan (b) cursa com alteração estrutural evidente, tipicamente dissecção/ruptura de aorta, sendo por isso incompatível com autópsia sem achados estruturais."
+ },
+ {
+  "n": 88,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Quais modalidades esportivas são contraindicadas num atleta portador de fibrilação atrial em tratamento com Rivaroxabana?",
+  "opts": {
+   "A": "Ciclismo e Futebol de campo",
+   "B": "Ultramaratona e Vôlei",
+   "C": "Críquete e Tiro com Arco",
+   "D": "Hóquei no gelo e Bilhar",
+   "E": "Boliche e Natação"
+  },
+  "com": "O gabarito A aponta ciclismo e futebol de campo como contraindicados no atleta com fibrilação atrial anticoagulado com rivaroxabana. A lógica é o risco hemorrágico: esportes com risco de colisão, queda ou trauma corporal (futebol de contato) e o ciclismo (quedas de alta energia com risco de trauma craniano e sangramento) são desaconselhados sob anticoagulação plena. Modalidades de baixo risco de trauma como tiro com arco, bilhar, boliche e natação são compatíveis. A preocupação central com os DOACs é o sangramento intracraniano ou visceral após trauma, não o desempenho."
+ },
+ {
+  "n": 89,
+  "area": "Ergoespirometria & limiares",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Qual critério obtido no teste de esforço cardiopulmonar indica melhor prognóstico em pacientes com insuficiência cardíaca?",
+  "opts": {
+   "A": "VE/VCO 2 slope maior que",
+   "B": "VE/VO 2 slope menor que",
+   "C": "Pulso de O 2 inferior a 50% do previsto",
+   "D": "Reserva ventilatória inferior a 10%",
+   "E": "Nenhuma das alternativas anteriores"
+  },
+  "com": "O gabarito E (nenhuma das anteriores) decorre de os enunciados das alternativas estarem incompletos ou invertidos. Melhor prognóstico na insuficiência cardíaca associa-se a VO2 de pico ELEVADO e a VE/VCO2 slope BAIXO (pior quando maior que 34-35); a alternativa A cita VE/VCO2 slope maior sem valor e como se fosse bom, o que está errado. Pulso de O2 inferior a 50% do previsto e reserva ventilatória menor que 10% indicam PIOR prognóstico ou limitação, não melhor. Como nenhuma alternativa descreve corretamente um marcador de bom prognóstico, a resposta é E."
+ },
+ {
+  "n": 90,
+  "area": "Reabilitação cardíaca",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Qual(is) efeito(s) não podem ser atribuídos ao exercício físico em relação ao tratamento das neoplasias?",
+  "opts": {
+   "A": "Redução dos efeitos colaterais da radioterapia",
+   "B": "Melhora da qualidade de vida",
+   "C": "Redução da perda de massa magra",
+   "D": "Atenuação da cardiotoxicidade induzida por antraciclinas",
+   "E": "As alternativas a) e d) estão corretas 32"
+  },
+  "com": "O gabarito A refere-se ao efeito que NÃO pode ser atribuído ao exercício: reduzir os efeitos colaterais da radioterapia. O exercício comprovadamente melhora qualidade de vida, reduz a perda de massa magra combatendo a caquexia/sarcopenia oncológica, e atenua a cardiotoxicidade por antraciclinas. Já a modulação direta dos efeitos adversos da radioterapia (radiodermite, mucosite, fibrose) não tem suporte robusto como benefício do exercício. Embora a atividade física melhore a fadiga relacionada ao tratamento de modo geral, a banca considera que reduzir especificamente os efeitos colaterais da radioterapia não é um efeito atribuível ao exercício."
+ },
+ {
+  "n": 91,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Em que estágios de uma neoplasia os exercícios físicos podem ser benéficos?",
+  "opts": {
+   "A": "Na prevenção primária, antes de se instalar o quadro",
+   "B": "Durante o tratamento",
+   "C": "Na reabilitação pós-tratamento",
+   "D": "Todas as anteriores estão corretas",
+   "E": "Nenhuma das anteriores está correta"
+  },
+  "com": "O gabarito D (todas) reflete que o exercício é benéfico em todo o continuum oncológico. Na prevenção primária, a atividade física regular reduz a incidência de vários cânceres (cólon, mama, endométrio) por modular hormônios, inflamação e adiposidade. Durante o tratamento, atenua fadiga, preserva capacidade funcional e massa magra e melhora tolerância à quimio/radioterapia. Na reabilitação pós-tratamento, restaura condicionamento, reduz risco de recidiva em alguns tumores e melhora sobrevida e qualidade de vida. Por atuar em prevenção, tratamento e reabilitação, todas as fases se beneficiam."
+ },
+ {
+  "n": 92,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Em relação ao exercício físico no paciente com Diabetes Melitus tipo I, é CORRETO afirmar que:",
+  "opts": {
+   "A": "O exercício aeróbico atua no mecanismo da doença, que é a resistência insulínica, reduzindo a mesma",
+   "B": "O treinamento contra-resistido aumenta o risco de desencadeamento de hipoglicemia",
+   "C": "Treinamento intervalado de alta intensidade pode ser utilizado nesses pacientes",
+   "D": "Quanto maior a glicemia antes de iniciar exercícios aeróbicos, melhor, para reduzir o risco de hipoglicemia",
+   "E": "Crianças com esta doença devem ser contra-indicadas a praticar exercícios físicos até a puberdade"
+  },
+  "com": "No DM1, o gabarito C afirma que o HIIT pode ser utilizado nesses pacientes. O treino intervalado de alta intensidade tende a provocar menor queda glicêmica aguda que o aeróbio contínuo, pois a intensidade elevada estimula liberação de catecolaminas e hormônios contrarreguladores que sustentam a glicemia, sendo uma estratégia útil. A alternativa A está errada porque o DM1 é doença autoimune por deficiência de insulina, não resistência insulínica. O treino resistido tende a proteger contra hipoglicemia (não aumentá-la). Iniciar exercício com glicemia muito alta é perigoso pelo risco de cetose, e crianças com DM1 devem sim praticar exercício."
+ },
+ {
+  "n": 93,
+  "area": "Populações especiais & clínica",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Qual(is) transportador(es) de glicose transmembrana tem sua atividade aumentada com o treinamento aeróbico e atuam na melhora do controle glicêmico no paciente com Diabetes Melitus tipo II?",
+  "opts": {
+   "A": "PCSK9",
+   "B": "GLUT-4",
+   "C": "SGLT1",
+   "D": "Glutationa",
+   "E": "IL-6 33"
+  },
+  "com": "O gabarito B é o GLUT-4, transportador de glicose transmembrana cuja expressão e translocação para a membrana são aumentadas pelo treinamento aeróbio, promovendo captação de glicose muscular independente e sensível à insulina, o que melhora o controle glicêmico no DM2. A contração muscular ativa vias como AMPK que translocam GLUT-4 mesmo com sinalização insulínica reduzida. As demais: PCSK9 relaciona-se ao metabolismo do LDL, SGLT1/SGLT2 são cotransportadores renais/intestinais (alvo das gliflozinas), glutationa é antioxidante e IL-6 é uma miocina, nenhum sendo o transportador responsável pela captação muscular treino-induzida."
+ },
+ {
+  "n": 94,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Segundo a OMS, qual é o mínimo necessário de atividade física recomendado para crianças e adolescentes?",
+  "opts": {
+   "A": "150 a 300 minutos semanais de atividades aeróbicas de moderada intensidade",
+   "B": "75 minutos diários de musculação",
+   "C": "10.000 passos diários",
+   "D": "Uma hora diária de atividades físicas",
+   "E": "Nenhuma das anteriores"
+  },
+  "com": "O gabarito D reflete a recomendação da OMS para crianças e adolescentes (5 a 17 anos): em média pelo menos 60 minutos diários de atividade física de intensidade moderada a vigorosa, predominantemente aeróbica, com atividades de fortalecimento muscular e ósseo pelo menos 3 vezes por semana. A alternativa A (150 a 300 min semanais moderados) é a recomendação para ADULTOS, não crianças. Os 10.000 passos e a musculação diária não constituem a recomendação oficial. Portanto, uma hora diária de atividade física é a resposta correta."
+ },
+ {
+  "n": 95,
+  "area": "Populações especiais & clínica",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Qual destas modalidades é proibida de ser realizada por crianças e adolescentes?",
+  "opts": {
+   "A": "Musculação",
+   "B": "Natação",
+   "C": "Futebol",
+   "D": "Curling",
+   "E": "Nenhuma das anteriores"
+  },
+  "com": "O gabarito E (nenhuma das anteriores) indica que nenhuma das modalidades listadas é proibida para crianças e adolescentes. Musculação, quando bem supervisionada e com técnica adequada, é segura e recomendada, sem prejuízo comprovado às cartilagens de crescimento; o antigo mito de que treino de força atrofia o crescimento está superado. Natação, futebol e curling também são plenamente permitidos. O que se recomenda é adequação de carga, progressão e supervisão, não a proibição da modalidade em si."
+ },
+ {
+  "n": 96,
+  "area": "Doping & WADA",
+  "gab": "E",
+  "inferido": true,
+  "stem": "A WADA (Agência Mundial Antidopagem) organiza um Programa de Monitoramento, que inclui substâncias que não são proibidas, mas cuja utilização é monitorada. Qual das substâncias abaixo faz parte do Programa de Monitoramento 2025?",
+  "opts": {
+   "A": "Insulina",
+   "B": "Semaglutida",
+   "C": "Levotiroxina",
+   "D": "Dapaglifozina",
+   "E": "Nenhuma das opções acima"
+  },
+  "com": "O gabarito E (nenhuma das opções) indica que nenhuma das substâncias listadas integra o Programa de Monitoramento 2025 da WADA. Insulina e levotiroxina são hormônios de uso terapêutico não incluídos nesse programa específico, a semaglutida e a dapagliflozina (agonista GLP-1 e gliflozina) não constam do Monitoramento 2025. O Programa de Monitoramento acompanha substâncias como certos estimulantes em competição, opioides selecionados, alguns beta-2 agonistas e a combinação de ecdisterona, mas não os agentes citados, justificando a resposta E."
+ },
+ {
+  "n": 97,
+  "area": "Doping & WADA",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Que características credenciam uma substância ou método a ser incluído pela WADA na Lista de Substâncias Proibidas?",
+  "opts": {
+   "A": "Somente a melhora artificial do rendimento esportivo",
+   "B": "Somente ser prejudicial à saúde",
+   "C": "Somente ser contra os valores do esporte",
+   "D": "Qualquer combinação envolvendo pelo menos dois dos fatores acima",
+   "E": "A combinação obrigatória dos três fatores acima (nas letras “a”, “b”, e “c”) 34"
+  },
+  "com": "O gabarito D estabelece que basta a combinação de pelo menos DOIS de três critérios para uma substância entrar na Lista Proibida da WADA. Os três critérios do Código são: potencial de melhora do desempenho esportivo, risco real ou potencial à saúde do atleta, e violação do espírito do esporte. A substância é incluída quando preenche ao menos dois deles (ou, em qualquer caso, se tiver potencial de mascarar uso de outra substância proibida). Não é necessário preencher os três simultaneamente (o que tornaria E incorreta), nem apenas um isolado (afastando A, B e C)."
+ },
+ {
+  "n": 98,
+  "area": "Doping & WADA",
+  "gab": "B",
+  "inferido": false,
+  "stem": "A concessão de uma AUT (Autorização para Uso Terapêutico) obedece a padrões internacionais. Para a prescrição de uma substância que conste na lista de Substâncias Proibidas da WADA, devemos contemplar o seguinte critério:",
+  "opts": {
+   "A": "Basta observar que a substância seja proibida somente “em competição”",
+   "B": "Não deve haver alternativas igualmente válidas com substâncias permitidas",
+   "C": "Desde que não seja um esteróide anabolizante, posso prescrever qualquer outra substância da Lista, bastando notificar a autoridade antidoping do meu país",
+   "D": "A autonomia médica é soberana; posso prescrever a substância que entender que seja adequada para o meu atleta/paciente",
+   "E": "Todas as alternativas anteriores estão incorretas"
+  },
+  "com": "O gabarito B expõe um dos quatro critérios obrigatórios para concessão de uma AUT: não deve existir alternativa terapêutica igualmente válida com substância permitida. Os quatro critérios do Padrão Internacional para AUT são: a substância ser necessária para tratar uma condição aguda ou crônica (haveria prejuízo significativo à saúde sem ela), não gerar melhora de desempenho além do retorno ao estado normal de saúde, não haver alternativa terapêutica permitida razoável, e o uso não ser consequência de dopagem prévia. A autonomia médica não é soberana nesse contexto, e não basta a substância ser proibida apenas em competição."
+ },
+ {
+  "n": 99,
+  "area": "Doping & WADA",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Qual das substâncias abaixo NÃO faz parte da Lista de Substâncias Proibidas da WADA?",
+  "opts": {
+   "A": "Levotiroxina",
+   "B": "Insulina glargina",
+   "C": "Dexametasona",
+   "D": "Gestrinona",
+   "E": "Isometepteno"
+  },
+  "com": "O gabarito A indica que a levotiroxina NÃO consta da Lista Proibida da WADA; a reposição de hormônio tireoidiano é permitida, dentro e fora de competição. Já a insulina glargina é proibida (classe S4, hormônios e moduladores metabólicos), a dexametasona é glicocorticoide proibido em competição por via sistêmica (S9), a gestrinona é esteroide anabólico androgênico proibido (S1) e o isometepteno é um simpaticomimético/estimulante que figura como proibido em competição (S6). Portanto, entre as opções, apenas a levotiroxina é liberada."
+ },
+ {
+  "n": 100,
+  "area": "Doping & WADA",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Qual dos Beta-2 Agonistas abaixo é proibido, por via inalatória e nas doses terapêuticas usuais?",
+  "opts": {
+   "A": "Salbutamol",
+   "B": "Salmeterol",
+   "C": "Fenoterol",
+   "D": "Vilanterol",
+   "E": "Todas as substâncias acima são permitidas 35 TEME 2025 –"
+  },
+  "com": "O gabarito C aponta o fenoterol como o beta-2 agonista proibido por via inalatória mesmo em doses terapêuticas usuais. A WADA permite, por inalação e dentro de limites de dose e concentração urinária, apenas salbutamol (até 1600 mcg/24h), salmeterol, formoterol e vilanterol, todos com tetos específicos. O fenoterol não está entre os beta-2 agonistas permitidos, sendo portanto proibido tanto inalado quanto sistêmico. Ultrapassar os limites dos permitidos também caracteriza resultado analítico adverso, exigindo AUT."
+ }
+]

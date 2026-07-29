@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar PDFs · Medicina do Esporte</title>
+<style>
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--green:#4e8a6b;--line:#e7e6e2;--card:#fff;
+--sans:'Satoshi','DM Sans',system-ui,sans-serif;--mono:'IBM Plex Mono','JetBrains Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5}
+.topnav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px}
+.topnav a{color:var(--soft);text-decoration:none}.topnav a:hover{color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:26px 22px 90px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--sans);font-weight:700;font-size:32px;margin:8px 0 4px}
+.sub{color:var(--soft);font-size:14px;margin:0 0 20px;max-width:52em}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0;margin-bottom:8px}
+.btn{font-family:var(--mono);font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+padding:8px 12px;border-radius:8px;cursor:pointer}
+.btn:hover{border-color:var(--gold)}
+.btn.go{background:var(--gold);color:#fff;border-color:var(--gold);font-weight:600}
+.btn.go:disabled{opacity:.45;cursor:not-allowed}
+.count{font-family:var(--mono);font-size:12px;color:var(--soft);margin-left:auto}
+.grp{margin:18px 0}
+.ghead{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.gsel{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);
+display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:600}
+.gc{font-family:var(--mono);font-size:11px;color:#a7a69f;margin-left:auto}
+.row{display:flex;align-items:center;gap:11px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+background:var(--card);margin-bottom:6px;cursor:pointer}
+.row:hover{border-color:#d8d7d1}
+.row .lab{font-size:14px}
+.row .fn{font-family:var(--mono);font-size:10px;color:#b3b2ab;margin-left:auto}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--gold);flex:none}
+.prog{font-family:var(--mono);font-size:12px;color:var(--green);min-height:18px;margin-top:4px}
+@media(max-width:560px){.row .fn{display:none}}
+</style></head><body>
+<nav class="topnav">
+  <a href="index.html">&larr; Central</a>
+  <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+  <a href="Ortopedia-Aprender.html">Ortopedia</a>
+  <a href="PHSLS-Interativo.html">PHSLS</a>
+  <a href="PHSLS-Roteiros.html">Roteiros</a>
+  <a href="TEME-Aprender.html">TEME 2026</a>
+</nav>
+<div class="wrap">
+  <div class="eyebrow">Central de Estudo · Downloads</div>
+  <h1>Baixar PDFs</h1>
+  <p class="sub">Marque as chavinhas dos materiais que quiser e clique em <strong>Baixar selecionados</strong>. Cada PDF vem completo, com o apêndice do Palácio da Memória ao final.</p>
+  <div class="bar">
+    <button class="btn" id="all">Marcar todos</button>
+    <button class="btn" id="none">Limpar</button>
+    <span class="count" id="count">0 selecionados</span>
+    <button class="btn go" id="go" disabled>&#11015; Baixar selecionados</button>
+  </div>
+  <div class="prog" id="prog"></div>
+  __GROUPS__
+</div>
+<script src="/theme.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/logout.js" defer></script>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('.cb'));
+  var galls=[].slice.call(document.querySelectorAll('.gall'));
+  var countEl=document.getElementById('count'), go=document.getElementById('go'), prog=document.getElementById('prog');
+  function marcados(){return cbs.filter(function(c){return c.checked;});}
+  function sync(){
+    var n=marcados().length;
+    countEl.textContent=n+' selecionado'+(n===1?'':'s');
+    go.disabled=n===0;
+    galls.forEach(function(g){
+      var grp=cbs.filter(function(c){return c.dataset.g===g.dataset.g;});
+      var on=grp.filter(function(c){return c.checked;}).length;
+      g.checked=on===grp.length; g.indeterminate=on>0&&on<grp.length;
+    });
+  }
+  cbs.forEach(function(c){c.addEventListener('change',sync);});
+  galls.forEach(function(g){g.addEventListener('change',function(){
+    cbs.filter(function(c){return c.dataset.g===g.dataset.g;}).forEach(function(c){c.checked=g.checked;});
+    sync();
+  });});
+  document.getElementById('all').onclick=function(){cbs.forEach(function(c){c.checked=true;});sync();};
+  document.getElementById('none').onclick=function(){cbs.forEach(function(c){c.checked=false;});sync();};
+  function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
+  go.onclick=function(){
+    var lista=marcados().map(function(c){return c.dataset.f;});
+    if(!lista.length)return;
+    go.disabled=true;
+    (async function(){
+      for(var i=0;i<lista.length;i++){
+        var f=lista[i];
+        prog.textContent='Baixando '+(i+1)+'/'+lista.length+'  ·  '+f;
+        try{
+          var r=await fetch('/'+encodeURIComponent(f),{credentials:'same-origin'});
+          var b=await r.blob();
+          var url=URL.createObjectURL(b);
+          var a=document.createElement('a');a.href=url;a.download=f;document.body.appendChild(a);a.click();a.remove();
+          setTimeout(function(u){URL.revokeObjectURL(u);},4000,url);
+        }catch(e){prog.textContent='Erro em '+f+' — '+e;}
+        await sleep(400);
+      }
+      prog.textContent='✓ Concluído: '+lista.length+' arquivo(s) baixado(s).';
+      go.disabled=false;
+    })();
+  };
+  sync();
+})();
+</script>
+</body></html>

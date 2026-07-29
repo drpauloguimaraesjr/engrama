@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 5 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Concussão, cabeça,<br>face e pescoço</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da concussão à cervicalgia do atleta</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O segmento cabeça-pescoço concentra os quadros em que a decisão de campo mais pesa: uma concussão minimizada pode custar caro, uma fratura de face pode obstruir a via aérea e uma lesão cervical pode envolver a medula. Este resumo reúne quatro capítulos regionais de Brukner &amp; Khan — <strong style="font-weight:600">Concussão</strong> (cap. 13), <strong style="font-weight:600">Cefaleia</strong> (cap. 14), <strong style="font-weight:600">Lesões faciais</strong> (cap. 15) e <strong style="font-weight:600">Dor cervical</strong> (cap. 16) — organizando avaliação, diagnóstico diferencial e o que <em>não pode passar</em>.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">13</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Concussão</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Na dúvida, tirar de jogo. Sem retorno no mesmo dia; retorno gradual e assintomático.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">14–15</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Cefaleia · Face</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Vascular, cervicogênica e de esforço; fraturas nasal, zigoma e mandíbula; olho e dente.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">16</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Pescoço</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Torcicolo agudo, disco, raiz nervosa e o <em>stinger/burner</em> — sempre excluindo o grave.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · a lógica de Brukner &amp; Khan</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Para cada quadro regional o livro segue a mesma trilha: <strong style="font-weight:600">visão clínica → avaliação (história + exame) → diferencial ranqueado (comum / menos comum / não pode passar) → tratamento</strong>. As lesões medulares e cervicais graves têm capítulo próprio (cap. 44) e aqui aparecem apenas como <strong style="font-weight:600">bandeiras vermelhas</strong>. O <strong style="font-weight:600">BK-6</strong> segue para o ombro e o membro superior.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Concussão: avaliar em campo e SCAT</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Retorno gradual e segundo impacto</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Cefaleia no atleta: as sete causas</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Vascular × cervicogênica × esforço</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Lesões faciais: mapa e via aérea</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Olho, dente e fraturas de face</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Dor cervical: avaliação e síndromes</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Stingers e o que não pode passar</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Cabeça, face e pescoço no esporte</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Concussão · cap. 13</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Concussão: avaliar em campo e SCAT</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A concussão é um distúrbio funcional transitório da atividade cerebral após um trauma, sem que a maioria dos exames de imagem revele lesão estrutural. O diagnóstico é <strong style="font-weight:600">clínico</strong>. O livro organiza os achados em três colunas — <strong style="font-weight:600">cognitivos</strong> (desorientação quanto a período, adversário ou placar; confusão; amnésia), <strong style="font-weight:600">sintomas típicos</strong> (cefaleia, tontura, náusea, "ver estrelas", visão dupla, zumbido) e <strong style="font-weight:600">sinais físicos</strong> (rebaixamento do nível de consciência, incoordenação, olhar vago, fala arrastada, convulsão concussiva).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A regra de ouro do primeiro atendimento: <strong style="font-weight:600">retirar o atleta do campo</strong> para exame neurológico completo. À beira do campo, testes breves de orientação e memória — as <strong style="font-weight:600">perguntas de Maddocks</strong> e o <strong style="font-weight:600">SCAT</strong> — são mais úteis que perguntas genéricas de identidade. Ferramentas de papel como o <strong style="font-weight:600">DSST</strong> (Digit Symbol Substitution Test), idealmente com escore basal de pré-temporada, e as baterias neuropsicológicas computadorizadas ajudam a objetivar a recuperação, mas são <strong style="font-weight:600">auxiliares</strong> — os sintomas e sinais mandam.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo de manejo da concussão em campo">
+        <defs>
+          <marker id="cflow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Manejo em campo — suspeita de concussão</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="10" y="34" width="150" height="48" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="85" y="55" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Impacto na cabeça</text>
+          <text x="85" y="71" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">qualquer suspeita</text>
+          <rect x="190" y="34" width="150" height="48" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="265" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Retirar do campo</text>
+          <text x="265" y="71" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">exame neurológico</text>
+          <rect x="370" y="34" width="150" height="48" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="445" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">SCAT / Maddocks</text>
+          <text x="445" y="71" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">memória curta, orientação</text>
+          <!-- decision -->
+          <path d="M445,120 L525,158 L445,196 L365,158 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="445" y="155" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1c1a">Sinais de</text>
+          <text x="445" y="169" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1c1a">alarme?</text>
+          <!-- red admit box -->
+          <rect x="360" y="228" width="250" height="56" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+          <text x="485" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#c25646">Internar / investigar</text>
+          <text x="485" y="263" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#a33a30">ICc &gt;5 min · convulsão · déficit focal</text>
+          <text x="485" y="275" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#a33a30">piora do estado mental · irritação cerebral</text>
+          <!-- monitor box -->
+          <rect x="10" y="228" width="250" height="56" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+          <text x="135" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">Sem retorno no mesmo dia</text>
+          <text x="135" y="263" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4b6245">monitorar por vários dias</text>
+          <text x="135" y="275" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4b6245">até ficar assintomático</text>
+          <!-- arrows -->
+          <line x1="160" y1="58" x2="188" y2="58" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#cflow)"/>
+          <line x1="340" y1="58" x2="368" y2="58" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#cflow)"/>
+          <line x1="445" y1="82" x2="445" y2="118" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#cflow)"/>
+          <path d="M405,178 C300,210 200,214 135,226" fill="none" stroke="#4e8a6b" stroke-width="1.5" marker-end="url(#cflow)"/>
+          <text x="250" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">não</text>
+          <line x1="470" y1="192" x2="485" y2="226" stroke="#c25646" stroke-width="1.5" marker-end="url(#cflow)"/>
+          <text x="500" y="212" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">sim</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Fora do esporte profissional, o atleta <strong>não</strong> retorna ao campo no dia da concussão (ICc = inconsciência).</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cognitivos</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sintomas típicos</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinais físicos</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Desorientação (período, adversário, placar); confusão</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Cefaleia, tontura, náusea, instabilidade</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Rebaixamento da consciência; incoordenação/equilíbrio</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Amnésia; desorientação de tempo/data/lugar</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sensação de "atordoado", ver estrelas, zumbido, diplopia</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Convulsão concussiva; olhar vago, fala arrastada</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Lentidão para responder ou seguir instruções</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Sonolência, distúrbio do sono, fadiga após impacto</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Inconsciência; mudança de personalidade/emoções</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · critérios de internação</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px">Inconsciência por <strong style="font-weight:600">mais de 5 minutos</strong> ou convulsão pós-traumática.</li>
+        <li style="margin-bottom:5px">Sinais neurológicos <strong style="font-weight:600">focais</strong> ou irritação cerebral marcada por mais de 1 hora.</li>
+        <li style="margin-bottom:5px">Qualquer <strong style="font-weight:600">deterioração do estado mental</strong> (ex.: sonolência após período de lucidez).</li>
+        <li style="margin-bottom:0">Mais de um episódio de concussão moderada/grave na mesma sessão de jogo.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Concussão · cap. 13</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Retorno gradual e segundo impacto</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Segundo as diretrizes citadas no livro (conferências internacionais de concussão no esporte, Viena 2001 e Praga 2004), a decisão de retorno é <strong style="font-weight:600">individual</strong>. Sintomas persistentes mais comuns são cefaleia, tontura, falta de concentração, distúrbio do sono e "peso na cabeça". O atleta só retoma treino/jogo quando <strong style="font-weight:600">completamente assintomático</strong> e com memória e processamento restaurados; a progressão é feita <strong style="font-weight:600">em etapas</strong>, começando em nível reduzido e aumentando lentamente. Se cefaleia, náusea ou tontura reaparecerem no esforço, interromper e não retomar até resolverem.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="retorno gradual escalonado após concussão">
+        <defs>
+          <marker id="stair" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Retorno gradual — só avança se seguir assintomático</text>
+        <!-- staircase -->
+        <g font-family="'DM Sans',sans-serif" font-size="10.5">
+          <rect x="18" y="150" width="108" height="42" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.1"/>
+          <text x="72" y="167" text-anchor="middle" font-weight="600" fill="#4b6245">Repouso</text>
+          <text x="72" y="182" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">assintomático</text>
+          <rect x="140" y="118" width="108" height="42" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.1"/>
+          <text x="194" y="135" text-anchor="middle" font-weight="600" fill="#4b6245">Exercício leve</text>
+          <text x="194" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">aeróbio, nível ↓</text>
+          <rect x="262" y="86" width="108" height="42" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.1"/>
+          <text x="316" y="103" text-anchor="middle" font-weight="600" fill="#4b6245">Treino de skill</text>
+          <text x="316" y="118" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">coord. mão-olho</text>
+          <rect x="384" y="54" width="108" height="42" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.1"/>
+          <text x="438" y="71" text-anchor="middle" font-weight="600" fill="#4b6245">Treino pleno</text>
+          <text x="438" y="86" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">sem contato→contato</text>
+          <rect x="506" y="22" width="98" height="42" fill="#4e8a6b" stroke="#4b6245" stroke-width="1.1"/>
+          <text x="555" y="39" text-anchor="middle" font-weight="600" fill="#fff">Competição</text>
+          <text x="555" y="54" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#e7efe3">retorno pleno</text>
+          <!-- ascending arrows -->
+          <line x1="126" y1="152" x2="140" y2="140" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#stair)"/>
+          <line x1="248" y1="120" x2="262" y2="108" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#stair)"/>
+          <line x1="370" y1="88" x2="384" y2="76" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#stair)"/>
+          <line x1="492" y1="56" x2="506" y2="44" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#stair)"/>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Se surgirem sintomas em qualquer degrau, interromper e regredir; monitorar habilidades de coordenação mão-olho.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A diferença de retorno entre o atleta <strong style="font-weight:600">profissional e o não-elite</strong> não é a recuperação em si, mas o <strong style="font-weight:600">acesso a recursos</strong> (neurologista e testes computadorizados) para confirmar a recuperação plena. Regras rígidas como "três concussões = aposentadoria" <strong style="font-weight:600">não têm base científica</strong> e devem ser abandonadas.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Síndrome do segundo impacto</strong> — descrita por McCrory e Berkovic — é a justificativa fisiopatológica central para não devolver ao jogo o atleta ainda sintomático: um segundo trauma antes da recuperação do primeiro pode desencadear consequências neurológicas graves. Por isso, na dúvida, <strong style="font-weight:600">tirar de jogo</strong>. A <strong style="font-weight:600">síndrome pós-concussional</strong> (cefaleia, tontura e prejuízo cognitivo por semanas) exige testagem neuropsicológica formal e RM; se normais, o tratamento é repouso e tranquilização, pois o exercício tende a prolongar o quadro.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Não pode passar</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Devolver ao campo um atleta ainda sintomático — risco de <strong style="font-weight:600">síndrome do segundo impacto</strong>. Episódios recorrentes na mesma temporada obrigam recuperação completa e avaliação neurológica/neuropsicológica antes de retomar.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cefaleia · cap. 14</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cefaleia no atleta: as sete causas</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O atleta sofre das mesmas cefaleias que o não-atleta, mais algumas ligadas diretamente ao exercício. O livro agrupa em <strong style="font-weight:600">sete categorias</strong>: as quatro primeiras comuns — viral, <strong style="font-weight:600">vascular</strong> (enxaqueca, cluster), <strong style="font-weight:600">cervical</strong> e tensional — e três menos comuns: <strong style="font-weight:600">intracraniana</strong> (tumor, hemorragia, hematoma subdural, meningite), <strong style="font-weight:600">relacionada ao exercício</strong> e outras (drogas, pós-traumática, psicogênica).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="abordagem clínica da cefaleia por exclusão">
+        <defs>
+          <marker id="hflow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Abordagem por exclusão — do grave ao musculoesquelético</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5">
+          <rect x="10" y="30" width="600" height="30" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.1"/>
+          <text x="20" y="49" font-weight="600" fill="#c25646">1 · Excluir intracraniano</text>
+          <text x="245" y="49" fill="#2e2e2b" font-family="'IBM Plex Mono',monospace" font-size="8.5">hemorragia · tumor · infecção · hematoma subdural → TC/RM</text>
+          <rect x="10" y="66" width="600" height="28" fill="#fff" stroke="#e7e6e2" stroke-width="1"/>
+          <text x="20" y="84" font-weight="600" fill="#1c1c1a">2 · Excluir doença viral</text>
+          <text x="245" y="84" fill="#57564e" font-family="'IBM Plex Mono',monospace" font-size="8.5">IVAS, sinusite, influenza</text>
+          <rect x="10" y="100" width="600" height="28" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1"/>
+          <text x="20" y="118" font-weight="600" fill="#1c1c1a">3 · Excluir cefaleia por drogas</text>
+          <text x="245" y="118" fill="#57564e" font-family="'IBM Plex Mono',monospace" font-size="8.5">álcool, cafeína, nitratos, ACO, analgésicos (rebote)</text>
+          <rect x="10" y="134" width="600" height="28" fill="#fff" stroke="#e7e6e2" stroke-width="1"/>
+          <text x="20" y="152" font-weight="600" fill="#1c1c1a">4 · Excluir cefaleia do exercício</text>
+          <text x="245" y="152" fill="#57564e" font-family="'IBM Plex Mono',monospace" font-size="8.5">exercional benigna, "enxaqueca do jogador"</text>
+          <rect x="10" y="168" width="600" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.1"/>
+          <text x="20" y="187" font-weight="600" fill="#4e8a6b">5 · Diferenciar vascular · cervical · tensional</text>
+          <text x="330" y="187" fill="#2e2e2b" font-family="'IBM Plex Mono',monospace" font-size="8.5">o remanescente da maioria dos casos</text>
+          <line x1="310" y1="60" x2="310" y2="66" stroke="#6e6e68" stroke-width="1.3" marker-end="url(#hflow)"/>
+          <line x1="310" y1="94" x2="310" y2="100" stroke="#6e6e68" stroke-width="1.3" marker-end="url(#hflow)"/>
+          <line x1="310" y1="128" x2="310" y2="134" stroke="#6e6e68" stroke-width="1.3" marker-end="url(#hflow)"/>
+          <line x1="310" y1="162" x2="310" y2="168" stroke="#6e6e68" stroke-width="1.3" marker-end="url(#hflow)"/>
+          <text x="10" y="222" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Sinais de alerta que exigem avaliação: cefaleia nova/atípica, rigidez de nuca, febre/perda de peso,</text>
+          <text x="10" y="238" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">déficit neurológico, início súbito e intenso, ou que desperta o paciente à noite.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cefaleias de tipo misto são comuns — a exclusão sequencial evita perder a causa grave (faixa vermelha).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · cefaleia</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px">Início <strong style="font-weight:600">súbito e intenso</strong> ("a pior da vida") — pode ser hemorragia subaracnoide; principal diferencial da cefaleia exercional.</li>
+        <li style="margin-bottom:5px">Rigidez de nuca / sinais meníngeos, febre e mal-estar — meningite.</li>
+        <li style="margin-bottom:0">Hematoma subdural pode surgir <strong style="font-weight:600">tempos depois</strong> de trauma mesmo leve — valorizar história de pancada.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cefaleia · cap. 14</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Vascular × cervicogênica × esforço</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A história é o componente mais importante. A <strong style="font-weight:600">cefaleia vascular/enxaqueca</strong> é frontal ou temporal, pulsátil, episódica, dura horas e pode ter aura visual, náusea e vômito. A <strong style="font-weight:600">cefaleia cervicogênica</strong> nasce de articulações, músculos e fáscia cervicais, é occipital (às vezes retro-orbitária), em peso, constante, de início gradual e pode durar dias — frequentemente associada a trauma ("chicote") ou má postura (queixo protruso, cabeça anteriorizada).</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Característica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cefaleia vascular</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cefaleia cervical</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Idade de início</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">10–40 anos</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">20–60 anos</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Início</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Rápido</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Lento</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Localização</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Frontal ou temporal</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Occipital (usual), retro-orbitária ou temporal</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tipo de dor</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Pulsátil</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Peso/aperto</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Curso / duração</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Episódica · horas</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Constante · dias</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">História de trauma</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Rara</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Comum (ex.: "chicote")</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Gatilhos / tratamento</td><td style="padding:7px 10px;color:#2e2e2b">Comida, drogas, estresse · evitar gatilhos, fármacos</td><td style="padding:7px 10px;color:#2e2e2b">Trauma, postura · terapia manual, correção postural</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Entre as <strong style="font-weight:600">cefaleias de esforço</strong>: a <strong style="font-weight:600">exercional benigna</strong> surge com manobra de Valsalva (levantamento de peso, natação), é bilateral e pulsátil, dura de 5 min a 24 h — mas obriga a excluir <strong style="font-weight:600">hemorragia subaracnoide</strong>. A <strong style="font-weight:600">enxaqueca do jogador</strong> (post-traumatic migraine) é vista em quem cabeceia repetidamente. Um cuidado transversal: a superutilização de analgésicos simples gera a <strong style="font-weight:600">cefaleia de rebote</strong> — limitar a no máximo três dias por semana.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Cefaleia agravada por <strong style="font-weight:600">movimento do pescoço</strong> aponta causa cervical; a cluster (histamínica) responde à inalação de <strong style="font-weight:600">O₂ 100% a 7 L/min</strong>; a enxaqueca aguda tem como fármaco de escolha a <strong style="font-weight:600">aspirina em alta dose (900–1200 mg)</strong>, com triptanos como segunda linha.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lesões faciais · cap. 15</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lesões faciais: mapa e via aérea</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A face é atingida por trauma direto. Como a maioria dos ossos é subcutânea, o exame é acessível: palpar fronte, rebordos orbitários, ossos nasais e ATMs em busca de crepitação, dormência ou irregularidade de contorno. <strong style="font-weight:600">Toda lesão de cabeça e pescoço é tratada como TCE fechado</strong>, com precaução cervical se houver inconsciência, déficit neurológico ou dor cervical. A prioridade absoluta é a <strong style="font-weight:600">via aérea</strong>, vulnerável a sangramento, colapso ósseo (mandíbula) e dentes/fragmentos deslocados.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="craneo frontal generico com sitios de fratura facial marcados por cor">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa da face — ossos e sítios de fratura</text>
+        <g>
+          <!-- soft cheek shading -->
+          <path d="M150,150 C138,176 143,202 165,226" fill="none" stroke="#e7e6e2" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+          <path d="M340,150 C352,176 347,202 325,226" fill="none" stroke="#e7e6e2" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+          <!-- skull outline -->
+          <path d="M245,40 C300,38 350,55 368,110 C378,145 372,175 355,205 C365,215 345,232 330,240 C320,265 285,292 245,300 C205,292 170,265 160,240 C145,232 125,215 135,205 C118,175 112,145 122,110 C140,55 190,38 245,40 Z" fill="#f3efe4" stroke="#1c1c1a" stroke-width="1.4"/>
+          <!-- coronal suture + midline -->
+          <path d="M150,60 C185,48 305,48 340,60" fill="none" stroke="#c9c6bd" stroke-width="1"/>
+          <line x1="245" y1="94" x2="245" y2="138" stroke="#c9c6bd" stroke-width="1"/>
+          <!-- orbits -->
+          <path d="M177,112 C177,100 193,100 205,102 C217,100 233,100 233,112 L233,132 C233,146 219,150 205,150 C191,150 177,146 177,132 Z" fill="#2a2822" stroke="#1c1c1a" stroke-width="1"/>
+          <path d="M257,112 C257,100 273,100 285,102 C297,100 313,100 313,112 L313,132 C313,146 299,150 285,150 C271,150 257,146 257,132 Z" fill="#2a2822" stroke="#1c1c1a" stroke-width="1"/>
+          <!-- nasal aperture -->
+          <path d="M245,138 C252,138 258,148 256,158 C270,172 254,186 245,186 C236,186 220,172 234,158 C232,148 238,138 245,138 Z" fill="#2a2822" stroke="#1c1c1a" stroke-width="1"/>
+          <!-- zygomatic arches -->
+          <path d="M313,128 C335,120 355,130 358,152 C358,165 345,175 335,180" fill="none" stroke="#1c1c1a" stroke-width="1.6"/>
+          <path d="M177,128 C155,120 135,130 132,152 C132,165 145,175 155,180" fill="none" stroke="#1c1c1a" stroke-width="1.6"/>
+          <!-- Le Fort reference lines -->
+          <line x1="215" y1="133" x2="275" y2="133" stroke="#6e6e68" stroke-width="1" stroke-dasharray="2 3"/>
+          <text x="280" y="136" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#6e6e68">III</text>
+          <line x1="215" y1="160" x2="275" y2="160" stroke="#6e6e68" stroke-width="1" stroke-dasharray="2 3"/>
+          <text x="280" y="163" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#6e6e68">II</text>
+          <line x1="210" y1="192" x2="280" y2="192" stroke="#6e6e68" stroke-width="1" stroke-dasharray="2 3"/>
+          <text x="285" y="195" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#6e6e68">I</text>
+          <!-- occlusal line + teeth -->
+          <line x1="205" y1="210" x2="285" y2="210" stroke="#1c1c1a" stroke-width="1"/>
+          <g stroke="#1c1c1a" stroke-width="0.7" fill="#fff">
+            <rect x="207" y="196" width="8" height="14"/><rect x="216" y="196" width="8" height="14"/><rect x="225" y="196" width="8" height="14"/><rect x="234" y="196" width="8" height="14"/>
+            <rect x="243" y="196" width="8" height="14"/><rect x="252" y="196" width="8" height="14"/><rect x="261" y="196" width="8" height="14"/><rect x="270" y="196" width="8" height="14"/>
+            <rect x="209" y="211" width="8" height="12"/><rect x="218" y="211" width="8" height="12"/><rect x="227" y="211" width="8" height="12"/><rect x="236" y="211" width="8" height="12"/>
+            <rect x="245" y="211" width="8" height="12"/><rect x="254" y="211" width="8" height="12"/><rect x="263" y="211" width="8" height="12"/><rect x="272" y="211" width="8" height="12"/>
+          </g>
+          <!-- fracture marks -->
+          <path d="M228,58 L238,66 L232,70 L245,80" fill="none" stroke="#c0872e" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M184,145 L176,152 L182,158 L172,166" fill="none" stroke="#3b5bdb" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M344,146 L352,152 L346,158 L353,164" fill="none" stroke="#c25646" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M244,148 L250,154 L242,160" fill="none" stroke="#1c1c1a" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M168,228 L160,236 L166,242" fill="none" stroke="#c25646" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M304,222 L312,229 L306,236" fill="none" stroke="#c25646" stroke-width="1.7" stroke-linecap="round"/>
+        </g>
+        <!-- callouts -->
+        <g font-family="'DM Sans',sans-serif">
+          <line x1="248" y1="80" x2="248" y2="27" stroke="#c0872e" stroke-width="1"/>
+          <text x="253" y="24" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">osso frontal</text>
+
+          <line x1="140" y1="150" x2="176" y2="152" stroke="#3b5bdb" stroke-width="1"/>
+          <text x="60" y="140" font-size="10" font-weight="600" fill="#3b5bdb">Órbita</text>
+          <text x="40" y="154" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">"blow-out" do assoalho</text>
+
+          <line x1="358" y1="152" x2="368" y2="150" stroke="#c25646" stroke-width="1"/>
+          <text x="372" y="153" font-size="10" font-weight="600" fill="#c25646">Zigoma</text>
+          <text x="372" y="167" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">arco malar → face achatada</text>
+
+          <line x1="250" y1="182" x2="368" y2="201" stroke="#6e6e68" stroke-width=".8"/>
+          <text x="372" y="203" font-size="10" font-weight="600" fill="#1c1c1a">Osso nasal</text>
+          <text x="372" y="217" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">fratura mais comum · epistaxe</text>
+
+          <line x1="272" y1="206" x2="368" y2="238" stroke="#6e6e68" stroke-width=".8"/>
+          <text x="372" y="242" font-size="10" font-weight="600" fill="#1c1c1a">Maxila</text>
+          <text x="372" y="256" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">Le Fort I–III · testar mobilidade</text>
+
+          <line x1="150" y1="252" x2="167" y2="235" stroke="#c25646" stroke-width="1"/>
+          <text x="60" y="256" font-size="10" font-weight="600" fill="#c25646">Mandíbula</text>
+          <text x="30" y="270" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">ângulo/côndilo · costuma quebrar 2×</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Uma bola de squash encaixa-se na órbita e comprime o globo — mecanismo clássico da fratura "blow-out".</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · face e via aérea</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Comprometimento da via aérea</strong> por fratura de mandíbula/maxila, sangramento ou dente aspirado — sentar inclinado à frente, apoiar a mandíbula, limpar a boca.</li>
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Rinorreia de LCR</strong> após pancada nasal (líquido claro, gosto salgado, glicose positiva) — fratura da base do crânio.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Hematoma septal</strong> ("cereja" avermelhada no septo) — drenar; risco de abscesso e necrose de cartilagem.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lesões faciais · cap. 15</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Olho, dente e fraturas de face</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Olho</strong> — toda lesão ocular, mesmo aparentemente banal, exige exame completo (acuidade com Snellen, córnea com fluoresceína, motilidade, pupilas, câmara anterior). Encaminhamento imediato ao oftalmologista diante de dor intensa, visão borrada/dupla persistente, suspeita de perfuração (pupila em pera), <strong style="font-weight:600">hifema</strong>, corpo estranho impactado ou perda de campo visual. <strong style="font-weight:600">Dente</strong> — a avulsão tem janela crítica de <strong style="font-weight:600">~15 minutos</strong>: segurar pela coroa, sem raspar a raiz, reimplantar ou transportar em <strong style="font-weight:600">leite</strong> (ou soro); o dentista pode reimplantar com sucesso em até 2 h.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Região</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Não pode passar</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Nariz</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Fratura de ossos nasais, epistaxe</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646">Hematoma septal</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Orelha</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Hematoma auricular ("orelha em couve-flor"), otite externa</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646">Fratura do temporal petroso, otorreia (emergência)</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Olho</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Abrasão de córnea, corpo estranho, hemorragia subconjuntival</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646">Hifema, descolamento de retina, luxação do cristalino, blow-out</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Dentes</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Fratura de esmalte, luxação, avulsão</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646">Fragmento aspirado (RX tórax/abdome)</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Ossos faciais</td><td style="padding:7px 10px;color:#2e2e2b">Entorse/mau alinhamento de ATM</td><td style="padding:7px 10px;color:#c25646">Fratura de maxila e de mandíbula (via aérea)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Fraturas de face</strong> — a <strong style="font-weight:600">nasal</strong> é a mais comum; RX geralmente dispensável, redução (se houver obstrução ou deformidade estética) preferencialmente adiada e referida ao cirurgião em até 7 dias. O <strong style="font-weight:600">complexo zigomático-maxilar</strong> gera achatamento da bochecha e distúrbio da função mandibular. A <strong style="font-weight:600">maxila</strong> segue a classificação Le Fort I–III. A <strong style="font-weight:600">mandíbula</strong> — uma das fraturas faciais mais comuns no esporte — costuma quebrar em mais de um ponto; malocclusão e parestesia do lábio/mento (nervo alveolar inferior) são pistas. O tratamento inicial de qualquer fratura facial mira a <strong style="font-weight:600">via aérea</strong>.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Diplopia ao olhar para cima + dormência da bochecha + globo afundado = <strong style="font-weight:600">fratura blow-out</strong> com encarceramento do reto inferior. Mobilidade dos incisivos centrais ao tracioná-los indica <strong style="font-weight:600">fratura de maxila</strong>. O protetor bucal reduz lesões dentárias/mandibulares — mas não há evidência de que reduza concussão.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor cervical · cap. 16</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor cervical: avaliação e síndromes</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O capítulo trata das condições de tecido mole — as lesões cervicais graves ficam no cap. 44. A dor pode vir de <strong style="font-weight:600">articulações, músculos ou estruturas neurais</strong>. A avaliação combina história (localização, início, irritabilidade, o que agrava/alivia, sintomas de braço) e exame sistemático: observação, movimentos ativos/passivos, palpação e <strong style="font-weight:600">testes especiais</strong> (exame neurológico, testes de tensão neural e testes de instabilidade craniovertebral). Pistas úteis: se a <strong style="font-weight:600">flexão prolongada</strong> agrava, pensar em disco; se a <strong style="font-weight:600">extensão</strong> agrava, articulação apofisária.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Síndrome</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Perfil</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Chave de manejo</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Síndrome postural cervical</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Queixo protruso, lordose cervical alta; dor por postura estática, alivia com movimento</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Reeducação postural, ergonomia, flexores profundos</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Torcicolo apofisário</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Início súbito, jovens, C2–3; postura antálgica</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Mobilização/manipulação, tração na linha da deformidade</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Torcicolo diskogênico</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Início gradual ao acordar, meia-idade, C4–7, dor mais profunda</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646">Posição de conforto; <strong>manipular pode agravar</strong></td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Aceleração/desaceleração ("whiplash")</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Dor pode crescer nas 48 h; cefaleia, mobilidade reduzida</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Mobilização precoce, ADM dentro do conforto</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Dor radicular aguda</td><td style="padding:7px 10px;color:#2e2e2b">Dor no braço muito irritável; agrava com extensão/rotação</td><td style="padding:7px 10px;color:#c25646">Abrir o forame; <strong>manipulação de alta velocidade contraindicada</strong></td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A maioria dos pacientes não requer imagem. <strong style="font-weight:600">RX está indicado</strong> se houve trauma, lesão de aceleração/desaceleração ou sintomas de raiz nervosa; TC/RM detalham quando se cogita cirurgia. O tratamento é multimodal — terapia manual (mobilização, manipulação), tração, mobilização neural e exercício terapêutico (destaque para o treino dos <strong style="font-weight:600">flexores cervicais profundos</strong> pelo teste de flexão craniocervical).</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Antes de manipular a coluna cervical, testar <strong style="font-weight:600">insuficiência vertebrobasilar</strong>: se o teste reproduz tontura ou sintomas associados, a manipulação está <strong style="font-weight:600">contraindicada</strong>. Distinguir torcicolo apofisário do diskogênico é essencial — a manipulação que ajuda o primeiro pode <strong style="font-weight:600">agravar seriamente</strong> o segundo.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor cervical · cap. 16</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Stingers e o que não pode passar</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">"stinger" / "burner"</strong> é frequente no futebol americano e raro em outros esportes: dor em queimação, parestesia e fraqueza <strong style="font-weight:600">transitórias</strong> em um membro superior. O mecanismo típico é o <strong style="font-weight:600">rebaixamento do ombro</strong> associado à <strong style="font-weight:600">flexão lateral do pescoço para o lado oposto</strong>. Mecanismos propostos: estiramento/tração do plexo braquial, compressão da raiz no forame ou golpe direto no plexo — a maioria envolve o tronco superior (C5, C6).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 240" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mecanismo do stinger burner">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mecanismo do stinger — tração do plexo braquial (C5–C6)</text>
+        <!-- head -->
+        <circle cx="250" cy="70" r="30" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <!-- neck lateral flexion (tilted away) -->
+        <path d="M250,100 C240,120 230,140 222,158" fill="none" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <!-- shoulder line depressed on left -->
+        <line x1="150" y1="200" x2="222" y2="158" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <line x1="222" y1="158" x2="360" y2="175" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <!-- neck tilt arrow (away) -->
+        <path d="M300,72 C320,66 336,66 352,74" fill="none" stroke="#3b5bdb" stroke-width="1.6" marker-end="url(#hflow)"/>
+        <text x="360" y="66" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">flexão lateral</text>
+        <text x="360" y="80" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">para o lado oposto</text>
+        <!-- shoulder depression arrow -->
+        <path d="M155,175 C150,188 150,196 152,206" fill="none" stroke="#c25646" stroke-width="1.6" marker-end="url(#hflow)"/>
+        <text x="60" y="180" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">rebaixamento</text>
+        <text x="70" y="194" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">do ombro</text>
+        <!-- plexus stretch zone -->
+        <ellipse cx="205" cy="150" rx="20" ry="14" fill="none" stroke="#c0872e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <text x="205" y="220" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#5a3a12">tração do plexo → dor/parestesia/fraqueza transitórias</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Sintomas costumam resolver em minutos a dias; casos recorrentes associam-se a compressão foraminal e estenose do canal.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Não há tratamento específico eficaz — os sintomas costumam resolver espontaneamente. O ponto de conduta é claro: <strong style="font-weight:600">retirar o atleta de toda atividade até a resolução completa</strong>. Recorrência ou sintomas bilaterais/prolongados devem levantar suspeita de doença de disco, estenose do canal cervical e obrigam investigação.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · pescoço</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Lesão medular / instabilidade cervical</strong> — trauma, aceleração/desaceleração ou sintomas de raiz obrigam RX; precaução cervical de imediato (ver cap. 44).</li>
+        <li style="margin-bottom:5px">Dor que <strong style="font-weight:600">não alivia em nenhuma posição</strong>, perda de peso inexplicada — suspeitar de patologia grave.</li>
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Insuficiência vertebrobasilar</strong> (tontura/síncope ao girar ou olhar para cima) — contraindica manipulação.</li>
+        <li style="margin-bottom:0">Stinger <strong style="font-weight:600">bilateral ou persistente</strong> não é banal — pensar em medula/canal e afastar do esporte.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Concussão é clínica</strong> — retirar do campo, avaliar por SCAT/Maddocks; na dúvida, tirar de jogo.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Sem retorno no mesmo dia</strong> (fora do profissional); progressão gradual só quando assintomático — risco de <strong style="font-weight:600">segundo impacto</strong>.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Cefaleia:</strong> excluir intracraniano primeiro; diferenciar vascular (pulsátil, horas) de cervical (peso, dias); esforço → excluir HSA.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Face:</strong> via aérea primeiro; nasal é a fratura mais comum; blow-out (diplopia + globo afundado); avulsão dentária em leite &lt;15 min.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Pescoço:</strong> distinguir torcicolo apofisário × diskogênico (manipulação pode agravar o disco); testar VBI antes de manipular.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Stinger</strong> = tração do plexo C5–C6, transitório; afastar até resolver; bilateral/persistente exige investigar medula/canal.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descido o pescoço, o <strong style="font-weight:600">BK-6</strong> aborda o <strong style="font-weight:600">ombro</strong> (cap. 17) — anatomia funcional da articulação glenoumeral, ritmo escapuloumeral e o diagnóstico diferencial da dor no ombro do atleta, onde parte da dor pode ainda ser <em>referida da coluna cervical</em>.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 13–16 (Concussão, Cefaleia, Lesões faciais, Dor cervical).</li>
+      <li style="margin-bottom:8px">McCrory PM, Johnston K, Meeuwisse W, et al. Summary and agreement statement of the 2nd international conference on concussion in sport, Prague 2004. <em>Br J Sports Med.</em> 2005;39(4):196–204. (Citado no cap. 13.)</li>
+      <li style="margin-bottom:8px">Aubry M, Cantu R, Dvorak J, et al. First International Conference on Concussion in Sport, Vienna 2001. <em>Br J Sports Med.</em> 2002;36(1):6–10. (Citado no cap. 13.)</li>
+      <li style="margin-bottom:8px">McCrory P, Berkovic SF. Second impact syndrome. <em>Neurology.</em> 1998;50(3):677–84. (Citado no cap. 13.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 5 — Concussão, cabeça, face e pescoço</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

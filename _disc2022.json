@@ -1,0 +1,361 @@
+[
+ {
+  "n": 1,
+  "area": "Doping & AUT",
+  "aberta": true,
+  "stem": "Você atende um atleta da modalidade Tiro Esportivo de 45 anos, de nível nacional, diabético tipo I (insulino-dependente) há 30 anos, hipertenso há 15 anos e coronariopata (história de infarto agudo do miocárdio há 3 anos, com Angioplastia primária de ACDA), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede inferior e Cineangiocoronariografia mostrou ramo DP fino com obstrução grave no óstio, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião. Pergunta-se: a) Para qual(is) medicamento(s) esse atleta necessitará de uma AUT? b) Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê? c) E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT da ABCD, para conceder a AUT?",
+  "stemHtml": "<p>Você atende um atleta da modalidade Tiro Esportivo de 45 anos, de nível nacional, diabético tipo I (insulino-dependente) há 30 anos, hipertenso há 15 anos e coronariopata (história de infarto agudo do miocárdio há 3 anos, com Angioplastia primária de ACDA), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede inferior e Cineangiocoronariografia mostrou ramo DP fino com obstrução grave no óstio, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião.</p><p>Pergunta-se: a) Para qual(is) medicamento(s) esse atleta necessitará de uma AUT? b) Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê? c) E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT da ABCD, para conceder a AUT?</p>",
+  "resposta": "<p><b>a)</b> Indapamida – categoria S5 (Diuréticos) Bisoprolol – categoria P1 (Betabloqueadores) Trimetazidina – categoria S4 (Moduladores metabólicos) Insulina – categoria S4 (Moduladores metabólicos)</p><p><b>b)</b> Indapamida – utilizada aqui como anti-hipertensivo; há outras classes terapêuticas de anti-hipertensivos com substâncias permitidas – por exemplo, os Bloqueadores dos Canais de Cálcio</p><p><b>c)</b> Bisoprolol – reduz mortalidade no pós-Infarto Agudo do Miocárdio Trimetazidina – medicamento anti-isquêmico importante em função de alterações isquêmicas na Cintilografia há um ano (“otimização de tratamento anti-isquêmico”); Insulina – o paciente/atleta é Diabético tipo I (insulino-dependente) e não há alternativa terapêutica à Insulina.</p>",
+  "introHtml": "<p>Você atende um atleta da modalidade Tiro Esportivo de 45 anos, de nível nacional, diabético tipo I (insulino-dependente) há 30 anos, hipertenso há 15 anos e coronariopata (história de infarto agudo do miocárdio há 3 anos, com Angioplastia primária de ACDA), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede inferior e Cineangiocoronariografia mostrou ramo DP fino com obstrução grave no óstio, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Para qual(is) medicamento(s) esse atleta necessitará de uma AUT?",
+    "r": "<p>Indapamida – categoria S5 (Diuréticos) Bisoprolol – categoria P1 (Betabloqueadores) Trimetazidina – categoria S4 (Moduladores metabólicos) Insulina – categoria S4 (Moduladores metabólicos)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê?",
+    "r": "<p>Indapamida – utilizada aqui como anti-hipertensivo; há outras classes terapêuticas de anti-hipertensivos com substâncias permitidas – por exemplo, os Bloqueadores dos Canais de Cálcio</p>"
+   },
+   {
+    "l": "c",
+    "t": "E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT da ABCD, para conceder a AUT?",
+    "r": "<p>Bisoprolol – reduz mortalidade no pós-Infarto Agudo do Miocárdio Trimetazidina – medicamento anti-isquêmico importante em função de alterações isquêmicas na Cintilografia há um ano (“otimização de tratamento anti-isquêmico”); Insulina – o paciente/atleta é Diabético tipo I (insulino-dependente) e não há alternativa terapêutica à Insulina.</p>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Reabilitação cardíaca & zona isquêmica",
+  "aberta": true,
+  "stem": "Você atende um paciente de 72 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica. A última Cineangiocoronariografia (há um ano) mostrou DAC grave e difusa e sem possibilidade de tratamento intervencionista. Cintilografia de perfusão miocárdica de esforço recente desencadeou dor precordial típica ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se: a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica? b) Associaria ou não exercícios de fortalecimento muscular? Justifique. c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?",
+  "stemHtml": "<p>Você atende um paciente de 72 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica. A última Cineangiocoronariografia (há um ano) mostrou DAC grave e difusa e sem possibilidade de tratamento intervencionista. Cintilografia de perfusão miocárdica de esforço recente desencadeou dor precordial típica ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se: a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica? b) Associaria ou não exercícios de fortalecimento muscular? Justifique. c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?</p>",
+  "resposta": "<p><b>a)</b> Treinamento aeróbico abaixo da frequência de 125bpm – menos 10 a 15 batimentos ou 10 a 20% a menos. A princípio o treinamento deve ser contínuo pela aptidão física e idade, mas podendo também ser intervalado. O treinamento em zona isquêmica é uma ótima opção, mas depende de supervisão médica, e de um grupo com experiência nessa ação.</p><p><b>b)</b> Sim. Prepara o indivíduo para executar melhor as atividades aeróbicas, diminui o risco de lesões mio-osteoarticulares, parece ter efeito na vasculatura periférica, melhorando a reatividade vascular</p><p><b>c)</b> O pior dos cenários é não praticar atividade. Se não tiver acesso a uma Reabilitação Cardíaca formal prescreveria exercícios extramuros sem problemas. Geralmente é o que ocorre, pois a disponibilidade de Serviços de RC supervisionados é muito pequena. Se puder fazer em um centro supervisionado seria melhor, pois seria possível fazer também treinamento em zona isquêmica. Muito importante no caso de fazer exercícios extramuros, receber orientações sobre medidas de segurança (piora da dor, cansaço desproporcional entre outros), e procurar seu MA nesse caso.</p>",
+  "introHtml": "<p>Você atende um paciente de 72 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica. A última Cineangiocoronariografia (há um ano) mostrou DAC grave e difusa e sem possibilidade de tratamento intervencionista. Cintilografia de perfusão miocárdica de esforço recente desencadeou dor precordial típica ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica?",
+    "r": "<p>Treinamento aeróbico abaixo da frequência de 125bpm – menos 10 a 15 batimentos ou 10 a 20% a menos. A princípio o treinamento deve ser contínuo pela aptidão física e idade, mas podendo também ser intervalado. O treinamento em zona isquêmica é uma ótima opção, mas depende de supervisão médica, e de um grupo com experiência nessa ação.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Associaria ou não exercícios de fortalecimento muscular? Justifique.",
+    "r": "<p>Sim. Prepara o indivíduo para executar melhor as atividades aeróbicas, diminui o risco de lesões mio-osteoarticulares, parece ter efeito na vasculatura periférica, melhorando a reatividade vascular</p>"
+   },
+   {
+    "l": "c",
+    "t": "Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?",
+    "r": "<p>O pior dos cenários é não praticar atividade. Se não tiver acesso a uma Reabilitação Cardíaca formal prescreveria exercícios extramuros sem problemas. Geralmente é o que ocorre, pois a disponibilidade de Serviços de RC supervisionados é muito pequena. Se puder fazer em um centro supervisionado seria melhor, pois seria possível fazer também treinamento em zona isquêmica. Muito importante no caso de fazer exercícios extramuros, receber orientações sobre medidas de segurança (piora da dor, cansaço desproporcional entre outros), e procurar seu MA nesse caso.</p>"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Ergoespirometria · verdadeiro positivo",
+  "aberta": true,
+  "stem": "DCGG, 43 anos, sexo masculino, advogado, joga tênis (simples) e futebol competitivo. Assintomático. Procura especialista em Medicina do Exercício e do Esporte para fazer uma APP. Exame físico sem particularidades. Exames laboratoriais dignos de nota, apenas LDL colesterol 140 mg/dl e Triglicérides 239 mg/dl. É submetido a um Teste de Esforço Cardiopulmonar (Ergoespirometria) e no traçado eletrocardiográfico apresenta infra- desnivelamento de segmento ST de 2,0 mm em derivação CM5. No anexo X estão algumas curvas obtidas neste mesmo exame. Pergunta-se: a) Qual ou quais destas curvas podem auxiliar no diagnóstico deste indivíduo? b) De acordo com sua resposta no ítem “a”, estes achados o fariam pensar num verdadeiro ou num falso positivo eletrocardiográfico? c) Qual sua conduta adicional neste caso?",
+  "stemHtml": "<p>DCGG, 43 anos, sexo masculino, advogado, joga tênis (simples) e futebol competitivo. Assintomático. Procura especialista em Medicina do Exercício e do Esporte para fazer uma APP. Exame físico sem particularidades. Exames laboratoriais dignos de nota, apenas LDL colesterol 140 mg/dl e Triglicérides 239 mg/dl. É submetido a um Teste de Esforço Cardiopulmonar (Ergoespirometria) e no traçado eletrocardiográfico apresenta infra- desnivelamento de segmento ST de 2,0 mm em derivação CM5. No anexo X estão algumas curvas obtidas neste mesmo exame. Pergunta-se: a) Qual ou quais destas curvas podem auxiliar no diagnóstico deste indivíduo? b) De acordo com sua resposta no ítem “a”, estes achados o fariam pensar num verdadeiro ou num falso positivo eletrocardiográfico? c) Qual sua conduta adicional neste caso?</p>",
+  "resposta": "<p><b>a)</b> Curva de pulso de O2 (VO2/FC)</p><p><b>b)</b> Como a curva de PuO2 apresenta um platô precoce, isto reforça o diagnóstico de isquemia miocárdica induzida por esforço, fazendo pensar num verdadeiro positivo eletrocardiográfico.</p><p><b>c)</b> Submeteria o indivíduo a uma investigação adicional para avaliação de coronariopatia obstrutiva, solicitando um destes exames: ecocardiograma de estresse, cintilografia de perfusão miocárdica, angiotomografia de coronárias, cateterismo cardíaco.</p>",
+  "introHtml": "<p>DCGG, 43 anos, sexo masculino, advogado, joga tênis (simples) e futebol competitivo. Assintomático. Procura especialista em Medicina do Exercício e do Esporte para fazer uma APP. Exame físico sem particularidades. Exames laboratoriais dignos de nota, apenas LDL colesterol 140 mg/dl e Triglicérides 239 mg/dl. É submetido a um Teste de Esforço Cardiopulmonar (Ergoespirometria) e no traçado eletrocardiográfico apresenta infra- desnivelamento de segmento ST de 2,0 mm em derivação CM5. No anexo X estão algumas curvas obtidas neste mesmo exame. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual ou quais destas curvas podem auxiliar no diagnóstico deste indivíduo?",
+    "r": "<p>Curva de pulso de O2 (VO2/FC)</p>"
+   },
+   {
+    "l": "b",
+    "t": "De acordo com sua resposta no ítem “a”, estes achados o fariam pensar num verdadeiro ou num falso positivo eletrocardiográfico?",
+    "r": "<p>Como a curva de PuO2 apresenta um platô precoce, isto reforça o diagnóstico de isquemia miocárdica induzida por esforço, fazendo pensar num verdadeiro positivo eletrocardiográfico.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Qual sua conduta adicional neste caso?",
+    "r": "<p>Submeteria o indivíduo a uma investigação adicional para avaliação de coronariopatia obstrutiva, solicitando um destes exames: ecocardiograma de estresse, cintilografia de perfusão miocárdica, angiotomografia de coronárias, cateterismo cardíaco.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-7-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.7</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> pulso de O₂ com platô precoce → verdadeiro positivo (isquemia)<br><b>Legenda original do livro:</b> <i>Values of V̇O2, heart rate, and O2 pulse for five individuals during incremental cycle ergometer tests. For clarity, the resting, unloaded pedaling, and recovery data are not shown. A: Isopleths for O2 pulse at 5, 10, 15, and 20 mL per beat. The three large solid circles are maximal exercise target values (each of which depends on each patient’s age, gender, size, activity level, and exercise mode) and are labeled A for patients 1 and 5, B for patients 2 and 3, and C for patient 4. The responses for patients 1 and 2 are normal.</i>"
+   },
+   {
+    "src": "img/wass-8-3.png",
+    "cap": "📖 Wasserman · <b>Fig. 8.3</b> (Cap. 8 · pp. 181–193) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> fluxograma diagnóstico da isquemia<br><b>Legenda original do livro:</b> <i>Flowchart 3 for conditions in which peak V̇O2 is low but the anaerobic threshold (AT) is normal. If the supporting measurements do not fit well, try a closely related branch point leading to a different diagnosis in which the supporting measurements fit better.</i>"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "area": "ECG do atleta · 5 traçados",
+  "aberta": true,
+  "stem": "No anexo 3 você encontrará 5 traçados eletrocardiográficos. Nomine a característica/alteração encontrada em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional. a) Maratonista masculino, caucasiano, de 28 anos. b) Triatleta feminina, afrodescendente, de 34 anos. c) Ciclista feminina, caucasiana, de 45 anos. d) Nadador, masculino, afrodescendente, de 16 anos. e) Jogador de basquete, afrodescendente, de 26 anos.",
+  "stemHtml": "<p>No anexo 3 você encontrará 5 traçados eletrocardiográficos. Nomine a característica/alteração encontrada em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional. a) Maratonista masculino, caucasiano, de 28 anos. b) Triatleta feminina, afrodescendente, de 34 anos. c) Ciclista feminina, caucasiana, de 45 anos. d) Nadador, masculino, afrodescendente, de 16 anos. e) Jogador de basquete, afrodescendente, de 26 anos.</p>",
+  "resposta": "<p><b>a)</b> Bradicardia sinusal, não necessita investigação adicional</p><p><b>b)</b> Bloqueio átrio-ventricular de primeiro grau (BAVI), não necessita de investigação adicional</p><p><b>c)</b> Bloqueio átrio-ventricular de segundo grau Mobitz I (Wenckebach), não necessita investigação adicional</p><p><b>d)</b> Sobrecarga ventricular esquerda, com critérios de voltagem e alterações adicionais (infra de ST e inversão de ondas T em algumas derivações)</p><p><b>e)</b> Supra de ST em “domo” e inversão de ondas T até V4, considerada característica normal se isolada em indivíduos afrodescendentes</p>",
+  "introHtml": "<p>No anexo 3 você encontrará 5 traçados eletrocardiográficos. Nomine a característica/alteração encontrada em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Maratonista masculino, caucasiano, de 28 anos.",
+    "r": "<p>Bradicardia sinusal, não necessita investigação adicional</p>"
+   },
+   {
+    "l": "b",
+    "t": "Triatleta feminina, afrodescendente, de 34 anos.",
+    "r": "<p>Bloqueio átrio-ventricular de primeiro grau (BAVI), não necessita de investigação adicional</p>"
+   },
+   {
+    "l": "c",
+    "t": "Ciclista feminina, caucasiana, de 45 anos.",
+    "r": "<p>Bloqueio átrio-ventricular de segundo grau Mobitz I (Wenckebach), não necessita investigação adicional</p>"
+   },
+   {
+    "l": "d",
+    "t": "Nadador, masculino, afrodescendente, de 16 anos.",
+    "r": "<p>Sobrecarga ventricular esquerda, com critérios de voltagem e alterações adicionais (infra de ST e inversão de ondas T em algumas derivações)</p>"
+   },
+   {
+    "l": "e",
+    "t": "Jogador de basquete, afrodescendente, de 26 anos.",
+    "r": "<p>Supra de ST em “domo” e inversão de ondas T até V4, considerada característica normal se isolada em indivíduos afrodescendentes</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/ecgreal-criterios-tabela.jpg",
+    "cap": "📋 Critérios Internacionais de ECG no atleta · <i>tabela de referência (Drezner, Sharma et al., BJSM 2017)</i>",
+    "capFull": ""
+   },
+   "ecg_brady_sinusal",
+   "ecg_bav1",
+   "ecg_mobitz1",
+   "ecg_sve",
+   {
+    "src": "img/ecgreal-repol-afro.png",
+    "cap": "📈 ECG real de 12 derivações · <i>Petek, Drezner &amp; Churchill, Cardiol Clin 2023</i>",
+    "capFull": "<b>Achado:</b> repolarização do atleta negro: elevação do ponto J + ST convexo e T invertida confinada a V1–V4 = NORMAL (TWI que passa de V5 é sempre anormal) · <i>Fig. 2 do artigo</i>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Emergências · concussão (C7)",
+  "aberta": true,
+  "stem": "Atleta de basquete, sofreu queda na quadra batendo a cabeça, com uma consequente concussão. Não ficou desacordado, mas desorientado por aproximadamente 30 segundos. No atendimento em quadra, o atleta pediu para não mobilizarem o pescoço porque sentia muita dor, dor e “dormência” na escápula direita, dor e parestesia no dedo médio da mão direita. A) Como você conduziria o caso? B) Com a queixa de parestesia do atleta, que raiz cervical pode ter sofrido o trauma? C) Chegando no serviço de emergência, quais exames de imagem você considera serem mais importantes? D) Você considera que o diagnóstico de concussão já está resolvido, uma vez que o atleta já está orientado por ocasião da chegada ao serviço de emergência?",
+  "stemHtml": "<p>Atleta de basquete, sofreu queda na quadra batendo a cabeça, com uma consequente concussão. Não ficou desacordado, mas desorientado por aproximadamente 30 segundos. No atendimento em quadra, o atleta pediu para não mobilizarem o pescoço porque sentia muita dor, dor e “dormência” na escápula direita, dor e parestesia no dedo médio da mão direita.<br>A) Como você conduziria o caso?</p><p>B) Com a queixa de parestesia do atleta, que raiz cervical pode ter sofrido o trauma?</p><p>C) Chegando no serviço de emergência, quais exames de imagem você considera serem mais importantes?</p><p>D) Você considera que o diagnóstico de concussão já está resolvido, uma vez que o atleta já está orientado por ocasião da chegada ao serviço de emergência?</p>",
+  "resposta": "<p><b>A)</b> Não mobilizar o pescoço, colocar colar cervical e colocar em prancha rígida em bloco.</p><p><b>B)</b> (C7)</p><p><b>C)</b> (TC)</p><p><b>D)</b> (não, ainda existem sintomas que podem estar presentes e o atleta ainda deve ficar em observação quanto à concussão)</p>",
+  "introHtml": "<p>Atleta de basquete, sofreu queda na quadra batendo a cabeça, com uma consequente concussão. Não ficou desacordado, mas desorientado por aproximadamente 30 segundos. No atendimento em quadra, o atleta pediu para não mobilizarem o pescoço porque sentia muita dor, dor e “dormência” na escápula direita, dor e parestesia no dedo médio da mão direita.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você conduziria o caso?",
+    "r": "<p>Não mobilizar o pescoço, colocar colar cervical e colocar em prancha rígida em bloco.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Com a queixa de parestesia do atleta, que raiz cervical pode ter sofrido o trauma?",
+    "r": "<p>(C7)</p>"
+   },
+   {
+    "l": "c",
+    "t": "Chegando no serviço de emergência, quais exames de imagem você considera serem mais importantes?",
+    "r": "<p>(TC)</p>"
+   },
+   {
+    "l": "d",
+    "t": "Você considera que o diagnóstico de concussão já está resolvido, uma vez que o atleta já está orientado por ocasião da chegada ao serviço de emergência?",
+    "r": "<p>(não, ainda existem sintomas que podem estar presentes e o atleta ainda deve ficar em observação quanto à concussão)</p>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Ortopedia · fratura por insuficiência",
+  "aberta": true,
+  "stem": "FCT, 72 anos, praticante de corrida de rua, com volume de 10KM a cada dois dias, começou a ter dor medial no joelho esquerdo, após aumentar o volume para 15Km em 4 episódios. A dor se manifesta também na deambulação nas atividades diárias de dia e melhora quando está sentado. Eventualmente sente dores à noite. Não relata patologias orgânicas e não faz uso de medicação continuada. Exame físico: No exame físico os testes McMurray e Apley são negativos para lesão meniscal. Não tem derrame articular e nem deformidades aparentes, os testes ligamentares são negativos para rupturas, não há crepitação patelar, o alinhamento dos membros inferiores não demonstra anormalidade significativas. Não há dor no tendão patelar e no tendão do quadríceps. A ADM é normal Existe dor a palpação na linha articular medial e logo abaixo, principalmente sobre a pata de ganso. Exames complementares: O RX feito na emergência é o que segue abaixo (normal) Baseado na história, no exame físico e nos exames complementares, responda: 1) Qual o seu diagnóstico? (fratura por insuficiência do platô medial) 2) Você acha que os AINES podem curar o problema e seriam melhor indicação? (Não) 3) Você indicaria fisioterapia para a resolução do problema? 4) Você pensa que, em a suplementação com vitamina D pode ser um dos tratamentos? (sim) 5) Qual o tratamento inicial e que pode curar o problema? Parar com a corrida, pode fazer natação e talvez bicicleta – depende dos sintomas, em casos de dor significativa = usar muletas por um período, para alívio dos sintomas). 6) Você pensa que uma artroscopia é o tratamento cirúrgico mais indicado neste caso? (não, se necessitar tratamento cirúrgico, a subcondroplastia seria a indicação)",
+  "stemHtml": "<p>FCT, 72 anos, praticante de corrida de rua, com volume de 10KM a cada dois dias, começou a ter dor medial no joelho esquerdo, após aumentar o volume para 15Km em 4 episódios. A dor se manifesta também na deambulação nas atividades diárias de dia e melhora quando está sentado. Eventualmente sente dores à noite. Não relata patologias orgânicas e não faz uso de medicação continuada.</p><p>Exame físico:</p><p>No exame físico os testes McMurray e Apley são negativos para lesão meniscal. Não tem derrame articular e nem deformidades aparentes, os testes ligamentares são negativos para rupturas, não há crepitação patelar, o alinhamento dos membros inferiores não demonstra anormalidade significativas. Não há dor no tendão patelar e no tendão do quadríceps. A ADM é normal Existe dor a palpação na linha articular medial e logo abaixo, principalmente sobre a pata de ganso.</p><p>Exames complementares: O RX feito na emergência é o que segue abaixo (normal)</p><p>Baseado na história, no exame físico e nos exames complementares, responda:</p><p>1) Qual o seu diagnóstico? (fratura por insuficiência do platô medial) 2) Você acha que os AINES podem curar o problema e seriam melhor indicação? (Não) 3) Você indicaria fisioterapia para a resolução do problema? 4) Você pensa que, em a suplementação com vitamina D pode ser um dos tratamentos? (sim) 5) Qual o tratamento inicial e que pode curar o problema? Parar com a corrida, pode fazer natação e talvez bicicleta – depende dos sintomas, em casos de dor significativa = usar muletas por um período, para alívio dos sintomas). 6) Você pensa que uma artroscopia é o tratamento cirúrgico mais indicado neste caso? (não, se necessitar tratamento cirúrgico, a subcondroplastia seria a indicação)</p>",
+  "resposta": ""
+ },
+ {
+  "n": 7,
+  "area": "Ergoespirometria · inclinação das curvas",
+  "aberta": true,
+  "stem": "Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria), com carga progressiva em protocolo de rampa, nos limiares ventilatórios I e II: a) Ventilação pulmonar (VE) b) Consumo de oxigênio (VO2) c) Produção de gás carbônico (VCO2) d) Equivalente ventilatório de gás carbônico (VE/VCO2) e) Pressão expiratória final de CO2 (PETCO2) f) Equivalente ventilatório de oxigênio (VE/VO2) g) Pressão expiratória final de O2 (PETO2) h) Pulso de oxigênio (PuO2)",
+  "stemHtml": "<p>Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria), com carga progressiva em protocolo de rampa, nos limiares ventilatórios I e II:</p><p>a) Ventilação pulmonar (VE)<br>b) Consumo de oxigênio (VO2)<br>c) Produção de gás carbônico (VCO2)<br>d) Equivalente ventilatório de gás carbônico (VE/VCO2)<br>e) Pressão expiratória final de CO2 (PETCO2)<br>f) Equivalente ventilatório de oxigênio (VE/VO2)<br>g) Pressão expiratória final de O2 (PETO2)<br>h) Pulso de oxigênio (PuO2)</p>",
+  "resposta": "<p><b>a)</b> Aumenta e aumenta</p><p><b>b)</b> Inalterada e inalterada</p><p><b>c)</b> Aumenta e inalterada</p><p><b>d)</b> Inalterada e aumenta</p><p><b>e)</b> Inalterada e reduz</p><p><b>f)</b> Aumenta e aumenta</p><p><b>g)</b> Aumenta e aumenta</p><p><b>h)</b> Inalterada e inalterada</p>",
+  "introHtml": "<p>Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria), com carga progressiva em protocolo de rampa, nos limiares ventilatórios I e II:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Ventilação pulmonar (VE)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "b",
+    "t": "Consumo de oxigênio (VO2)",
+    "r": "<p>Inalterada e inalterada</p>"
+   },
+   {
+    "l": "c",
+    "t": "Produção de gás carbônico (VCO2)",
+    "r": "<p>Aumenta e inalterada</p>"
+   },
+   {
+    "l": "d",
+    "t": "Equivalente ventilatório de gás carbônico (VE/VCO2)",
+    "r": "<p>Inalterada e aumenta</p>"
+   },
+   {
+    "l": "e",
+    "t": "Pressão expiratória final de CO2 (PETCO2)",
+    "r": "<p>Inalterada e reduz</p>"
+   },
+   {
+    "l": "f",
+    "t": "Equivalente ventilatório de oxigênio (VE/VO2)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "g",
+    "t": "Pressão expiratória final de O2 (PETO2)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "h",
+    "t": "Pulso de oxigênio (PuO2)",
+    "r": "<p>Inalterada e inalterada</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> inclinação de VE–VCO₂ e VE/VCO₂ nos limiares<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   },
+   {
+    "src": "img/wass-4-19.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.19</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> PetCO₂ nos limiares<br><b>Legenda original do livro:</b> <i>Pattern of change in arterial and end-tidal (ET) PCO2 and arterial–end-tidal P CO 2 difference in normal subjects (A) and in patients with obstructive (B) and restrictive (C) lung diseases for increasing work rate exercise. All have normal resting PaCO2 values.</i>"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "area": "Bioenergética · vias do ATP",
+  "aberta": true,
+  "stem": "A quantidade de Adenosina Trifosfato (ATP) precisa ser constantemente renovada no organismo, pois a sua capacidade de armazenamento é muito pequena, se esgotando em poucos segundos de exercício. Por isso, necessitamos de vias metabólicas chamadas de “sistemas de ressíntese de ATP”. Seu conhecimento é importante, por exemplo, para direcionar protocolos de avaliação da aptidão física e de prescrição de tipos diferentes de treinamento, assim como orientar uma eventual reposição de substratos utilizados nestes sistemas em treinos ou competições. Sobre estes sistemas, pergunta-se: a) Quais são estes sistemas e os substratos utilizados em cada um deles? - Sistema aeróbio (oxidativo) / substrato: carboidrato; gordura; proteína. - Sistema anaeróbio (glicolítico) láctico / substrato: carboidrato. - Sistema anaeróbio aláctico (do fosfagênio; ATP-PC ou ATP-CP) / substrato: fosfocreatina. b) Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua capacidade de produção de ATP. - Aeróbio: alta capacidade (significativamente maior entre os 3 sistemas); predominância em ações de resistência (“endurance”). - Anaeróbio láctico: baixa capacidade (maior capacidade que o sistema aláctico). - Anaeróbio aláctico: baixa capacidade (menor entre os 3 sistemas). c) Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua potência de produção de ATP. - Aeróbio: velocidade de produção lenta (menor potência entre os 3 sistemas). - Anaeróbio láctico: velocidade de produção rápida (menor potência que o sistema aláctico). - Anaeróbio aláctico: velocidade de produção rápida (maior potência entre os 3 sistemas); predominância em ações musculares “explosivas”. d) Dê exemplos de provas esportivas onde se espera que cada um desses sistemas tenha predominância (2 exemplos para cada sistema). - Aeróbio: maratona (atletismo); maratona aquática (ou corrida de 5, 10 ou 15 km; mountain bike – cross country; etc.). - Anaeróbio láctico: corrida 800 metros rasos; quilômetro contra o relógio (ciclismo) (ou corrida de 400 metros rasos; 200 metros borboleta (natação); 200 metros C-1 (canoagem); etc.). - Anaeróbio aláctico: arremesso de peso; salto em altura (ou salto em distância; salto triplo; arremesso de martelo ou de dardo; etc.).",
+  "stemHtml": "<p>A quantidade de Adenosina Trifosfato (ATP) precisa ser constantemente renovada no organismo, pois a sua capacidade de armazenamento é muito pequena, se esgotando em poucos segundos de exercício. Por isso, necessitamos de vias metabólicas chamadas de “sistemas de ressíntese de ATP”. Seu conhecimento é importante, por exemplo, para direcionar protocolos de avaliação da aptidão física e de prescrição de tipos diferentes de treinamento, assim como orientar uma eventual reposição de substratos utilizados nestes sistemas em treinos ou competições. Sobre estes sistemas, pergunta-se: a) Quais são estes sistemas e os substratos utilizados em cada um deles?<br>- Sistema aeróbio (oxidativo) / substrato: carboidrato; gordura; proteína.<br>- Sistema anaeróbio (glicolítico) láctico / substrato: carboidrato.<br>- Sistema anaeróbio aláctico (do fosfagênio; ATP-PC ou ATP-CP) / substrato: fosfocreatina.</p><p>b) Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua capacidade de produção de ATP.<br>- Aeróbio: alta capacidade (significativamente maior entre os 3 sistemas); predominância em ações de resistência (“endurance”).<br>- Anaeróbio láctico: baixa capacidade (maior capacidade que o sistema aláctico).<br>- Anaeróbio aláctico: baixa capacidade (menor entre os 3 sistemas). c) Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua potência de produção de ATP.<br>- Aeróbio: velocidade de produção lenta (menor potência entre os 3 sistemas).<br>- Anaeróbio láctico: velocidade de produção rápida (menor potência que o sistema aláctico).<br>- Anaeróbio aláctico: velocidade de produção rápida (maior potência entre os 3 sistemas); predominância em ações musculares “explosivas”. d) Dê exemplos de provas esportivas onde se espera que cada um desses sistemas tenha predominância (2 exemplos para cada sistema).<br>- Aeróbio: maratona (atletismo); maratona aquática (ou corrida de 5, 10 ou 15 km; mountain bike – cross country; etc.).<br>- Anaeróbio láctico: corrida 800 metros rasos; quilômetro contra o relógio (ciclismo) (ou corrida de 400 metros rasos; 200 metros borboleta (natação); 200 metros C-1 (canoagem); etc.).<br>- Anaeróbio aláctico: arremesso de peso; salto em altura (ou salto em distância; salto triplo; arremesso de martelo ou de dardo; etc.).</p>",
+  "resposta": "",
+  "introHtml": "<p>A quantidade de Adenosina Trifosfato (ATP) precisa ser constantemente renovada no organismo, pois a sua capacidade de armazenamento é muito pequena, se esgotando em poucos segundos de exercício. Por isso, necessitamos de vias metabólicas chamadas de “sistemas de ressíntese de ATP”. Seu conhecimento é importante, por exemplo, para direcionar protocolos de avaliação da aptidão física e de prescrição de tipos diferentes de treinamento, assim como orientar uma eventual reposição de substratos utilizados nestes sistemas em treinos ou competições. Sobre estes sistemas, pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são estes sistemas e os substratos utilizados em cada um deles? - Sistema aeróbio (oxidativo) / substrato: carboidrato; gordura; proteína. - Sistema anaeróbio (glicolítico) láctico / substrato: carboidrato. - Sistema anaeróbio aláctico (do fosfagênio; ATP-PC ou ATP-CP) / substrato: fosfocreatina.",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua capacidade de produção de ATP. - Aeróbio: alta capacidade (significativamente maior entre os 3 sistemas); predominância em ações de resistência (“endurance”). - Anaeróbio láctico: baixa capacidade (maior capacidade que o sistema aláctico). - Anaeróbio aláctico: baixa capacidade (menor entre os 3 sistemas).",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Descreva, suscinta e comparativamente, as características desses sistemas, com relação à sua potência de produção de ATP. - Aeróbio: velocidade de produção lenta (menor potência entre os 3 sistemas). - Anaeróbio láctico: velocidade de produção rápida (menor potência que o sistema aláctico). - Anaeróbio aláctico: velocidade de produção rápida (maior potência entre os 3 sistemas); predominância em ações musculares “explosivas”.",
+    "r": ""
+   },
+   {
+    "l": "d",
+    "t": "Dê exemplos de provas esportivas onde se espera que cada um desses sistemas tenha predominância (2 exemplos para cada sistema). - Aeróbio: maratona (atletismo); maratona aquática (ou corrida de 5, 10 ou 15 km; mountain bike – cross country; etc.). - Anaeróbio láctico: corrida 800 metros rasos; quilômetro contra o relógio (ciclismo) (ou corrida de 400 metros rasos; 200 metros borboleta (natação); 200 metros C-1 (canoagem); etc.). - Anaeróbio aláctico: arremesso de peso; salto em altura (ou salto em distância; salto triplo; arremesso de martelo ou de dardo; etc.).",
+    "r": ""
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-5-8.png",
+    "cap": "📖 McArdle · <b>Fig. 5.8</b> (p. 162)",
+    "capFull": "<b>O que a figura mostra:</b> ATP + fosfocreatina (anaeróbio alático)<br><b>Legenda original do livro:</b> <i>Adenosine triphosphate (ATP) and phosphocreatine (PCr) are anaerobic sources of phosphate-bond energy. The energy liberated from the hydrolysis (splitting) of PCr powers the union of ADP and P i to reform ATP (the creatine kinase reaction). Oxidation reactions (donating electrons) and reduction reactions (accepting electrons) remain coupled because every oxidation coincides with a reduction. In essence, cellular oxidation–reduction constitutes the mechanism for energy metabolism. The stored carbohydrate, fat, and protein molecules continually provide hydrogen atoms for this process.</i>"
+   },
+   {
+    "src": "img/mca-5-13.png",
+    "cap": "📖 McArdle · <b>Fig. 5.13</b> (p. 170)",
+    "capFull": "<b>O que a figura mostra:</b> glicólise (anaeróbio lático)<br><b>Legenda original do livro:</b> <i>Glycolysis. Ten enzymatically controlled chemical reactions involve the anaerobic breakdown of glucose to two molecules of pyruvate. Lactate forms when NADH oxidation does not keep pace with its formation in glycolysis. skeletal muscle remains impermeable to NADH formed in the cytoplasm during glycolysis. Consequently, the electrons from extramitochondrial NADH shuttle indirectly into the mitochondria. In skeletal muscle, this route ends with electrons passing to FAD to form FADH2 at a point below the first ATP formatio (see Fig. 5.10A).</i>"
+   },
+   {
+    "src": "img/metab-integracao.png",
+    "after": true,
+    "cap": "🔎 <b>Integração metabólica</b> — glicose / lipídio / proteína → acetil-CoA → Krebs → ATP · <i>diagrama do material (base McArdle)</i>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Emergências · PCR (CAB)",
+  "aberta": true,
+  "stem": "Durante um evento esportivo, o médico responsável pelos atendimentos dos atletas é chamado para atender um competidor, que se encontra caído ao solo, inerte. É diagnosticada, de forma correta, uma parada cardiorrespiratória (PCR). Pergunta-se: a) Quais os sinais clínicos que devem ter sido considerados pelo médico para chegar a este diagnóstico? - Principalmente, inconsciência (não responsivo), ausência de respiração (ou respiração anormal – “gasping”) e de pulso. b) Feito o diagnóstico, b1. Estando um desfibrilador externo automático (DEA) disponível, qual a providência preconizada para ser tomada pelo profissional, como passo anterior ao início dos procedimentos de ressuscitação cardiopulmonar (RCP) no atleta? - Acionar serviço médico de urgência/emergência. b2. Tomada a providência do item anterior, o médico iniciou as manobras de RCP no atleta, conforme as atuais indicações por instituições que regem os respectivos protocolos dentro dessa área, como o International Liaison Committee on Resuscitation (ILCOR). Obedecendo a ordem de etapas a ser corretamente adotada, qual a sigla usada para designar esta sequência, e o que cada letra dessa sigla representa? - CAB. - C = “circulation” (compressões torácicas); A = “airway” (abertura de via aérea); B = “breath” (respiração; ventilação). c) Descreva, resumida e objetivamente, a 1ª etapa dessa sequência de RCP mencionada no item anterior. - C: compressões torácicas em torno de 5 cm de profundidade, com retorno do tórax a cada compressão, num ritmo de 100-120/minuto; havendo possibilidade, trocar de socorrista a cada 2 minutos (ou antes, se cansado), para tentar manter a quantidade/qualidade das compressões. d) Descreva, resumida e objetivamente, a 2ª etapa dessa sequência de RCP mencionada no item anterior. - A: abertura da via aérea, que pode ser feita com a inclinação da cabeça para trás e elevação do queixo (manobra de Chin-Lift) ou com a anteriorização da mandíbula (manobra de Jaw-Thrust). e) Descreva, resumida e objetivamente, a 3ª etapa dessa sequência de RCP mencionada no item anterior. - B: ventilação, que pode ser feita utilizando um dispositivo bolsa- válvula-máscara (ambu) ou uma máscara de bolso (pocket-mask), na frequência de 2 ventilações a cada 30 compressões. Importante observar se durante a ventilação existem sinais de permeabilidade aérea, como a expansibilidade torácica ou abdominal durante a ventilação.",
+  "stemHtml": "<p>Durante um evento esportivo, o médico responsável pelos atendimentos dos atletas é chamado para atender um competidor, que se encontra caído ao solo, inerte. É diagnosticada, de forma correta, uma parada cardiorrespiratória (PCR). Pergunta-se: a) Quais os sinais clínicos que devem ter sido considerados pelo médico para chegar a este diagnóstico?</p><p>- Principalmente, inconsciência (não responsivo), ausência de respiração (ou respiração anormal – “gasping”) e de pulso. b) Feito o diagnóstico, b1. Estando um desfibrilador externo automático (DEA) disponível, qual a providência preconizada para ser tomada pelo profissional, como passo anterior ao início dos procedimentos de ressuscitação cardiopulmonar (RCP) no atleta?<br>- Acionar serviço médico de urgência/emergência. b2. Tomada a providência do item anterior, o médico iniciou as manobras de RCP no atleta, conforme as atuais indicações por instituições que regem os respectivos protocolos dentro dessa área, como o International Liaison Committee on Resuscitation (ILCOR). Obedecendo a ordem de etapas a ser corretamente adotada, qual a sigla usada para designar esta sequência, e o que cada letra dessa sigla representa?<br>- CAB.<br>- C = “circulation” (compressões torácicas); A = “airway” (abertura de via aérea); B = “breath” (respiração; ventilação). c) Descreva, resumida e objetivamente, a 1ª etapa dessa sequência de RCP mencionada no item anterior.<br>- C: compressões torácicas em torno de 5 cm de profundidade, com retorno do tórax a cada compressão, num ritmo de 100-120/minuto; havendo possibilidade, trocar de socorrista a cada 2 minutos (ou antes, se cansado), para tentar manter a quantidade/qualidade das compressões. d) Descreva, resumida e objetivamente, a 2ª etapa dessa sequência de RCP mencionada no item anterior.<br>- A: abertura da via aérea, que pode ser feita com a inclinação da cabeça para trás e elevação do queixo (manobra de Chin-Lift) ou com a anteriorização da mandíbula (manobra de Jaw-Thrust). e) Descreva, resumida e objetivamente, a 3ª etapa dessa sequência de RCP mencionada no item anterior.<br>- B: ventilação, que pode ser feita utilizando um dispositivo bolsa- válvula-máscara (ambu) ou uma máscara de bolso (pocket-mask), na frequência de 2 ventilações a cada 30 compressões. Importante observar se durante a ventilação existem sinais de permeabilidade</p><p>aérea, como a expansibilidade torácica ou abdominal durante a ventilação.</p>",
+  "resposta": "",
+  "introHtml": "<p>Durante um evento esportivo, o médico responsável pelos atendimentos dos atletas é chamado para atender um competidor, que se encontra caído ao solo, inerte. É diagnosticada, de forma correta, uma parada cardiorrespiratória (PCR). Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais os sinais clínicos que devem ter sido considerados pelo médico para chegar a este diagnóstico? - Principalmente, inconsciência (não responsivo), ausência de respiração (ou respiração anormal – “gasping”) e de pulso.",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "Feito o diagnóstico, b1. Estando um desfibrilador externo automático (DEA) disponível, qual a providência preconizada para ser tomada pelo profissional, como passo anterior ao início dos procedimentos de ressuscitação cardiopulmonar (RCP) no atleta? - Acionar serviço médico de urgência/emergência. b2. Tomada a providência do item anterior, o médico iniciou as manobras de RCP no atleta, conforme as atuais indicações por instituições que regem os respectivos protocolos dentro dessa área, como o International Liaison Committee on Resuscitation (ILCOR). Obedecendo a ordem de etapas a ser corretamente adotada, qual a sigla usada para designar esta sequência, e o que cada letra dessa sigla representa? - CAB. - C = “circulation” (compressões torácicas); A = “airway” (abertura de via aérea); B = “breath” (respiração; ventilação).",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Descreva, resumida e objetivamente, a 1ª etapa dessa sequência de RCP mencionada no item anterior. - C: compressões torácicas em torno de 5 cm de profundidade, com retorno do tórax a cada compressão, num ritmo de 100-120/minuto; havendo possibilidade, trocar de socorrista a cada 2 minutos (ou antes, se cansado), para tentar manter a quantidade/qualidade das compressões.",
+    "r": ""
+   },
+   {
+    "l": "d",
+    "t": "Descreva, resumida e objetivamente, a 2ª etapa dessa sequência de RCP mencionada no item anterior. - A: abertura da via aérea, que pode ser feita com a inclinação da cabeça para trás e elevação do queixo (manobra de Chin-Lift) ou com a anteriorização da mandíbula (manobra de Jaw-Thrust).",
+    "r": ""
+   },
+   {
+    "l": "e",
+    "t": "Descreva, resumida e objetivamente, a 3ª etapa dessa sequência de RCP mencionada no item anterior. - B: ventilação, que pode ser feita utilizando um dispositivo bolsa- válvula-máscara (ambu) ou uma máscara de bolso (pocket-mask), na frequência de 2 ventilações a cada 30 compressões. Importante observar se durante a ventilação existem sinais de permeabilidade aérea, como a expansibilidade torácica ou abdominal durante a ventilação.",
+    "r": ""
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Avaliação · bioimpedância",
+  "aberta": true,
+  "stem": "Numa avaliação da composição corporal de um indivíduo, por bioimpedância elétrica, cuidados devem ser tomados com relação ao avaliado, para que as estimativas de “massa gorda” e de “massa magra” não apresentem distorções importantes nos resultados obtidos. Quanto a isso, responda as seguintes questões: a) Há a orientação de se pedir ao avaliado esvaziar a bexiga antes do exame. Que interferência no resultado a presença de uma bexiga cheia provocaria? - Lembrando que a musculatura tem um percentual de água próximo de 70%, facilitando a passagem da corrente elétrica emitida pelo aparelho (redução de impedância), a presença de uma região com muito líquido (bexiga cheia) também altera (reduz) a impedância à corrente, fazendo com que a leitura do equipamento “interprete” esta situação como uma região se comportando de forma mais próxima ao de tecidos com muito líquido, como o músculo, tendendo, por isso, a superestimar a massa magra deste avaliado. b) A ingestão de uma grande refeição próxima ao exame também é contraindicada. Que alteração isso traria nos resultados? Explique. - Grandes refeições, geralmente com componentes sólidos predominantes, causam aumento da impedância à corrente elétrica do equipamento, “simulando” tecidos com esse mesmo comportamento diante da corrente elétrica, como a massa gorda (que tem percentual baixo de água), tendendo, por isso, a superestimar a mesma. c) Outra orientação é para que não seja feito exercício físico em período próximo ao exame. Que alteração isso traria nos resultados? Explique. - Exercício físico, de forma geral, seguindo as orientações adequadas de realização, tende a provocar perda líquida (pela sudorese) sem uma significativa e concomitante perda proporcional de eletrólitos. Esta situação de maior concentração eletrolítica facilita a passagem da corrente, reduzindo a impedância, efeito também provocado pela musculatura, o que pode levar a uma leitura de superestimativa da massa magra do avaliado. d) Mulher com prótese de silicone nos seios teria interferência nos resultados? Explique. - O silicone é um mau condutor elétrico, com consequente aumento da impedância, comportamento que também ocorre com tecidos como a massa gorda, fazendo com que a leitura do equipamento tenda a superestimar a mesma, naquele avaliado.",
+  "stemHtml": "<p>Numa avaliação da composição corporal de um indivíduo, por bioimpedância elétrica, cuidados devem ser tomados com relação ao avaliado, para que as estimativas de “massa gorda” e de “massa magra” não apresentem distorções importantes nos resultados obtidos. Quanto a isso, responda as seguintes questões: a) Há a orientação de se pedir ao avaliado esvaziar a bexiga antes do exame. Que interferência no resultado a presença de uma bexiga cheia provocaria?<br>- Lembrando que a musculatura tem um percentual de água próximo de 70%, facilitando a passagem da corrente elétrica emitida pelo aparelho (redução de impedância), a presença de uma região com muito líquido (bexiga cheia) também altera (reduz) a impedância à corrente, fazendo com que a leitura do equipamento “interprete” esta situação como uma região se comportando de forma mais próxima ao de tecidos com muito líquido, como o músculo, tendendo, por isso, a superestimar a massa magra deste avaliado. b) A ingestão de uma grande refeição próxima ao exame também é contraindicada. Que alteração isso traria nos resultados? Explique.<br>- Grandes refeições, geralmente com componentes sólidos predominantes, causam aumento da impedância à corrente elétrica do equipamento, “simulando” tecidos com esse mesmo comportamento diante da corrente elétrica, como a massa gorda (que tem percentual baixo de água), tendendo, por isso, a superestimar a mesma. c) Outra orientação é para que não seja feito exercício físico em período próximo ao exame. Que alteração isso traria nos resultados? Explique.<br>- Exercício físico, de forma geral, seguindo as orientações adequadas de realização, tende a provocar perda líquida (pela sudorese) sem uma significativa e concomitante perda proporcional de eletrólitos. Esta situação de maior concentração eletrolítica facilita a passagem da corrente, reduzindo a impedância, efeito</p><p>também provocado pela musculatura, o que pode levar a uma leitura de superestimativa da massa magra do avaliado. d) Mulher com prótese de silicone nos seios teria interferência nos resultados? Explique.<br>- O silicone é um mau condutor elétrico, com consequente aumento da impedância, comportamento que também ocorre com tecidos como a massa gorda, fazendo com que a leitura do equipamento tenda a superestimar a mesma, naquele avaliado.</p>",
+  "resposta": "",
+  "introHtml": "<p>Numa avaliação da composição corporal de um indivíduo, por bioimpedância elétrica, cuidados devem ser tomados com relação ao avaliado, para que as estimativas de “massa gorda” e de “massa magra” não apresentem distorções importantes nos resultados obtidos. Quanto a isso, responda as seguintes questões:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Há a orientação de se pedir ao avaliado esvaziar a bexiga antes do exame. Que interferência no resultado a presença de uma bexiga cheia provocaria? - Lembrando que a musculatura tem um percentual de água próximo de 70%, facilitando a passagem da corrente elétrica emitida pelo aparelho (redução de impedância), a presença de uma região com muito líquido (bexiga cheia) também altera (reduz) a impedância à corrente, fazendo com que a leitura do equipamento “interprete” esta situação como uma região se comportando de forma mais próxima ao de tecidos com muito líquido, como o músculo, tendendo, por isso, a superestimar a massa magra deste avaliado.",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "A ingestão de uma grande refeição próxima ao exame também é contraindicada. Que alteração isso traria nos resultados? Explique. - Grandes refeições, geralmente com componentes sólidos predominantes, causam aumento da impedância à corrente elétrica do equipamento, “simulando” tecidos com esse mesmo comportamento diante da corrente elétrica, como a massa gorda (que tem percentual baixo de água), tendendo, por isso, a superestimar a mesma.",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Outra orientação é para que não seja feito exercício físico em período próximo ao exame. Que alteração isso traria nos resultados? Explique. - Exercício físico, de forma geral, seguindo as orientações adequadas de realização, tende a provocar perda líquida (pela sudorese) sem uma significativa e concomitante perda proporcional de eletrólitos. Esta situação de maior concentração eletrolítica facilita a passagem da corrente, reduzindo a impedância, efeito também provocado pela musculatura, o que pode levar a uma leitura de superestimativa da massa magra do avaliado.",
+    "r": ""
+   },
+   {
+    "l": "d",
+    "t": "Mulher com prótese de silicone nos seios teria interferência nos resultados? Explique. - O silicone é um mau condutor elétrico, com consequente aumento da impedância, comportamento que também ocorre com tecidos como a massa gorda, fazendo com que a leitura do equipamento tenda a superestimar a mesma, naquele avaliado.",
+    "r": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 16 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Problemas médicos<br>do atleta</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Diabetes, epilepsia, infecções, sintomas articulares e o atleta cansado</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Nem tudo que chega à clínica esportiva é lesão mecânica. O médico do esporte é, antes de tudo, um clínico: precisa manejar o diabético que treina, liberar (ou não) o epiléptico para o esporte, reconhecer a artrite que se disfarça de lesão de joelho, decidir o retorno após uma infecção e destrinchar a fadiga persistente. Resumo dos <strong style="font-weight:600">capítulos 48 a 52</strong> de Brukner &amp; Khan — Parte E, "Manejo dos problemas médicos".</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">5</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Quadros</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Diabetes, epilepsia, articulações, infecções e fadiga — cinco frentes clínicas.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Emergências</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Hipoglicemia, artrite séptica e ruptura esplênica — não podem passar.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Método</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">História e exame guiam a investigação — nunca rastreio "no escuro".</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · Parte E do livro</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O fio condutor da Parte E é o raciocínio clínico: <strong style="font-weight:600">história → exame → diferencial (comum / menos comum / não pode passar) → conduta</strong>. Aplica-se ao diabético (cap. 48), ao epiléptico (cap. 49), ao paciente com articulação inchada sem trauma (cap. 50), às infecções esportivas (cap. 51) e ao atleta cansado (cap. 52). Símbolos: CHO = carboidrato; URTI = infecção de vias aéreas superiores; RED-S = deficiência energética relativa no esporte; EBV = vírus Epstein-Barr.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Diabetes: exercício e controle glicêmico</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Hipoglicemia e ajuste de insulina/CHO</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Epilepsia e esporte</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Articulação inchada sem trauma</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Testes reumatológicos: quando e como ler</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Infecções: cutâneas, respiratórias e retorno</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Mononucleose e o baço</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>O atleta cansado — abordagem sistemática</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte E · caps. 48–52</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Manejo dos problemas médicos</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Diabetes mellitus · cap. 48</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Diabetes: exercício e controle glicêmico</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Insulina e exercício <strong style="font-weight:600">agem de forma cumulativa</strong>: ambos promovem transportadores GLUT4 e a captação de glicose pelo músculo. Por isso o diabético tipo 1 que treina tem menor necessidade de insulina — a redução pode chegar a <strong style="font-weight:600">30%</strong>. O controle glicêmico só melhora, porém, se a dieta e a dose de insulina forem ajustadas ao exercício; na ausência de atividade, mesmo por poucos dias, a sensibilidade aumentada começa a declinar.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A glicemia deve ser medida <strong style="font-weight:600">antes, durante (se prolongado) e depois</strong> de cada treino. A glicemia pré-exercício ideal no tipo 1 é <strong style="font-weight:600">6,6–10 mmol/L (120–180 mg/dL)</strong>. Com glicemia &gt;16,5 mmol/L (300 mg/dL) — ou &gt;11 mmol/L (200 mg/dL) com cetonas na urina — deve-se <strong style="font-weight:600">adiar o exercício</strong> e administrar insulina suplementar. O melhor horário para treinar é 1–2 horas após uma refeição, com a glicemia acima do jejum, porém não elevada.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="manejo glicemico no exercicio conforme a glicemia pre-treino">
+        <defs><marker id="mg" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Glicemia pré-treino → conduta (diabetes tipo 1)</text>
+        <!-- track -->
+        <rect x="40" y="40" width="540" height="26" rx="4" fill="#fafaf8" stroke="#e7e6e2"/>
+        <rect x="40" y="40" width="150" height="26" rx="4" fill="#fbefec" stroke="#f0d9d3"/>
+        <rect x="430" y="40" width="150" height="26" rx="4" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="115" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#c25646">&lt;5,5 (100)</text>
+        <text x="310" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#4e8a6b">5,5–16,5 (100–300)</text>
+        <text x="505" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#c25646">&gt;16,5 (300)</text>
+        <text x="40" y="84" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">mmol/L (mg/dL)</text>
+        <!-- three columns -->
+        <rect x="40" y="104" width="150" height="150" rx="6" fill="#fff" stroke="#c25646" stroke-width="1.2"/>
+        <text x="115" y="124" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Baixa</text>
+        <text x="115" y="146" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Lanche de CHO</text>
+        <text x="115" y="162" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">rápido antes</text>
+        <text x="115" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">(suco, glicose,</text>
+        <text x="115" y="194" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">fruta)</text>
+        <text x="115" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">risco de</text>
+        <text x="115" y="235" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">hipoglicemia</text>
+        <rect x="235" y="104" width="150" height="150" rx="6" fill="#fff" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="310" y="124" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#4e8a6b">Faixa-alvo</text>
+        <text x="310" y="146" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Treinar; ajustar</text>
+        <text x="310" y="162" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">CHO conforme</text>
+        <text x="310" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">intensidade e</text>
+        <text x="310" y="194" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">duração</text>
+        <text x="310" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">15–30 g CHO por</text>
+        <text x="310" y="235" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">meia hora vigorosa</text>
+        <rect x="430" y="104" width="150" height="150" rx="6" fill="#fff" stroke="#c25646" stroke-width="1.2"/>
+        <text x="505" y="124" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Alta</text>
+        <text x="505" y="146" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Adiar exercício;</text>
+        <text x="505" y="162" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">checar cetonas;</text>
+        <text x="505" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">dar insulina</text>
+        <text x="505" y="194" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">suplementar</text>
+        <text x="505" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">não treinar para</text>
+        <text x="505" y="235" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">"baixar" glicemia</text>
+        <text x="115" y="278" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">↑ hipoglicemia</text>
+        <text x="505" y="278" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">↑ cetoacidose</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Extremos da glicemia pré-treino são as duas armadilhas: baixa → hipoglicemia; alta com cetonas → cetoacidose. Valores conforme Tabela 48.1 de Brukner &amp; Khan.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Tipo de esforço</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Insulina pré-exercício</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Carboidrato</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Leve, 20–30 min<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">&lt;70% V̇O₂máx</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ajuste mínimo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">~15 g de CHO rápido antes</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Vigoroso, &lt;1 h<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">corrida, ciclismo, tênis</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reduzir <strong style="font-weight:600">~25%</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">15–30 g antes e a cada 30 min</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Extenuante, &gt;1 h<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">maratona, triatlo</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Reduzir <strong style="font-weight:600">30–80%</strong></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">~30 g (2 porções de fruta) a cada 30 min</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Após treino exaustivo, a insulina ainda deve ser <strong style="font-weight:600">reduzida em 25–50%</strong>, pois a sensibilidade fica aumentada por <strong style="font-weight:600">12–15 h</strong>. Ingerir CHO nos primeiros 30 min repõe glicogênio e previne a hipoglicemia tardia, que pode ocorrer até <strong style="font-weight:600">24 h</strong> depois. Injetar longe do músculo em atividade (ex.: abdome) reduz a absorção acelerada da insulina.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">tipo 2</strong>, controlado só com dieta, geralmente não há necessidade de ajuste. Quem usa hipoglicemiantes orais pode precisar reduzir a dose pela metade em dias de exercício prolongado. A <strong style="font-weight:600">sulfonilureia</strong> aumenta a insulina endógena e causa hipoglicemia — cuidado no exercício vigoroso; a <strong style="font-weight:600">metformina</strong> (biguanida) não aumenta a insulina e oferece menos risco.</p>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Complicações · cap. 48</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Hipoglicemia e cetoacidose</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">hipoglicemia</strong> (glicemia &lt;3,6 mmol/L [65 mg/dL]) é a maior preocupação no atleta com tipo 1. Excesso de insulina exógena bloqueia a produção hepática de glicose e aumenta a captação muscular. Os sintomas iniciais — sudorese, cefaleia, nervosismo, tremor e fome — podem se confundir com os do próprio esforço; se não corrigida, evolui para confusão, comportamento anormal, perda de consciência e convulsões.</p>
+
+    <div style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · hipoglicemia</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Ao <strong style="font-weight:600">primeiro sinal</strong>: CHO oral (comprimido de glicose, açúcar) ou solução glico-eletrolítica.</li>
+        <li style="margin-bottom:6px">Paciente <strong style="font-weight:600">semiconsciente ou inconsciente</strong>: glicose IV urgente — <strong style="font-weight:600">50 mL de solução a 50%</strong>.</li>
+        <li style="margin-bottom:0">Hipoglicemia <strong style="font-weight:600">noturna</strong> (suor noturno, pesadelos, cefaleia matinal) após treino vespertino: prevenir treinando mais cedo, reduzindo a insulina noturna ou ingerindo CHO complexo antes de dormir. Atenção: a desidratação pode ser confundida com hipoglicemia.</li>
+      </ul>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No outro extremo está a <strong style="font-weight:600">cetoacidose diabética</strong>. Com deficiência relativa de insulina e glicemia de 20–25 mmol/L (364–455 mg/dL) ou mais, o exercício vigoroso pode precipitá-la: a resposta contrarregulatória (glucagon, catecolaminas, GH, glicocorticoides) eleva ainda mais a glicose e falta insulina para conter a cetose. <strong style="font-weight:600">Regra de ouro: nunca usar o exercício para "baixar" a glicemia alta.</strong> Cetonas na urina confirmam hipoinsulinemia.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Esportes de <strong style="font-weight:600">alto risco</strong> (escalada, alpinismo, paraquedismo, mergulho) são ainda mais perigosos no diabético: um episódio hipoglicêmico com desatenção pode ser fatal. O diabético deve portar identificação, glicose de emergência e, se possível, treinar acompanhado.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Epilepsia · cap. 49</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Epilepsia e esporte</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A epilepsia afeta cerca de <strong style="font-weight:600">2%</strong> da população e, em três quartos dos casos, é diagnosticada antes dos 21 anos — coincidindo com os anos de prática esportiva. A regra geral é encorajadora: <strong style="font-weight:600">a atividade física regular é recomendada</strong>, e a maioria relata melhor controle das crises quando se exercita. Ocasionalmente (~10%, sobretudo epilepsia parcial sintomática com lesão estrutural) o exercício é gatilho — por isso cada caso é individual. Fatores que baixam o limiar convulsivo: privação de sono, álcool e drogas recreativas.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Contraindicação absoluta</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Relativa (com supervisão)</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Escalada em rocha; voo/asa-delta; tiro com pistola; mergulho autônomo; paraquedismo; automobilismo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Natação; tiro com arco; esqui cross-country; <em>backpacking</em>; ciclismo</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.5;color:#57564e;margin:-4px 0 14px;font-style:italic">Tabela 49.1 — Contraindicações ao esporte na epilepsia. Esportes de contato são permitidos com as salvaguardas habituais; a natação é liberada sob supervisão ("<em>buddy system</em>"), regra sensata para qualquer nadador.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="manejo da crise convulsiva no campo">
+        <defs><marker id="me" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Manejo de uma crise convulsiva — o que fazer e o que evitar</text>
+        <!-- fazer -->
+        <rect x="14" y="34" width="288" height="150" rx="6" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="30" y="56" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".1em" fill="#4e8a6b">FAZER</text>
+        <text x="30" y="80" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">1. Proteger o paciente de lesão.</text>
+        <text x="30" y="102" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">2. Observar de perto (início, fim,</text>
+        <text x="46" y="118" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">tipo) para descrever ao médico.</text>
+        <text x="30" y="140" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">3. Esperar: a crise termina sozinha</text>
+        <text x="46" y="156" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">(em geral &lt; 30 s).</text>
+        <text x="30" y="178" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">4. Depois: manejar como inconsciente</text>
+        <!-- nao fazer -->
+        <rect x="318" y="34" width="288" height="150" rx="6" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="334" y="56" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".1em" fill="#c25646">NÃO FAZER</text>
+        <text x="334" y="80" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">✕ Colocar colher/pano na boca.</text>
+        <text x="334" y="102" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">✕ Conter fisicamente o paciente.</text>
+        <text x="334" y="124" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">✕ Entrar em pânico — raramente</text>
+        <text x="350" y="140" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">a crise ameaça a vida.</text>
+        <text x="334" y="162" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">✕ Presumir que a duração aparente</text>
+        <text x="350" y="178" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">é a real (parece mais longa).</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Aplicar o ABC dos primeiros socorros no pós-ictal. Qualquer crise presenciada deve ser encaminhada ao neurologista.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Nem toda convulsão é epilepsia: <strong style="font-weight:600">convulsões concussivas</strong> (impacto) e a <strong style="font-weight:600">síncope convulsiva</strong> são fenômenos reflexos, benignos, sem descarga epiléptica.</li>
+        <li style="margin-bottom:6px">O diagnóstico apoia-se na <strong style="font-weight:600">história de testemunha</strong> + EEG; a sensibilidade do EEG sobe de 30% para 50% se feito em 24 h. MRI é o exame de imagem de escolha.</li>
+        <li style="margin-bottom:0">Atletas com epilepsia <strong style="font-weight:600">não têm maior taxa de lesão</strong> no esporte, e a participação não altera os níveis séricos da medicação.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Sintomas articulares · cap. 50</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Articulação inchada sem trauma</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">"Nem tudo que chega à clínica esportiva é medicina esportiva." Um corredor de 30 anos com <strong style="font-weight:600">derrame recorrente de joelho sem história convincente de trauma</strong> é o exemplo clássico: derrame é raro na dor patelofemoral e lesão meniscal sem trauma é incomum nessa idade. Mantenha <strong style="font-weight:600">índice de suspeição</strong> para doença articular inflamatória disfarçada de mecânica. Os sinais de alerta são <strong style="font-weight:600">dor, edema, calor, rubor, dor noturna e rigidez matinal proeminente</strong> — especialmente em crianças e adolescentes.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="comparacao entre artrite septica e artrite inflamatoria">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Monoartrite aguda — a bifurcação que não pode passar</text>
+        <!-- central joint -->
+        <rect x="250" y="30" width="120" height="40" rx="6" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="48" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">1 articulação</text>
+        <text x="310" y="63" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#1c1c1a">inchada, sem trauma</text>
+        <text x="310" y="88" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">ASPIRAÇÃO OBRIGATÓRIA</text>
+        <line x1="250" y1="70" x2="150" y2="110" stroke="#6e6e68" stroke-width="1.4"/>
+        <line x1="370" y1="70" x2="470" y2="110" stroke="#6e6e68" stroke-width="1.4"/>
+        <!-- septic -->
+        <rect x="14" y="112" width="286" height="126" rx="6" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="30" y="132" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#c25646">SÉPTICA — emergência</text>
+        <text x="30" y="153" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Febre, leucocitose, dor intensa</text>
+        <text x="30" y="171" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Risco: pós-punção, artrite prévia,</text>
+        <text x="46" y="187" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">diabetes, imunodepressão</text>
+        <text x="30" y="208" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Aspirar ANTES do antibiótico;</text>
+        <text x="46" y="224" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Gram + cultura do líquido/sangue</text>
+        <!-- inflammatory -->
+        <rect x="320" y="112" width="286" height="126" rx="6" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="336" y="132" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#4e8a6b">INFLAMATÓRIA / CRISTAL</text>
+        <text x="336" y="153" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Reativa, psoriásica, gota/pseudogota,</text>
+        <text x="352" y="169" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">espondilite periférica</text>
+        <text x="336" y="190" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Cristais na luz polarizada</text>
+        <text x="336" y="210" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">⚠ cristal pode dar febre e</text>
+        <text x="352" y="225" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">leucocitose — e coexistir com sepse</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A aspiração do líquido sinovial é mandatória na monoartrite aguda. Se há suspeita de artrite séptica, aspirar antes do antibiótico.</figcaption>
+    </figure>
+
+    <div style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · artrite séptica</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A artrite séptica é incomum na articulação normal, mas deve ser considerada em joints <strong style="font-weight:600">recém-aspiradas</strong> ou em pacientes com artrite, <strong style="font-weight:600">diabetes</strong> ou imunidade comprometida. A <strong style="font-weight:600">aspiração é obrigatória</strong> e deve preceder o antibiótico. Cuidado: a artropatia por cristais pode cursar com febre e leucocitose e <strong style="font-weight:600">mimetizar</strong> — ou coexistir com — a sepse.</p>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A história busca <strong style="font-weight:600">pistas extra-articulares</strong> que o atleta não menciona espontaneamente: psoríase e distrofia ungueal (artrite psoriásica), doença inflamatória intestinal (artrite enteropática), uretrite ou conjuntivite recentes (artrite reativa), história familiar de artrite. Dor lombar com <strong style="font-weight:600">rigidez matinal de ≥2 h que melhora com exercício</strong> sugere espondiloartropatia — padrão oposto ao da lombalgia mecânica. Radiografia simples raramente ajuda na apresentação aguda não traumática; a aspiração e a clínica é que decidem.</p>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Investigação · cap. 50</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Testes reumatológicos: quando e como ler</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A regra do capítulo é uma só: <strong style="font-weight:600">exames confirmam ou refutam uma hipótese clínica — não servem para rastreio "no escuro"</strong>. Pedir baterias em quem tem baixa probabilidade pré-teste gera falsos-positivos. O quadro abaixo mostra por que cada teste tem valor limitado isolado.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Teste</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que indica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Armadilha</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Fator reumatoide</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Positivo em ~80% da artrite reumatoide</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Até 5% de jovens sadios (15% em idosos) são positivos. Anti-CCP é mais específico.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">VHS</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reagente de fase aguda; &gt;100 mm/h sugere malignidade, sepse, vasculite</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Inespecífico; normal não exclui doença. Não serve como rastreio.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">FAN (ANA)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Quase 100% positivo no lúpus</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Positivo em muitas outras condições e em 15% dos idosos sadios. Não rastrear.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">HLA-B27</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Associado à espondilite (até 95%) e à artrite reativa axial (~70%)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">6–8% da população geral é positiva. Útil só na probabilidade pré-teste de 30–70%.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Ácido úrico</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Auxilia no diagnóstico de gota</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Cai na faixa normal em 40% das crises. Diagnóstico depende de cristais no líquido sinovial.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O diagnóstico de <strong style="font-weight:600">gota</strong> não se faz por "articulação inchada + ácido úrico alto" — depende da demonstração de <strong style="font-weight:600">cristais de urato</strong> no líquido sinovial sob luz polarizada. Da mesma forma, a espondiloartropatia é diagnóstico <strong style="font-weight:600">essencialmente clínico</strong>; a MRI detecta até 75% das sacroileítes precoces com radiografia normal.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Infecções · cap. 51</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Infecções: cutâneas, respiratórias e retorno</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O esporte facilita a transmissão: contato prolongado, compartilhamento de garrafas, suor e roupa oclusiva. As infecções <strong style="font-weight:600">cutâneas</strong> são mais comuns em atletas — virais (herpes, molusco, verrugas), bacterianas (impetigo, foliculite) e fúngicas (tinea). Nos esportes de contato, o herpes do lutador (<em>herpes gladiatorum</em>) e o impetigo têm <strong style="font-weight:600">regras estritas de afastamento</strong> (padrão NCAA para luta).</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Infecção</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Agente / quadro</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Retorno ao contato</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Herpes simples</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">HSV-1; vesículas dolorosas ± febre/mal-estar. Aciclovir oral no pródromo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sem sintoma sistêmico, sem lesão nova por 72 h, crostas firmes e aciclovir por 120 h (5 d); cobrir lesão não basta</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Impetigo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estafilo/estreptococo; crosta cor de mel. Tópico ou oral (flucloxacilina, cefalexina)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Antibiótico por 72 h e sem lesão nova por 48 h; cobrir todas as lesões</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Tinea / verrugas</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Tinea pedis/cruris (antifúngico tópico); HPV (crioterapia)</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Após tratamento; manter coberto até resolver</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Para as infecções <strong style="font-weight:600">respiratórias virais</strong>, a decisão de treinar segue o <strong style="font-weight:600">"neck check"</strong> (teste do pescoço): sintomas <strong style="font-weight:600">acima do pescoço</strong> (coriza, congestão, dor de garganta), sem febre — pode treinar leve/moderado, abaixo de 80% do V̇O₂máx. Sintomas <strong style="font-weight:600">abaixo do pescoço</strong> — febre, mal-estar, mialgia, tosse severa, sintomas gastrointestinais — contraindicam o treino até a normalização. O gatilho de febre &gt;38 °C ou FC de repouso &gt;10 bpm acima do normal deve suspender a atividade.</p>
+
+    <div style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · exercício com sintomas sistêmicos</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Exercício intenso <strong style="font-weight:600">durante uma infecção sistêmica</strong> associa-se a maior risco de <strong style="font-weight:600">exaustão térmica, síndrome de fadiga pós-viral e miocardite viral</strong>. Diante de febre e mialgia, o atleta não treina — a "curva J" de Nieman lembra que o treino intenso pode inclusive elevar a suscetibilidade a infecções (janela imunológica "aberta" após esforço &gt;1 h).</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Mononucleose · cap. 51</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Mononucleose e o baço</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Causada pelo <strong style="font-weight:600">vírus Epstein-Barr</strong>, a mononucleose infecciosa ("mono", febre glandular) incide mais na adolescência e no adulto jovem. O quadro típico do paciente de 15–19 anos: <strong style="font-weight:600">faringite exsudativa, linfadenopatia cervical e febre de 39–40 °C</strong>. A <strong style="font-weight:600">esplenomegalia ocorre em ~50%</strong> dos casos, com pico na 2ª–3ª semana. A confirmação é sorológica (anticorpos heterófilos — Monospot/Paul Bunnell, positivos na 2ª semana); em 10–15% que nunca positivam, medem-se anticorpos IgM/IgG específicos para EBV.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 200" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo de retorno ao esporte apos mononucleose e risco de ruptura esplenica">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mononucleose — retorno ao esporte e risco esplênico</text>
+        <!-- timeline axis -->
+        <line x1="40" y1="90" x2="580" y2="90" stroke="#e7e6e2" stroke-width="1.4"/>
+        <!-- risk zone shading (0-21 days) -->
+        <rect x="40" y="66" width="330" height="24" fill="#c25646" opacity="0.13"/>
+        <text x="205" y="58" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Janela de risco de ruptura esplênica</text>
+        <text x="205" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">maioria das rupturas ≤ 21 dias do início</text>
+        <!-- ticks -->
+        <circle cx="40" cy="90" r="4" fill="#1c1c1a"/><text x="40" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">início</text>
+        <circle cx="205" cy="90" r="4" fill="#c25646"/><text x="205" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">pico do baço (sem 2–3)</text>
+        <circle cx="370" cy="90" r="4" fill="#4e8a6b"/><text x="370" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">~21 dias</text>
+        <circle cx="580" cy="90" r="4" fill="#4e8a6b"/><text x="560" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">retorno</text>
+        <!-- green zone after 21d -->
+        <rect x="370" y="66" width="210" height="24" fill="#4e8a6b" opacity="0.12"/>
+        <text x="475" y="58" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Contato liberado após ~21 dias</text>
+        <text x="475" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">ainda há ligeiro risco tardio</text>
+        <!-- notes -->
+        <text x="40" y="150" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">• Repousar do esporte até os sintomas agudos cederem.</text>
+        <text x="40" y="170" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">• Evitar contato/colisão enquanto o baço estiver aumentado — muitos baços aumentados NÃO são palpáveis.</text>
+        <text x="40" y="190" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">• Ultrassom mede o baço, mas o tamanho normal varia muito entre indivíduos.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A maioria das rupturas esplênicas ocorre nos primeiros 21 dias — daí o retorno ao contato ser considerado após esse período.</figcaption>
+    </figure>
+
+    <div style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · ruptura esplênica</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Há relatos de <strong style="font-weight:600">ruptura esplênica na mononucleose</strong> — por isso esportes de contato e colisão devem ser <strong style="font-weight:600">evitados enquanto o baço estiver aumentado</strong>. O dilema é que <strong style="font-weight:600">muitos baços aumentados não são palpáveis</strong>; se palpável, está claramente aumentado. Como a maioria das rupturas acontece <strong style="font-weight:600">até 21 dias</strong> do início, há argumento para liberar o contato após esse prazo — lembrando que persiste um pequeno risco tardio.</p>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">O atleta cansado · cap. 52</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O atleta cansado — abordagem sistemática</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cansaço persistente com queda de desempenho é queixa frequente. O atleta em treino pesado distingue a fadiga "saudável" (reverte com 1–2 dias de descanso) da <strong style="font-weight:600">fadiga anormal</strong>, que persiste apesar do repouso. A abordagem é <strong style="font-weight:600">sistemática</strong>: história (grau, duração, relação com viroses/viagem), diário de treino, fatores psicológicos, diário alimentar, exame físico completo e exames de rotina (urina; hemograma com esfregaço, ferro/ferritina/receptor de transferrina, B12/folato, TSH).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 330" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="algoritmo de investigacao do atleta cansado por categorias de causa">
+        <defs><marker id="mt" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Atleta cansado — mapa de causas (Tabela 52.1)</text>
+        <!-- center -->
+        <ellipse cx="310" cy="60" rx="120" ry="30" fill="#1c1c1a"/>
+        <text x="310" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#fafaf8">Fadiga persistente</text>
+        <text x="310" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c9c6bd">história + exame + exames</text>
+        <!-- COMUM -->
+        <rect x="14" y="120" width="188" height="196" rx="6" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="30" y="140" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#4e8a6b">COMUM</text>
+        <text x="30" y="162" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Overtraining</text>
+        <text x="30" y="180" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Virose / URTI</text>
+        <text x="30" y="198" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Mononucleose</text>
+        <text x="30" y="216" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">CHO insuficiente</text>
+        <text x="30" y="234" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Depleção de ferro</text>
+        <text x="30" y="252" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Proteína insuficiente</text>
+        <text x="30" y="270" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Sono insuficiente</text>
+        <text x="30" y="288" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Desidratação</text>
+        <text x="30" y="306" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Asma / EIA</text>
+        <!-- MENOS COMUM -->
+        <rect x="216" y="120" width="188" height="196" rx="6" fill="#edf0fc" stroke="#d3dcf7"/>
+        <text x="232" y="140" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#3b5bdb">MENOS COMUM</text>
+        <text x="232" y="162" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Fadiga crônica (CFS)</text>
+        <text x="232" y="180" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Anemia</text>
+        <text x="232" y="198" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Def. Mg / Zn / vit. B</text>
+        <text x="232" y="216" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Alergia / jet lag</text>
+        <text x="232" y="234" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Estresse / ansiedade</text>
+        <text x="232" y="252" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Depressão</text>
+        <text x="232" y="270" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Medicações</text>
+        <text x="248" y="288" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">(β-bloq., anti-histamínico)</text>
+        <text x="232" y="306" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Espondiloartropatia</text>
+        <!-- NAO PODE PASSAR -->
+        <rect x="418" y="120" width="188" height="196" rx="6" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="434" y="140" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#c25646">NÃO PODE PASSAR</text>
+        <text x="434" y="162" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Hipotireoidismo</text>
+        <text x="434" y="180" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Malignidade</text>
+        <text x="434" y="198" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Cardíaco (endocardite,</text>
+        <text x="450" y="214" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">insuf. cardíaca)</text>
+        <text x="434" y="232" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Diabetes</text>
+        <text x="434" y="250" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Insuf. renal</text>
+        <text x="434" y="268" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Hepatite / HIV / malária</text>
+        <text x="434" y="286" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Transtorno alimentar</text>
+        <text x="434" y="304" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Gravidez</text>
+        <line x1="240" y1="90" x2="120" y2="118" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt)"/>
+        <line x1="310" y1="90" x2="310" y2="118" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt)"/>
+        <line x1="380" y1="90" x2="500" y2="118" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt)"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">As causas mais prováveis são overtraining, virose e deficiência de ferro; mas hipotireoidismo, causas cardíacas e malignidade "não podem passar".</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">síndrome do overtraining</strong> é um distúrbio neuroendócrino por fadiga acumulada com recuperação inadequada. Distingue-se do <strong style="font-weight:600">overreaching</strong> (transitório, resolve em ~2 semanas) — o overtraining leva meses ou anos. Os únicos parâmetros consistentemente associados são: queda de desempenho, fadiga alta persistente, <strong style="font-weight:600">redução da FC máxima (5–10 bpm)</strong>, mudanças no limiar de lactato, alterações neuroendócrinas (noradrenalina de repouso elevada) e distúrbios do sono. Não há teste único: o melhor monitor é o <strong style="font-weight:600">autorregistro diário</strong> (fadiga, sono, dor muscular, irritabilidade, PSE).</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">depleção de ferro</strong> causa fadiga mesmo <em>antes</em> da anemia franca, pelo papel do ferro no metabolismo muscular. Consideram-se reduzidas as reservas com <strong style="font-weight:600">ferritina &lt;30 µg/L em mulheres, &lt;50 µg/L em homens</strong> e/ou receptor de transferrina &gt;2,4 mg/L. Mulheres endurance que comem pouca carne vermelha são o grupo de maior risco.</p>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Diabetes:</strong> insulina + exercício são cumulativos (↓ até 30% da dose). Medir glicemia sempre; alvo pré-treino 6,6–10 mmol/L. Nunca exercitar para "baixar" glicemia alta.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Hipoglicemia:</strong> primeiro sinal → CHO oral; inconsciente → 50 mL de glicose 50% IV. Tardia até 24 h após.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Epilepsia:</strong> exercício recomendado; contato liberado. Absolutas: escalada, mergulho, automobilismo, altura. Na crise: proteger, observar, não conter nem pôr nada na boca.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Articulação inchada sem trauma:</strong> pensar em inflamatório. Monoartrite aguda → aspirar (antes do antibiótico se suspeita de séptica). Cristal pode mimetizar sepse.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Testes reumatológicos</strong> confirmam/refutam — não rastreiam. Gota = cristais no líquido, não úrico alto.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Infecções:</strong> "neck check" — sintoma acima do pescoço treina leve; abaixo (febre/mialgia) não treina (risco de miocardite). Herpes/impetigo têm regras de afastamento.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Mononucleose (EBV):</strong> esplenomegalia em ~50%; risco de ruptura esplênica — evitar contato até baço normal; maioria das rupturas ≤21 dias.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">08</span><span><strong style="font-weight:600">Atleta cansado:</strong> overtraining, virose e ferro são o topo da lista; excluir hipotireoidismo, cardíaco e malignidade. Overtraining ↓ FC máx; ferritina &lt;30/50 µg/L.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Vistos os problemas médicos "internos", o <strong style="font-weight:600">Capítulo 17</strong> leva o atleta para fora: o <strong style="font-weight:600">exercício em ambientes extremos</strong> — calor e desidratação (intermação, colapso associado ao exercício, cãibras, hiponatremia), frio e altitude.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 48 — The Diabetic Athlete.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 49 — The Athlete with Epilepsy.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 50 — Joint-Related Symptoms without Acute Injury.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 51 — Common Sports-Related Infections.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 52 — The Tired Athlete.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 16 — Problemas médicos do atleta</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

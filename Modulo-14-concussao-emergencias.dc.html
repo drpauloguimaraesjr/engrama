@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 14 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Concussão e emergências<br>no esporte</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Reconhecer, estabilizar e retornar com segurança</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O módulo que fecha o curso trata do ambiente agudo — o campo, a quadra, a pista — onde decisões de segundos definem desfechos. Reúne a concussão relacionada ao esporte (da cascata neurometabólica ao retorno gradual), as emergências cardiovasculares (parada súbita, <em>commotio cordis</em>), as emergências ambientais e metabólicas e o plano de ação de emergência. Construído a partir de consensos consolidados — Consenso Internacional de Concussão no Esporte e diretrizes de RCP (AHA/ILCOR).</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">6</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Retorno</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Etapas do return-to-sport — cada uma ≥24 h e sem sintomas.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Elos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">A cadeia de sobrevivência: reconhecer, RCP, desfibrilar, SAV.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Regra</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Na dúvida, tire de jogo — sem retorno no mesmo dia.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este módulo integra o curso no ponto agudo: a <strong style="font-weight:600">prevenção</strong> vista no <strong style="font-weight:600">M4</strong> (avaliação e triagem pré-participação, rastreio cardiovascular) reaparece como plano de ação em campo; o <strong style="font-weight:600">retorno gradual</strong> do <strong style="font-weight:600">M13</strong> (reabilitação e return-to-sport) ganha aqui sua versão neurológica; e a intermação conecta-se diretamente ao <strong style="font-weight:600">M11</strong> (termorregulação). Símbolos: SRC = concussão relacionada ao esporte; RCP = reanimação cardiopulmonar; DEA = desfibrilador externo automático; PCEs = parada cardíaca súbita; PAE = plano de ação de emergência.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Concussão: a cascata neurometabólica</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Reconhecimento em campo e SCAT</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Manejo e retorno gradual</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Complicações da concussão</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Emergências cardiovasculares</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Emergências ambientais e metabólicas</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Medicina de eventos e o PAE</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c25646;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O ambiente agudo do esporte</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fisiopatologia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Concussão: a cascata neurometabólica</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">concussão relacionada ao esporte (SRC)</strong> é uma lesão cerebral traumática leve induzida por <strong style="font-weight:600">forças biomecânicas</strong> — um impacto direto na cabeça ou uma força transmitida ao crânio por outra parte do corpo. Não é uma lesão estrutural visível em exames de imagem convencionais, mas sim um distúrbio <strong style="font-weight:600">funcional</strong>: as membranas neuronais são estiradas e despolarizam de forma abrupta.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O evento desencadeia uma <strong style="font-weight:600">cascata neurometabólica</strong>: fluxo iônico descontrolado (saída de potássio, entrada de cálcio e sódio), <strong style="font-weight:600">liberação maciça de glutamato</strong>, hiperativação das bombas Na⁺/K⁺-ATPase que consomem ATP, uma <strong style="font-weight:600">crise energética</strong> (hiperglicólise seguida de depressão metabólica) e, ao mesmo tempo, <strong style="font-weight:600">redução do fluxo sanguíneo cerebral</strong>. O descompasso entre a demanda energética elevada e a oferta reduzida cria uma <strong style="font-weight:600">janela de vulnerabilidade</strong> — de dias a semanas — em que um segundo impacto pode ser catastrófico.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ponto capital para a prova e para a beira do campo: <strong style="font-weight:600">nem sempre há perda de consciência</strong>. A maioria das concussões ocorre <em>sem</em> apagamento — o que torna o reconhecimento de sinais sutis a competência mais importante do médico de esporte.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cascata neurometabólica da concussão do impacto à crise energética">
+        <defs>
+          <marker id="mn1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+          <marker id="mn2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Da força biomecânica à crise energética — a cascata da SRC</text>
+        <!-- impact -->
+        <rect x="10" y="40" width="112" height="52" fill="#c25646" stroke="#a53b32" stroke-width="1.2"/>
+        <text x="66" y="62" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">Força</text>
+        <text x="66" y="77" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">biomecânica</text>
+        <!-- ion flux -->
+        <rect x="152" y="40" width="120" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="212" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Fluxo iônico</text>
+        <text x="212" y="77" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">K⁺ sai · Ca²⁺/Na⁺ entram</text>
+        <!-- glutamate -->
+        <rect x="302" y="40" width="120" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="362" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Glutamato</text>
+        <text x="362" y="77" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">liberação maciça</text>
+        <!-- pumps -->
+        <rect x="452" y="40" width="120" height="52" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="512" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Bombas Na⁺/K⁺</text>
+        <text x="512" y="77" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">consomem ATP</text>
+        <!-- row 2 -->
+        <rect x="452" y="150" width="120" height="52" fill="#c25646" stroke="#a53b32" stroke-width="1.2"/>
+        <text x="512" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">Crise</text>
+        <text x="512" y="186" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">energética</text>
+        <rect x="302" y="150" width="120" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="362" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">↓ Fluxo sanguíneo</text>
+        <text x="362" y="186" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">cerebral</text>
+        <rect x="112" y="150" width="150" height="52" fill="#1c1c1a"/>
+        <text x="187" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fafaf8">Janela de</text>
+        <text x="187" y="186" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fafaf8">vulnerabilidade</text>
+        <!-- arrows row1 -->
+        <line x1="122" y1="66" x2="150" y2="66" stroke="#c25646" stroke-width="1.6" marker-end="url(#mn1)"/>
+        <line x1="272" y1="66" x2="300" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mn2)"/>
+        <line x1="422" y1="66" x2="450" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mn2)"/>
+        <!-- down to crise -->
+        <line x1="512" y1="92" x2="512" y2="148" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mn2)"/>
+        <!-- crise to CBF -->
+        <line x1="452" y1="176" x2="424" y2="176" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mn2)"/>
+        <!-- CBF to janela -->
+        <line x1="302" y1="176" x2="264" y2="176" stroke="#c25646" stroke-width="1.6" marker-end="url(#mn1)"/>
+        <!-- descriptor -->
+        <text x="10" y="240" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Demanda energética alta (bombas iônicas) + oferta reduzida (↓ fluxo) = descompasso metabólico.</text>
+        <text x="10" y="258" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Enquanto durar a janela, um novo trauma encontra um cérebro fragilizado — daí a regra do afastamento.</text>
+        <text x="10" y="284" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#a53b32">Nem sempre há perda de consciência — a maioria das SRC ocorre sem apagamento.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A cascata é funcional, não estrutural: a TC/RM habitual costuma ser normal.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Concussão é diagnóstico <strong style="font-weight:600">clínico</strong>: a neuroimagem serve para excluir lesão estrutural grave (hematoma), não para confirmar a SRC. Perda de consciência <strong style="font-weight:600">não</strong> é obrigatória nem indica gravidade proporcional.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Reconhecimento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Reconhecimento em campo e SCAT</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O reconhecimento imediato é a etapa que mais reduz risco. Os sinais e sintomas variam e podem surgir com atraso: <strong style="font-weight:600">confusão</strong>, <strong style="font-weight:600">amnésia</strong> (peri e retrógrada), <strong style="font-weight:600">cefaleia</strong>, <strong style="font-weight:600">tontura</strong>, alterações <strong style="font-weight:600">visuais</strong> e de <strong style="font-weight:600">equilíbrio</strong>, além de lentidão, irritabilidade e "não se sentir bem". Sinais de alerta visíveis — convulsão, postura tônica, incoordenação, olhar vago — impõem afastamento imediato.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A avaliação estruturada usa as ferramentas <strong style="font-weight:600">SCAT (SCAT5/SCAT6)</strong> — <em>Sport Concussion Assessment Tool</em> — e sua versão de reconhecimento imediato à beira do campo. A regra de ouro é inequívoca: <strong style="font-weight:600">"na dúvida, tire de jogo"</strong>, e não há <strong style="font-weight:600">retorno ao jogo no mesmo dia</strong> para atleta com SRC suspeita ou confirmada.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Domínio</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinais / sintomas típicos</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Como avaliar (SCAT)</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Cognitivo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Confusão, amnésia, resposta lenta, desorientação</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Perguntas de Maddocks; orientação; memória imediata e tardia</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Somático</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Cefaleia, tontura, náusea, fotofobia, fonofobia</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Escala de sintomas (intensidade × número)</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Vestíbulo-ocular</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Alterações visuais, desequilíbrio, instabilidade</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Equilíbrio (mBESS); rastreio vestíbulo-ocular</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Sinais de alerta</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Convulsão, postura tônica, olhar vago, incoordenação</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Reconhecimento imediato → afastar sem testar</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O SCAT é ferramenta de <strong style="font-weight:600">apoio</strong>, não substitui o julgamento clínico e perde sensibilidade poucos dias após o trauma. Uma pontuação "normal" <strong style="font-weight:600">não</strong> libera o atleta se a suspeita clínica persiste. Sem retorno ao jogo no mesmo dia — regra sem exceção no esporte competitivo.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Manejo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Manejo e retorno gradual</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O manejo moderno abandonou o repouso absoluto prolongado. Recomenda-se um <strong style="font-weight:600">repouso relativo inicial breve</strong> (cerca de 24–48 h), seguido de reintrodução progressiva de atividade sub-limiar de sintomas. O retorno se dá em dois eixos paralelos: <strong style="font-weight:600">return-to-learn</strong> (retorno ao aprendizado/trabalho cognitivo) e <strong style="font-weight:600">return-to-sport</strong> (retorno ao esporte).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A escada de retorno ao esporte tem <strong style="font-weight:600">~6 etapas</strong>. A regra que governa a progressão: <strong style="font-weight:600">cada etapa dura no mínimo 24 h</strong> e o atleta só avança se permanecer <strong style="font-weight:600">sem sintomas</strong>. Se surgirem sintomas, recua-se um degrau. A liberação para contato (etapa 5) exige autorização médica formal.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada do retorno gradual ao esporte em seis etapas de pelo menos vinte e quatro horas cada">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Escada de return-to-sport — 6 etapas, cada uma ≥24 h e sem sintomas</text>
+        <!-- steps drawn as ascending blocks -->
+        <!-- step 1 -->
+        <rect x="20" y="250" width="94" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="67" y="268" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">Etapa 1</text>
+        <text x="67" y="282" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">Ativ. leve diária</text>
+        <!-- step 2 -->
+        <rect x="118" y="210" width="94" height="80" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="165" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">Etapa 2</text>
+        <text x="165" y="242" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">Exercício</text>
+        <text x="165" y="255" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">aeróbio leve</text>
+        <!-- step 3 -->
+        <rect x="216" y="170" width="94" height="120" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="263" y="188" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">Etapa 3</text>
+        <text x="263" y="202" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">Exercícios</text>
+        <text x="263" y="215" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">específicos</text>
+        <!-- step 4 -->
+        <rect x="314" y="130" width="94" height="160" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="361" y="148" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">Etapa 4</text>
+        <text x="361" y="162" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">Treino sem</text>
+        <text x="361" y="175" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#1c1c1a">contato</text>
+        <!-- step 5 -->
+        <rect x="412" y="90" width="94" height="200" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="459" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">Etapa 5</text>
+        <text x="459" y="122" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">Treino com</text>
+        <text x="459" y="135" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">contato</text>
+        <text x="459" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">liberação médica</text>
+        <!-- step 6 -->
+        <rect x="510" y="50" width="94" height="240" fill="#4e8a6b" stroke="#40563a" stroke-width="1.3"/>
+        <text x="557" y="68" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#eaf0e6">Etapa 6</text>
+        <text x="557" y="82" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#fff">Retorno</text>
+        <text x="557" y="95" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#fff">ao jogo</text>
+        <!-- baseline -->
+        <line x1="20" y1="290" x2="604" y2="290" stroke="#1c1c1a" stroke-width="1.4"/>
+        <!-- progression arrow -->
+        <text x="312" y="312" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">avança só sem sintomas · recua um degrau se sintomas retornarem · mínimo ~1 semana no total</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Progressão condicional: o tempo mínimo é a soma dos degraus, mas o gatilho de avanço é a ausência de sintomas.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A altura de cada degrau representa a carga crescente — de atividade leve diária ao retorno pleno ao jogo.</li>
+        <li style="margin-bottom:6px">O <strong style="font-weight:600">return-to-learn</strong> deve preceder ou acompanhar o esportivo: pensar deve estar tolerável antes de correr risco de contato.</li>
+        <li style="margin-bottom:0">A passagem para contato (etapa 5, azul) exige <strong style="font-weight:600">liberação médica</strong> formal — ecoa o return-to-sport do M13.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Complicações</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Complicações da concussão</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A justificativa fisiológica para o afastamento está nas complicações. A <strong style="font-weight:600">síndrome do segundo impacto</strong> é rara e catastrófica: um segundo trauma na janela de vulnerabilidade desencadeia perda súbita da autorregulação vascular e <strong style="font-weight:600">edema cerebral difuso</strong> maligno, com altíssima mortalidade — descrita sobretudo em atletas jovens.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Mais frequentes são os <strong style="font-weight:600">sintomas persistentes pós-concussão</strong> (cefaleia, tontura, dificuldade de concentração, alterações do humor e do sono por semanas a meses). A longo prazo, a <strong style="font-weight:600">exposição repetida</strong> a impactos cranianos associa-se à <strong style="font-weight:600">encefalopatia traumática crônica (ETC)</strong> — uma tauopatia neurodegenerativa, hoje diagnosticada de forma definitiva apenas <em>post mortem</em>.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">síndrome do segundo impacto</strong> é o argumento fisiológico do "sem retorno no mesmo dia": rara, mas frequentemente fatal.</li>
+        <li style="margin-bottom:6px">Sintomas <strong style="font-weight:600">persistentes</strong> pedem abordagem multidisciplinar (vestibular, cervical, visual, humor/sono), não apenas repouso.</li>
+        <li style="margin-bottom:0">A <strong style="font-weight:600">ETC</strong> desloca o foco da concussão isolada para a <strong style="font-weight:600">carga cumulativa</strong> de impactos — a prevenção do M4 é a defesa de longo prazo.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cardiovascular</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Emergências cardiovasculares</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">parada cardíaca súbita</strong> é a principal causa de morte súbita em atletas durante o exercício. A resposta organiza-se pela <strong style="font-weight:600">cadeia de sobrevivência</strong>: reconhecer a parada e acionar a emergência → iniciar <strong style="font-weight:600">RCP precoce</strong> de alta qualidade → aplicar <strong style="font-weight:600">desfibrilação precoce</strong> (DEA) → transferir para o suporte avançado de vida (SAV). Cada elo perdido reduz drasticamente a sobrevida — a cada minuto sem desfibrilação, a chance cai de forma acentuada.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600"><em>commotio cordis</em></strong> é uma causa específica no esporte: um impacto precordial de baixa energia (bola, disco, cotovelo) que cai sobre uma <strong style="font-weight:600">janela elétrica vulnerável</strong> do ciclo cardíaco (ramo ascendente da onda T) e deflagra <strong style="font-weight:600">fibrilação ventricular</strong> em um coração estruturalmente normal. O tratamento é o mesmo: RCP e desfibrilação imediatas. Por isso, o <strong style="font-weight:600">DEA em locais esportivos</strong> e um plano de acesso rápido são exigências, não luxo.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 220" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cadeia de sobrevivência com quatro elos: reconhecer e acionar, RCP precoce, desfibrilação precoce e suporte avançado de vida">
+        <defs>
+          <marker id="mc1" markerWidth="10" markerHeight="10" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.7"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A cadeia de sobrevivência — 4 elos, e o tempo é o inimigo</text>
+        <!-- link 1 -->
+        <circle cx="80" cy="100" r="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.6"/>
+        <text x="80" y="90" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">1</text>
+        <text x="80" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">Reconhecer</text>
+        <text x="80" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">e acionar</text>
+        <!-- link 2 -->
+        <circle cx="235" cy="100" r="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.6"/>
+        <text x="235" y="90" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">2</text>
+        <text x="235" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">RCP</text>
+        <text x="235" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#1c1c1a">precoce</text>
+        <!-- link 3 -->
+        <circle cx="390" cy="100" r="42" fill="#c25646" stroke="#a53b32" stroke-width="1.6"/>
+        <text x="390" y="90" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#fff">3</text>
+        <text x="390" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#fff">Desfibrilar</text>
+        <text x="390" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8.5" fill="#f3d9d6">DEA precoce</text>
+        <!-- link 4 -->
+        <circle cx="545" cy="100" r="42" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="1.6"/>
+        <text x="545" y="90" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#fafaf8">4</text>
+        <text x="545" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#fafaf8">SAV</text>
+        <text x="545" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8.5" fill="#c9c6bd">suporte avançado</text>
+        <!-- arrows -->
+        <line x1="126" y1="100" x2="188" y2="100" stroke="#c25646" stroke-width="1.8" marker-end="url(#mc1)"/>
+        <line x1="281" y1="100" x2="343" y2="100" stroke="#c25646" stroke-width="1.8" marker-end="url(#mc1)"/>
+        <line x1="436" y1="100" x2="498" y2="100" stroke="#c25646" stroke-width="1.8" marker-end="url(#mc1)"/>
+        <text x="310" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Commotio cordis: impacto precordial na janela vulnerável da onda T → fibrilação ventricular.</text>
+        <text x="310" y="200" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#a53b32">Coração normal · o mesmo tratamento: RCP + desfibrilação sem demora.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A força da cadeia é a do seu elo mais fraco: RCP e DEA precoces são os que mais salvam.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No <em>commotio cordis</em>, o coração é <strong style="font-weight:600">estruturalmente normal</strong> — o ritmo é fibrilação ventricular deflagrada pelo <strong style="font-weight:600">timing</strong> do impacto sobre a onda T. O determinante da sobrevida é o <strong style="font-weight:600">tempo até a desfibrilação</strong>, o que justifica o DEA acessível em instalações esportivas (rastreio pré-participação: M4).</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Ambientais e metabólicas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Emergências ambientais e metabólicas</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Nem toda emergência é traumática ou cardíaca. O <strong style="font-weight:600">colapso associado ao exercício</strong> é comum ao fim de provas de resistência — na maioria dos casos benigno (hipotensão postural pós-esforço), mas exige triagem para excluir causas graves. O fluxograma abaixo aplica o <strong style="font-weight:600">ABC</strong> e depois discrimina as causas específicas por sinal-guia.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 380" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma de triagem de emergência em campo aplicando ABC e depois causas específicas">
+        <defs>
+          <marker id="mf1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+          <marker id="mf2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Triagem em campo — primeiro o ABC, depois a causa específica</text>
+        <!-- atleta caído -->
+        <rect x="234" y="30" width="152" height="38" fill="#1c1c1a"/>
+        <text x="310" y="54" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fafaf8">Atleta caído / colapso</text>
+        <!-- ABC + segurança -->
+        <rect x="214" y="90" width="192" height="46" fill="#c25646" stroke="#a53b32" stroke-width="1.2"/>
+        <text x="310" y="110" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">Segurança · Consciência · ABC</text>
+        <text x="310" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3d9d6">Via aérea · Respiração · Circulação</text>
+        <line x1="310" y1="68" x2="310" y2="88" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <!-- branch: parada -->
+        <rect x="24" y="160" width="150" height="44" fill="#fff" stroke="#c25646" stroke-width="1.4"/>
+        <text x="99" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Sem pulso / não responde</text>
+        <text x="99" y="195" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">→ RCP + DEA (cadeia)</text>
+        <path d="M230,120 C150,130 110,140 105,158" fill="none" stroke="#c25646" stroke-width="1.5" marker-end="url(#mf2)"/>
+        <!-- branch: respira, avaliar sinal-guia -->
+        <rect x="196" y="160" width="228" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="184" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Respira com pulso → sinal-guia</text>
+        <line x1="310" y1="136" x2="310" y2="158" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <!-- trauma cervical -->
+        <rect x="446" y="160" width="150" height="44" fill="#fff" stroke="#3b5bdb" stroke-width="1.4"/>
+        <text x="521" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Suspeita raquimedular</text>
+        <text x="521" y="195" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">→ imobilização cervical</text>
+        <path d="M390,120 C470,130 510,140 515,158" fill="none" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <!-- specific causes row -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="20" y="234" width="138" height="52" fill="#fff" stroke="#c25646" stroke-width="1.2"/>
+          <text x="89" y="253" text-anchor="middle" font-size="10.5" font-weight="600" fill="#c25646">Intermação</text>
+          <text x="89" y="267" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">T° central ↑, SNC alterado</text>
+          <text x="89" y="279" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#a53b32">resfriar ANTES de transportar</text>
+
+          <rect x="166" y="234" width="138" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="235" y="253" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1c1a">Hiponatremia</text>
+          <text x="235" y="267" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">excesso de água, náusea,</text>
+          <text x="235" y="279" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">confusão · NÃO dar líquidos</text>
+
+          <rect x="312" y="234" width="138" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="381" y="253" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1c1a">Hipoglicemia</text>
+          <text x="381" y="267" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">sudorese, confusão</text>
+          <text x="381" y="279" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">→ glicose se consciente</text>
+
+          <rect x="458" y="234" width="138" height="52" fill="#fff" stroke="#c25646" stroke-width="1.2"/>
+          <text x="527" y="253" text-anchor="middle" font-size="10.5" font-weight="600" fill="#c25646">Anafilaxia /</text>
+          <text x="527" y="266" text-anchor="middle" font-size="10.5" font-weight="600" fill="#c25646">broncoespasmo</text>
+          <text x="527" y="279" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#a53b32">→ adrenalina IM / broncodilatador</text>
+        </g>
+        <line x1="99" y1="204" x2="95" y2="232" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mf1)"/>
+        <line x1="270" y1="200" x2="240" y2="232" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mf1)"/>
+        <line x1="350" y1="200" x2="381" y2="232" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mf1)"/>
+        <line x1="490" y1="200" x2="520" y2="232" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mf1)"/>
+        <!-- footer -->
+        <text x="310" y="318" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Colapso associado ao exercício: em geral benigno (hipotensão postural), mas trate como grave até excluir causas acima.</text>
+        <text x="310" y="344" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#a53b32">Intermação — resfriar antes de transportar (cool first, transport second) · elo com o M11 (termorregulação).</text>
+        <text x="310" y="362" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">Suspeita raquimedular — imobilizar coluna cervical, não remover capacete sem protocolo.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O ABC vem sempre primeiro; o sinal-guia (temperatura, glicemia, sódio, via aérea) direciona a causa.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Intermação (heat stroke):</strong> a conduta que salva é <strong style="font-weight:600">resfriar antes de transportar</strong> — imersão em água gelada no local reduz a mortalidade (M11).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Hiponatremia associada ao exercício:</strong> causada por excesso de água; <strong style="font-weight:600">não</strong> se corrige oferecendo mais líquido hipotônico — pode agravar o edema cerebral.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Trauma raquimedular:</strong> na dúvida, imobilize a coluna cervical e mova em bloco; a via aérea tem prioridade, mas com proteção cervical.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Organização</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Medicina de eventos e o PAE</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O desfecho de uma emergência é decidido <strong style="font-weight:600">antes</strong> dela acontecer — na preparação. O <strong style="font-weight:600">plano de ação de emergência (PAE)</strong> é o documento que define, por escrito e ensaiado, quem faz o quê: cobertura médica dimensionada, papéis atribuídos, localização dos equipamentos (com destaque para o <strong style="font-weight:600">DEA</strong>), rotas de acesso da ambulância, comunicação e o hospital de referência.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Em <strong style="font-weight:600">eventos de massa</strong> (maratonas, grandes torneios), soma-se a <strong style="font-weight:600">triagem</strong> de múltiplas vítimas e a distribuição de postos médicos ao longo do percurso. O princípio operacional: treinar o time, checar o material e conhecer o caminho até o transporte antes do apito inicial.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componente do PAE</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que definir antes do evento</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Cobertura e papéis</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Equipe dimensionada ao risco; líder de emergência e funções atribuídas.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Equipamentos essenciais</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">DEA</strong>, via aérea, prancha e colar cervical, imersão para resfriamento, adrenalina, glicose.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Comunicação</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Como acionar o SME; rádios/telefones; frase-código; contato com o hospital.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Transporte</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Rotas de acesso e saída da ambulância; ponto de encontro; hospital de referência.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Triagem em massa</td><td style="padding:7px 10px;color:#2e2e2b">Postos ao longo do percurso; classificação de prioridade; fluxo de vítimas.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">PAE = Papéis + Equipamento (DEA) + Comunicação + Transporte + Treino/ensaio</div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Um PAE só é útil se for <strong style="font-weight:600">escrito, específico do local e ensaiado</strong> periodicamente. O tempo até o DEA e até o transporte é o que o plano existe para encurtar — a preparação do M4 aplicada ao dia do evento.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">SRC</strong> = lesão funcional por força biomecânica; cascata neurometabólica cria janela de vulnerabilidade. Perda de consciência não é obrigatória.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Reconhecimento:</strong> confusão, amnésia, cefaleia, tontura, alterações visuais/equilíbrio; SCAT5/6. <strong style="font-weight:600">Na dúvida, tire de jogo — sem retorno no mesmo dia.</strong></span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Retorno gradual:</strong> repouso relativo breve → return-to-learn e return-to-sport em ~6 etapas, cada uma ≥24 h e sem sintomas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Complicações:</strong> síndrome do segundo impacto (rara, catastrófica, edema difuso), sintomas persistentes e ETC pela exposição repetida.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Cardiovascular:</strong> cadeia de sobrevivência (reconhecer → RCP → desfibrilar → SAV); <em>commotio cordis</em> = FV por impacto precordial; DEA acessível.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Ambientais/metabólicas:</strong> intermação (resfriar antes de transportar), hiponatremia, hipoglicemia, anafilaxia, trauma raquimedular (imobilizar).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">PAE:</strong> papéis, equipamento (DEA), comunicação e transporte — escrito, específico e ensaiado antes do evento.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Fecho do curso · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O último módulo fecha o arco iniciado na <strong style="font-weight:600">bioenergética (M1)</strong>: da fisiologia do ATP ao momento em que a vida do atleta depende de reconhecer, estabilizar e decidir em segundos. A <strong style="font-weight:600">prevenção (M4)</strong> vira plano de ação; o <strong style="font-weight:600">retorno (M13)</strong> ganha sua forma neurológica; a <strong style="font-weight:600">termorregulação (M11)</strong> reaparece como intermação. Reconhecer, estabilizar e retornar com segurança — o resumo de toda a Medicina do Esporte no ambiente agudo.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.6;color:#6e6e68;margin:0 0 12px;font-style:italic">Este tema estende-se além das fontes cardiopulmonares do curso; apoia-se em consensos e diretrizes consolidados, sinalizados a seguir como tais.</p>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Patricios JS, Schneider KJ, Dvořák J, et al. <em>Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport — Amsterdam, October 2022.</em> Br J Sports Med. 2023. (Consenso Internacional de Concussão no Esporte / SCAT6.)</li>
+      <li style="margin-bottom:8px">Sport Concussion Assessment Tool — <em>SCAT5 / SCAT6</em> e ferramentas de reconhecimento imediato à beira do campo. (Instrumento do Consenso de Concussão no Esporte.)</li>
+      <li style="margin-bottom:8px">American Heart Association / ILCOR. <em>Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care</em> — cadeia de sobrevivência, RCP e desfibrilação precoce. (Diretrizes de RCP.)</li>
+      <li style="margin-bottom:8px">Consensos e declarações de posição sobre emergências no esporte e medicina de eventos (parada cardíaca súbita, <em>commotio cordis</em>, intermação por esforço, hiponatremia associada ao exercício e plano de ação de emergência).</li>
+      <li style="margin-bottom:8px">Módulo 11 deste curso — <em>Termorregulação e intermação no esporte</em> (conduta "resfriar antes de transportar").</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 14 — Concussão e emergências no esporte</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

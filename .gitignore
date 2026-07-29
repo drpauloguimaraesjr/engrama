@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────
+#  Acervo Medicina do Esporte — o que NÃO vai para o repositório
+# ─────────────────────────────────────────────────────────────
+
+# Biblioteca de livros digitalizados (1,1 GB) — obras comerciais escaneadas.
+# Ficam só no computador / HD externo. O que foi extraído delas (figuras e
+# trechos citados nos materiais) já está no acervo e continua versionado.
+biblioteca de livros digitalizados na integra/
+
+# Áudios grandes, não essenciais ao conteúdo
+som para despertar/
+
+# Intermediários de geração de PDF (recriáveis pelos scripts)
+_pdfappend/
+_figs_orig/
+
+# Segredos — NUNCA versionar
+.env
+.env.*
+*serviceAccount*.json
+*firebase-adminsdk*.json
+firebase-key.json
+
+# Node / ferramentas
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Vercel
+.vercel
+
+# Saídas e temporários de trabalho
+*.output
+_sc.js
+__pycache__/
+*.pyc
+.claude/
+_hubmeta.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

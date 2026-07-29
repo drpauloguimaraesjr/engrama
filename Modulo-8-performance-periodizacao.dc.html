@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 8 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Performance, periodização<br>e treinamento</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Determinantes, cargas e o modelo HIIT × volume</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Do diagnóstico à conduta de alto rendimento: os três determinantes fisiológicos da endurance, o princípio da supercompensação, a arquitetura da periodização e o debate central da prescrição moderna — a distribuição polarizada que combina <em>alto volume</em> de baixa intensidade com <em>HIIT</em>. Fecha com a monitorização de carga e o espectro do overtraining. Construído a partir de McArdle (cap. 13), Seiler (treino polarizado), Laursen &amp; Buchheit (HIIT) e da apresentação "TCPE na avaliação da performance" (Felipe Rodrigues).</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Determinantes</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">V̇O₂máx, limiar e economia — juntos predizem melhor que o V̇O₂máx isolado.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">80<span style="font-size:20px">/</span>20</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Polarização</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">~80% baixa intensidade + ~20% alta — a base do "volume + HIIT".</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Ciclos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Macro, meso, micro e o polimento (<em>taper</em>) rumo à competição.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A prescrição já apareceu no <strong style="font-weight:600">M7</strong> como <strong style="font-weight:600">dose de exercício</strong> (FITT, zonas de intensidade). Aqui ela é aprofundada rumo ao <strong style="font-weight:600">alto rendimento</strong>: os determinantes medidos no TECP (M5–M6) viram <strong style="font-weight:600">alvos de treino</strong>, e as zonas viram <strong style="font-weight:600">distribuição de carga</strong> ao longo do tempo. Símbolos: V̇O₂máx = consumo máximo de O₂; LV1/LV2 = limiares ventilatórios; HVT = <em>high-volume training</em>; HIIT = treino intervalado de alta intensidade; sRPE = PSE da sessão.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Os três determinantes da endurance</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Supercompensação e adaptação</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Periodização: macro, meso, micro</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Distribuição de intensidade · polarizado</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Alto volume (HVT / zona 2)</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>HIIT: intervalados de alta intensidade</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Carga, overreaching e overtraining</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Do determinante à periodização</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Determinantes</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Os três determinantes da endurance</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A performance de <strong style="font-weight:600">endurance</strong> não é ditada por um único número. Ela emerge da interação de <strong style="font-weight:600">três determinantes fisiológicos</strong>: o <strong style="font-weight:600">V̇O₂máx</strong> (o teto do sistema aeróbio), o <strong style="font-weight:600">limiar anaeróbio/ventilatório</strong> (a fração do V̇O₂máx que se consegue <em>sustentar</em>) e a <strong style="font-weight:600">economia/eficiência de movimento</strong> (quanto O₂ custa manter uma dada velocidade ou potência).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A lógica é multiplicativa: a velocidade de prova ≈ <em>economia</em> aplicada à <em>fração sustentável</em> do <em>teto aeróbio</em>. Por isso, entre atletas de V̇O₂máx semelhante, vence quem sustenta uma fração maior desse teto com menor custo de O₂. Os três juntos <strong style="font-weight:600">predizem a performance melhor que o V̇O₂máx isolado</strong> — princípio central da avaliação por TECP.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="tríade dos determinantes da performance de endurance: VO2max, limiar e economia">
+        <defs><marker id="m1t" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A tríade da performance aeróbia — os três se multiplicam</text>
+        <!-- three determinant nodes -->
+        <circle cx="150" cy="105" r="52" fill="#fff" stroke="#c25646" stroke-width="1.8"/>
+        <text x="150" y="98" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">V̇O₂máx</text>
+        <text x="150" y="115" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">teto aeróbio</text>
+        <circle cx="470" cy="105" r="52" fill="#fff" stroke="#c0872e" stroke-width="1.8"/>
+        <text x="470" y="98" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">Limiar</text>
+        <text x="470" y="115" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">fração sustentável</text>
+        <circle cx="310" cy="215" r="52" fill="#fff" stroke="#4e8a6b" stroke-width="1.8"/>
+        <text x="310" y="208" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">Economia</text>
+        <text x="310" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">custo de O₂</text>
+        <!-- center performance node -->
+        <circle cx="310" cy="130" r="40" fill="#1c1c1a"/>
+        <text x="310" y="126" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="13" font-weight="600" fill="#fafaf8">Performance</text>
+        <text x="310" y="142" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">velocidade de prova</text>
+        <!-- connectors -->
+        <line x1="199" y1="112" x2="272" y2="126" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1t)"/>
+        <line x1="421" y1="112" x2="348" y2="126" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1t)"/>
+        <line x1="310" y1="163" x2="310" y2="170" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1t)"/>
+        <text x="310" y="288" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Vprova ≈ economia × (%V̇O₂máx no limiar) × V̇O₂máx</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Três engrenagens convergem na performance; melhorar qualquer uma desloca o resultado.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Entre atletas de elite o V̇O₂máx satura e discrimina pouco; o que separa o campeão passa a ser o <strong style="font-weight:600">limiar</strong> (fração sustentável) e a <strong style="font-weight:600">economia</strong>. Por isso a avaliação de performance nunca se resume ao V̇O₂máx isolado.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Princípio</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Supercompensação e adaptação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O treinamento melhora o organismo por um ciclo previsível: um <strong style="font-weight:600">estímulo</strong> (a sessão) provoca <strong style="font-weight:600">fadiga</strong> e queda transitória da capacidade; segue-se a <strong style="font-weight:600">recuperação</strong> e, se o descanso for adequado, uma <strong style="font-weight:600">supercompensação</strong> — o organismo se reconstrói acima do nível prévio, antecipando novo esforço. Aplicar o próximo estímulo no pico dessa curva é o que produz ganho ao longo do tempo (<strong style="font-weight:600">sobrecarga progressiva</strong>).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 270" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="curva de supercompensacao: estimulo, fadiga, recuperacao e pico acima da linha de base">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A curva de supercompensação — estímulo → fadiga → recuperação → pico</text>
+        <line x1="52" y1="34" x2="52" y2="212" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="212" x2="600" y2="212" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,123) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Capacidade de desempenho</text>
+        <text x="326" y="256" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Tempo →</text>
+        <!-- baseline (homeostase) -->
+        <line x1="52" y1="140" x2="600" y2="140" stroke="#6e6e68" stroke-width="1" stroke-dasharray="5 3"/>
+        <text x="596" y="135" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">linha de base (homeostase)</text>
+        <!-- curve: baseline -> dip (fatigue) -> recovery -> overshoot -> return -->
+        <path d="M60,140 L150,140 C170,140 180,178 200,186 C224,196 244,192 262,182 C300,160 320,120 360,110 C400,102 430,120 470,138 L600,140" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <!-- stimulus marker -->
+        <line x1="150" y1="46" x2="150" y2="212" stroke="#c25646" stroke-width="1" stroke-dasharray="3 3"/>
+        <circle cx="150" cy="140" r="3.4" fill="#c25646"/>
+        <text x="150" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">estímulo</text>
+        <!-- fatigue label -->
+        <text x="216" y="206" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">fadiga</text>
+        <!-- recovery -->
+        <text x="300" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">recuperação</text>
+        <!-- supercompensation peak -->
+        <circle cx="360" cy="110" r="3.6" fill="#4e8a6b"/>
+        <line x1="360" y1="110" x2="360" y2="140" stroke="#4e8a6b" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="360" y="98" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">supercompensação</text>
+        <text x="360" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">← aplicar novo estímulo aqui</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O ganho está no pico verde. Encaixar sessões nesse momento é a arte da periodização.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Estímulo <strong style="font-weight:600">insuficiente</strong> ou espaçado demais: a supercompensação regride antes do próximo esforço — não há ganho (destreino).</li>
+        <li style="margin-bottom:6px">Estímulo <strong style="font-weight:600">excessivo</strong> ou frequente demais, sem recuperação: a fadiga se acumula, a curva não sobe — risco de overreaching e overtraining.</li>
+        <li style="margin-bottom:0">A janela ótima (aplicar no pico) é o que a periodização tenta orquestrar de forma sistemática.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Arquitetura</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Periodização: macro, meso, micro</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Periodizar</strong> é organizar o treino no tempo, aninhando três escalas: o <strong style="font-weight:600">macrociclo</strong> (a temporada inteira, meses a um ano), os <strong style="font-weight:600">mesociclos</strong> (blocos de 3–6 semanas com um objetivo) e os <strong style="font-weight:600">microciclos</strong> (a semana de treino). Cada macrociclo percorre <strong style="font-weight:600">fases</strong> — base (geral), específica, competitiva e transição (recuperação ativa) — e culmina no <strong style="font-weight:600">polimento (<em>taper</em>)</strong>: redução do volume mantendo a intensidade dias antes da competição, para dissipar fadiga sem perder adaptações.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Modelo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Lógica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Quando favorece</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Linear<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">clássico · Matveyev</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Alto volume/baixa intensidade → progride para baixo volume/alta intensidade ao longo das fases.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Iniciantes e temporadas com um pico único; progressão previsível.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Ondulatório<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">não linear</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Volume e intensidade variam dentro do micro/mesociclo (dia a dia ou semana a semana).</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Atletas avançados, múltiplos picos e várias qualidades treinadas em paralelo.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 290" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo de periodizacao: macrociclo dividido em mesociclos e microciclos, com fases e taper">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A linha do tempo — macrociclo → mesociclos → microciclos → taper</text>
+        <!-- macrociclo bar -->
+        <rect x="40" y="34" width="540" height="26" fill="#1c1c1a"/>
+        <text x="310" y="51" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fafaf8">MACROCICLO · temporada (meses–ano)</text>
+        <!-- mesociclos with phases -->
+        <rect x="40" y="72" width="170" height="30" fill="#4e8a6b" opacity="0.85"/>
+        <text x="125" y="91" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#fff">Base</text>
+        <rect x="214" y="72" width="150" height="30" fill="#c0872e" opacity="0.9"/>
+        <text x="289" y="91" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#fff">Específica</text>
+        <rect x="368" y="72" width="140" height="30" fill="#c25646" opacity="0.9"/>
+        <text x="438" y="91" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#fff">Competitiva</text>
+        <rect x="512" y="72" width="68" height="30" fill="#6e6e68" opacity="0.7"/>
+        <text x="546" y="91" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" font-weight="600" fill="#fff">Transição</text>
+        <text x="40" y="118" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">MESOCICLOS · blocos de 3–6 semanas</text>
+        <!-- microciclos ticks -->
+        <g stroke="#e7e6e2" stroke-width="1">
+          <line x1="40" y1="128" x2="580" y2="128"/>
+        </g>
+        <g fill="#e7e6e2" stroke="#c9c6bd" stroke-width="0.8">
+          <rect x="46" y="132" width="20" height="18"/><rect x="70" y="132" width="20" height="18"/><rect x="94" y="132" width="20" height="18"/><rect x="118" y="132" width="20" height="18"/>
+          <rect x="150" y="132" width="20" height="18"/><rect x="174" y="132" width="20" height="18"/><rect x="198" y="132" width="20" height="18"/><rect x="222" y="132" width="20" height="18"/>
+          <rect x="254" y="132" width="20" height="18"/><rect x="278" y="132" width="20" height="18"/><rect x="302" y="132" width="20" height="18"/><rect x="326" y="132" width="20" height="18"/>
+          <rect x="358" y="132" width="20" height="18"/><rect x="382" y="132" width="20" height="18"/><rect x="406" y="132" width="20" height="18"/><rect x="430" y="132" width="20" height="18"/>
+        </g>
+        <text x="46" y="164" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">MICROCICLOS · semanas de treino</text>
+        <!-- carga curve suggesting linear progression + taper -->
+        <text x="14" y="192" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">Carga de treino</text>
+        <line x1="40" y1="262" x2="580" y2="262" stroke="#e7e6e2" stroke-width="1"/>
+        <polyline points="46,250 118,238 190,222 262,206 334,196 406,188 470,182" fill="none" stroke="#4e8a6b" stroke-width="2.4"/>
+        <!-- taper decay -->
+        <polyline points="470,182 500,196 530,220 560,244" fill="none" stroke="#c25646" stroke-width="2.4"/>
+        <circle cx="470" cy="182" r="3.2" fill="#c25646"/>
+        <line x1="470" y1="176" x2="470" y2="262" stroke="#c25646" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="524" y="176" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">taper</text>
+        <text x="524" y="188" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#c25646">↓volume · =intensidade</text>
+        <text x="560" y="258" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">prova</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Ciclos aninhados: a carga sobe pelas fases e cai no <em>taper</em> — a intensidade é preservada.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No <strong style="font-weight:600">taper</strong> reduz-se o <strong style="font-weight:600">volume</strong> (tipicamente 40–60%) mas <strong style="font-weight:600">mantém-se a intensidade</strong>. Cortar a intensidade destreina; cortar o volume dissipa fadiga e revela a supercompensação no dia da prova.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Distribuição</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Distribuição de intensidade · polarizado</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Definido <em>quanto</em> treinar (volume) e <em>quando</em> (periodização), resta o eixo mais discutido: <strong style="font-weight:600">como distribuir a intensidade</strong>. A observação de Seiler em atletas de elite revelou um padrão robusto — o <strong style="font-weight:600">treino polarizado</strong>: cerca de <strong style="font-weight:600">80% das sessões em baixa intensidade</strong> (abaixo do LV1) e <strong style="font-weight:600">~20% em alta intensidade</strong> (acima do LV2), com pouquíssimo tempo na zona intermediária "por limiar". É a base racional do binômio <strong style="font-weight:600">alto volume + HIIT</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 280" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="distribuicao polarizada 80/20 versus treino por limiar, em barras por zona de intensidade">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Distribuição de intensidade — polarizado (80/20) × por limiar</text>
+        <line x1="60" y1="40" x2="60" y2="210" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="60" y1="210" x2="600" y2="210" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(20,125) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">% do tempo de treino</text>
+        <!-- y ticks -->
+        <text x="54" y="46" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">80</text>
+        <text x="54" y="124" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">40</text>
+        <text x="54" y="213" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">0</text>
+        <line x1="57" y1="43" x2="60" y2="43" stroke="#e7e6e2"/>
+        <line x1="57" y1="121" x2="60" y2="121" stroke="#e7e6e2"/>
+        <!-- POLARIZADO group: Z1 80, Z2 5, Z3 15 -->
+        <!-- scale: 80% = 167px (from y=210 up to y=43) -> 1% ≈ 2.09px -->
+        <rect x="96" y="43" width="46" height="167" fill="#4e8a6b"/>
+        <text x="119" y="38" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">80%</text>
+        <rect x="150" y="200" width="46" height="10" fill="#c0872e"/>
+        <text x="173" y="196" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">5%</text>
+        <rect x="204" y="179" width="46" height="31" fill="#c25646"/>
+        <text x="227" y="174" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">15%</text>
+        <text x="173" y="228" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Polarizado</text>
+        <!-- POR LIMIAR group: Z1 45, Z2 45, Z3 10 -->
+        <rect x="360" y="116" width="46" height="94" fill="#4e8a6b"/>
+        <text x="383" y="111" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">45%</text>
+        <rect x="414" y="116" width="46" height="94" fill="#c0872e"/>
+        <text x="437" y="111" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c0872e">45%</text>
+        <rect x="468" y="189" width="46" height="21" fill="#c25646"/>
+        <text x="491" y="184" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">10%</text>
+        <text x="437" y="228" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Por limiar</text>
+        <!-- legend -->
+        <rect x="96" y="250" width="12" height="12" fill="#4e8a6b"/><text x="113" y="260" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#2e2e2b">Z1 baixa (&lt;LV1)</text>
+        <rect x="238" y="250" width="12" height="12" fill="#c0872e"/><text x="255" y="260" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#2e2e2b">Z2 limiar (LV1–LV2)</text>
+        <rect x="430" y="250" width="12" height="12" fill="#c25646"/><text x="447" y="260" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#2e2e2b">Z3 alta (&gt;LV2)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O polarizado esvazia a zona intermediária: muito fácil ou muito difícil, quase nada no meio.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">Z1</strong> acumula volume com baixo custo de fadiga; a <strong style="font-weight:600">Z3</strong> entrega o estímulo intenso — as duas somam adaptação sem sobrecarregar.</li>
+        <li style="margin-bottom:6px">A zona <strong style="font-weight:600">por limiar (Z2)</strong> é "cansativa demais para ser fácil, fácil demais para ser máxima": muito volume ali gera fadiga sem estímulo ótimo.</li>
+        <li style="margin-bottom:0">Polarizado ≠ ausência de Z2; significa <strong style="font-weight:600">minimizá-la</strong> em favor dos extremos.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Volume · Zona 2</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Alto volume (HVT / zona 2)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">alto volume de treinamento</strong> (HVT — <em>high-volume training</em>) em baixa intensidade (a "zona 2", abaixo do LV1) é o lastro do polarizado. Longo e confortável, ele estimula adaptações <strong style="font-weight:600">predominantemente periféricas</strong> nas fibras lentas (tipo I): <strong style="font-weight:600">biogênese mitocondrial</strong> (hipertrofia/hiperplasia mitocondrial), <strong style="font-weight:600">↑capilarização</strong>, <strong style="font-weight:600">↑oxidação de gordura</strong> e ganho de <strong style="font-weight:600">volume sistólico</strong> — expandindo a base aeróbia sobre a qual o HIIT depois trabalha.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Adaptação do HVT</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Efeito na performance</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">↑ Densidade mitocondrial</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Maior capacidade oxidativa nas fibras tipo I — sustenta potência aeróbia por mais tempo.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">↑ Capilarização</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Melhor entrega de O₂ e remoção de metabólitos no músculo ativo.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">↑ Oxidação de gordura</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Poupa glicogênio; desloca o <em>crossover</em> — desempenho em provas longas.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">↑ Volume sistólico</td><td style="padding:7px 10px;color:#2e2e2b">Adaptação central (coração de atleta); contribui para elevar o V̇O₂máx.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A zona 2 é definida <strong style="font-weight:600">abaixo do LV1</strong> (limiar aeróbio): esforço no qual se conversa confortavelmente e o lactato permanece próximo do basal. É esse controle da intensidade que permite acumular <strong style="font-weight:600">grande volume sem fadiga excessiva</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Alta intensidade</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">HIIT: intervalados de alta intensidade</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">HIIT</strong> (treino intervalado de alta intensidade) fornece a fração intensa do polarizado. Um formato clássico para desenvolver o V̇O₂máx usa <strong style="font-weight:600">intervalos de ~2–4 min</strong> em intensidade próxima ao V̇O₂máx, intercalados por recuperações. O racional (Laursen &amp; Buchheit) é <strong style="font-weight:600">maximizar o tempo passado em ≥90–95% do V̇O₂máx</strong> (o "tempo na zona"): é nessa faixa que o estímulo para adaptações <strong style="font-weight:600">centrais</strong> (débito cardíaco, volume sistólico) e <strong style="font-weight:600">mitocondriais</strong> é mais expressivo.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 260" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sessao de HIIT: intervalos de esforco proximos ao VO2max com recuperacoes e tempo na zona alvo">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Sessão de HIIT — intervalos vs. tempo em ≥90–95% do V̇O₂máx</text>
+        <line x1="52" y1="34" x2="52" y2="200" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="200" x2="600" y2="200" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,117) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">V̇O₂ (% do máx)</text>
+        <text x="326" y="246" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Tempo (min) →</text>
+        <!-- target zone band 90-100% -->
+        <rect x="52" y="44" width="548" height="26" fill="#c25646" opacity="0.10"/>
+        <line x1="52" y1="57" x2="600" y2="57" stroke="#c25646" stroke-width="1" stroke-dasharray="4 3"/>
+        <text x="596" y="53" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">zona-alvo ≥90–95% V̇O₂máx</text>
+        <!-- VO2 kinetics across 3 intervals (rise into zone, recover) -->
+        <path d="M60,190 C90,190 100,66 140,60 L190,58 C210,58 220,140 250,150 C266,156 276,150 290,148
+                 C300,146 306,70 340,62 L392,60 C412,60 420,142 452,150 C468,154 478,150 490,148
+                 C500,146 506,72 540,64 L590,62"
+              fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <!-- work interval bars at bottom -->
+        <rect x="100" y="204" width="90" height="9" fill="#c25646"/>
+        <rect x="300" y="204" width="90" height="9" fill="#c25646"/>
+        <rect x="500" y="204" width="90" height="9" fill="#c25646"/>
+        <rect x="190" y="204" width="110" height="9" fill="#4e8a6b" opacity="0.6"/>
+        <rect x="390" y="204" width="110" height="9" fill="#4e8a6b" opacity="0.6"/>
+        <text x="145" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">esforço ~3 min</text>
+        <text x="245" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">recup.</text>
+        <text x="345" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">esforço ~3 min</text>
+        <text x="445" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">recup.</text>
+        <text x="545" y="228" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">esforço ~3 min</text>
+        <!-- y ticks -->
+        <text x="46" y="61" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">95</text>
+        <text x="46" y="150" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">60</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cada intervalo eleva o V̇O₂ à faixa-alvo; somar esse "tempo na zona" é o objetivo do HIIT.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Intervalos <strong style="font-weight:600">longos demais</strong> em intensidade máxima não sustentam; <strong style="font-weight:600">curtos demais</strong> não alcançam a faixa-alvo. A janela de ~2–4 min equilibra os dois.</li>
+        <li style="margin-bottom:6px">A recuperação (ativa/incompleta) mantém o V̇O₂ parcialmente elevado, encurtando o tempo para reentrar na zona no bloco seguinte.</li>
+        <li style="margin-bottom:0">HIIT rende adaptação potente em <strong style="font-weight:600">menos volume</strong> — mas é caro em fadiga: por isso fica em ~20% do plano.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Monitorização</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Carga, overreaching e overtraining</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Prescrever a carga é metade do trabalho; a outra é <strong style="font-weight:600">monitorá-la</strong>. Distingue-se a <strong style="font-weight:600">carga externa</strong> (o trabalho realizado — distância, potência, séries) da <strong style="font-weight:600">carga interna</strong> (a resposta do organismo). A carga interna é quantificada por índices simples e úteis: <strong style="font-weight:600">sRPE</strong> (PSE da sessão × duração), <strong style="font-weight:600">TRIMP</strong> (impulso de treino baseado em FC) e a própria <strong style="font-weight:600">frequência cardíaca</strong>. A mesma carga externa gera cargas internas diferentes conforme fadiga, sono e estado de saúde.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quando a carga excede a recuperação, instala-se um <strong style="font-weight:600">espectro</strong>: o <strong style="font-weight:600">overreaching funcional</strong> (queda de desempenho revertida em dias, com <em>rebote</em> positivo — às vezes buscado de propósito), o <strong style="font-weight:600">overreaching não-funcional</strong> (recuperação em semanas, sem ganho) e a <strong style="font-weight:600">síndrome do overtraining</strong> (queda prolongada por meses, sem outra causa). <strong style="font-weight:600">Recuperação e sono</strong> são a variável decisiva. Atenção ainda à <strong style="font-weight:600">interferência do treino concorrente</strong>: força e endurance no mesmo bloco podem competir por sinalização adaptativa.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Estado</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Recuperação</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Desfecho no desempenho</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Overreaching funcional</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dias</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Queda transitória seguida de <strong style="font-weight:600">rebote (supercompensação)</strong>.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Overreaching não-funcional</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Semanas</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estagnação sem ganho; sinal de alerta.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Síndrome do overtraining</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Meses</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Queda prolongada + sintomas sistêmicos; diagnóstico de exclusão.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">sRPE (UA) = PSE da sessão (0–10) × duração (min) &nbsp;·&nbsp; carga interna &gt; recuperação → overreaching</div>
+
+    <aside style="margin:16px 0;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O que diferencia os três estados é sobretudo o <strong style="font-weight:600">tempo de recuperação</strong> (dias → semanas → meses), não a intensidade do sintoma isolado.</li>
+        <li style="margin-bottom:6px">Monitorar <strong style="font-weight:600">carga interna</strong> (sRPE/TRIMP/FC) e sono permite ajustar antes de cruzar para o não-funcional.</li>
+        <li style="margin-bottom:0">Treino <strong style="font-weight:600">concorrente</strong> (força × endurance) exige separar sessões e priorizar a qualidade-alvo do bloco.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Três determinantes</strong> — V̇O₂máx (teto), limiar (fração sustentável) e economia. Juntos predizem melhor que o V̇O₂máx isolado.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Supercompensação</strong> — estímulo → fadiga → recuperação → pico. Sobrecarga progressiva; evitar estímulo insuficiente ou excessivo.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Periodização</strong> — macro/meso/micro; linear × ondulatório; fases base→específica→competitiva→transição; <em>taper</em> = ↓volume, =intensidade.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Polarizado ~80/20</strong> — baixa intensidade × alta intensidade, esvaziando a zona por limiar. Base do "volume + HIIT".</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">HVT / zona 2</strong> — ↑mitocôndrias, ↑capilares, ↑oxidação de gordura, ↑volume sistólico. <strong style="font-weight:600">HIIT</strong> ~2–4 min em ≥90–95% V̇O₂máx: adaptação central e mitocondrial.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Carga interna × externa</strong> (sRPE/TRIMP/FC); overreaching funcional (dias) → não-funcional (semanas) → overtraining (meses). Sono e treino concorrente contam.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Otimizado o treino, o <strong style="font-weight:600">M9</strong> volta-se para o que pode <strong style="font-weight:600">limitar ou interromper</strong> o rendimento — as intercorrências clínicas do atleta e a segurança do exercício — fechando o arco que vai da fisiologia à prática de consultório.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">McArdle WD, Katch FI, Katch VL. <em>Fisiologia do Exercício: Nutrição, Energia e Desempenho Humano.</em> (Cap. 13: treinamento para potência anaeróbia e aeróbia.)</li>
+      <li style="margin-bottom:8px">Seiler S. What is best practice for training intensity and duration distribution in endurance athletes? <em>Int J Sports Physiol Perform.</em> 2010;5(3):276-291. (Treino polarizado.)</li>
+      <li style="margin-bottom:8px">Laursen PB, Buchheit M. <em>Science and Application of High-Intensity Interval Training.</em> Human Kinetics, 2019. (Racional do "tempo na zona".)</li>
+      <li style="margin-bottom:8px">Rodrigues F. <em>TCPE na avaliação da performance.</em> Apresentação — Medicina do Esporte. (Determinantes e monitorização.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 8 — Performance, periodização e treinamento</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

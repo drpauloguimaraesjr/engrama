@@ -1,0 +1,116 @@
+/* ============================================================
+   CLAREZA · CSS autossuficiente para as revisões TEME (impressão Letter)
+   Satoshi (títulos) · DM Sans (corpo) · IBM Plex Mono (eyebrows/meta)
+   ============================================================ */
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root{
+  --paper:#f6f6f4;--surface:#fff;--sunken:#fafaf8;
+  --ink:#1c1c1a;--body:#2e2e2b;--muted:#6e6e68;--faint:#9a9a93;
+  --border:#e7e6e2;--border-soft:#eeede9;
+  --primary:#3b5bdb;
+  --sage:#4e8a6b;--sage-soft:#eef4ef;--sage-border:#d8e6dc;
+  --terra:#c25646;--terra-soft:#fbefec;--terra-border:#f0d9d3;
+  --amber:#c0872e;--amber-soft:#fbf3e4;--amber-border:#efe0c4;
+  --azure:#3b5bdb;--azure-soft:#edf0fc;--azure-border:#d3dcf7;
+  --display:"Satoshi","DM Sans",system-ui,sans-serif;
+  --font:"DM Sans",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--surface);color:var(--body);font-family:var(--font);
+  font-size:15.5px;line-height:1.68;-webkit-font-smoothing:antialiased}
+.doc{max-width:760px;margin:0 auto;padding:40px 46px 60px}
+
+/* ---- eyebrow / kicker ---- */
+.eyebrow{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted)}
+
+/* ---- capa ---- */
+.cover-rule{height:2px;background:var(--ink);margin:14px 0 18px}
+.cover-title{font-family:var(--display);font-weight:900;font-size:46px;line-height:1.08;
+  letter-spacing:-.02em;color:var(--ink);margin:0}
+.cover-sub{font-family:var(--display);font-weight:500;font-size:18px;color:var(--muted);
+  margin:10px 0 0;line-height:1.35}
+.lede{font-size:15px;line-height:1.68;color:var(--body);margin:16px 0 0;max-width:46em}
+.chips{display:flex;gap:8px;margin:16px 0 0;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.08em;
+  text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.chip--warn{color:#8a5a1e;background:var(--amber-soft);border:1px solid var(--amber-border)}
+.chip--ok{color:var(--sage);background:var(--sage-soft);border:1px solid var(--sage-border)}
+.chip--muted{color:var(--muted);background:var(--sunken);border:1px solid var(--border)}
+
+/* ---- seção numerada ---- */
+.section{margin-top:34px;padding-top:22px;border-top:1px solid var(--border);break-inside:avoid}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:14px}
+.sec-num{font-family:var(--display);font-weight:900;font-size:40px;line-height:.9;
+  color:var(--faint);flex:none;min-width:52px}
+.sec-titles{flex:1}
+.sec-eyebrow{font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+.sec-title{font-family:var(--display);font-weight:700;font-size:22px;line-height:1.2;
+  letter-spacing:-.01em;color:var(--ink);margin:0}
+.section p{margin:0 0 12px;max-width:46em}
+.section p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+
+/* ---- cards temáticos ---- */
+.card{border-radius:10px;padding:15px 18px;margin:14px 0;break-inside:avoid}
+.card .k{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;margin-bottom:8px}
+.card p{margin:0 0 8px;font-size:14.5px}.card p:last-child{margin-bottom:0}
+.card--prova{background:var(--amber-soft);border:1px solid var(--amber-border);border-left:3px solid var(--amber)}
+.card--prova .k{color:#8a5a1e}
+.card--interp{background:var(--sage-soft);border:1px solid var(--sage-border);border-left:3px solid var(--sage)}
+.card--interp .k{color:var(--sage)}
+.card--warn{background:var(--terra-soft);border:1px solid var(--terra-border);border-left:3px solid var(--terra)}
+.card--warn .k{color:var(--terra)}
+.card--info{background:var(--azure-soft);border:1px solid var(--azure-border);border-left:3px solid var(--azure)}
+.card--info .k{color:var(--azure)}
+/* correção: âmbar reforçado com aviso */
+.card--corr{background:#fdf6e9;border:1px solid #ecd39a;border-left:4px solid var(--amber)}
+.card--corr .k{color:#8a5a1e}
+
+/* ---- formula / faixa ---- */
+.formula{background:var(--sunken);border:1px solid var(--border);border-radius:8px;
+  padding:11px 16px;font-family:var(--mono);font-size:14px;color:var(--ink);
+  text-align:center;margin:12px 0}
+
+/* ---- tabela de dados ---- */
+.data{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;break-inside:avoid}
+.data thead th{text-align:left;padding:8px 12px;border-bottom:2px solid var(--ink);
+  font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted)}
+.data td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--body)}
+.data tbody tr:last-child td,.data tr:last-child td{border-bottom:none}
+.data tr.zebra{background:var(--sunken)}
+.data td strong,.data td b{color:var(--ink)}
+
+/* ---- grids de duas colunas ---- */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.mini{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.mini .k{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;margin-bottom:6px}
+.mini p{margin:0;font-size:14px;line-height:1.6}
+
+/* ---- recall relâmpago ---- */
+.recall{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:12px 0;font-size:14px;
+  line-height:1.55;color:var(--body)}
+.recall .q{break-inside:avoid}
+
+.note{font-family:var(--mono);font-size:12.5px;color:var(--muted);line-height:1.6;font-style:normal;margin:8px 0 0}
+
+/* ---- referências ---- */
+.refs{margin-top:36px;padding-top:16px;border-top:2px solid var(--ink);break-inside:avoid}
+.refs ol{margin:0;padding-left:20px;font-size:13px;line-height:1.6;color:var(--body)}
+.refs li{margin-bottom:5px}
+.foot{font-family:var(--mono);font-size:10px;color:var(--faint);letter-spacing:.04em;margin-top:16px}
+
+@page{size:letter;margin:0.7in}
+@media print{
+  html,body{font-size:12pt}
+  .doc{max-width:none;margin:0;padding:0}
+  .section{break-inside:auto}
+}

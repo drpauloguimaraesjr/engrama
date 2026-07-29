@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#78776e">PHSLS · Módulo 4 · APH Esportivo Aquático</div>
+    <div style="height:2px;background:#1a1a18;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-weight:600;font-size:54px;line-height:1;letter-spacing:-.02em;margin:0;color:#1a1a18">Afogamento em<br>Eventos Esportivos</h1>
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:#57564e;margin:14px 0 0;line-height:1.25">Reconhecimento, classificação em seis graus e conduta pré-hospitalar</p>
+    <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Guia de estudo do curso <strong style="font-weight:600">Prehospital Sports Life Support (PHSLS)</strong>. Baseado na aula do Dr. Hassan A. Yassine Neto e nas diretrizes da SOBRASA (Szpilman) e AHA 2025. O afogamento é um evento hipóxico: a lógica de todo o atendimento decorre disso.</p>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;color:#a5a299;margin:26px 0 0">10ª TURMA · JUNHO 2026 · DR. HASSAN A. YASSINE NETO</p>
+  </section>
+
+  <!-- ============ PARTE I ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#b58a12;letter-spacing:.02em">Parte I</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Fundamentos</h2>
+  </div>
+
+  <!-- 01 Definições -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Terminologia</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Definições que caem na prova</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">Três termos precisam estar cristalinos, porque separam o que é doença do que não é — e definem quem pode ser liberado em cena.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Termo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Definição</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Afogamento</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Aspiração de líquido não corporal por submersão ou imersão.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Resgate</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Vítima removida da água <strong style="font-weight:600">sem sinais de aspiração</strong>. Não é afogado.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Óbito</td><td style="padding:7px 10px;color:#3a392f">Submersão &gt; 1 hora, ou sinais irreversíveis (rigor mortis, decomposição, livores).</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">Resgate ≠ afogamento.</strong> Sem tosse, espuma ou dispneia, a vítima é avaliada e liberada no próprio local — atenção apenas às comorbidades (álcool, convulsão, cardiopatia).</p>
+    </aside>
+  </section>
+
+  <!-- 02 Epidemiologia -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Epidemiologia</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">O tamanho do problema no Brasil</h3></div>
+    </header>
+    <ol style="margin:0;padding:0;list-style:none;font-family:'Inter',sans-serif;font-size:14px;line-height:1.5;color:#26251f">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:44px">6.500</span><span><strong style="font-weight:600">óbitos/ano</strong> por afogamento no Brasil (≈ 6 mortes por dia — SOBRASA/DATASUS 2023).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:44px">80%</span><span>dos casos são <strong style="font-weight:600">homens jovens</strong> (15–35 anos concentram o maior risco).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:44px">85–90%</span><span>ocorrem em <strong style="font-weight:600">águas naturais</strong> (mar, rios, represas).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5b7553;flex:none;width:44px">94%</span><span>são <strong style="font-weight:600">evitáveis</strong> com prevenção. Daí a máxima de Szpilman.</span></li>
+    </ol>
+    <aside style="margin:12px 0 14px;background:#eef2f6;border:1px solid #d7e0e8;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#2d4a6b;margin-bottom:9px">Frase-âncora</div>
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.5;color:#2d4a6b;margin:0">"Afogamento não é acidente, não acontece por acaso, tem prevenção — e esta é a melhor forma de tratamento." <span style="font-family:'Inter',sans-serif;font-style:normal;font-size:12px;color:#78776e">— Szpilman, 2012</span></p>
+    </aside>
+  </section>
+
+  <!-- 03 DUBB -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Fator de risco</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">DUBB — o perigo do nadador saudável</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px"><strong style="font-weight:600">DUBB</strong> (<em>Dangerous Underwater Breath-holding Behavior</em>) são comportamentos perigosos de apneia subaquática, praticados sobretudo por <strong style="font-weight:600">homens jovens saudáveis e nadadores experientes</strong>. Explicam afogamentos que "não deveriam acontecer".</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Comportamento</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Mecanismo do risco</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Hiperventilação</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Reduz o CO₂ antes do mergulho e atrasa o estímulo de respirar.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Treinamento hipóxico</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Prolonga a apneia até faixas de hipóxia perigosa.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Apneia estática</td><td style="padding:7px 10px;color:#3a392f">Competição por tempo submerso.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">A sequência letal do DUBB: <strong style="font-weight:600">apneia → submersão → hipóxia → perda de consciência</strong>. Sem o gatilho normal do CO₂, o nadador desmaia debaixo d'água sem aviso.</p>
+    </aside>
+  </section>
+
+  <!-- 04 Fisiopatologia -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Fisiopatologia</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">O que acontece no afogamento</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Via aérea submersa: a vítima <strong style="font-weight:600">ingere e depois aspira</strong> água. A tosse reflexa é seguida de <strong style="font-weight:600">laringoespasmo</strong>; a hipóxia progride e a taquicardia inicial deteriora em bradicardia → AESP → assistolia.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 190" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <defs>
+          <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c75146"/></marker>
+        </defs>
+        <!-- steps -->
+        <g>
+          <rect x="6"   y="70" width="96" height="50" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+          <text x="54"  y="90"  text-anchor="middle" font-size="12" font-weight="600" fill="#1a1a18">Aspiração</text>
+          <text x="54"  y="106" text-anchor="middle" font-size="10" fill="#57564e">de água</text>
+
+          <rect x="128" y="70" width="96" height="50" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+          <text x="176" y="90"  text-anchor="middle" font-size="12" font-weight="600" fill="#1a1a18">Laringo-</text>
+          <text x="176" y="106" text-anchor="middle" font-size="12" font-weight="600" fill="#1a1a18">espasmo</text>
+
+          <rect x="250" y="70" width="96" height="50" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/>
+          <text x="298" y="90"  text-anchor="middle" font-size="12" font-weight="600" fill="#c75146">Hipóxia</text>
+          <text x="298" y="106" text-anchor="middle" font-size="10" fill="#57564e">+ apneia</text>
+
+          <rect x="372" y="70" width="96" height="50" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/>
+          <text x="420" y="90"  text-anchor="middle" font-size="12" font-weight="600" fill="#c75146">Bradicardia</text>
+          <text x="420" y="106" text-anchor="middle" font-size="10" fill="#57564e">AESP</text>
+
+          <rect x="494" y="70" width="120" height="50" rx="4" fill="#c75146" stroke="#c75146"/>
+          <text x="554" y="90"  text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Assistolia</text>
+          <text x="554" y="106" text-anchor="middle" font-size="10" fill="#f8e6e3">PCR (Grau 6)</text>
+
+          <!-- arrows -->
+          <line x1="104" y1="95" x2="124" y2="95" stroke="#c75146" stroke-width="1.5" marker-end="url(#ah)"/>
+          <line x1="226" y1="95" x2="246" y2="95" stroke="#c75146" stroke-width="1.5" marker-end="url(#ah)"/>
+          <line x1="348" y1="95" x2="368" y2="95" stroke="#c75146" stroke-width="1.5" marker-end="url(#ah)"/>
+          <line x1="470" y1="95" x2="490" y2="95" stroke="#c75146" stroke-width="1.5" marker-end="url(#ah)"/>
+        </g>
+        <text x="320" y="30" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" font-weight="600" fill="#1a1a18">A cascata hipóxica do afogamento</text>
+        <text x="320" y="48" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">tudo decorre da falta de oxigênio — por isso o tratamento começa pela ventilação</text>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">A água inativa o surfactante → colabamento alveolar, shunt e hipoxemia refratária.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#f1f5ee;border:1px solid #dbe3d4;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#5b7553;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f">
+        <li style="margin-bottom:6px">A água <strong style="font-weight:600">inativa o surfactante</strong> → colabamento alveolar, queda da complacência e aumento do <em>shunt</em> arteriovenoso.</li>
+        <li style="margin-bottom:6px">Resultado pulmonar: atelectasias, broncoespasmo e edema — a troca gasosa despenca.</li>
+        <li style="margin-bottom:0">Por ser um problema <strong style="font-weight:600">primariamente hipóxico</strong>, oxigenar/ventilar tem prioridade absoluta.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 Síndrome de imersão -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Armadilha</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Síndrome de imersão / choque térmico</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">Síncope por arritmia (bradi ou taqui) desencadeada pela exposição súbita a água <strong style="font-weight:600">≥ 5 °C abaixo da temperatura corporal</strong>. A síncope leva à perda de consciência e ao afogamento secundário.</p>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">Pode ocorrer em água tão "quente" quanto <strong style="font-weight:600">31 °C</strong> — quanto maior a diferença de temperatura, maior o risco. <strong style="font-weight:600">Prevenção:</strong> molhar face e cabeça antes de entrar na água.</p>
+    </aside>
+  </section>
+
+  <!-- ============ PARTE II ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#c75146;letter-spacing:.02em">Parte II</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Reconhecimento e Classificação</h2>
+  </div>
+
+  <!-- 06 Sinais clínicos -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Sinais clínicos</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Hipóxia × Hipercapnia</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Na insuficiência respiratória aguda, distinga os dois quadros. <strong style="font-weight:600">Ver, ouvir, sentir:</strong> roncos, tosse, crepitações, estridor, secreção espumosa, taquicardia (bradicardia nos casos graves), hipotensão e cianose.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Hipóxia</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Hipercapnia</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Cianose · dispneia</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Cefaleia intensa · rubor facial</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Fadiga e fraqueza</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Sonolência</td></tr>
+        <tr><td style="padding:7px 10px;color:#3a392f">Pele fria e pegajosa</td><td style="padding:7px 10px;color:#3a392f">Hipertensão</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 07 Classificação — figura fluxograma -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Algoritmo de campo</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Triagem de Szpilman em 6 graus</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Cada bifurcação é uma pergunta objetiva. A ausculta separa 1–2; a <strong style="font-weight:600">pressão arterial</strong> separa 3–4; o pulso separa 5–6.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 470" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <defs>
+          <marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#78776e"/></marker>
+        </defs>
+        <!-- spine questions (left) -->
+        <g font-size="11" fill="#57564e" font-family="JetBrains Mono,monospace">
+          <text x="14" y="40">Tosse / sintomas?</text>
+          <text x="14" y="112">Ausculta?</text>
+          <text x="14" y="184">Pressão arterial?</text>
+          <text x="14" y="256">Respira? Tem pulso?</text>
+        </g>
+        <!-- vertical spine -->
+        <line x1="150" y1="24" x2="150" y2="300" stroke="#e2ded4" stroke-width="1.5"/>
+        <!-- nodes helper: box + grade + conduct -->
+        <!-- RESGATE -->
+        <line x1="150" y1="36" x2="330" y2="36" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <rect x="332" y="18" width="296" height="36" rx="4" fill="#f1f5ee" stroke="#dbe3d4"/>
+        <text x="344" y="34" font-size="11.5" font-weight="700" fill="#5b7553">RESGATE</text>
+        <text x="344" y="48" font-size="10.5" fill="#3a392f">Sem tosse/queixa → liberado em cena</text>
+        <!-- GRAU 1 -->
+        <line x1="150" y1="108" x2="330" y2="108" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <text x="200" y="80" font-size="9.5" fill="#78776e" font-family="JetBrains Mono,monospace">tosse, ausculta normal</text>
+        <rect x="332" y="90" width="296" height="36" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <text x="344" y="106" font-size="11.5" font-weight="700" fill="#1a1a18">GRAU 1</text>
+        <text x="344" y="120" font-size="10.5" fill="#3a392f">Observação (sem O₂)</text>
+        <!-- GRAU 2 -->
+        <line x1="150" y1="180" x2="330" y2="180" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <text x="200" y="152" font-size="9.5" fill="#78776e" font-family="JetBrains Mono,monospace">poucos estertores</text>
+        <rect x="332" y="162" width="296" height="36" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <text x="344" y="178" font-size="11.5" font-weight="700" fill="#1a1a18">GRAU 2</text>
+        <text x="344" y="192" font-size="10.5" fill="#3a392f">Cateter nasal de O₂</text>
+        <!-- GRAU 3 / 4 branch -->
+        <line x1="150" y1="252" x2="250" y2="252" stroke="#78776e" stroke-width="1.2"/>
+        <text x="200" y="238" font-size="9.5" fill="#78776e" font-family="JetBrains Mono,monospace" text-anchor="middle">estertores difusos</text>
+        <line x1="250" y1="252" x2="250" y2="234" stroke="#78776e" stroke-width="1.2"/>
+        <line x1="250" y1="234" x2="330" y2="234" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <rect x="332" y="216" width="296" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <text x="344" y="231" font-size="11.5" font-weight="700" fill="#1a1a18">GRAU 3</text>
+        <text x="392" y="231" font-size="10.5" fill="#3a392f">PA normal · Máscara O₂ 15 L/min</text>
+        <line x1="250" y1="252" x2="250" y2="270" stroke="#78776e" stroke-width="1.2"/>
+        <line x1="250" y1="270" x2="330" y2="270" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <rect x="332" y="254" width="296" height="34" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/>
+        <text x="344" y="269" font-size="11.5" font-weight="700" fill="#c75146">GRAU 4</text>
+        <text x="392" y="269" font-size="10.5" fill="#3a392f">Hipotensão · O₂ + volume IV</text>
+        <!-- GRAU 5 / 6 -->
+        <rect x="332" y="312" width="296" height="34" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/>
+        <text x="344" y="327" font-size="11.5" font-weight="700" fill="#c75146">GRAU 5</text>
+        <text x="392" y="327" font-size="10.5" fill="#3a392f">Parada respiratória · Ventilação (TOT+VM)</text>
+        <rect x="332" y="352" width="296" height="38" rx="4" fill="#c75146" stroke="#c75146"/>
+        <text x="344" y="368" font-size="11.5" font-weight="700" fill="#fff">GRAU 6</text>
+        <text x="392" y="368" font-size="10.5" fill="#fff">PCR · RCP + DEA</text>
+        <text x="392" y="382" font-size="9" fill="#f8e6e3">ventilação primeiro — A-B-C</text>
+        <line x1="150" y1="300" x2="150" y2="331" stroke="#e2ded4" stroke-width="1.5"/>
+        <line x1="150" y1="331" x2="330" y2="331" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <line x1="150" y1="331" x2="150" y2="371" stroke="#e2ded4" stroke-width="1.5"/>
+        <line x1="150" y1="371" x2="330" y2="371" stroke="#78776e" stroke-width="1.2" marker-end="url(#a2)"/>
+        <!-- ÓBITO -->
+        <rect x="332" y="404" width="296" height="34" rx="4" fill="#efece4" stroke="#e2ded4"/>
+        <text x="344" y="419" font-size="11" font-weight="700" fill="#57564e">JÁ CADÁVER</text>
+        <text x="418" y="419" font-size="10" fill="#57564e">Submersão &gt;1 h / rigor mortis → não iniciar RCP</text>
+        <text x="344" y="432" font-size="9" fill="#78776e">(encaminhar ao IML)</text>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">Fluxograma de triagem de campo — classificação de Szpilman (SOBRASA).</figcaption>
+    </figure>
+  </section>
+
+  <!-- 08 Tabela de conduta -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Referência de conduta</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Grau × conduta — tabela-mestra</h3></div>
+    </header>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Grau</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Características</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#5b7553;font-weight:700">Resgate</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Sem tosse/queixas</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Dispensado em cena</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:700">1</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Tosse, ausculta normal</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Observação (sem O₂)</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:700">2</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Poucos estertores</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Cateter nasal O₂</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:700">3</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Estertores difusos · <strong style="font-weight:600">PA normal</strong></td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Máscara O₂ 15 L/min (IOT+VM se SatO₂&lt;90%)</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#c75146;font-weight:700">4</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Estertores difusos · <strong style="font-weight:600">hipotensão</strong></td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Máscara O₂ 15 L/min + volume IV</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#c75146;font-weight:700">5</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Parada respiratória (com pulso)</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">TOT + VM / ventilação de resgate</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#fff;font-weight:700;background:#c75146">6</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">PCR</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">RCP (30:2) + DEA</td></tr>
+        <tr><td style="padding:7px 10px;color:#57564e;font-weight:700">Óbito</td><td style="padding:7px 10px;color:#3a392f">Submersão &gt;1 h / rigor mortis</td><td style="padding:7px 10px;color:#3a392f">Não iniciar RCP (IML)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#f8f1f0;border:1px solid #ecdcd9;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c75146;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Graus 3 e 4 têm a mesma ausculta</strong> — o que os separa é a PA (3 = normal, 4 = hipotensão). No grau 3 <em>não</em> se administra volume.</li>
+        <li style="margin-bottom:0">Após RCP bem-sucedida (grau 6), trate como <strong style="font-weight:600">grau 4</strong> e vigie: nova parada pode ocorrer nos primeiros 30 min.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- ============ PARTE III ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#c75146;letter-spacing:.02em">Parte III</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Tratamento</h2>
+  </div>
+
+  <!-- 09 RCP -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Reanimação</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">RCP no afogamento (Grau 6)</h3></div>
+    </header>
+    <ol style="margin:0;padding:0;list-style:none;font-family:'Inter',sans-serif;font-size:14px;line-height:1.5;color:#26251f">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">01</span><span><strong style="font-weight:600">A-B-C, não C-A-B.</strong> Comece por 2 (até 10) ventilações — a causa é hipóxica. 30 compressões : 2 ventilações sem via aérea avançada.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">02</span><span>Compressões de <strong style="font-weight:600">5–6 cm</strong>, <strong style="font-weight:600">100–120/min</strong>, com retorno total do tórax; alterne compressores a cada 2 min.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">03</span><span><strong style="font-weight:600">Não comprimir o abdome</strong> — 86% das vítimas vomitam.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">04</span><span>Use o <strong style="font-weight:600">DEA</strong> se disponível. Epinefrina 1 mg IV/IO a cada 3–5 min; amiodarona 300 mg → 150 mg.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">05</span><span>Inicie RCP sempre que submersão &lt; 1 h (ou desconhecida) <strong style="font-weight:600">sem</strong> rigidez cadavérica, decomposição ou livores.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">"Ninguém está morto até estar <strong style="font-weight:600">quente e morto</strong>." Mantenha a RCP até a temperatura corporal &gt; 34 °C e &lt; 37,5 °C (AHA 2025). Nenhum índice atual é confiável para interromper RCP no afogado hipotérmico.</p>
+    </aside>
+  </section>
+
+  <!-- 10 DEA molhado -->
+  <section id="s10">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">10</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Desfibrilação</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">DEA em ambiente molhado</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">A água conduz corrente (risco ao socorrista) e impede a aderência dos eletrodos. Regra prática:</p>
+    <ol style="margin:0;padding:0;list-style:none;font-family:'Inter',sans-serif;font-size:14px;line-height:1.5;color:#26251f">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">01</span><span>Remova a vítima da água e coloque-a em <strong style="font-weight:600">superfície seca e isolante</strong>.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">02</span><span><strong style="font-weight:600">Seque o tórax</strong> antes de aplicar os eletrodos; ninguém toca a vítima durante o choque.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#b58a12;flex:none;width:22px">03</span><span><strong style="font-weight:600">Nunca</strong> desfibrile com a vítima dentro da água (piscina).</span></li>
+    </ol>
+    <aside style="margin:12px 0 14px;background:#f8f1f0;border:1px solid #ecdcd9;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c75146;margin-bottom:9px">Exceção — emergência extrema</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f;margin:0">Se não há como mover a vítima, use o DEA mesmo em condição úmida — mas seque o tórax rapidamente e garanta que ninguém a toque. <strong style="font-weight:600">Nunca interrompa a RCP por mais de 10 s</strong> para procurar local seco.</p>
+    </aside>
+  </section>
+
+  <!-- 11 Afogamento e trauma -->
+  <section id="s11">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">11</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:3px">Cenário combinado</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Afogamento + trauma</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">Se a vítima está <strong style="font-weight:600">viva</strong>, a proteção da coluna cervical é prioridade: imobilize cabeça/pescoço em posição neutra com as mãos/braços. Se está em <strong style="font-weight:600">parada respiratória</strong>, a ventilação boca-a-boca vem primeiro — não atrase a via aérea por causa da imobilização.</p>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">Objetivos do tratamento: manter trocas gasosas seguras, oxigenação (fundamental), eliminar CO₂/normalizar pH, proteger a via aérea e <strong style="font-weight:600">evitar a PCR</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- ============ PARTE IV ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#5b7553;letter-spacing:.02em">Parte IV</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Prevenção — o melhor tratamento</h2>
+  </div>
+
+  <!-- 12 Prevenção -->
+  <section id="s12">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">12</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#5b7553;margin-bottom:3px">Águas abertas</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Organização de prova em mar aberto</h3></div>
+    </header>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Domínio</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Cuidados</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Percurso</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Trajetos curtos (&lt;1,5 km), próximos à margem, sem contracorrente, longe de embarcações.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Atleta</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Experientes também afogam; treino de piscina não chancela mar aberto; toucas coloridas por grupo.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Água</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Temperatura entre 16–31 °C; faixa de maior segurança 20–24 °C.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Largada</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Limitar competidores/bateria, dividir por sexo/idade, experientes largam antes, evitar afunilamentos.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Saúde</td><td style="padding:7px 10px;color:#3a392f">Atestado médico; contraindicações: epilepsia não controlada, mal súbito, doenças com perda de consciência.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#f1f5ee;border:1px solid #dbe3d4;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#5b7553;margin-bottom:9px">Briefing técnico — cobrir sempre</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f;margin:0">Percurso e riscos · supervisão dos atletas · marés/correntes/clima · pontos de segurança e assistência médica · vida marinha · sinalização de socorro · plano de evacuação da área.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1a1a18;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.6;color:#3a392f">
+      <li style="margin-bottom:8px">Yassine Neto HA. <em>APH ao Afogamento em Eventos Esportivos Aquáticos.</em> Curso PHSLS, 10ª Turma, 2026.</li>
+      <li style="margin-bottom:8px">Szpilman D. <em>Classificação de afogamento e cadeia de sobrevivência.</em> SOBRASA — Sociedade Brasileira de Salvamento Aquático, 2012–2023.</li>
+      <li style="margin-bottom:8px">American Heart Association. <em>Guidelines for CPR &amp; ECC.</em> 2020 · atualização 2025.</li>
+      <li style="margin-bottom:0">DATASUS / SOBRASA. <em>Boletim de mortalidade por afogamento no Brasil.</em> 2023.</li>
+    </ol>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#a5a299;margin:16px 0 0;letter-spacing:.04em">PHSLS · GUIA DE ESTUDO · MÓDULO 4 — AFOGAMENTO · hayneto@gmail.com</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 1 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Princípios das<br>lesões esportivas</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Tipos de lesão, dor e condições que se disfarçam</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Os fundamentos que sustentam toda a prática da Medicina do Esporte: como cada tecido — osso, cartilagem, articulação, ligamento, músculo, tendão, bursa, nervo, pele — responde à lesão; a distinção entre trauma <strong style="font-weight:600">agudo</strong> e lesão por <strong style="font-weight:600">sobrecarga (overuse)</strong>; a pergunta clínica "de onde vem a dor?"; e o alerta permanente das <strong style="font-weight:600">condições que se disfarçam de lesão esportiva</strong>. Construído a partir dos capítulos 2, 3 e 4 de Brukner &amp; Khan.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">9</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Tecidos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Osso, cartilagem, articulação, ligamento, músculo, tendão, bursa, nervo, pele.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Mecanismos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Agudo (trauma único) × sobrecarga (microtrauma repetitivo).</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Armadilhas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dor referida, cadeia cinética e as condições que se disfarçam.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · Parte A — Princípios fundamentais</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este é o <strong style="font-weight:600">alicerce</strong> da série. Antes de estudar cada região, é preciso dominar o vocabulário das lesões (cap. 2), entender que a dor <strong style="font-weight:600">nem sempre vem do local onde é sentida</strong> (cap. 3) e nunca esquecer que nem todo paciente do consultório esportivo tem, de fato, uma lesão esportiva (cap. 4). Esses três eixos reaparecem em cada capítulo regional dos módulos seguintes.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Agudo × sobrecarga: os dois mecanismos</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Lesões agudas por tecido</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Graus de lesão: ligamento e músculo</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Lesões por sobrecarga e o continuum do osso</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Tendinopatia: do tendinose ao tendinite</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>De onde vem a dor? Referida e radicular</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Condições que se disfarçam (masquerades)</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Cadeia cinética e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte A · Princípios fundamentais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Como o corpo se lesiona — e como não se enganar</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Mecanismo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Agudo × sobrecarga: os dois mecanismos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Toda lesão musculoesquelética nasce por um de dois caminhos. A <strong style="font-weight:600">lesão aguda</strong> resulta de um evento único e identificável — uma força que excede a tolerância do tecido de uma só vez. Ela pode ter causa <strong style="font-weight:600">extrínseca</strong> (um golpe direto, contato com adversário ou equipamento) ou <strong style="font-weight:600">intrínseca</strong> (uma entorse ligamentar, um estiramento muscular na aceleração/desaceleração). Classifica-se pelo <strong style="font-weight:600">local</strong> (osso, cartilagem, articulação, ligamento, músculo, tendão, bursa, nervo, pele) e pelo <strong style="font-weight:600">tipo</strong> (fratura, luxação, entorse ou estiramento).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">lesão por sobrecarga (overuse)</strong> é o resultado de <strong style="font-weight:600">microtrauma repetitivo</strong> — cada carga isolada está abaixo do limiar de falha, mas a repetição sem recuperação adequada acumula dano. Ela impõe três desafios ao clínico: o <strong style="font-weight:600">diagnóstico</strong>, o <strong style="font-weight:600">tratamento</strong> e, sobretudo, entender <strong style="font-weight:600">por que a lesão ocorreu</strong>. Toda lesão por sobrecarga tem uma causa que deve ser procurada e corrigida.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="comparação entre lesão aguda por evento único e lesão por sobrecarga por microtrauma repetitivo">
+        <defs>
+          <marker id="a1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Dois caminhos para a lesão — carga no tecido ao longo do tempo</text>
+        <!-- limiar de falha -->
+        <line x1="52" y1="60" x2="596" y2="60" stroke="#c25646" stroke-width="1.2" stroke-dasharray="5 3"/>
+        <text x="596" y="55" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">limiar de falha do tecido</text>
+        <!-- eixos A -->
+        <line x1="52" y1="40" x2="52" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="150" x2="316" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="60" y="34" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">A · Aguda</text>
+        <!-- pico único que ultrapassa limiar -->
+        <polyline points="52,148 130,146 160,146 175,44 190,146 316,146" fill="none" stroke="#3b5bdb" stroke-width="2.4"/>
+        <circle cx="175" cy="44" r="3.4" fill="#c25646"/>
+        <text x="175" y="170" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">evento único → falha imediata</text>
+        <!-- eixos B -->
+        <line x1="340" y1="40" x2="340" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="340" y1="150" x2="596" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="348" y="34" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">B · Sobrecarga</text>
+        <!-- picos repetitivos sub-limiar acumulando -->
+        <g stroke="#4e8a6b" stroke-width="2">
+          <line x1="360" y1="150" x2="360" y2="96"/><line x1="378" y1="150" x2="378" y2="94"/>
+          <line x1="396" y1="150" x2="396" y2="92"/><line x1="414" y1="150" x2="414" y2="90"/>
+          <line x1="432" y1="150" x2="432" y2="88"/><line x1="450" y1="150" x2="450" y2="84"/>
+          <line x1="468" y1="150" x2="468" y2="80"/><line x1="486" y1="150" x2="486" y2="76"/>
+          <line x1="504" y1="150" x2="504" y2="72"/><line x1="522" y1="150" x2="522" y2="66"/>
+          <line x1="540" y1="150" x2="540" y2="62"/><line x1="558" y1="150" x2="558" y2="58"/>
+        </g>
+        <path d="M360,96 C440,92 500,74 566,56" fill="none" stroke="#4e8a6b" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#a1)"/>
+        <text x="465" y="170" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">microtrauma repetitivo sub-limiar</text>
+        <!-- fatores -->
+        <text x="14" y="210" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Causas da sobrecarga (Tabela 2.3)</text>
+        <rect x="52" y="222" width="250" height="60" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1"/>
+        <text x="64" y="240" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">Extrínsecas</text>
+        <text x="64" y="256" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Erros de treino (volume, intensidade,</text>
+        <text x="64" y="270" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">progressão rápida), superfície, calçado,</text>
+        <text x="64" y="284" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">equipamento, ambiente.</text>
+        <rect x="322" y="222" width="274" height="60" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+        <text x="334" y="240" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Intrínsecas</text>
+        <text x="334" y="256" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Desalinhamento, discrepância de MMII,</text>
+        <text x="334" y="270" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">desequilíbrio/fraqueza muscular, falta de</text>
+        <text x="334" y="284" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">flexibilidade, composição corporal.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Na aguda, uma única carga ultrapassa o limiar; na sobrecarga, cargas sub-limiar repetidas erodem a tolerância do tecido.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Na lesão por sobrecarga, tratar só o sintoma sem <strong style="font-weight:600">identificar e modificar o fator de risco</strong> (erro de treino, biomecânica, calçado) garante a recidiva. "Uma causa deve ser buscada para toda lesão por overuse" — é o princípio organizador do capítulo 2.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tecidos</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lesões agudas por tecido</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cada tecido tem uma anatomia própria — e, portanto, um padrão próprio de falha e de reparo. O quadro abaixo resume a lesão aguda característica de cada estrutura e a chave clínica que orienta o manejo.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.3px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Tecido</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Lesão aguda típica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Chave clínica</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Osso</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura (transversa, oblíqua, espiral, cominutiva; avulsão na criança). Fechada ou exposta.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor, dor à palpação, edema, deformidade. Complicações: infecção, síndrome compartimental aguda, lesão nervo/vaso, TVP/TEP.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Cartilagem articular</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Lesão condral/osteocondral por cisalhamento (luxação, subluxação). Três padrões (Fig. 2.2).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">RX inicial frequentemente normal — manter alta suspeita se "entorse simples" persiste dolorida e edemaciada. Não cicatriza plenamente.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Articulação</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Luxação (dissociação completa) ou subluxação (contato parcial).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Articulações estáveis (quadril, cotovelo) exigem força maior → mais lesão associada. Sempre radiografar para excluir fratura.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Ligamento</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Entorse (sprain) graus I–III. Cicatrização do colágeno leva meses.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Grau III pode ser <em>indolor</em> (fibras sensitivas seccionadas). LCA não é reparável — reconstrução.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Músculo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estiramento/ruptura (graus I–III) ou contusão. Biarticulares mais vulneráveis.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Contusão pode complicar com <strong style="font-weight:600">miosite ossificante</strong> — calor, álcool e massagem vigorosa aumentam o sangramento.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Tendão</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ruptura parcial ou completa, sem aviso, em atleta mais velho. Aquiles e supraespinal.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Falha no ponto de menor irrigação (Aquiles ~2 cm da inserção) ou na junção miotendínea. Ruptura aguda → cirurgia.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Bursa</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Bursite hemorrágica aguda por queda direta (sangramento na bursa).</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Gelo e compressão; aspiração se não resolver. (A maioria das bursites é por sobrecarga.)</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Dois pontos merecem destaque. A <strong style="font-weight:600">cartilagem articular</strong> absorve choque e permite movimento quase sem atrito, mas <strong style="font-weight:600">não cicatriza plenamente</strong>; o dano agudo acompanha rupturas ligamentares completas e predispõe à osteoartrose precoce. E a <strong style="font-weight:600">lesão de partes moles</strong> associada a uma fratura pode gerar mais sequela a longo prazo do que a própria fratura — nunca ignore o componente de partes moles de uma lesão óssea. Cãibras verdadeiras devem ser distinguidas da dor "tipo cãibra" que é, na verdade, <strong style="font-weight:600">dor referida</strong> da coluna (cap. 3).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 230" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="três tipos de lesão da cartilagem articular">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os três tipos de lesão da cartilagem articular (Fig. 2.2)</text>
+        <!-- tipo 1 -->
+        <g>
+          <rect x="30" y="40" width="150" height="34" fill="#dfe7ec" stroke="#3b5bdb" stroke-width="1"/>
+          <rect x="30" y="74" width="150" height="46" fill="#f3ede2" stroke="#8a5a1e" stroke-width="1"/>
+          <line x1="30" y1="90" x2="180" y2="90" stroke="#c25646" stroke-width="2.4" stroke-dasharray="6 3"/>
+          <text x="105" y="140" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">1 · camadas profundas</text>
+          <text x="105" y="156" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">superfície íntegra; ± osso</text>
+          <text x="105" y="169" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">subcondral</text>
+        </g>
+        <!-- tipo 2 -->
+        <g>
+          <rect x="235" y="40" width="150" height="34" fill="#dfe7ec" stroke="#3b5bdb" stroke-width="1"/>
+          <rect x="235" y="74" width="150" height="46" fill="#f3ede2" stroke="#8a5a1e" stroke-width="1"/>
+          <line x1="300" y1="40" x2="300" y2="57" stroke="#c25646" stroke-width="2.4"/>
+          <text x="310" y="140" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">2 · só a superfície</text>
+          <text x="310" y="156" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">disrupção da superfície</text>
+          <text x="310" y="169" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">articular apenas</text>
+        </g>
+        <!-- tipo 3 -->
+        <g>
+          <rect x="440" y="40" width="150" height="34" fill="#dfe7ec" stroke="#3b5bdb" stroke-width="1"/>
+          <rect x="440" y="74" width="150" height="46" fill="#f3ede2" stroke="#8a5a1e" stroke-width="1"/>
+          <line x1="515" y1="40" x2="515" y2="120" stroke="#c25646" stroke-width="2.4"/>
+          <text x="515" y="140" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">3 · cartilagem + osso</text>
+          <text x="515" y="156" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">cartilagem e osso</text>
+          <text x="515" y="169" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">subcondral (osteocondral)</text>
+        </g>
+        <text x="30" y="66" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">cartilagem</text>
+        <text x="30" y="204" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">A imobilização é deletéria à cartilagem; a mobilização passiva contínua pode atenuar esse efeito.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Faixa azul = cartilagem articular · faixa bege = osso subcondral · linha vermelha = disrupção.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar — na lesão aguda</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Síndrome compartimental aguda</strong>: dor desproporcional à fratura, dor ao estiramento passivo, ausência de pulso, parestesia → fasciotomia urgente.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Lesão de nervo/vaso</strong> associada à luxação (nervo axilar no ombro; artéria braquial no cotovelo) e <strong style="font-weight:600">TVP/TEP</strong> após fratura de MMII.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Fratura da placa de crescimento</strong> na criança/adolescente e infecção em fratura exposta (antibiótico profilático obrigatório).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Graduação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Graus de lesão: ligamento e músculo</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ligamentos e músculos são graduados em três níveis conforme a proporção de fibras rompidas. A graduação orienta prognóstico e conduta — e explica um achado contraintuitivo: a entorse <strong style="font-weight:600">grau III</strong> pode ser <em>menos</em> dolorosa que a grau II, porque as fibras sensitivas foram completamente seccionadas.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="graus I II III de entorse ligamentar e estiramento muscular">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Graus de lesão — fibras rompidas e ponto de parada (end point)</text>
+        <!-- grau I -->
+        <text x="105" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#4e8a6b">Grau I</text>
+        <g stroke="#4e8a6b" stroke-width="2.2">
+          <line x1="40" y1="60" x2="170" y2="60"/><line x1="40" y1="72" x2="170" y2="72"/>
+          <line x1="40" y1="84" x2="170" y2="84"/><line x1="40" y1="96" x2="170" y2="96"/>
+        </g>
+        <path d="M95,66 q10,4 20,0" fill="none" stroke="#c25646" stroke-width="2"/>
+        <text x="105" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">poucas fibras estiradas</text>
+        <text x="105" y="134" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">ADM normal ao estresse</text>
+        <!-- grau II -->
+        <text x="310" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c0872e">Grau II</text>
+        <g stroke="#4e8a6b" stroke-width="2.2">
+          <line x1="245" y1="60" x2="375" y2="60"/>
+          <line x1="245" y1="72" x2="300" y2="72"/><line x1="330" y1="72" x2="375" y2="72"/>
+          <line x1="245" y1="84" x2="305" y2="84"/><line x1="325" y1="84" x2="375" y2="84"/>
+          <line x1="245" y1="96" x2="375" y2="96"/>
+        </g>
+        <text x="310" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">parte significativa rompida</text>
+        <text x="310" y="134" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">frouxidão ↑, end point definido</text>
+        <!-- grau III -->
+        <text x="515" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Grau III</text>
+        <g stroke="#4e8a6b" stroke-width="2.2">
+          <line x1="450" y1="60" x2="495" y2="60"/><line x1="535" y1="60" x2="580" y2="60"/>
+          <line x1="450" y1="72" x2="490" y2="72"/><line x1="540" y1="72" x2="580" y2="72"/>
+          <line x1="450" y1="84" x2="495" y2="84"/><line x1="535" y1="84" x2="580" y2="84"/>
+          <line x1="450" y1="96" x2="492" y2="96"/><line x1="538" y1="96" x2="580" y2="96"/>
+        </g>
+        <line x1="495" y1="55" x2="535" y2="101" stroke="#c25646" stroke-width="1.4" stroke-dasharray="3 2"/>
+        <text x="515" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">ruptura completa</text>
+        <text x="515" y="134" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">frouxidão excessiva, sem end point</text>
+        <!-- barra de manejo -->
+        <line x1="40" y1="158" x2="580" y2="158" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="14" y="180" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Manejo da entorse aguda (Fig. 2.5)</text>
+        <rect x="40" y="190" width="360" height="46" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="52" y="208" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Grau I–II</text>
+        <text x="52" y="224" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Primeiros socorros, mobilização, fortalecimento,</text>
+        <text x="52" y="235" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">treino proprioceptivo e funcional.</text>
+        <rect x="410" y="190" width="170" height="46" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="422" y="208" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Grau III</text>
+        <text x="422" y="224" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Conservador (imobilização) ou</text>
+        <text x="422" y="235" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">cirúrgico (reparo/reconstrução).</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O <strong>end point</strong> ao estresse é o achado que separa grau II (definido) de grau III (ausente). Mesma lógica de graus vale para o estiramento muscular (Fig. 2.6).</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Os músculos mais estirados — <strong style="font-weight:600">isquiotibiais, quadríceps e gastrocnêmio</strong> — são todos <strong style="font-weight:600">biarticulares</strong> (cruzam duas articulações), e a lesão ocorre tipicamente na aceleração/desaceleração súbita. Fatores predisponentes: aquecimento inadequado, ADM/flexibilidade insuficiente, fadiga/overuse, desequilíbrio muscular, lesão prévia, técnica falha e disfunção da coluna.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Sobrecarga</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sobrecarga e o continuum do osso</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fratura por estresse</strong> é uma microfratura resultante de carga física repetitiva <strong style="font-weight:600">abaixo do limiar de falha de ciclo único</strong>. A sobrecarga chega ao osso por dois mecanismos: redistribuição das forças de impacto (estresse focal aumentado) e a tração muscular sobre o osso. As histologias e a clínica se organizam ao longo de um <strong style="font-weight:600">continuum</strong> — de "bone strain" (captação silenciosa no cintilograma, sem dor) a "reação de estresse" e, no extremo, a fratura por estresse.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="continuum do estresse ósseo do bone strain à fratura por estresse">
+        <defs><marker id="c4" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M1,1 L8,4 L1,7" fill="none" stroke="#1c1c1a" stroke-width="1.5"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">O continuum do estresse ósseo (Fig. 2.13 · Tabela 2.6)</text>
+        <!-- gradiente barra -->
+        <line x1="40" y1="46" x2="580" y2="46" stroke="#1c1c1a" stroke-width="1.6" marker-end="url(#c4)"/>
+        <text x="580" y="40" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">gravidade →</text>
+        <!-- 3 estágios -->
+        <rect x="40" y="60" width="170" height="120" fill="#eef4ef" stroke="#d8e6dc"/>
+        <rect x="225" y="60" width="170" height="120" fill="#faf3e6" stroke="#f0d9d3"/>
+        <rect x="410" y="60" width="170" height="120" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="125" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#4e8a6b">Bone strain</text>
+        <text x="310" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c0872e">Reação de estresse</text>
+        <text x="495" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Fratura por estresse</text>
+        <!-- linhas de achado -->
+        <g font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">
+          <text x="52" y="104">Dor local: nenhuma</text>
+          <text x="52" y="122">Dor à palpação: não</text>
+          <text x="52" y="140">RX: normal</text>
+          <text x="52" y="158">Cintilo: captação ↑</text>
+          <text x="52" y="174" fill="#57564e" font-style="italic">RM: pode ter sinal ↑</text>
+          <text x="237" y="104">Dor local: leve/focal</text>
+          <text x="237" y="122">Palpação: sensível</text>
+          <text x="237" y="140">RX: normal</text>
+          <text x="237" y="158">Cintilo: captação ↑</text>
+          <text x="237" y="174" fill="#57564e" font-style="italic">RM: sinal alto ↑</text>
+          <text x="422" y="104">Dor local: presente</text>
+          <text x="422" y="122">Palpação: dolorosa</text>
+          <text x="422" y="140">RX: anormal (reação</text>
+          <text x="422" y="152" style="font-size:9px">periosteal / defeito cortical)</text>
+          <text x="422" y="170">RM: sinal alto ± linha</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A presença de bone strain ou reação de estresse indica movimento em direção à fratura — sinaliza redução/modificação de atividade.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ossos mais acometidos: <strong style="font-weight:600">tíbia, metatarsos, fíbula, navicular do tarso, fêmur e pelve</strong>. O RX é frequentemente normal no início; RM e cintilografia detectam a fase de remodelação acelerada. A maioria cicatriza em <strong style="font-weight:600">seis semanas</strong> de repouso relativo, avaliada clinicamente (ausência de dor à palpação e retorno à atividade sem dor), não por imagem. Outras lesões ósseas de sobrecarga: <strong style="font-weight:600">osteíte púbica</strong>, <strong style="font-weight:600">periostite/"canelite" (shin splints)</strong> na borda medial da tíbia e a <strong style="font-weight:600">apofisite</strong> (Osgood-Schlatter, Sever) nas crianças.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar — a cintilografia é inespecífica</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Uma captação aumentada no cintilograma <strong style="font-weight:600">não confirma</strong> fratura por estresse: <strong style="font-weight:600">tumores (osteoma osteoide) e osteomielite</strong> produzem imagens semelhantes. Certos sítios evoluem para retardo/não-consolidação e exigem tratamento agressivo (Tabela 2.5): <strong style="font-weight:600">colo do fêmur, navicular, base do 5º metatarso, córtex anterior da tíbia, sesamoides</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tendão</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Tendinopatia: tendinose, não "tendinite"</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As lesões tendíneas estão entre as lesões por sobrecarga mais comuns. O ponto-chave — e uma correção conceitual central de Brukner &amp; Khan — é que a patologia predominante na dor tendínea crônica é a <strong style="font-weight:600">tendinose</strong>, um processo <strong style="font-weight:600">degenerativo, não inflamatório</strong>. A histologia mostra desarranjo e separação das fibras de colágeno, aumento de substância fundamental hidrofílica, neovascularização de má qualidade e <strong style="font-weight:600">ausência de células inflamatórias</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A "tendinite" verdadeira (inflamação do tendão) raramente é comprovada histologicamente. Em modelos animais, a inflamação aguda dura apenas <strong style="font-weight:600">cinco dias</strong> após a lesão — logo, o clínico que trata dor tendínea por overuse está, quase sempre, diante de <strong style="font-weight:600">tendinose</strong>. A crepitação, quando presente, costuma refletir a paratenonite associada ou a natureza hidrofílica do colágeno em desarranjo — <em>não</em> "líquido inflamatório".</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="curva tensão-deformação do tendão e colágeno normal versus em desarranjo">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A · Curva tensão–deformação do tendão (Fig. 2.16)</text>
+        <line x1="40" y1="40" x2="40" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="40" y1="150" x2="300" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(20,95) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">Tensão</text>
+        <text x="170" y="170" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">Deformação (strain)</text>
+        <path d="M40,150 C90,150 130,120 170,86" fill="none" stroke="#4e8a6b" stroke-width="2.4"/>
+        <path d="M170,86 L230,60" fill="none" stroke="#c0872e" stroke-width="2.4"/>
+        <path d="M230,60 L285,44" fill="none" stroke="#c25646" stroke-width="2.4"/>
+        <text x="95" y="140" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#4e8a6b">carga fisiológica</text>
+        <text x="200" y="60" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#c0872e">ruptura parcial</text>
+        <text x="255" y="40" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#c25646">ruptura completa</text>
+        <!-- B -->
+        <text x="330" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">B · Colágeno normal × tendinose (Fig. 2.17)</text>
+        <text x="330" y="40" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">Normal</text>
+        <g stroke="#4e8a6b" stroke-width="1.8">
+          <line x1="330" y1="52" x2="590" y2="52"/><line x1="330" y1="60" x2="590" y2="60"/>
+          <line x1="330" y1="68" x2="590" y2="68"/><line x1="330" y1="76" x2="590" y2="76"/>
+        </g>
+        <text x="330" y="102" font-family="'DM Sans',sans-serif" font-size="8.5" fill="#57564e">colágeno tipo I firmemente agrupado</text>
+        <text x="330" y="126" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Tendinose</text>
+        <g stroke="#c25646" stroke-width="1.6">
+          <path d="M330,140 q30,-8 60,2 t60,-4 t60,6 t50,-4" fill="none"/>
+          <path d="M330,150 q40,6 70,-4 t70,4 t50,-6" fill="none"/>
+          <path d="M330,160 q30,-6 65,4 t65,-6 t70,4" fill="none"/>
+        </g>
+        <circle cx="410" cy="152" r="4" fill="none" stroke="#3b5bdb" stroke-width="1.4"/>
+        <circle cx="500" cy="146" r="4" fill="none" stroke="#3b5bdb" stroke-width="1.4"/>
+        <text x="330" y="184" font-family="'DM Sans',sans-serif" font-size="8.5" fill="#57564e">fibras em desarranjo · neovasos (○) · matriz ↑</text>
+        <text x="14" y="212" font-family="'DM Sans',sans-serif" font-size="10" font-style="italic" fill="#57564e">Há larga margem entre a carga fisiológica normal e a que causa falha — a tendinose é degenerativa, silenciosa por dentro.</text>
+        <text x="14" y="228" font-family="'DM Sans',sans-serif" font-size="10" font-style="italic" fill="#57564e">Tratamento baseado em evidência: exercício (heel drops, agachamento parcial) e adesivos de óxido nítrico.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Verde = colágeno íntegro · vermelho = desarranjo da tendinose · círculos azuis = neovasos anômalos.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Termo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Significa</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tendinopatia</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Termo clínico genérico para dor e disfunção tendínea (não presume mecanismo).</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tendinose</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Degeneração do colágeno, <strong style="font-weight:600">sem</strong> células inflamatórias. É a patologia predominante na dor crônica.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tendinite</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Inflamação do próprio tendão — raramente comprovada. Pode surgir nas artrites inflamatórias.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Paratenonite</td><td style="padding:7px 10px;color:#2e2e2b">Inflamação do paratendão/bainha (peritendinite, tenossinovite). Ex.: de Quervain no punho.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">De onde vem a dor? Referida e radicular</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A dor que o paciente sente em um local <strong style="font-weight:600">nem sempre se origina naquele local</strong>. Pode ser <strong style="font-weight:600">local</strong> (ex.: tendinopatia do Aquiles), <strong style="font-weight:600">referida</strong> de uma estrutura distante, ou — na maioria dos casos crônicos — uma <strong style="font-weight:600">combinação</strong> das duas. Compreender a dor referida é vital: se não for reconhecida, o tratamento fracassa. E há sempre uma razão para a dor — quando o padrão não encaixa em um diagnóstico conhecido, o problema costuma ser a falta de compreensão do clínico, não uma dor imaginada pelo paciente.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Existem <strong style="font-weight:600">dois tipos</strong> de dor referida. A <strong style="font-weight:600">dor radicular</strong> vem da compressão de raiz nervosa: aguda, em pontada, numa faixa estreita (dermátomo), <strong style="font-weight:600">acompanhada de outros achados neurológicos</strong> (parestesia dermatomal, fraqueza). A <strong style="font-weight:600">dor somática</strong> é percebida numa área mas origina-se de outra (articulações, trigger points miofasciais) — é surda, mal localizada, profunda, migratória e <strong style="font-weight:600">sem achados neurológicos</strong>. Estruturas da coluna lombar podem ser a fonte de dor no isquiotibial <em>sem</em> causar dor lombar.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 260" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="convergência de estímulos e diferença entre dor radicular e somática">
+        <defs><marker id="p6" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Por que a dor "migra": convergência de impulsos no cérebro</text>
+        <!-- fonte lombar -->
+        <rect x="30" y="60" width="120" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="90" y="78" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Coluna lombar</text>
+        <text x="90" y="92" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">disco, faceta (FONTE)</text>
+        <!-- local percebido -->
+        <rect x="30" y="140" width="120" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="90" y="158" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Isquiotibial</text>
+        <text x="90" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">glúteo (PERCEBIDO)</text>
+        <!-- convergência -->
+        <line x1="150" y1="80" x2="290" y2="118" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#p6)"/>
+        <line x1="150" y1="160" x2="290" y2="122" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#p6)"/>
+        <circle cx="320" cy="120" r="26" fill="#c0872e"/>
+        <text x="320" y="117" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#fff">cérebro</text>
+        <text x="320" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#f3e6c4">não distingue</text>
+        <text x="320" y="164" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#57564e">a origem do estímulo</text>
+        <!-- distinção -->
+        <rect x="400" y="46" width="200" height="66" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="412" y="64" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Radicular</text>
+        <text x="412" y="80" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">Compressão de raiz. Pontada em</text>
+        <text x="412" y="93" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">dermátomo. COM déficit neurológico</text>
+        <text x="412" y="106" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">(parestesia, fraqueza).</text>
+        <rect x="400" y="122" width="200" height="66" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="412" y="140" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Somática</text>
+        <text x="412" y="156" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">Articulação / trigger point. Surda,</text>
+        <text x="412" y="169" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">mal localizada, profunda. SEM</text>
+        <text x="412" y="182" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">déficit neurológico.</text>
+        <text x="14" y="228" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Pistas de que a dor é referida: caráter surdo, mal localizada, profunda, migra de ponto a ponto,</text>
+        <text x="14" y="244" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">menos sensibilidade local que o esperado, dor de longa data, falha em responder ao tratamento local.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O cérebro pode confundir a origem quando impulsos convergem — daí a dor percebida longe da fonte.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O objetivo da avaliação é <strong style="font-weight:600">reproduzir a dor referida</strong> estressando a fonte: palpação (músculo), movimento articular passivo/ativo (articulação) ou testes de tensão neural — slump, elevação da perna estendida, teste de tensão do membro superior (nervo). Confirma-se tratando a anormalidade e observando se a dor se modifica. Sítios comuns de dor referida (Tabela 3.1): cefaleia occipital ← coluna cervical alta; ombro ← cervical baixa/torácica alta; parede torácica ← coluna torácica; nádega/isquiotibial ← coluna lombar e sacroilíaca.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A sensibilidade local <strong style="font-weight:600">pode existir mesmo na dor referida</strong>, mas costuma ser <strong style="font-weight:600">bem menor</strong> que na patologia local. A dor "tipo cãibra" no isquiotibial, sem história de ruptura e com força/alongamento preservados, é um clássico de dor <strong style="font-weight:600">referida da coluna</strong> — não de lesão muscular.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Masquerades</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Condições que se disfarçam de lesão</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Nem todo paciente do consultório esportivo tem uma lesão esportiva. A "distensão de panturrilha" pode ser uma <strong style="font-weight:600">trombose venosa profunda</strong>; o jovem basquetebolista rotulado com "Osgood-Schlatter" pode ter um <strong style="font-weight:600">osteossarcoma</strong>. A chave para reconhecer o disfarce é uma <strong style="font-weight:600">história minuciosa e um exame físico detalhado</strong>: se o clínico não suspeita pela história e exame, dificilmente pedirá o exame certo. O gatilho mental é uma <strong style="font-weight:600">discrepância</strong> — quando algo na apresentação não encaixa no padrão da condição comum, pergunte: "poderia ser algo raro ou uma manifestação atípica?".</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="árvore das condições que se disfarçam de lesão esportiva">
+        <defs><marker id="t7" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M1,1 L6,4 L1,7" fill="none" stroke="#c0872e" stroke-width="1.3"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Árvore dos disfarces (Tabela 4.1) — pense nelas quando o padrão não encaixa</text>
+        <!-- raiz -->
+        <rect x="230" y="34" width="160" height="40" fill="#1c1c1a"/>
+        <text x="310" y="52" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fafaf8">"Não encaixa no padrão"</text>
+        <text x="310" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">discrepância clínica</text>
+        <!-- ramos -->
+        <g stroke="#c0872e" stroke-width="1.3" fill="none">
+          <path d="M230,60 C150,80 110,90 90,104" marker-end="url(#t7)"/>
+          <path d="M255,74 C220,100 210,104 200,112" marker-end="url(#t7)"/>
+          <path d="M310,74 L310,104" marker-end="url(#t7)"/>
+          <path d="M365,74 C400,100 410,104 420,112" marker-end="url(#t7)"/>
+          <path d="M390,60 C470,80 510,90 530,104" marker-end="url(#t7)"/>
+        </g>
+        <!-- caixas nível 2 -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="20" y="108" width="150" height="70" fill="#fbefec" stroke="#f0d9d3"/>
+          <text x="30" y="126" font-size="10.5" font-weight="600" fill="#c25646">Tumores</text>
+          <text x="30" y="141" font-size="9" fill="#2e2e2b">Osteossarcoma, sarcoma</text>
+          <text x="30" y="153" font-size="9" fill="#2e2e2b">sinovial, rabdomiossarcoma,</text>
+          <text x="30" y="165" font-size="9" fill="#2e2e2b">osteoma osteoide; metástases.</text>
+
+          <rect x="180" y="108" width="150" height="70" fill="#edf0fc" stroke="#d3dcf7"/>
+          <text x="190" y="126" font-size="10.5" font-weight="600" fill="#3b5bdb">Reumatológicas</text>
+          <text x="190" y="141" font-size="9" fill="#2e2e2b">Mono/poliartrite inflamatória,</text>
+          <text x="190" y="153" font-size="9" fill="#2e2e2b">lombalgia inflamatória (EA),</text>
+          <text x="190" y="165" font-size="9" fill="#2e2e2b">entesopatias (HLA-B27).</text>
+
+          <rect x="340" y="108" width="150" height="70" fill="#fbefec" stroke="#f0d9d3"/>
+          <text x="350" y="126" font-size="10.5" font-weight="600" fill="#c25646">Infecção</text>
+          <text x="350" y="141" font-size="9" fill="#2e2e2b">Osteomielite (dor óssea</text>
+          <text x="350" y="153" font-size="9" fill="#2e2e2b">noturna na criança),</text>
+          <text x="350" y="165" font-size="9" fill="#2e2e2b">artrite séptica, herpes-zóster.</text>
+
+          <rect x="470" y="108" width="150" height="70" fill="#fbefec" stroke="#f0d9d3"/>
+          <text x="480" y="126" font-size="10.5" font-weight="600" fill="#c25646">Vasculares</text>
+          <text x="480" y="141" font-size="9" fill="#2e2e2b">TVP, trombose de veia axilar,</text>
+          <text x="480" y="153" font-size="9" fill="#2e2e2b">aprisionamento da a. poplítea,</text>
+          <text x="480" y="165" font-size="9" fill="#2e2e2b">doença vascular periférica.</text>
+        </g>
+        <!-- nível 3 -->
+        <g stroke="#c0872e" stroke-width="1.1" fill="none" stroke-dasharray="3 2">
+          <line x1="120" y1="178" x2="120" y2="204"/><line x1="310" y1="178" x2="310" y2="204"/><line x1="500" y1="178" x2="500" y2="204"/>
+        </g>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="20" y="206" width="180" height="66" fill="#fafaf8" stroke="#eeede9"/>
+          <text x="30" y="224" font-size="10.5" font-weight="600" fill="#2e2e2b">Endócrinas / musculares</text>
+          <text x="30" y="239" font-size="9" fill="#2e2e2b">Hipercalcemia, dis/hiperparatireoidismo,</text>
+          <text x="30" y="251" font-size="9" fill="#2e2e2b">diabetes, acromegalia, Cushing;</text>
+          <text x="30" y="263" font-size="9" fill="#2e2e2b">dermato/polimiosite, distrofias.</text>
+
+          <rect x="220" y="206" width="180" height="66" fill="#fafaf8" stroke="#eeede9"/>
+          <text x="230" y="224" font-size="10.5" font-weight="600" fill="#2e2e2b">Genéticas / granulomatosas</text>
+          <text x="230" y="239" font-size="9" fill="#2e2e2b">Marfan (risco de morte súbita!),</text>
+          <text x="230" y="251" font-size="9" fill="#2e2e2b">hemocromatose; tuberculose,</text>
+          <text x="230" y="263" font-size="9" fill="#2e2e2b">sarcoidose.</text>
+
+          <rect x="420" y="206" width="180" height="66" fill="#fafaf8" stroke="#eeede9"/>
+          <text x="430" y="224" font-size="10.5" font-weight="600" fill="#2e2e2b">Síndromes dolorosas regionais</text>
+          <text x="430" y="239" font-size="9" fill="#2e2e2b">SDCR tipo I (antiga DSR),</text>
+          <text x="430" y="251" font-size="9" fill="#2e2e2b">síndrome miofascial,</text>
+          <text x="430" y="263" font-size="9" fill="#2e2e2b">fibromialgia.</text>
+        </g>
+        <text x="14" y="300" font-family="'DM Sans',sans-serif" font-size="10" font-style="italic" fill="#57564e">Red flags de malignidade/infecção: dor noturna proeminente, febre, perda de apetite, perda de peso, mal-estar.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Vermelho = disfarces graves que não podem passar · azul = reumatológicas · bege = demais grupos.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar — red flags e pistas de história</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Dor óssea na criança/adolescente</strong>, pior à noite ou com atividade → radiografar sempre (osteossarcoma × osteomielite). Osteoma osteoide: dor noturna aliviada por aspirina.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">"Distensão de panturrilha" ou hematoma que não resolve</strong> → pensar em TVP; veias superficiais proeminentes no ombro → trombose de veia axilar.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Joelho agudamente edemaciado sem trauma</strong> ou tendinopatia sem overuse, com rigidez matinal/noturna, rash, alterações ungueais, olho ou intestino → artrite inflamatória.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Hábito marfanoide</strong> → ecocardiograma e oftalmologia (morte súbita, luxação do cristalino).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cadeia cinética e roteiro de prova</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Um último princípio unifica o capítulo: a <strong style="font-weight:600">cadeia cinética</strong>. Todo gesto esportivo é uma sequência coordenada de segmentos ("elos"), do proximal ao distal, que gera, soma e transfere força ao elo terminal. Uma disfunção proximal força os elos distais a <strong style="font-weight:600">compensar ("catch-up")</strong>, sobrecarregando-os — ex.: rigidez da coluna lombar de um tenista que sobrecarrega o manguito rotador no saque e evolui para ruptura. Corrigir o déficit na cadeia é parte do tratamento, não um detalhe.</p>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Dois mecanismos:</strong> aguda (evento único, extrínseco/intrínseco) × sobrecarga (microtrauma repetitivo sub-limiar). Toda sobrecarga tem uma causa a corrigir.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Graus I–III</strong> para ligamento e músculo; o <em>end point</em> separa II de III. Grau III de ligamento pode ser indolor.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Cartilagem não cicatriza</strong> plenamente; RX inicial pode ser normal. Contusão → risco de miosite ossificante.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Osso em continuum:</strong> bone strain → reação de estresse → fratura por estresse. Cintilografia é inespecífica (tumor/infecção).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Dor tendínea crônica = tendinose</strong> (degenerativa, sem inflamação), não "tendinite". Tratamento: exercício.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">"De onde vem a dor?"</strong> Radicular (com déficit neurológico) × somática (surda, sem déficit). Reproduzir estressando a fonte.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Masquerades:</strong> quando não encaixa, pense em tumor, infecção, artrite inflamatória, causa vascular/endócrina. Red flags: dor noturna, febre, perda de peso.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Dominado o vocabulário das lesões e as três armadilhas (dor referida, cadeia cinética, disfarces), o <strong style="font-weight:600">BK-2</strong> desce ao nível da <strong style="font-weight:600">biomecânica clínica</strong> — como técnica e alinhamento geram lesão — e à avaliação regional estruturada que guiará todos os capítulos de Parte B.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 2 — Sports injuries: acute and overuse.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 3 — Pain: where is it coming from?</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 4 — Beware: conditions masquerading as sports injuries.</li>
+      <li style="margin-bottom:8px">Khan KM, Cook JL, Bonar F, et al. Histopathology of common overuse tendon conditions: update and implications for clinical management. <em>Sports Med.</em> 1999;27:393-408.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 1 — Princípios das lesões esportivas</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

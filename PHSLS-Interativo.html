@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHSLS · Guia Interativo de Estudo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --paper:#fdfcf9; --cream:#f8f6f2; --card:#fff; --ink:#1a1a18; --body:#26251f;
+    --body-card:#3a392f; --soft:#57564e; --mono:#78776e; --border:#e2ded4; --line:#ece9e0;
+    --zebra:#faf8f3; --gold:#b58a12; --green:#5b7553; --red:#c75146; --blue:#2d4a6b;
+    --serif:'Playfair Display',serif; --sans:'Inter',sans-serif; --code:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper);color:var(--body);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  /* Layout */
+  .app{display:grid;grid-template-columns:290px 1fr;min-height:100vh}
+  /* Sidebar */
+  aside{background:var(--cream);border-right:1px solid var(--border);padding:26px 20px 40px;position:sticky;top:0;height:100vh;overflow-y:auto}
+  .brand-eyebrow{font-family:var(--code);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono)}
+  .brand-title{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.05;margin:8px 0 2px;color:var(--ink)}
+  .brand-sub{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--soft);margin-bottom:20px}
+  .rule{height:2px;background:var(--ink);margin:14px 0 18px}
+  nav ul{list-style:none;margin:0;padding:0}
+  .nav-mod{display:flex;gap:12px;align-items:baseline;padding:10px 10px;border-radius:6px;cursor:pointer;transition:background .15s;margin-bottom:2px}
+  .nav-mod:hover{background:#efece2}
+  .nav-mod.active{background:#fff;box-shadow:inset 0 0 0 1px var(--border)}
+  .nav-num{font-family:var(--serif);font-size:22px;color:rgba(120,119,110,.4);flex:none;width:30px}
+  .nav-mod.active .nav-num{color:var(--gold)}
+  .nav-label{font-size:13.5px;font-weight:500;color:var(--ink);line-height:1.25}
+  .nav-tag{font-family:var(--code);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--mono);display:block;margin-top:2px}
+  .modes{margin-top:24px;display:flex;flex-direction:column;gap:6px}
+  .mode-btn{font-family:var(--code);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:9px 12px;border:1px solid var(--border);background:#fff;border-radius:6px;cursor:pointer;color:var(--soft);transition:.15s}
+  .mode-btn:hover{border-color:var(--gold);color:var(--ink)}
+  .mode-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  /* Main */
+  main{padding:44px 56px 90px;max-width:920px}
+  .kicker{font-family:var(--code);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  h1.page{font-family:var(--serif);font-weight:600;font-size:42px;line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;color:var(--ink)}
+  .page-sub{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--soft);margin:0 0 8px}
+  .page-intro{font-size:15px;color:var(--soft);max-width:44em;margin:14px 0 30px}
+  section.block{border-top:1px solid var(--border);padding-top:22px;margin-top:28px}
+  .sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:12px}
+  .sec-num{font-family:var(--serif);font-size:34px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:46px}
+  .sec-kick{font-family:var(--code);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+  h3.sec{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.1;margin:0;color:var(--ink)}
+  p{margin:0 0 12px}
+  strong{font-weight:600;color:var(--ink)}
+  ul.clean{margin:6px 0 14px;padding-left:18px}
+  ul.clean li{margin-bottom:6px}
+  /* Cards */
+  .exam{margin:16px 0;background:var(--cream);border:1px solid var(--border);border-top:2.5px solid var(--gold);padding:13px 16px 14px}
+  .exam .lbl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .exam p{font-size:13.5px;color:var(--body-card);margin:0}
+  .interp{margin:14px 0;padding:14px 16px;border:1px solid}
+  .interp .lbl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+  .interp.green{background:#f1f5ee;border-color:#dbe3d4}.interp.green .lbl{color:var(--green)}
+  .interp.red{background:#f8f1f0;border-color:#ecdcd9}.interp.red .lbl{color:var(--red)}
+  .interp.blue{background:#eef2f6;border-color:#d7e0e8}.interp.blue .lbl{color:var(--blue)}
+  .interp ul{margin:0;padding-left:17px;font-size:13px;color:var(--body-card)}
+  .interp li{margin-bottom:6px}
+  /* Table */
+  table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13px}
+  th{text-align:left;padding:7px 10px;border-bottom:1.5px solid var(--ink);font-family:var(--code);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mono);font-weight:500}
+  td{padding:7px 10px;border-bottom:1px solid var(--line);color:var(--body-card)}
+  tr:nth-child(even) td{background:var(--zebra)}
+  td b{color:var(--ink)}
+  figure{margin:16px 0;background:var(--paper);border:1px solid var(--border);padding:16px 14px 12px}
+  figcaption{font-family:var(--code);font-size:10px;color:var(--mono);margin-top:8px;text-align:center}
+  svg{max-width:100%;height:auto;display:block}
+  /* Interactive flowchart nodes */
+  .flow-node{cursor:pointer;transition:opacity .15s}
+  .flow-node:hover{opacity:.75}
+  .flow-detail{background:var(--cream);border:1px solid var(--border);border-left:3px solid var(--gold);padding:12px 15px;margin:10px 0;font-size:13.5px;min-height:20px}
+  .flow-detail em{color:var(--mono);font-style:normal;font-family:var(--code);font-size:11px}
+  /* Flashcards */
+  .fc-wrap{max-width:640px;margin:10px auto 0}
+  .fc-counter{font-family:var(--code);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mono);text-align:center;margin-bottom:14px}
+  .flashcard{perspective:1600px;height:300px;margin-bottom:20px}
+  .fc-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+  .flashcard.flipped .fc-inner{transform:rotateY(180deg)}
+  .fc-face{position:absolute;inset:0;backface-visibility:hidden;border:1px solid var(--border);border-radius:8px;padding:32px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+  .fc-front{background:#fff}
+  .fc-back{background:var(--cream);transform:rotateY(180deg);border-top:3px solid var(--gold)}
+  .fc-tag{font-family:var(--code);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .fc-q{font-family:var(--serif);font-size:23px;line-height:1.25;color:var(--ink)}
+  .fc-a{font-size:15px;line-height:1.55;color:var(--body-card)}
+  .fc-hint{font-family:var(--code);font-size:10px;color:var(--mono);margin-top:18px;letter-spacing:.06em}
+  .fc-controls{display:flex;gap:10px;justify-content:center}
+  .btn{font-family:var(--code);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:10px 18px;border:1px solid var(--border);background:#fff;border-radius:6px;cursor:pointer;color:var(--soft);transition:.15s}
+  .btn:hover{border-color:var(--gold);color:var(--ink)}
+  .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn.primary:hover{background:#000}
+  /* Quiz */
+  .quiz-q{border-top:1px solid var(--border);padding-top:20px;margin-top:22px}
+  .quiz-q .qn{font-family:var(--code);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .quiz-q .qt{font-size:16px;font-weight:600;color:var(--ink);margin-bottom:12px}
+  .opt{display:block;width:100%;text-align:left;padding:11px 14px;border:1px solid var(--border);background:#fff;border-radius:6px;margin-bottom:8px;cursor:pointer;font-size:14px;color:var(--body);transition:.12s}
+  .opt:hover{border-color:var(--mono)}
+  .opt.correct{background:#f1f5ee;border-color:var(--green);color:#2f4429;font-weight:500}
+  .opt.wrong{background:#f8f1f0;border-color:var(--red);color:#7a2b23}
+  .opt.disabled{cursor:default;pointer-events:none}
+  .explain{font-size:13px;color:var(--body-card);background:var(--cream);border-left:3px solid var(--gold);padding:10px 14px;margin-top:4px;display:none}
+  .explain.show{display:block}
+  .quiz-score{position:sticky;bottom:20px;margin-top:26px;background:var(--ink);color:#fff;padding:14px 20px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;font-family:var(--code);font-size:12px;letter-spacing:.08em}
+  .hidden{display:none!important}
+  @media(max-width:820px){.app{grid-template-columns:1fr}aside{position:static;height:auto}main{padding:30px 22px 70px}}
+.switch{display:flex;gap:0;border-bottom:2px solid var(--ink);margin:0;position:sticky;top:0;background:var(--paper);z-index:30;padding-top:14px;flex-wrap:wrap}.switch a{font-family:var(--jb,var(--code));font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-2px}.switch a:hover{color:var(--ink)}.switch a.on{color:var(--ink);border-bottom-color:var(--gold);font-weight:500}
+</style>
+<style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.switch-toggle{display:none!important}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .switch,.gswitch{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-top:8px!important;padding-bottom:0!important}
+ .switch::-webkit-scrollbar,.gswitch::-webkit-scrollbar{display:none;height:0}
+ .switch>a,.gswitch>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important;width:auto!important;border-top:0!important;padding:10px 12px!important;margin:0!important}
+ .switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head>
+<body>
+<nav class="switch"><button class="switch-toggle" type="button" aria-label="menu" onclick="this.closest('.switch').classList.toggle('open')"><span class="bars"></span><span class="sw-label">Menu</span></button><a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a><a href="Ortopedia-Aprender.html">Ortopedia &middot; Brukner &amp; Khan</a><a class="on" href="PHSLS-Interativo.html">PHSLS &middot; Emerg&ecirc;ncias</a><a href="PHSLS-Roteiros.html">Roteiros da Pr&aacute;tica</a><a href="TEME-Aprender.html">Preparat&oacute;rio TEME 2026</a><a href="TEME-Simulado.html">Simulado</a>
+    <a href="TEME-Provas.html">Provas Comentadas</a></nav>
+
+<div class="app">
+  <aside>
+    <div class="brand-eyebrow">Curso PHSLS · Junho 2026</div>
+    <div class="brand-title">Guia Interativo</div>
+    <div class="brand-sub">Prehospital Sports Life Support</div>
+    <div class="rule"></div>
+    <nav><ul id="nav"></ul></nav>
+    <div class="modes">
+      <button class="mode-btn active" data-mode="learn">▸ Aprender</button>
+      <button class="mode-btn" data-mode="cards">▸ Flashcards</button>
+      <button class="mode-btn" data-mode="quiz">▸ Quiz</button>
+    </div>
+    <div class="rule" style="margin-top:20px"></div>
+    <div style="font-family:var(--code);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--mono);margin:14px 0 4px">Baixar PDF</div>
+    <a href="PHSLS-Material-Denso.pdf" target="_blank" style="display:block;font-size:11.5px;color:inherit;text-decoration:none;padding:5px 0">📘 Material Denso — completo</a>
+    <a href="PHSLS-Cartao-Bolso.pdf" target="_blank" style="display:block;font-size:11.5px;color:inherit;text-decoration:none;padding:5px 0">🎴 Cartão de Bolso</a>
+    <p style="font-family:var(--code);font-size:9px;color:var(--mono);margin-top:20px;line-height:1.5;letter-spacing:.04em">Baseado nas aulas de Torres, Hess &amp; Yassine Neto. Ferramenta de estudo — não substitui protocolo institucional.</p>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<script>
+/* ============================ DADOS ============================ */
+const MOD = [
+  {
+    id:'m1', num:'01', title:'Bases do APH Esportivo', tag:'Dr. Gustavo Torres',
+    sub:'Preparação do local, avaliação XABCDE e protocolos',
+    intro:'O atendimento pré-hospitalar esportivo exige cena segura, equipe com funções definidas e uma avaliação sistemática. Tudo começa por reconhecer o que é urgência (horas/dias) e o que é emergência (minutos, risco de morte iminente).',
+    sections:[
+      {kick:'Conceitos', title:'Urgência × Emergência', html:`
+        <table><thead><tr><th>Urgência</th><th>Emergência</th></tr></thead><tbody>
+        <tr><td>Sem risco de morte iminente</td><td><b>Risco de morte iminente</b></td></tr>
+        <tr><td>Resolução em horas/dias</td><td>Resolução em minutos</td></tr>
+        <tr><td>Atendimento o mais rápido possível</td><td>Atendimento <b>imediato</b></td></tr>
+        </tbody></table>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Primeiros socorros: medidas iniciais e imediatas, fora do hospital, que mantêm a vida, evitam agravamento e novas lesões, e oferecem transporte para o cuidado definitivo.</p></div>`},
+      {kick:'Organização', title:'Preparação do local', html:`
+        <p>Responsabilidades do médico do evento: <strong>equipamentos</strong>, recrutar <strong>equipes treinadas</strong>, estabelecer <strong>protocolos e treinamentos periódicos</strong>, comunicação/logística, transporte/remoção e <strong>hospital terciário de referência</strong>.</p>
+        <ul class="clean"><li>Reuniões de planejamento pré-evento, com antecedência, reunindo equipe médica e organização.</li><li>Esportes de combate, alta velocidade e hóquei no gelo merecem atenção especial (trauma neurológico/musculoesquelético grave).</li></ul>
+        <div class="interp blue"><div class="lbl">Como interpretar</div><ul><li>Não existe plano único: respeite local, fatores ambientais, gesto esportivo e o gerenciamento do staff.</li><li>Evento bem planejado tem suporte básico e avançado móveis + posto médico avançado + terciário próximo.</li></ul></div>`},
+      {kick:'Avaliação', title:'A sequência XABCDE', html:`
+        <p>A avaliação do atleta segue uma ordem de prioridade em que o <strong>X</strong> (hemorragia catastrófica) vem antes de tudo.</p>
+        <figure>
+        <svg viewBox="0 0 620 300" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <defs><marker id="m1a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#78776e"/></marker></defs>
+          <g font-size="12">
+          <g class="flow-node" data-k="X"><rect x="20" y="16" width="120" height="38" rx="4" fill="#c75146"/><text x="34" y="34" fill="#fff" font-weight="700">X</text><text x="52" y="34" fill="#fff">Hemorragia</text><text x="34" y="48" fill="#f8e6e3" font-size="10">catastrófica primeiro</text></g>
+          <g class="flow-node" data-k="A"><rect x="20" y="62" width="120" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="83" font-weight="700" fill="#1a1a18">A</text><text x="52" y="83" fill="#3a392f">Vias aéreas</text></g>
+          <g class="flow-node" data-k="B"><rect x="20" y="104" width="120" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="125" font-weight="700" fill="#1a1a18">B</text><text x="52" y="125" fill="#3a392f">Ventilação</text></g>
+          <g class="flow-node" data-k="C"><rect x="20" y="146" width="120" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="167" font-weight="700" fill="#1a1a18">C</text><text x="52" y="167" fill="#3a392f">Circulação</text></g>
+          <g class="flow-node" data-k="D"><rect x="20" y="188" width="120" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="209" font-weight="700" fill="#1a1a18">D</text><text x="52" y="209" fill="#3a392f">Neurológico</text></g>
+          <g class="flow-node" data-k="E"><rect x="20" y="230" width="120" height="34" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="251" font-weight="700" fill="#1a1a18">E</text><text x="52" y="251" fill="#3a392f">Exposição</text></g>
+          <line x1="80" y1="54" x2="80" y2="62" stroke="#78776e" marker-end="url(#m1a)"/><line x1="80" y1="96" x2="80" y2="104" stroke="#78776e" marker-end="url(#m1a)"/><line x1="80" y1="138" x2="80" y2="146" stroke="#78776e" marker-end="url(#m1a)"/><line x1="80" y1="180" x2="80" y2="188" stroke="#78776e" marker-end="url(#m1a)"/><line x1="80" y1="222" x2="80" y2="230" stroke="#78776e" marker-end="url(#m1a)"/>
+          <text x="170" y="40" font-family="JetBrains Mono,monospace" font-size="11" fill="#78776e">Clique em cada letra →</text>
+          </g>
+        </svg>
+        <figcaption>Fluxograma XABCDE — clique nas letras para ver o conteúdo de cada etapa.</figcaption>
+        </figure>
+        <div class="flow-detail" id="flow-xabcde"><em>Toque numa etapa acima para ver os detalhes.</em></div>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Avaliação da pele em C: <strong>úmida/pegajosa (diaforética) = choque hipovolêmico</strong>; <strong>seca = choque neurogênico</strong> (lesão médulo-espinhal).</p></div>`},
+      {kick:'Parada cardíaca', title:'RCP e fases da PCR', html:`
+        <p>Reconhecimento da PCR: vítima não responde, não respira ou apresenta <strong>gasping</strong> e sem pulso. A respiração agônica <strong>não</strong> é respiração normal — é indicação para iniciar RCP.</p>
+        <table><thead><tr><th>Tempo</th><th>Fase</th><th>Ação</th></tr></thead><tbody>
+        <tr><td><b>0–4 min</b></td><td>Elétrica</td><td>Choque (DEA)</td></tr>
+        <tr><td><b>4–10 min</b></td><td>Circulatória</td><td>RCP</td></tr>
+        <tr><td><b>10–20 min</b></td><td>Mista / metabólica</td><td>RCP + SAV</td></tr>
+        </tbody></table>
+        <ul class="clean"><li><strong>30:2</strong>, compressões de <strong>5–6 cm</strong>, <strong>100–120/min</strong>, retorno total do tórax, interrupções &lt; 10 s.</li><li>100/min ≈ ritmo de <em>Stayin' Alive</em>; 120/min ≈ <em>Marcha Imperial</em>.</li></ul>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Pulso presente mas sem ventilação: abrir via aérea e dar <strong>1 ventilação de resgate a cada 6 s</strong>, checando pulso a cada minuto. Jogador que colapsa <strong>sem contato</strong> = considerar Parada Cardíaca Súbita (protocolo FIFA), não confundir com convulsão.</p></div>`}
+    ],
+    quiz:[
+      {q:'Na avaliação do atleta, o que vem ANTES das vias aéreas (A)?',opts:['Ventilação (B)','Hemorragia catastrófica (X)','Circulação (C)','Exposição (E)'],a:1,exp:'O "X" (hemorragias catastróficas) precede o A no protocolo XABCDE do APH esportivo.'},
+      {q:'Pele seca no exame da circulação sugere:',opts:['Choque hipovolêmico','Choque neurogênico','Hipertermia','Normalidade'],a:1,exp:'Pele seca = choque neurogênico (lesão médulo-espinhal). Diaforética/pegajosa = hipovolêmico.'},
+      {q:'A profundidade correta das compressões torácicas no adulto é:',opts:['3–4 cm','5–6 cm','7–8 cm','O máximo possível'],a:1,exp:'5–6 cm (não exceder 6), a 100–120/min, com retorno total do tórax.'},
+      {q:'Vítima com pulso presente mas sem ventilação eficaz. Conduta:',opts:['Iniciar compressões 30:2','1 ventilação a cada 6 s + checar pulso a cada minuto','Apenas aguardar o SAV','Desfibrilar imediatamente'],a:1,exp:'Com pulso e sem ventilação: ventilação de resgate 1 a cada 6 s, reavaliando o pulso a cada minuto.'}
+    ]
+  },
+  {
+    id:'m2', num:'02', title:'Concussão Cerebral', tag:'Dr. Fernando Hess',
+    sub:'Reconhecer, avaliar e retornar com segurança',
+    intro:'Concussão é uma lesão cerebral traumática por golpe direto ou indireto na cabeça, pescoço ou corpo, com força transmitida ao cérebro. Inicia uma cascata neurometabólica; a neuroimagem estrutural é normal — é um diagnóstico de exclusão.',
+    sections:[
+      {kick:'Definição', title:'O que é (e o que não aparece)', html:`
+        <ul class="clean"><li><strong>70% sem perda de consciência.</strong></li><li>Neuroimagem estrutural (TC/RM) <strong>normal</strong>.</li><li>Sintomas podem surgir imediatamente ou evoluir em <strong>minutos a horas</strong>, e flutuam ao longo do tempo.</li></ul>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Concussão é <strong>diagnóstico de exclusão</strong>: sinais e sintomas não podem ser explicados só por drogas/álcool, outras lesões (cervical, vestibular) ou comorbidades.</p></div>`},
+      {kick:'Fisiopatologia', title:'Cascata neurometabólica', html:`
+        <figure>
+        <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <defs><marker id="m2a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2d4a6b"/></marker></defs>
+          <text x="310" y="24" text-anchor="middle" font-family="Playfair Display,serif" font-size="15" font-weight="600" fill="#1a1a18">A crise energética da concussão</text>
+          <g font-size="10.5">
+          <rect x="12" y="52" width="132" height="52" rx="4" fill="#eef2f6" stroke="#d7e0e8"/><text x="78" y="74" text-anchor="middle" font-weight="600" fill="#2d4a6b">Efluxo de K⁺</text><text x="78" y="90" text-anchor="middle" fill="#57564e">despolarização</text>
+          <rect x="164" y="52" width="132" height="52" rx="4" fill="#eef2f6" stroke="#d7e0e8"/><text x="230" y="74" text-anchor="middle" font-weight="600" fill="#2d4a6b">Influxo de Ca²⁺</text><text x="230" y="90" text-anchor="middle" fill="#57564e">acúmulo intracelular</text>
+          <rect x="316" y="52" width="132" height="52" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="382" y="72" text-anchor="middle" font-weight="600" fill="#c75146">Crise energética</text><text x="382" y="88" text-anchor="middle" fill="#57564e">hiperglicólise ↑ATP</text>
+          <rect x="468" y="52" width="140" height="52" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="538" y="72" text-anchor="middle" font-weight="600" fill="#c75146">Disfunção mito-</text><text x="538" y="86" text-anchor="middle" font-weight="600" fill="#c75146">condrial</text>
+          <line x1="144" y1="78" x2="162" y2="78" stroke="#2d4a6b" marker-end="url(#m2a)"/><line x1="296" y1="78" x2="314" y2="78" stroke="#2d4a6b" marker-end="url(#m2a)"/><line x1="448" y1="78" x2="466" y2="78" stroke="#2d4a6b" marker-end="url(#m2a)"/>
+          <text x="310" y="128" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#78776e">janela de vulnerabilidade → risco de 2º impacto se retornar cedo</text>
+          </g>
+        </svg>
+        <figcaption>Sequência neurometabólica — a demanda de energia sobe enquanto o suprimento cai.</figcaption>
+        </figure>
+        <div class="interp red"><div class="lbl">Por que importa</div><ul><li>Durante a "janela de vulnerabilidade", um segundo impacto pode ser catastrófico (síndrome do segundo impacto).</li><li>Riscos a longo prazo: síndrome pós-concussão, encefalopatia traumática crônica; associação com Parkinson, Alzheimer e ELA.</li></ul></div>`},
+      {kick:'Campo', title:'Recognise & Remove — red flags', html:`
+        <p><strong>Qualquer</strong> suspeita de concussão → retirar imediatamente e não retornar à atividade com risco de contato/queda, mesmo se os sintomas resolverem.</p>
+        <div class="interp red"><div class="lbl">Red flags → chamar ambulância</div><ul><li>Dor/rigidez cervical · convulsão · vômitos repetidos</li><li>Diplopia · perda ou queda do nível de consciência</li><li>Cefaleia crescente · fraqueza/parestesia em membros</li><li>Agitação/agressividade · deformidade craniana</li></ul></div>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Não deixar o atleta sozinho nas primeiras <strong>3 horas</strong>; não dirigir, não usar álcool/drogas, e retorno só com liberação de profissional de saúde.</p></div>`},
+      {kick:'Ferramentas', title:'CRT6, SCAT6, SCOAT6, VOMS', html:`
+        <table><thead><tr><th>Ferramenta</th><th>Quem usa</th><th>Quando</th></tr></thead><tbody>
+        <tr><td><b>CRT6</b></td><td>Leigos</td><td>Identificar e remover (não diagnostica)</td></tr>
+        <tr><td><b>SCAT6</b></td><td>Profissional de saúde</td><td>Beira do campo / aguda</td></tr>
+        <tr><td><b>SCOAT6</b></td><td>Profissional de saúde</td><td>Consultório (dias após)</td></tr>
+        <tr><td><b>Child SCAT6/SCOAT6</b></td><td>Profissional de saúde</td><td>Crianças</td></tr>
+        <tr><td><b>VOMS</b></td><td>Profissional de saúde</td><td>Rastreio vestíbulo-ocular (~3 min)</td></tr>
+        </tbody></table>`},
+      {kick:'Retorno', title:'Escada de retorno em 6 passos', html:`
+        <figure>
+        <svg viewBox="0 0 620 240" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <text x="310" y="20" text-anchor="middle" font-family="Playfair Display,serif" font-size="15" font-weight="600" fill="#1a1a18">Retorno gradual ao esporte</text>
+          <g font-size="10.5">
+          <rect x="20"  y="188" width="94" height="34" rx="3" fill="#f1f5ee" stroke="#dbe3d4"/><text x="67" y="203" text-anchor="middle" font-weight="600" fill="#5b7553">1 · Ativ.</text><text x="67" y="215" text-anchor="middle" fill="#3a392f">limitada</text>
+          <rect x="118" y="156" width="94" height="34" rx="3" fill="#f1f5ee" stroke="#dbe3d4"/><text x="165" y="171" text-anchor="middle" font-weight="600" fill="#5b7553">2 · Aeróbico</text><text x="165" y="183" text-anchor="middle" fill="#3a392f">leve</text>
+          <rect x="216" y="124" width="94" height="34" rx="3" fill="#eef2f6" stroke="#d7e0e8"/><text x="263" y="139" text-anchor="middle" font-weight="600" fill="#2d4a6b">3 · Específico</text><text x="263" y="151" text-anchor="middle" fill="#3a392f">do esporte</text>
+          <rect x="314" y="92"  width="94" height="34" rx="3" fill="#eef2f6" stroke="#d7e0e8"/><text x="361" y="107" text-anchor="middle" font-weight="600" fill="#2d4a6b">4 · Treino</text><text x="361" y="119" text-anchor="middle" fill="#3a392f">sem contato</text>
+          <rect x="412" y="60"  width="94" height="34" rx="3" fill="#f1f5ee" stroke="#dbe3d4"/><text x="459" y="75" text-anchor="middle" font-weight="600" fill="#5b7553">5 · Treino</text><text x="459" y="87" text-anchor="middle" fill="#3a392f">com contato</text>
+          <rect x="510" y="28"  width="94" height="34" rx="3" fill="#5b7553"/><text x="557" y="43" text-anchor="middle" font-weight="700" fill="#fff">6 · Jogo</text><text x="557" y="55" text-anchor="middle" fill="#e7efe3">retorno</text>
+          <line x1="314" y1="150" x2="314" y2="92" stroke="#c75146" stroke-width="1.5" stroke-dasharray="3 3"/><text x="318" y="150" font-family="JetBrains Mono,monospace" font-size="9" fill="#c75146">liberação médica antes de 4–6</text>
+          </g>
+        </svg>
+        <figcaption>Só avança de degrau se permanecer assintomático (≥24 h por passo).</figcaption>
+        </figure>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Critérios de liberação: sem medicamentos, assintomático em repouso, sob demanda cognitiva e durante exercício, com avaliação clínica e computadorizada normais. Analogia do curso: fratura maleolar = 3 meses; <strong>concussão = "o tempo que for necessário"</strong>.</p></div>`}
+    ],
+    quiz:[
+      {q:'Qual afirmação sobre concussão é correta?',opts:['Sempre há perda de consciência','A TC de crânio mostra a lesão','70% ocorrem sem perda de consciência','Os sintomas nunca evoluem após o trauma'],a:2,exp:'70% não têm perda de consciência; a neuroimagem estrutural é normal; sintomas podem evoluir em minutos-horas.'},
+      {q:'Diante de suspeita de concussão em campo, o correto é:',opts:['Manter em jogo se não houver dor','Remover imediatamente e não retornar naquele dia','Liberar assim que os sintomas sumirem','Só remover se houver perda de consciência'],a:1,exp:'Recognise & Remove: qualquer suspeita → retirar e não retornar, mesmo se os sintomas resolverem.'},
+      {q:'Na cascata neurometabólica, a "crise energética" ocorre porque:',opts:['Há excesso de ATP','A demanda de energia sobe enquanto o suprimento cai','O cálcio sai da célula','Há sangramento estrutural'],a:1,exp:'Hiperglicólise + disfunção mitocondrial → demanda alta e oferta baixa de energia (janela de vulnerabilidade).'},
+      {q:'Qual ferramenta é feita para LEIGOS apenas identificarem e removerem?',opts:['SCAT6','SCOAT6','CRT6','VOMS'],a:2,exp:'CRT6 é para não-profissionais: identifica e orienta remover; não diagnostica.'},
+      {q:'Um atleta só pode avançar na escada de retorno quando:',opts:['Passar 1 hora sem dor','Permanecer assintomático no passo atual','O treinador autorizar','Fizer uma TC'],a:1,exp:'Progride só se assintomático (tipicamente ≥24 h por degrau); passos 4–6 após liberação médica.'}
+    ]
+  },
+  {
+    id:'m3', num:'03', title:'Ambientes Extremos', tag:'Dr. Hassan Yassine',
+    sub:'Lesões por calor e por frio no esporte',
+    intro:'No calor, a evaporação do suor é o principal motor de resfriamento — e quando falha, a temperatura dispara. No frio, o corpo sacrifica a periferia para proteger o núcleo. Reconhecimento rápido e temperatura central (retal) guiam a conduta.',
+    sections:[
+      {kick:'Calor', title:'Golpe de calor: a cascata T>40°C', html:`
+        <figure>
+        <svg viewBox="0 0 620 130" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <defs><marker id="m3a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c75146"/></marker></defs>
+          <g font-size="10.5">
+          <rect x="10" y="40" width="140" height="46" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="80" y="60" text-anchor="middle" font-weight="600" fill="#c75146">1 · Colapso</text><text x="80" y="76" text-anchor="middle" fill="#57564e">termorregulatório</text>
+          <rect x="164" y="40" width="140" height="46" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="234" y="60" text-anchor="middle" font-weight="600" fill="#c75146">2 · Lesão celular</text><text x="234" y="76" text-anchor="middle" fill="#57564e">HSPs falham, ↓ATP</text>
+          <rect x="318" y="40" width="140" height="46" rx="4" fill="#c75146"/><text x="388" y="60" text-anchor="middle" font-weight="700" fill="#fff">3 · Tempestade</text><text x="388" y="76" text-anchor="middle" fill="#f8e6e3">inflamatória (IL-6…)</text>
+          <rect x="472" y="40" width="140" height="46" rx="4" fill="#7a2b23"/><text x="542" y="60" text-anchor="middle" font-weight="700" fill="#fff">4 · Falência</text><text x="542" y="76" text-anchor="middle" fill="#f2d7d3">múltipla (MODS)</text>
+          <line x1="150" y1="63" x2="162" y2="63" stroke="#c75146" marker-end="url(#m3a)"/><line x1="304" y1="63" x2="316" y2="63" stroke="#c75146" marker-end="url(#m3a)"/><line x1="458" y1="63" x2="470" y2="63" stroke="#c75146" marker-end="url(#m3a)"/>
+          <text x="310" y="22" text-anchor="middle" font-family="Playfair Display,serif" font-size="15" font-weight="600" fill="#1a1a18">Cada minuto acima de 40°C derrete as defesas celulares</text>
+          </g>
+        </svg>
+        <figcaption>Golpe de calor (EHS) = T central &gt; 40°C + alteração do SNC.</figcaption>
+        </figure>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p><strong>Resfrie primeiro, transporte depois.</strong> Diferente do trauma ("scoop and run"), o golpe de calor é "stay and cool": o campo vira a emergência. Confirmação pela temperatura <strong>retal</strong> &gt; 40°C.</p></div>`},
+      {kick:'Calor', title:'Imersão em água gelada', html:`
+        <figure>
+        <svg viewBox="0 0 300 210" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <rect x="120" y="20" width="30" height="150" rx="15" fill="#eef2f6" stroke="#d7e0e8"/>
+          <rect x="120" y="70" width="30" height="100" rx="15" fill="#c75146" opacity="0.85"/>
+          <circle cx="135" cy="178" r="22" fill="#c75146"/>
+          <line x1="150" y1="60" x2="185" y2="60" stroke="#1a1a18"/><text x="190" y="58" font-size="11" font-weight="700" fill="#1a1a18">40,5°C</text><text x="190" y="70" font-size="9" fill="#78776e">golpe de calor</text>
+          <line x1="150" y1="96" x2="185" y2="96" stroke="#5b7553"/><text x="190" y="94" font-size="11" font-weight="700" fill="#5b7553">38,9°C</text><text x="190" y="106" font-size="9" fill="#78776e">alvo em 30 min</text>
+          <line x1="150" y1="112" x2="185" y2="112" stroke="#2d4a6b"/><text x="190" y="110" font-size="11" font-weight="700" fill="#2d4a6b">38,6°C</text><text x="190" y="122" font-size="9" fill="#78776e">FREIO — pare aqui</text>
+          <text x="20" y="30" font-size="10" font-family="JetBrains Mono,monospace" fill="#78776e">Água 2–15°C</text><text x="20" y="44" font-size="10" font-family="JetBrains Mono,monospace" fill="#78776e">−0,2°C/min</text>
+        </svg>
+        <figcaption>Baixar a retal &lt; 38,9°C em 30 min; parar o resfriamento ativo a 38,6°C.</figcaption>
+        </figure>
+        <div class="interp red"><div class="lbl">Como interpretar</div><ul><li>A imersão reduz a mortalidade do golpe de calor de <strong>~50% para &lt; 5%</strong>.</li><li>O "freio" a 38,6°C evita reversão hipotérmica letal.</li></ul></div>`},
+      {kick:'Frio', title:'Estadiamento da hipotermia', html:`
+        <figure>
+        <svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <rect x="60" y="20" width="26" height="170" rx="13" fill="#eef2f6" stroke="#d7e0e8"/>
+          <circle cx="73" cy="198" r="20" fill="#2d4a6b"/>
+          <g font-size="10.5">
+          <line x1="86" y1="40" x2="120" y2="40" stroke="#5b7553"/><text x="126" y="37" font-weight="700" fill="#5b7553">35–32°C</text><text x="126" y="49" fill="#57564e">Leve · tremores presentes</text>
+          <line x1="86" y1="90" x2="120" y2="90" stroke="#c75146"/><text x="126" y="87" font-weight="700" fill="#c75146">32°C</text><text x="126" y="99" fill="#57564e">Tremores CESSAM (marco)</text>
+          <line x1="86" y1="130" x2="120" y2="130" stroke="#2d4a6b"/><text x="126" y="127" font-weight="700" fill="#2d4a6b">28°C</text><text x="126" y="139" fill="#57564e">Grave · risco de FV</text>
+          <line x1="86" y1="168" x2="120" y2="168" stroke="#1a1a18"/><text x="126" y="165" font-weight="700" fill="#1a1a18">24°C</text><text x="126" y="177" fill="#57564e">Morte aparente</text>
+          </g>
+        </svg>
+        <figcaption>O fim dos tremores (~32°C) marca a falência metabólica — sinal de gravidade.</figcaption>
+        </figure>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p><strong>"Ninguém está morto até estar quente e morto."</strong> Manuseio ultra-suave (miocárdio frio é irritável → fibrilação ventricular). Verificar pulso/respiração por até 1 min. Reaquecimento 0,75–1,0°C/h.</p></div>`},
+      {kick:'Frio', title:'Congelamento (frostbite) em 4 graus', html:`
+        <table><thead><tr><th>Grau</th><th>Profundidade</th><th>Achado</th></tr></thead><tbody>
+        <tr><td><b>1</b></td><td>Epiderme</td><td>Branco/amarelado, dormência, eritema ao redor</td></tr>
+        <tr><td><b>2</b></td><td>Derme superficial</td><td>Bolhas com fluido claro; sem perda de tecido</td></tr>
+        <tr><td><b>3</b></td><td>Derme profunda</td><td>Bolhas hemorrágicas; perda de tecido total</td></tr>
+        <tr><td><b>4</b></td><td>Subcutâneo/músculo/osso</td><td>Lesão estrutural; risco de amputação</td></tr>
+        </tbody></table>
+        <div class="interp blue"><div class="lbl">Como interpretar</div><ul><li>O tecido morre não só pelo gelo, mas pelo <strong>retorno do sangue</strong> (lesão de isquemia-reperfusão).</li><li>Frio úmido perde calor até <strong>25×</strong> mais rápido — hipotermia ultra-rápida.</li></ul></div>`}
+    ],
+    quiz:[
+      {q:'A conduta que diferencia o golpe de calor do trauma é:',opts:['Scoop and run — transportar já','Resfrie primeiro, transporte depois','Aquecer a vítima','Não medir temperatura'],a:1,exp:'No golpe de calor é "stay and cool": resfriar completamente antes de transportar.'},
+      {q:'Durante a imersão em água gelada, o resfriamento ativo deve PARAR ao atingir:',opts:['40,0°C','38,9°C','38,6°C','37,0°C'],a:2,exp:'Freio a 38,6°C (o alvo é baixar <38,9°C em 30 min) para evitar reversão hipotérmica.'},
+      {q:'Qual marco clínico indica falência metabólica na hipotermia?',opts:['Início dos tremores','Os tremores cessam (~32°C)','Taquicardia','Sudorese'],a:1,exp:'A cessação dos tremores (~32°C) marca a falência metabólica e maior gravidade.'},
+      {q:'Por que o manuseio da vítima hipotérmica grave deve ser ultra-suave?',opts:['Para não causar dor','O miocárdio frio é irritável e pode entrar em FV','Para economizar tempo','Para evitar queimaduras'],a:1,exp:'Movimentos bruscos no miocárdio frio podem desencadear fibrilação ventricular.'},
+      {q:'Bolhas HEMORRÁGICas no congelamento indicam qual grau?',opts:['Grau 1','Grau 2','Grau 3','Nenhum'],a:2,exp:'Grau 3 (derme profunda): bolhas hemorrágicas e perda de tecido total. Grau 2 tem bolhas claras.'}
+    ]
+  },
+  {
+    id:'m4', num:'04', title:'Afogamento', tag:'Dr. Hassan Yassine',
+    sub:'Classificação em 6 graus e conduta',
+    intro:'O afogamento é um evento hipóxico — por isso o tratamento começa pela ventilação (A-B-C, não C-A-B). A triagem de Szpilman classifica a vítima em 6 graus, e a prevenção é o melhor tratamento.',
+    sections:[
+      {kick:'Triagem', title:'Os 6 graus de Szpilman', html:`
+        <p>Cada bifurcação é uma pergunta objetiva. Clique em cada grau para ver a conduta.</p>
+        <figure>
+        <svg viewBox="0 0 620 300" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+          <g font-size="11.5">
+          <g class="flow-node" data-k="R"><rect x="20" y="14" width="150" height="30" rx="4" fill="#f1f5ee" stroke="#dbe3d4"/><text x="34" y="33" font-weight="700" fill="#5b7553">Resgate</text></g>
+          <g class="flow-node" data-k="1"><rect x="20" y="50" width="150" height="30" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="69" font-weight="700" fill="#1a1a18">Grau 1</text></g>
+          <g class="flow-node" data-k="2"><rect x="20" y="86" width="150" height="30" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="105" font-weight="700" fill="#1a1a18">Grau 2</text></g>
+          <g class="flow-node" data-k="3"><rect x="20" y="122" width="150" height="30" rx="4" fill="#f8f6f2" stroke="#e2ded4"/><text x="34" y="141" font-weight="700" fill="#1a1a18">Grau 3</text></g>
+          <g class="flow-node" data-k="4"><rect x="20" y="158" width="150" height="30" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="34" y="177" font-weight="700" fill="#c75146">Grau 4</text></g>
+          <g class="flow-node" data-k="5"><rect x="20" y="194" width="150" height="30" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/><text x="34" y="213" font-weight="700" fill="#c75146">Grau 5</text></g>
+          <g class="flow-node" data-k="6"><rect x="20" y="230" width="150" height="30" rx="4" fill="#c75146"/><text x="34" y="249" font-weight="700" fill="#fff">Grau 6 · PCR</text></g>
+          <text x="190" y="150" font-family="JetBrains Mono,monospace" font-size="11" fill="#78776e">← ausculta separa 1–2</text>
+          <text x="190" y="168" font-family="JetBrains Mono,monospace" font-size="11" fill="#78776e">← PA separa 3–4</text>
+          <text x="190" y="186" font-family="JetBrains Mono,monospace" font-size="11" fill="#78776e">← pulso separa 5–6</text>
+          </g>
+        </svg>
+        <figcaption>Clique em cada grau para ver características e conduta.</figcaption>
+        </figure>
+        <div class="flow-detail" id="flow-afog"><em>Toque num grau acima para ver a conduta.</em></div>`},
+      {kick:'Tratamento', title:'RCP no afogamento', html:`
+        <ul class="clean"><li><strong>A-B-C, não C-A-B</strong>: 2 (até 10) ventilações primeiro — a causa é hipóxica. Depois 30:2.</li><li><strong>Não comprimir o abdome</strong> — 86% vomitam.</li><li>Use DEA; epinefrina 1 mg IV/IO a cada 3–5 min; amiodarona 300→150 mg.</li></ul>
+        <div class="exam"><div class="lbl">Ponto de prova</div><p>Mantenha a RCP até temperatura corporal &gt; 34°C e &lt; 37,5°C (AHA 2025). Inicie RCP se submersão &lt; 1 h (ou desconhecida) sem rigidez cadavérica, decomposição ou livores.</p></div>`},
+      {kick:'Segurança', title:'DEA em ambiente molhado', html:`
+        <ul class="clean"><li>Remova da água → superfície seca e isolante; <strong>seque o tórax</strong> antes dos eletrodos.</li><li><strong>Nunca</strong> desfibrile com a vítima dentro da água.</li><li><strong>Nunca</strong> interrompa a RCP por mais de 10 s para procurar local seco.</li></ul>
+        <div class="interp green"><div class="lbl">Prevenção — o melhor tratamento</div><ul><li>Águas abertas: percursos curtos (&lt;1,5 km) próximos à margem; água 20–24°C mais segura.</li><li>Síndrome de imersão pode ocorrer a 31°C (diferença ≥5°C) — molhar face/cabeça antes de entrar.</li></ul></div>`}
+    ],
+    quiz:[
+      {q:'Por que a RCP no afogamento começa por A-B-C e não C-A-B?',opts:['Porque é mais rápido','Porque a causa é hipóxica — ventilar primeiro','Porque não há pulso','Por causa do frio'],a:1,exp:'O afogamento é primariamente hipóxico; por isso 2 ventilações precedem as compressões.'},
+      {q:'O que separa o Grau 3 do Grau 4 no afogamento?',opts:['A ausculta','A pressão arterial (4 = hipotensão)','O nível de consciência','A temperatura'],a:1,exp:'Mesma ausculta (estertores difusos); a PA separa: 3 = normal, 4 = hipotensão (volume IV).'},
+      {q:'Sobre compressões no afogado, é correto:',opts:['Comprimir o abdome ajuda a expelir água','Não comprimir o abdome — 86% vomitam','Interromper RCP para secar o local','Nunca usar DEA'],a:1,exp:'Não se comprime o abdome (86% vomitam); nunca interromper RCP >10 s para procurar local seco.'},
+      {q:'A RCP no afogado deve ser mantida até a temperatura corporal atingir:',opts:['>30°C','>34°C e <37,5°C','>40°C','Não importa a temperatura'],a:1,exp:'AHA 2025: manter RCP até >34°C e <37,5°C — "ninguém está morto até estar quente e morto".'}
+    ]
+  }
+];
+
+const FLOW_XABCDE = {
+  X:'<b>X — Hemorragia catastrófica.</b> Controle imediato de sangramentos exsanguinantes ANTES da via aérea. <em>diagnosticou agora / trata agora</em>',
+  A:'<b>A — Vias aéreas</b> com controle cervical se necessário. Responsividade (tátil e verbal), cavidade oral, manobra de liberação. Observar desvio de traqueia, turgência jugular, enfisema subcutâneo.',
+  B:'<b>B — Ventilação.</b> Frequência respiratória, inspeção do tórax, esforço/amplitude/ritmo. O₂ suplementar: consciente = cateter/máscara; inconsciente = cânula de Guedel + BVM (ambú).',
+  C:'<b>C — Circulação.</b> Hemorragias visíveis e ocultas; pele (cor/temperatura), pulsos central e periférico, perfusão capilar. Diaforética = hipovolêmico; seca = neurogênico.',
+  D:'<b>D — Disfunção neurológica.</b> Glasgow, pupilas (tamanho, simetria, reação à luz), função motora e sensitiva de todos os membros.',
+  E:'<b>E — Exposição e exame.</b> Cabeça a pés (pescoço, tórax, dorso, abdome, pelve, membros) + prevenção de hipotermia.'
+};
+const FLOW_AFOG = {
+  R:'<b>Resgate</b> — sem tosse/queixas. <em>Dispensado em cena (atenção às comorbidades).</em>',
+  '1':'<b>Grau 1</b> — tosse, ausculta normal. <em>Observação, sem O₂.</em>',
+  '2':'<b>Grau 2</b> — poucos estertores. <em>Cateter nasal de O₂.</em>',
+  '3':'<b>Grau 3</b> — estertores difusos, PA normal. <em>Máscara O₂ 15 L/min (IOT+VM se SatO₂<90%). Sem volume.</em>',
+  '4':'<b>Grau 4</b> — estertores difusos + hipotensão. <em>Máscara O₂ 15 L/min + volume IV.</em>',
+  '5':'<b>Grau 5</b> — parada respiratória com pulso. <em>TOT + VM / ventilação de resgate.</em>',
+  '6':'<b>Grau 6</b> — PCR. <em>RCP 30:2 + DEA. Após sucesso, trate como Grau 4 e vigie 30 min.</em>'
+};
+
+/* ============================ ESTADO ============================ */
+let curMod = 0, curMode = 'learn';
+
+/* ============================ RENDER ============================ */
+const navEl = document.getElementById('nav');
+const mainEl = document.getElementById('main');
+
+function buildNav(){
+  navEl.innerHTML = MOD.map((m,i)=>`
+    <li class="nav-mod ${i===curMod?'active':''}" data-i="${i}">
+      <span class="nav-num">${m.num}</span>
+      <span><span class="nav-label">${m.title}</span><span class="nav-tag">${m.tag}</span></span>
+    </li>`).join('');
+  navEl.querySelectorAll('.nav-mod').forEach(el=>el.onclick=()=>{curMod=+el.dataset.i;buildNav();render();window.scrollTo(0,0);});
+}
+
+function header(m){
+  return `<div class="kicker">PHSLS · Módulo ${m.num} · ${m.tag}</div>
+    <h1 class="page">${m.title}</h1>
+    <div class="page-sub">${m.sub}</div>`;
+}
+
+function renderLearn(){
+  const m = MOD[curMod];
+  mainEl.innerHTML = header(m) + `<p class="page-intro">${m.intro}</p>` +
+    m.sections.map((s,i)=>`
+      <section class="block">
+        <div class="sec-head"><div class="sec-num">${String(i+1).padStart(2,'0')}</div>
+        <div><div class="sec-kick">${s.kick}</div><h3 class="sec">${s.title}</h3></div></div>
+        ${s.html}
+      </section>`).join('');
+  wireFlow();
+}
+
+function wireFlow(){
+  document.querySelectorAll('[data-k]').forEach(node=>{
+    node.onclick=()=>{
+      const k = node.dataset.k;
+      if(FLOW_XABCDE[k]){document.getElementById('flow-xabcde').innerHTML = FLOW_XABCDE[k];}
+      if(FLOW_AFOG[k]){document.getElementById('flow-afog').innerHTML = FLOW_AFOG[k];}
+    };
+  });
+}
+
+/* Flashcards: build deck from every exam-point across modules */
+let deck=[], fcIdx=0;
+function buildDeck(){
+  deck=[];
+  MOD.forEach(m=>m.sections.forEach(s=>{
+    const div=document.createElement('div');div.innerHTML=s.html;
+    div.querySelectorAll('.exam').forEach(ex=>{
+      const p=ex.querySelector('p');
+      if(p) deck.push({mod:m.title, q:s.title, a:p.innerHTML});
+    });
+  }));
+}
+function renderCards(){
+  if(!deck.length) buildDeck();
+  const c = deck[fcIdx];
+  mainEl.innerHTML = `<div class="kicker">Revisão ativa · Pontos de prova</div>
+    <h1 class="page">Flashcards</h1>
+    <div class="page-sub">${deck.length} cartões — clique para virar</div>
+    <div class="fc-wrap">
+      <div class="fc-counter">${fcIdx+1} / ${deck.length} · ${c.mod}</div>
+      <div class="flashcard" id="fcard"><div class="fc-inner">
+        <div class="fc-face fc-front"><div class="fc-tag">Tema</div><div class="fc-q">${c.q}</div><div class="fc-hint">clique para ver o ponto-chave</div></div>
+        <div class="fc-face fc-back"><div class="fc-tag">Ponto de prova</div><div class="fc-a">${c.a}</div></div>
+      </div></div>
+      <div class="fc-controls">
+        <button class="btn" id="fcPrev">‹ Anterior</button>
+        <button class="btn primary" id="fcFlip">Virar</button>
+        <button class="btn" id="fcNext">Próximo ›</button>
+      </div>
+    </div>`;
+  const card=document.getElementById('fcard');
+  document.getElementById('fcFlip').onclick=()=>card.classList.toggle('flipped');
+  card.onclick=()=>card.classList.toggle('flipped');
+  document.getElementById('fcPrev').onclick=(e)=>{e.stopPropagation();fcIdx=(fcIdx-1+deck.length)%deck.length;renderCards();};
+  document.getElementById('fcNext').onclick=(e)=>{e.stopPropagation();fcIdx=(fcIdx+1)%deck.length;renderCards();};
+}
+
+/* Quiz per module */
+function renderQuiz(){
+  const m = MOD[curMod];
+  let answered=0, correct=0;
+  mainEl.innerHTML = `<div class="kicker">Quiz · Módulo ${m.num}</div>
+    <h1 class="page">${m.title}</h1>
+    <div class="page-sub">${m.quiz.length} questões — feedback imediato</div>
+    <div id="quizBody"></div>
+    <div class="quiz-score" id="score"><span>PROGRESSO</span><span id="scoreTxt">0 / ${m.quiz.length}</span></div>`;
+  const body=document.getElementById('quizBody');
+  body.innerHTML = m.quiz.map((q,qi)=>`
+    <div class="quiz-q">
+      <div class="qn">Questão ${qi+1}</div>
+      <div class="qt">${q.q}</div>
+      <div class="opts" data-qi="${qi}">
+        ${q.opts.map((o,oi)=>`<button class="opt" data-oi="${oi}">${o}</button>`).join('')}
+      </div>
+      <div class="explain" id="exp-${qi}">${q.exp}</div>
+    </div>`).join('');
+  body.querySelectorAll('.opts').forEach(group=>{
+    const qi=+group.dataset.qi;
+    group.querySelectorAll('.opt').forEach(btn=>{
+      btn.onclick=()=>{
+        if(group.classList.contains('done'))return;
+        group.classList.add('done');
+        const oi=+btn.dataset.oi, right=m.quiz[qi].a;
+        group.querySelectorAll('.opt').forEach(b=>b.classList.add('disabled'));
+        if(oi===right){btn.classList.add('correct');correct++;}
+        else{btn.classList.add('wrong');group.querySelector(`[data-oi="${right}"]`).classList.add('correct');}
+        document.getElementById('exp-'+qi).classList.add('show');
+        answered++;
+        document.getElementById('scoreTxt').textContent=`${correct} / ${m.quiz.length}`;
+        if(answered===m.quiz.length){
+          document.getElementById('score').innerHTML=`<span>RESULTADO</span><span>${correct}/${m.quiz.length} · ${Math.round(correct/m.quiz.length*100)}%</span>`;
+        }
+      };
+    });
+  });
+}
+
+function render(){
+  if(curMode==='learn') renderLearn();
+  else if(curMode==='cards') renderCards();
+  else renderQuiz();
+}
+
+document.querySelectorAll('.mode-btn').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.mode-btn').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');curMode=b.dataset.mode;
+  if(curMode==='cards')fcIdx=0;
+  render();window.scrollTo(0,0);
+});
+
+buildNav();render();
+</script>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/keynav.js" defer></script>
+  <script src="/palacio.js" defer></script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch");if(!nav)return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body>
+</html>

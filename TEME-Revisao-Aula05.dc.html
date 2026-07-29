@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.6in" hint-size="100%,100%">
+
+  <section data-screen-label="Capa" style="padding:6px 0 4px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e">Revisão TEME · Curso Franz (SBME) enriquecido · Aula 5 de 10</div>
+    <div style="height:2px;background:#1a1a18;margin:14px 0 16px;width:100%"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-weight:600;font-size:38px;line-height:1.05;letter-spacing:-.02em;margin:0;color:#1a1a18">Ergoespirometria e adaptações CV</h1>
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:#57564e;margin:8px 0 0;line-height:1.3">QR, RED-S, débito cardíaco, protocolos, V̇O₂máx e limiares</p>
+    <p style="font-family:'Inter',sans-serif;font-size:12.5px;line-height:1.55;color:#57564e;margin:12px 0 0;max-width:52em">Condensado da Aula 5 — a de maior densidade numérica. Tecnicamente sólida (Wasserman/Ellestad/McArdle), sem erros a corrigir. É a companheira direta do nosso M6 (ergoespirometria).</p>
+    <div style="display:flex;gap:10px;margin:14px 0 0;flex-wrap:wrap">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b7553;background:#f1f5ee;border:1px solid #dbe3d4;padding:4px 9px">0 correções — aula fiel</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#78776e;background:#f8f6f2;border:1px solid #e2ded4;padding:4px 9px">Ver M6 do curso completo</div>
+    </div>
+  </section>
+
+  <!-- 1 · QR + biomarcadores -->
+  <section id="s1" style="margin-top:22px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">01 · Calorimetria indireta e QR</div>
+    <div style="font-family:'JetBrains Mono',monospace;background:#f8f6f2;border:1px solid #e2ded4;padding:6px 10px;font-size:12px;color:#1a1a18;text-align:center;margin:0 0 8px">QR = V̇CO₂ / V̇O₂ &nbsp;·&nbsp; 1 L O₂ ≈ 5 kcal</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px">
+      <table style="width:100%;border-collapse:collapse;font-family:'Inter',sans-serif;font-size:11px">
+        <tbody>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">QR 0,70</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">gordura (9 kcal/g)</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">QR 0,80</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">misto/proteína (4 kcal/g)</td></tr>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">QR 1,00</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">carboidrato (4 kcal/g)</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;font-weight:600">QR &gt;1,10</td><td style="padding:3px 8px">esforço máximo (critério) · álcool 7 kcal/g</td></tr>
+        </tbody>
+      </table>
+      <table style="width:100%;border-collapse:collapse;font-family:'Inter',sans-serif;font-size:11px">
+        <tbody>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Troponina</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">pico ~2 h (janela 10–14 d)</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Mioglobina</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">pico ~6 h (janela curta)</td></tr>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">CK / CK-MB</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">pico 24–72 h (rabdo, overtraining)</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;font-weight:600">Hormônios</td><td style="padding:3px 8px">dias–semanas (RED-S)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Armadilhas: QR só é confiável em steady-state (hiperventilação eleva falsamente). Dor torácica há 48 h → inútil dosar troponina/mioglobina (janela fechada). Padrão-ouro do GER = calorimetria indireta; bioimpedância erra muito.</div>
+  </section>
+
+  <!-- 2 · RED-S/LEA -->
+  <section id="s2" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">02 · RED-S / LEA (vai cair — COI/SBME)</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">LEA (kcal/kg MM/dia)</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Status</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600;color:#c75146">&lt; 30</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8"><strong style="font-weight:600">Red flag</strong> — risco de RED-S</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600;color:#b58a12">30–45</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Zona de atenção</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600;color:#5b7553">≥ 45</td><td style="padding:4px 8px">Disponibilidade ótima</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Cascata: déficit → sem colesterol → ↓ estrógeno (esteroide) → amenorreia → osteopenia. Hormônios sexuais = esteroides = derivados do colesterol. <strong style="font-weight:600">Não é só de mulheres</strong> (lutador em corte de peso). Catabolismo ativo → anabolismo impossível: corrija energia antes de prescrever hormônio. Rastreio: DEXA.</div>
+  </section>
+
+  <!-- 3 · adaptações CV -->
+  <section id="s3" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">03 · Adaptações cardiovasculares</div>
+    <div style="font-family:'JetBrains Mono',monospace;background:#f8f6f2;border:1px solid #e2ded4;padding:6px 10px;font-size:12px;color:#1a1a18;text-align:center;margin:0 0 8px">V̇O₂ = DC × dif. a-v̄O₂ &nbsp;·&nbsp; DC = VS × FC &nbsp;·&nbsp; PA = DC × RVP</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px">
+      <table style="width:100%;border-collapse:collapse;font-family:'Inter',sans-serif;font-size:11px">
+        <tbody>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">DC repouso</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">5–5,6 L/min</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">DC máximo</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">~25 L/min</td></tr>
+          <tr><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">DC atleta elite</td><td style="padding:3px 8px;border-bottom:1px solid #e6e2d8">35–40+ (VS 50–75% maior)</td></tr>
+          <tr style="background:#faf8f3"><td style="padding:3px 8px;font-weight:600">Músculo (%DC)</td><td style="padding:3px 8px">~20% → ~84%</td></tr>
+        </tbody>
+      </table>
+      <div style="background:#eef2f6;border:1px solid #d3ddea;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#2d4a6b;margin-bottom:5px">Coração — ponto de prova</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">Miocárdio extrai ~<strong style="font-weight:600">75%</strong> do O₂ já em repouso → não pode aumentar extração, só <strong style="font-weight:600">fluxo coronariano</strong> (linear com o trabalho). Estenose que impeça isso = isquemia. Vasodilatador local principal = <strong style="font-weight:600">adenosina</strong>.</div>
+      </div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">5 mecanismos do ↑DC: compressão hepática/esplênica (dor no flanco) · bomba muscular · Frank-Starling · descarga simpática · vasodilatação. PA: dinâmico ↑PAS, PAD cai/mantém; isométrico ↑PAD (capilares colabam → ↑RVP → ↑perfusão coronária diastólica).</div>
+  </section>
+
+  <!-- 4 · protocolos + interrupção -->
+  <section id="s4" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">04 · Ergometria × CPET e protocolos</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Protocolo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Característica</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Indicação</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Bruce</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">↑vel + inclinação a cada 3 min</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Adultos aptos (padrão EUA)</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Balke</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8"><strong style="font-weight:600">Velocidade FIXA 5,2 km/h</strong>; só inclinação +1°/min</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8"><strong style="font-weight:600">Cardiopatas, obesos, idosos</strong> (menos artefato, PA fácil)</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Rampa</td><td style="padding:4px 8px">Incremento contínuo, sem estágios</td><td style="padding:4px 8px">Atletas; avaliação funcional precisa</td></tr>
+      </tbody>
+    </table>
+    <div style="background:#f8f1f0;border:1px solid #ecdcd9;padding:7px 10px;font-family:'Inter',sans-serif;font-size:10.5px;line-height:1.5;color:#3a392f"><strong style="font-weight:600;color:#c75146">Interromper o teste</strong> (Módulo 5 · McArdle/ACSM): <strong style="font-weight:600">queda da PAS &gt;10–20 mmHg</strong> com ↑carga = o mais grave (disfunção VE/isquemia) · <strong style="font-weight:600">PAS &gt;250 ou PAD &gt;115</strong> · infra ST ≥2 mm · arritmia V significativa / BAV 2º-3º · angina progressiva · FC não sobe (incompetência cronotrópica). <strong style="font-weight:600">Teto de PAS diverge: 250 (AHA) × 260 (ACSM)</strong> — banca evita o número (anulação); cobra o conceito. Hiperreatividade = PAS &gt;220 (não é critério de parada).</div>
+  </section>
+
+  <!-- 5 · VO2max + limiares -->
+  <section id="s5" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">05 · V̇O₂máx, V̇O₂pico e limiares</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px">
+      <div style="background:#fdfcf9;border:1px solid #e2ded4;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b7553;margin-bottom:5px">V̇O₂máx × V̇O₂pico</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f"><strong style="font-weight:600">Máx</strong> = confirmado por platô (atletas). <strong style="font-weight:600">Pico</strong> = valor mais alto sem platô (cardiopatas). Transplante cardíaco: V̇O₂pico &lt; <strong style="font-weight:600">14</strong> ml/kg/min. Referências: sedentário 30–40 · recreativo 50–60 · elite 65–80.</div>
+      </div>
+      <div style="background:#fdfcf9;border:1px solid #e2ded4;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b7553;margin-bottom:5px">Dois limiares</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f"><strong style="font-weight:600">LV1/VT1</strong>: LT ≈ 2 mmol/L; ↑V̇E/V̇O₂ sem ↑V̇E/V̇CO₂. <strong style="font-weight:600">LV2/VT2/PCR</strong>: OBLA ≈ 4 mmol/L; ↑V̇E/V̇CO₂ + ↓PetCO₂. Não treinado 50–70% V̇O₂máx · elite 80–90%.</div>
+      </div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Crítica ao valor fixo (2/4 mmol): impreciso individualmente — o método correto é o ponto de inflexão da curva ou o V-slope. Esforço máximo (3 de 4): FC &gt;90% prevista + QR &gt;1,1 + Borg ≥9/10 + platô (só atletas). Borg original 6–20 (≈ FC÷10); clínica 0–10. Double product = FC × PAS (consumo de O₂ do miocárdio).</div>
+  </section>
+
+  <!-- 6 · recall -->
+  <section id="s6" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">06 · Recall relâmpago</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">
+      <div><strong style="font-weight:600">QR de gordura/CHO?</strong> 0,70 / 1,00</div>
+      <div><strong style="font-weight:600">RED-S red flag (LEA)?</strong> &lt; 30 kcal/kg MM/dia</div>
+      <div><strong style="font-weight:600">Vasodilatador local principal?</strong> Adenosina</div>
+      <div><strong style="font-weight:600">Extração de O₂ do miocárdio em repouso?</strong> ~75%</div>
+      <div><strong style="font-weight:600">Protocolo para cardiopata/obeso?</strong> Balke (vel. fixa)</div>
+      <div><strong style="font-weight:600">V̇O₂pico p/ transplante?</strong> &lt; 14 ml/kg/min</div>
+      <div><strong style="font-weight:600">Lactato LV1 / LV2?</strong> 2 / 4 mmol/L</div>
+      <div><strong style="font-weight:600">Interrupção PAS / PAD?</strong> &gt;250 (AHA) / 260 (ACSM) · PAD &gt;115</div>
+    </div>
+  </section>
+
+  <section data-screen-label="Referências" style="margin-top:22px;padding-top:12px;border-top:2px solid #1a1a18;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e;margin-bottom:8px">Referências</div>
+    <ol style="margin:0;padding-left:18px;font-family:'Inter',sans-serif;font-size:10.5px;line-height:1.5;color:#3a392f">
+      <li style="margin-bottom:4px">Aula 5 do Dr. Franz, curso SBME (enriquecida com Wasserman, Ellestad, McArdle).</li>
+      <li style="margin-bottom:4px">Wasserman K et al. <em>Principles of Exercise Testing and Interpretation.</em> LWW.</li>
+      <li style="margin-bottom:4px">Ellestad MH. <em>Stress Testing.</em> 5ª ed. Oxford, 2003.</li>
+      <li style="margin-bottom:4px">Mountjoy M et al. IOC consensus RED-S. <em>Br J Sports Med.</em> 2014;48:491-497.</li>
+    </ol>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#a5a299;margin:14px 0 0;letter-spacing:.04em">Revisão TEME · Aula 5 de 10 · Companheira do M6 (ergoespirometria)</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

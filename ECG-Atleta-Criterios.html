@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TEME · ECG do Atleta — Critérios Internacionais</title><link rel="stylesheet" href="clareza.css">
+<style>
+  .ecgfig{margin:10px 0;background:#fff;border:1px solid #e7e6e2;border-radius:8px;padding:8px}
+  .ecgfig img{width:100%;display:block;border-radius:4px}
+  .ecgfig figcaption{font-size:11.5px;color:#77776e;text-align:center;margin-top:6px;line-height:1.5}
+  .verd{display:inline-block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.06em;
+    text-transform:uppercase;padding:2px 8px;border-radius:20px;font-weight:700;margin-bottom:6px}
+  .v-ok{background:#e8f3ec;color:#2e7d5b;border:1px solid #bcdcc8}
+  .v-bord{background:#fff5e0;color:#9a6b12;border:1px solid #e6c884}
+  .v-bad{background:#fbe9e6;color:#c0392b;border:1px solid #eec4bc}
+  .crit{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;background:#f5f4f0;border-left:3px solid #b3841f;
+    padding:6px 10px;border-radius:0 6px 6px 0;margin:6px 0;color:#3b3b36;line-height:1.6}
+  .entry{break-inside:avoid;margin:0 0 16px}
+  .entry h4{font-family:Georgia,serif;font-size:16px;margin:0 0 2px;color:#141412}
+  .pit{background:#fffdf7;border:1px solid #e6dcc0}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:720px){ .duo{grid-template-columns:1fr} }
+</style></head><body><div class="doc">
+
+<div class="eyebrow">Arquivos · Cardiologia do esporte · Referência</div>
+<div class="cover-rule"></div>
+<h1 class="cover-title">ECG do Atleta · Critérios Internacionais</h1>
+<div class="cover-sub">🟢 Normal · 🟡 Borderline · 🔴 Anormal — o que investigar e o que deixar passar</div>
+<p class="lede">Organizado pelos <strong>International Recommendations for Electrocardiographic Interpretation in Athletes</strong> (Drezner, Sharma et al., <em>Br J Sports Med</em> 2017;51:704–731), com os <strong>traçados reais de 12 derivações</strong> e as armadilhas mais comuns descritas por Petek, Drezner &amp; Churchill (<em>Cardiol Clin</em> 2023).</p>
+<div class="chips"><span class="chip chip--ok">Traçados reais</span><span class="chip chip--muted">Critérios 2017 + armadilhas 2023</span></div>
+
+<!-- ============ 00 ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">00</div><div class="sec-titles"><div class="sec-eyebrow">O mapa</div><h2 class="sec-title">A tabela-mãe</h2></div></div>
+  <div class="card card--prova">
+    <div class="k">A regra de ouro em três colunas</div>
+    <figure class="ecgfig"><img src="img/ecgreal-criterios-tabela.jpg" alt="Tabela dos Critérios Internacionais de ECG no atleta" loading="lazy">
+      <figcaption>Drezner, Sharma et al., <em>Br J Sports Med</em> 2017 — achados normais, borderline e anormais.</figcaption></figure>
+    <div class="crit">🟢 <b>NORMAL</b> → nenhuma investigação (atleta assintomático, sem história familiar)<br>
+      🟡 <b>BORDERLINE</b> → <b>1 isolado</b> = liberado · <b>2 ou mais</b> = investigar<br>
+      🔴 <b>ANORMAL</b> → <b>sempre</b> investigar (mesmo um único achado)</div>
+    <p>Essa lógica dos três blocos é <b>a espinha dorsal da questão dos “5 traçados”</b> que cai todo ano: você nomeia o achado e, pela coluna em que ele cai, decide se investiga.</p>
+  </div>
+</section>
+
+<!-- ============ 01 NORMAIS ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">01</div><div class="sec-titles"><div class="sec-eyebrow">Adaptação fisiológica</div><h2 class="sec-title">🟢 Achados normais — não investigar</h2></div></div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>Aumento de voltagem do QRS (HVE / HVD isolada)</h4>
+    <div class="crit">Critério de voltagem isolado (ex.: Sokolow &gt; 35 mm) <b>sem</b> outras alterações</div>
+    <p>É a adaptação mais comum do coração de atleta. <b>Só vira problema</b> quando vem acompanhado de aumento atrial, desvio de eixo, infra de ST, T invertida ou onda Q patológica.</p>
+    <figure class="ecgfig"><img src="img/ecgreal-voltagem-repol.jpg" alt="ECG com voltagem aumentada e repolarização precoce" loading="lazy">
+      <figcaption>Voltagem &gt; 35 mm (setas azuis) + elevação do ponto J / repolarização precoce (setas vermelhas) — padrão <b>normal</b> no atleta.</figcaption></figure>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>Repolarização precoce / supra de ST</h4>
+    <div class="crit">Elevação do ponto J, entalhe ou empastamento do J, ST côncavo ascendente</div>
+    <p>Muito frequente e <b>benigna</b> no atleta treinado. Não confundir com o supra “em cúpula” do Brugada (seção 03).</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>Repolarização do atleta negro (supra de ST + T invertida em V1–V4)</h4>
+    <div class="crit">Elevação do ponto J + ST <b>convexo ascendente</b> seguido de T invertida <b>confinada a V1–V4</b></div>
+    <p>Variante normal em atletas de ascendência africana. <b>A pegadinha:</b> se a T invertida <b>passar de V5/V6</b>, deixa de ser variante e vira anormal — sempre investigar.</p>
+    <figure class="ecgfig"><img src="img/ecgreal-repol-afro.png" alt="Padrão de repolarização do atleta negro" loading="lazy">
+      <figcaption>Padrão do atleta negro — J elevado, ST convexo e T invertida restrita a V1–V4 (círculos azuis). <em>Petek, Drezner &amp; Churchill, Cardiol Clin 2023.</em></figcaption></figure>
+    <figure class="ecgfig"><img src="img/ecgreal-twi-normal-anormal.jpg" alt="Comparação: T invertida normal versus anormal" loading="lazy">
+      <figcaption><b>A</b> (verde) = TWI em V1–V4 precedida de J elevado → <b>normal</b> · <b>B</b> (vermelho) = TWI que se estende até V5–V6 → <b>anormal, investigar</b>. <em>Drezner et al., BJSM 2017.</em></figcaption></figure>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>T invertida em V1–V3 abaixo dos 16 anos (padrão juvenil)</h4>
+    <div class="crit">Idade &lt; 16 anos · T invertida limitada a V1–V3</div>
+    <p>Persistência do padrão juvenil de repolarização. Acima dessa idade, perde a “licença”.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>Bradicardia sinusal e arritmia sinusal</h4>
+    <div class="crit">FC ≥ 30 bpm · variação do RR com a respiração</div>
+    <p>Efeito do <b>tônus vagal aumentado</b> pelo treinamento. Some com o exercício/hiperventilação. <b>Abaixo de 30 bpm</b> passa a ser anormal.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>Ritmo atrial ectópico ou juncional · BRD incompleto</h4>
+    <div class="crit">P de morfologia diferente/ausente com QRS estreito · rSR' em V1 com QRS &lt; 120 ms</div>
+    <p>Também são consequência do predomínio vagal e da remodelação do VD. Sem investigação.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-ok">normal</span>
+    <h4>BAV de 1º grau e BAV de 2º grau Mobitz I (Wenckebach)</h4>
+    <div class="crit">PR 200–400 ms (1º grau) · PR que aumenta progressivamente até bloquear uma P (Mobitz I)</div>
+    <p>Clássicos do atleta. <b>Devem melhorar</b> com exercício ou hiperventilação — se não melhorarem, ou se o PR for <b>≥ 400 ms</b>, investigar.</p>
+  </div>
+</section>
+
+<!-- ============ 02 BORDERLINE ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">02</div><div class="sec-titles"><div class="sec-eyebrow">Zona cinzenta</div><h2 class="sec-title">🟡 Borderline — 1 passa, 2 investigam</h2></div></div>
+  <div class="card card--prova">
+    <div class="k">Os cinco da coluna do meio</div>
+    <div class="crit">Desvio do eixo para a <b>esquerda</b> · Aumento <b>atrial esquerdo</b> · Desvio do eixo para a <b>direita</b> · Aumento <b>atrial direito</b> · <b>BRD completo</b></div>
+    <p><b>Isolados</b>, em atleta assintomático e sem história familiar, não exigem investigação. <b>Dois ou mais juntos</b> → investigar.</p>
+  </div>
+  <div class="card card--prova entry">
+    <span class="verd v-bord">borderline</span>
+    <h4>Bloqueio de ramo direito completo</h4>
+    <div class="crit">rSR' em V1 com QRS ≥ 120 ms</div>
+    <figure class="ecgfig"><img src="img/ecgreal-brd.png" alt="ECG com bloqueio de ramo direito completo isolado" loading="lazy">
+      <figcaption>BRD completo <b>isolado</b>, sem desvio de eixo ≥ 120° e sem outros achados → considerado <b>normal</b> pelos Critérios Internacionais. <em>Petek et al., Cardiol Clin 2023.</em></figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 03 ANORMAIS ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">03</div><div class="sec-titles"><div class="sec-eyebrow">Sempre investigar</div><h2 class="sec-title">🔴 Achados anormais</h2></div></div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>Inversão de onda T</h4>
+    <div class="crit">≥ 1 mm em ≥ 2 derivações contíguas (exceto III, aVR e V1)<br>
+      <b>anterior</b> V2–V4 · <b>lateral</b> I/aVL/V5/V6 · <b>inferolateral</b><br>
+      exceções: atleta negro (V1–V4 com J elevado) · &lt; 16 anos (V1–V3)</div>
+    <p>É o achado que mais levanta suspeita de <b>cardiomiopatia</b> (hipertrófica ou arritmogênica). TWI <b>lateral</b> é a de maior peso.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>Infra de ST · Ondas Q patológicas · BRE completo · QRS ≥ 140 ms · Onda épsilon</h4>
+    <div class="crit">Infra ST ≥ 0,5 mm em ≥ 2 derivações<br>
+      Q patológica: relação <b>Q/R ≥ 0,25</b> ou <b>≥ 40 ms</b> em ≥ 2 derivações (exceto III e aVR)<br>
+      Épsilon: deflexão de baixa amplitude ao fim do QRS em V1–V3 (sugere ARVC)</div>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>Pré-excitação ventricular (WPW)</h4>
+    <div class="crit">PR &lt; 120 ms + <b>onda delta</b> (empastamento inicial do QRS) + QRS &gt; 120 ms</div>
+    <p>Risco de taquiarritmia por via acessória — investigar e estratificar.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>QT longo</h4>
+    <div class="crit">QTc ≥ <b>470 ms</b> (homens) · ≥ <b>480 ms</b> (mulheres) · ≥ <b>500 ms</b> = marcadamente prolongado</div>
+    <figure class="ecgfig"><img src="img/ecg-qt-longo.jpg" alt="Registro com QT prolongado" loading="lazy">
+      <figcaption>Prolongamento do QT — a onda T se afasta do QRS, mais evidente na recuperação do esforço.</figcaption></figure>
+    <p><b>Como medir sem errar:</b> use o <b>método da tangente</b> (seção 04) e corrija pela fórmula de Bazett na FC entre 60–90 bpm.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>Padrão de Brugada tipo 1</h4>
+    <div class="crit">Supra de ST ≥ 2 mm com padrão <b>“coved” (em cúpula)</b> — início alto no ponto J, <b>descendente</b>, seguido de <b>T invertida</b> em ≥ 1 derivação de V1–V2</div>
+    <figure class="ecgfig"><img src="img/ecg-brugada.jpg" alt="ECG de 12 derivações com padrão de Brugada tipo 1" loading="lazy">
+      <figcaption>Brugada tipo 1 em V1–V2. <em>Arq Bras Cardiol 2023;120(3):e20220289.</em></figcaption></figure>
+    <p><b>A pegadinha clássica da prova:</b> Brugada tipo 1 (ST <b>descendente</b> após o J) × repolarização do atleta negro (ST <b>convexo ascendente</b>). Confundir os dois troca “investigar” por “liberar”.</p>
+  </div>
+
+  <div class="card card--prova entry">
+    <span class="verd v-bad">anormal</span>
+    <h4>Distúrbios de condução e arritmias</h4>
+    <div class="crit">Bradicardia sinusal <b>&lt; 30 bpm</b> · PR <b>≥ 400 ms</b> · Mobitz II · BAV total<br>
+      <b>≥ 2 extrassístoles ventriculares</b> em 10 s · taquiarritmias atriais · arritmias ventriculares</div>
+    <p>Atenção ao número: <b>2 EV no traçado de 10 segundos</b> já obriga investigação.</p>
+  </div>
+</section>
+
+<!-- ============ 04 MEDIR ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">04</div><div class="sec-titles"><div class="sec-eyebrow">Técnica</div><h2 class="sec-title">Como medir sem errar</h2></div></div>
+  <div class="duo">
+    <div class="card card--prova entry">
+      <h4>Fim da onda T — método da tangente</h4>
+      <figure class="ecgfig"><img src="img/ecgreal-qt-tangente.jpg" alt="Método da tangente para o fim da onda T" loading="lazy">
+        <figcaption>Traça-se a tangente na porção descendente da T; o fim é onde ela cruza a linha de base — <b>não</b> onde a onda U começa.</figcaption></figure>
+    </div>
+    <div class="card card--prova entry">
+      <h4>ST no ponto J e no ST₈₀</h4>
+      <figure class="ecgfig"><img src="img/ecgreal-st-j80.jpg" alt="Medida do ST no ponto J e a 80 ms" loading="lazy">
+        <figcaption>Referência para quantificar supra/infra de ST: no <b>ponto J</b> e <b>80 ms</b> depois dele.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 ARMADILHAS ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">05</div><div class="sec-titles"><div class="sec-eyebrow">Petek, Drezner &amp; Churchill · Cardiol Clin 2023</div><h2 class="sec-title">Armadilhas comuns — parece anormal, mas é normal</h2></div></div>
+
+  <div class="card card--prova pit entry">
+    <span class="verd v-ok">é normal</span>
+    <h4>T invertida inferior isolada (III e aVF)</h4>
+    <div class="crit">TWI em <b>III</b> é normal por definição · para ser anormal, a inferior precisa estar em <b>II e aVF</b></div>
+    <figure class="ecgfig"><img src="img/ecgreal-twi-inferior.png" alt="TWI inferior isolada" loading="lazy">
+      <figcaption>TWI isolada em III e aVF — <b>normal</b> pelos Critérios Internacionais.</figcaption></figure>
+  </div>
+
+  <div class="card card--prova pit entry">
+    <span class="verd v-ok">é normal</span>
+    <h4>Ondas Q “grandes” nas laterais</h4>
+    <div class="crit">Q &gt; 3 mm <b>não é critério</b> — o critério é <b>Q/R ≥ 0,25</b> ou <b>≥ 40 ms</b></div>
+    <figure class="ecgfig"><img src="img/ecgreal-q-naopatologica.png" alt="Ondas Q não patológicas" loading="lazy">
+      <figcaption>Ondas Q laterais maiores que 3 mm que <b>não</b> preenchem os critérios de patologia — ECG normal.</figcaption></figure>
+  </div>
+
+  <div class="card card--prova pit entry">
+    <span class="verd v-ok">é benigna</span>
+    <h4>Extrassístole de via de saída do VD (RVOT)</h4>
+    <div class="crit">Morfologia de <b>BRE</b> + <b>eixo inferior</b> (QRS positivo em II, III, aVF) + transição precordial tardia</div>
+    <figure class="ecgfig"><img src="img/ecgreal-ev-vsvd.png" alt="Extrassístoles de via de saída do ventrículo direito" loading="lazy">
+      <figcaption>EV de via de saída do VD — curso amplamente <b>benigno</b>. (Mas ≥ 2 EV em 10 s continua obrigando investigação.)</figcaption></figure>
+  </div>
+
+  <div class="card card--prova pit entry">
+    <span class="verd v-bord">atenção</span>
+    <h4>Fragmentação do QRS</h4>
+    <figure class="ecgfig"><img src="img/ecgreal-qrs-fragmentado.png" alt="ECG com fragmentação do QRS" loading="lazy">
+      <figcaption>Entalhes adicionais no QRS (setas). Não faz parte dos critérios formais, mas em conjunto com outros achados levanta suspeita de fibrose.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 06 RESUMO ============ -->
+<section class="section">
+  <div class="sec-head"><div class="sec-num">06</div><div class="sec-titles"><div class="sec-eyebrow">Para levar</div><h2 class="sec-title">Os números que a banca cobra</h2></div></div>
+  <div class="card card--prova">
+    <div class="crit">
+      TWI: <b>≥ 1 mm em ≥ 2 derivações</b> (exceto III, aVR, V1)<br>
+      Infra de ST: <b>≥ 0,5 mm em ≥ 2 derivações</b><br>
+      Q patológica: <b>Q/R ≥ 0,25</b> ou <b>≥ 40 ms</b><br>
+      QRS anormal: <b>≥ 140 ms</b><br>
+      Pré-excitação: PR <b>&lt; 120 ms</b> + delta<br>
+      QTc: <b>≥ 470</b> (H) / <b>≥ 480</b> (M) / <b>≥ 500</b> marcado<br>
+      PR anormal: <b>≥ 400 ms</b> · Bradicardia anormal: <b>&lt; 30 bpm</b><br>
+      Extrassístoles: <b>≥ 2 em 10 s</b><br>
+      Brugada tipo 1: supra <b>≥ 2 mm coved</b> em V1–V2
+    </div>
+  </div>
+</section>
+
+<div class="refs">
+  <div class="eyebrow" style="margin-bottom:8px">Fontes</div>
+  <ol>
+    <li>Drezner JA, Sharma S, Baggish A, et al. <strong>International Recommendations for Electrocardiographic Interpretation in Athletes.</strong> <em>Br J Sports Med</em> 2017;51:704–731 (também <em>Eur Heart J</em> 2017;38:1466–1480).</li>
+    <li>Petek BJ, Drezner JA, Churchill TW. <strong>The International Criteria for ECG Interpretation in Athletes: Common Pitfalls and Future Directions.</strong> <em>Cardiol Clin</em> 2023;41(1):35–49.</li>
+    <li>Consenso EAPC/ESC sobre achados de ECG de significado incerto no atleta (2025) — usado na conduta dos casos duvidosos.</li>
+    <li>Traçado de Brugada: <em>Arq Bras Cardiol</em> 2023;120(3):e20220289.</li>
+  </ol>
+  <div class="foot">Arquivos · ECG do Atleta · Critérios Internacionais · Design Clareza</div>
+</div>
+
+</div>
+<script src="/ask.js" defer></script><script src="/theme.js" defer></script><script src="/logout.js" defer></script><script src="/guestui.js" defer></script><script src="/palsync.js" defer></script><script src="/pomodoro.js" defer></script><script src="/annotations.js" defer></script><script src="/palacio.js" defer></script></body></html>

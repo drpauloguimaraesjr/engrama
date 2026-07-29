@@ -1,0 +1,361 @@
+[
+ {
+  "n": 1,
+  "area": "Doping & AUT",
+  "aberta": true,
+  "stem": "Você atende um atleta da modalidade Tiro com Arco de 56 anos, de nível nacional, hipertenso, diabético e coronariopata (história de infarto agudo do miocárdio há 15 anos, na época submetido a Angioplastia de dois vasos), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede anterior e Cineangiocoronariografia mostrou DAC multivascular grave e difusa, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião. Pergunta-se: a) Para qual(is) medicamento(s) esse atleta necessitará de uma AUT? b) Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê? c) E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT (CAUT/ABCD) para conceder a AUT?",
+  "stemHtml": "<p>Você atende um atleta da modalidade Tiro com Arco de 56 anos, de nível nacional, hipertenso, diabético e coronariopata (história de infarto agudo do miocárdio há 15 anos, na época submetido a Angioplastia de dois vasos), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede anterior e Cineangiocoronariografia mostrou DAC multivascular grave e difusa, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião.</p><p>Pergunta-se:<br>a) Para qual(is) medicamento(s) esse atleta necessitará de uma AUT?<br>b) Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê?<br>c) E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT (CAUT/ABCD) para conceder a AUT?</p>",
+  "resposta": "<p><b>a)</b> Indapamida – categoria S5 (Diuréticos) Bisoprolol – categoria P1 (Betabloqueadores) Trimetazidina – categoria S4 (Moduladores metabólicos) Insulina – categoria S4 (Moduladores metabólicos)</p><p><b>b)</b> Indapamida – utilizada aqui como anti-hipertensivo; há outras classes terapêuticas de anti-hipertensivos com substâncias permitidas – por exemplo, os Bloqueadores dos Canais de Cálcio</p><p><b>c)</b> Bisoprolol – reduz mortalidade no pós-Infarto Agudo do Miocárdio Trimetazidina – medicamento anti-isquêmico importante em função de alterações isquêmicas na Cintilografia há um ano (“otimização de tratamento anti-isquêmico”); Insulina – o paciente/atleta já faz uso de Metformina, Inibidor de DPP-4, inibidor de SGLT-2 e glitazona, todos em dose máxima, provavelmente já estando na fase de exaustão pancreática e necessitando manter Insulina Glargina como insulina basal.</p>",
+  "introHtml": "<p>Você atende um atleta da modalidade Tiro com Arco de 56 anos, de nível nacional, hipertenso, diabético e coronariopata (história de infarto agudo do miocárdio há 15 anos, na época submetido a Angioplastia de dois vasos), que chega a você estável do ponto de vista clínico. Há um ano, Cintilografia de perfusão miocárdica de esforço mostrou isquemia de parede anterior e Cineangiocoronariografia mostrou DAC multivascular grave e difusa, sem possibilidade de tratamento intervencionista, tendo sido otimizada medicação anti-isquêmica na ocasião. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Para qual(is) medicamento(s) esse atleta necessitará de uma AUT?",
+    "r": "<p>Indapamida – categoria S5 (Diuréticos) Bisoprolol – categoria P1 (Betabloqueadores) Trimetazidina – categoria S4 (Moduladores metabólicos) Insulina – categoria S4 (Moduladores metabólicos)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Considerando o padrão internacional para concessão de uma AUT, qual(is) medicamento(s) você considera que terá(ão) que ser substituído(s)? E por quê?",
+    "r": "<p>Indapamida – utilizada aqui como anti-hipertensivo; há outras classes terapêuticas de anti-hipertensivos com substâncias permitidas – por exemplo, os Bloqueadores dos Canais de Cálcio</p>"
+   },
+   {
+    "l": "c",
+    "t": "E, considerando o mesmo padrão, qual(is) medicamento(s) você considera que terá(ão) que ser mantido(s)? E qual será o seu argumento para convencer a Comissão de AUT (CAUT/ABCD) para conceder a AUT?",
+    "r": "<p>Bisoprolol – reduz mortalidade no pós-Infarto Agudo do Miocárdio Trimetazidina – medicamento anti-isquêmico importante em função de alterações isquêmicas na Cintilografia há um ano (“otimização de tratamento anti-isquêmico”); Insulina – o paciente/atleta já faz uso de Metformina, Inibidor de DPP-4, inibidor de SGLT-2 e glitazona, todos em dose máxima, provavelmente já estando na fase de exaustão pancreática e necessitando manter Insulina Glargina como insulina basal.</p>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Emergências · APH (ABCDE)",
+  "aberta": true,
+  "stem": "Um atleta foi vítima de trauma, durante a prática de sua modalidade esportiva. No atendimento médico imediato, o mesmo estava consciente e responsivo, reclamando de “dor na nuca” e “nas costas”. Assumindo que a sequência dessa avaliação pré-hospitalar foi feita em cinco etapas, conforme protocolos internacionalmente recomendados, responda as questões abaixo: a) Qual é a 1ª etapa e os procedimentos nela realizados, de forma sucinta b) Qual é a 2ª etapa e os procedimentos nela realizados, de forma sucinta c) Qual é a 3ª etapa e os procedimentos nela realizados, de forma sucinta d) Qual é a 4ª etapa e os procedimentos nela realizados, de forma sucinta e) Qual é a 5ª etapa e os procedimentos nela realizados, de forma sucinta",
+  "stemHtml": "<p>Um atleta foi vítima de trauma, durante a prática de sua modalidade esportiva. No atendimento médico imediato, o mesmo estava consciente e responsivo, reclamando de “dor na nuca” e “nas costas”. Assumindo que a sequência dessa avaliação pré-hospitalar foi feita em cinco etapas, conforme protocolos internacionalmente recomendados, responda as questões abaixo:<br>a) Qual é a 1ª etapa e os procedimentos nela realizados, de forma sucinta<br>b) Qual é a 2ª etapa e os procedimentos nela realizados, de forma sucinta<br>c) Qual é a 3ª etapa e os procedimentos nela realizados, de forma sucinta<br>d) Qual é a 4ª etapa e os procedimentos nela realizados, de forma sucinta<br>e) Qual é a 5ª etapa e os procedimentos nela realizados, de forma sucinta</p>",
+  "resposta": "<p><b>a)</b> Etapa “A” – “Via aérea”. Procedimentos: CHECAR ESTADO (permeabilidade) DAS VIAS AÉREAS (com CONTROLE CERVICAL – Manual ou Colar Cervical); CHECAR CAVIDADE ORAL (presença de sangue, corpo estranho (fragmento de dente) etc.); MANOBRA DE LIBERAÇÃO DE VIAS AÉREAS (“JAW THRUST”, quantodo há acometimento cervical; ou “CHIN LIFT”, quando não há acometimento cervical) – desnecessária neste caso (consciente e responsivo).</p><p><b>b)</b> Etapa “B” – “Ventilação” Procedimentos: FREQUÊNCIA RESPIRATÓRIA (Taqui, bradi ou eupneico); INSPECIONAR O TÓRAX E AVALIAR ESFORÇO/AMPLITUDE/RITMO; OFERTAR OXIGÊNIO (SE NECESSÁRIO).</p><p><b>c)</b> Etapa “C” – “Circulação” Procedimentos: IDENTIFICAR HEMORRAGIAS (VISÍVEIS E OCULTAS); AVALIAÇÃO DA PERFUSÃO CAPILAR E COMPARAR PULSOS (PRESENÇA, QUALIDADE E REGULARIDADE; CENTRAL E PERIFÉRICO); AVALIAÇÃO DA PELE (COR, TEMPERATURA E UMIDADE).</p><p><b>d)</b> Etapa “D” – “Disfunção neurológica” Procedimentos: NÍVEL DE CONSCIÊNCIA (ESCALA DE GLASGOW, preferencialmente); AVALIAÇÃO PUPILAR (tamanho, simetria e reação à luz); AVALIAÇÃO DA FUNÇÃO MOTORA E SENSITIVA (todos os membros)</p><p><b>e)</b> Etapa “E” – “Exposição” / Ambiente Procedimentos: RETIRAR ROUPAS E/OU ACESSÓRIOS PARA EXPOSIÇÃO CORPORAL E POSSIBILITAR O EXAME DE PARTES DO CORPO COBERTAS E COM EVENTUAIS LESÕES OU SANGRAMENTOS; CONTROLE DE HIPOTERMIA</p>",
+  "introHtml": "<p>Um atleta foi vítima de trauma, durante a prática de sua modalidade esportiva. No atendimento médico imediato, o mesmo estava consciente e responsivo, reclamando de “dor na nuca” e “nas costas”. Assumindo que a sequência dessa avaliação pré-hospitalar foi feita em cinco etapas, conforme protocolos internacionalmente recomendados, responda as questões abaixo:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual é a 1ª etapa e os procedimentos nela realizados, de forma sucinta",
+    "r": "<p>Etapa “A” – “Via aérea”. Procedimentos: CHECAR ESTADO (permeabilidade) DAS VIAS AÉREAS (com CONTROLE CERVICAL – Manual ou Colar Cervical); CHECAR CAVIDADE ORAL (presença de sangue, corpo estranho (fragmento de dente) etc.); MANOBRA DE LIBERAÇÃO DE VIAS AÉREAS (“JAW THRUST”, quantodo há acometimento cervical; ou “CHIN LIFT”, quando não há acometimento cervical) – desnecessária neste caso (consciente e responsivo).</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual é a 2ª etapa e os procedimentos nela realizados, de forma sucinta",
+    "r": "<p>Etapa “B” – “Ventilação” Procedimentos: FREQUÊNCIA RESPIRATÓRIA (Taqui, bradi ou eupneico); INSPECIONAR O TÓRAX E AVALIAR ESFORÇO/AMPLITUDE/RITMO; OFERTAR OXIGÊNIO (SE NECESSÁRIO).</p>"
+   },
+   {
+    "l": "c",
+    "t": "Qual é a 3ª etapa e os procedimentos nela realizados, de forma sucinta",
+    "r": "<p>Etapa “C” – “Circulação” Procedimentos: IDENTIFICAR HEMORRAGIAS (VISÍVEIS E OCULTAS); AVALIAÇÃO DA PERFUSÃO CAPILAR E COMPARAR PULSOS (PRESENÇA, QUALIDADE E REGULARIDADE; CENTRAL E PERIFÉRICO); AVALIAÇÃO DA PELE (COR, TEMPERATURA E UMIDADE).</p>"
+   },
+   {
+    "l": "d",
+    "t": "Qual é a 4ª etapa e os procedimentos nela realizados, de forma sucinta",
+    "r": "<p>Etapa “D” – “Disfunção neurológica” Procedimentos: NÍVEL DE CONSCIÊNCIA (ESCALA DE GLASGOW, preferencialmente); AVALIAÇÃO PUPILAR (tamanho, simetria e reação à luz); AVALIAÇÃO DA FUNÇÃO MOTORA E SENSITIVA (todos os membros)</p>"
+   },
+   {
+    "l": "e",
+    "t": "Qual é a 5ª etapa e os procedimentos nela realizados, de forma sucinta",
+    "r": "<p>Etapa “E” – “Exposição” / Ambiente Procedimentos: RETIRAR ROUPAS E/OU ACESSÓRIOS PARA EXPOSIÇÃO CORPORAL E POSSIBILITAR O EXAME DE PARTES DO CORPO COBERTAS E COM EVENTUAIS LESÕES OU SANGRAMENTOS; CONTROLE DE HIPOTERMIA</p>"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Ergoespirometria · limiares",
+  "aberta": true,
+  "stem": "Um ciclista amador, praticante de ciclismo de estrada, realizou Teste Ergoespirométrico, em cicloergômetro de membros inferiores, interrompido por exaustão. Obteve os seguintes resultados, para os Limiares Ventilatórios I e II (LV I e LV II) e Esforço Máximo (Max): Levando-se em conta estes dados, responda às seguintes questões: a) Caso este avaliado venha a realizar treinos usando o mesmo cicloergômetro do teste, tendo frequencímetro disponível, e com prescrição para se manter em seu L II, você preferiria usar, como controle da intensidade destes treinos, a Carga (250 w) ou a FC (165 bpm) obtidas no teste? Ou seria totalmente indiferente, deixando que o praticante escolhesse qual dos dois parâmetros usar? Justifique objetiva e sucintamente. b) Caso esse ciclista tivesse feito este teste em um Cicloergômetro de membros superiores, sendo também encerrado por exaustão, você esperaria resultado diferente de VO2 relativo e de Carga, no esforço máximo? Justifique objetiva e sucintamente. c) Ainda comparando-se os testes acima citados (com cicloergômetro de membros inferiores e cicloergômetro de membros superiores), o que seria esperado como valores de VO2 relativo e de FC para ambos, numa mesma carga submáxima? Justifique objetiva e sucintamente. d) Após seis meses de treino aeróbio regular e adequado, em bicicleta ergométrica, qual seria a tendência esperada para os valores de VO2 relativo e de FC, em LV II e Esforço Máximo, num reteste com protocolo semelhante ao anterior?",
+  "stemHtml": "<p>Um ciclista amador, praticante de ciclismo de estrada, realizou Teste Ergoespirométrico, em cicloergômetro de membros inferiores, interrompido por exaustão. Obteve os seguintes resultados, para os Limiares Ventilatórios I e II (LV I e LV II) e Esforço Máximo (Max):</p><p>Levando-se em conta estes dados, responda às seguintes questões:<br>a) Caso este avaliado venha a realizar treinos usando o mesmo cicloergômetro do teste, tendo frequencímetro disponível, e com prescrição para se manter em seu L II, você preferiria usar, como controle da intensidade destes treinos, a Carga (250 w) ou a FC (165 bpm) obtidas no teste? Ou seria totalmente indiferente, deixando que o praticante escolhesse qual dos dois parâmetros usar? Justifique objetiva e sucintamente.<br>b) Caso esse ciclista tivesse feito este teste em um Cicloergômetro de membros superiores, sendo também encerrado por exaustão, você esperaria resultado diferente de VO2 relativo e de Carga, no esforço máximo? Justifique objetiva e sucintamente.<br>c) Ainda comparando-se os testes acima citados (com cicloergômetro de membros inferiores e cicloergômetro de membros superiores), o que seria esperado como valores de VO2 relativo e de FC para ambos, numa mesma carga submáxima? Justifique objetiva e sucintamente.<br>d) Após seis meses de treino aeróbio regular e adequado, em bicicleta ergométrica, qual seria a tendência esperada para os valores de VO2 relativo e de FC, em LV II e Esforço Máximo, num reteste com protocolo semelhante ao anterior?</p>",
+  "resposta": "<p><b>a)</b> A preferência é pela FC, já que esta reflete melhor a sobrecarga fisiológica da sessão de treino, que tem outros fatores de interferência, que não apenas a Carga (como temperatura e umidade ambiente; nível de sobrecarga física acumulada e de recuperação etc.), além das Cargas de limiares, obtidas no teste, poderem diferir para um mesmo avaliado, por serem protocolo- dependentes.</p><p><b>b)</b> Espera-se que, no esforço máximo, a Carga e o VO2 relativo sejam menores no cicloergômetro de membros superiores, pelo envolvimento de menor massa muscular total do que a utilizada no cicloergômetro de membros inferiores.</p><p><b>c)</b> Espera-se que, no cicloergômetro de membros superiores, o VO2 relativo e a FC sejam maiores, refletindo uma maior sobrecarga fisiológica, especialmente pela menor massa muscular envolvida ter uma eficiência mecânica mais baixa, na realização de uma mesma carga.</p><p><b>d)</b> Espera-se que o VO2 relativo seja maior em LV II e Max (por aumento da Carga, para ambos); a FC tenderia a manter níveis semelhantes, em ambos, não apresentando alterações significativas.</p>",
+  "introHtml": "<p>Um ciclista amador, praticante de ciclismo de estrada, realizou Teste Ergoespirométrico, em cicloergômetro de membros inferiores, interrompido por exaustão. Obteve os seguintes resultados, para os Limiares Ventilatórios I e II (LV I e LV II) e Esforço Máximo (Max): Levando-se em conta estes dados, responda às seguintes questões:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Caso este avaliado venha a realizar treinos usando o mesmo cicloergômetro do teste, tendo frequencímetro disponível, e com prescrição para se manter em seu L II, você preferiria usar, como controle da intensidade destes treinos, a Carga (250 w) ou a FC (165 bpm) obtidas no teste? Ou seria totalmente indiferente, deixando que o praticante escolhesse qual dos dois parâmetros usar? Justifique objetiva e sucintamente.",
+    "r": "<p>A preferência é pela FC, já que esta reflete melhor a sobrecarga fisiológica da sessão de treino, que tem outros fatores de interferência, que não apenas a Carga (como temperatura e umidade ambiente; nível de sobrecarga física acumulada e de recuperação etc.), além das Cargas de limiares, obtidas no teste, poderem diferir para um mesmo avaliado, por serem protocolo- dependentes.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Caso esse ciclista tivesse feito este teste em um Cicloergômetro de membros superiores, sendo também encerrado por exaustão, você esperaria resultado diferente de VO2 relativo e de Carga, no esforço máximo? Justifique objetiva e sucintamente.",
+    "r": "<p>Espera-se que, no esforço máximo, a Carga e o VO2 relativo sejam menores no cicloergômetro de membros superiores, pelo envolvimento de menor massa muscular total do que a utilizada no cicloergômetro de membros inferiores.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Ainda comparando-se os testes acima citados (com cicloergômetro de membros inferiores e cicloergômetro de membros superiores), o que seria esperado como valores de VO2 relativo e de FC para ambos, numa mesma carga submáxima? Justifique objetiva e sucintamente.",
+    "r": "<p>Espera-se que, no cicloergômetro de membros superiores, o VO2 relativo e a FC sejam maiores, refletindo uma maior sobrecarga fisiológica, especialmente pela menor massa muscular envolvida ter uma eficiência mecânica mais baixa, na realização de uma mesma carga.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Após seis meses de treino aeróbio regular e adequado, em bicicleta ergométrica, qual seria a tendência esperada para os valores de VO2 relativo e de FC, em LV II e Esforço Máximo, num reteste com protocolo semelhante ao anterior?",
+    "r": "<p>Espera-se que o VO2 relativo seja maior em LV II e Max (por aumento da Carga, para ambos); a FC tenderia a manter níveis semelhantes, em ambos, não apresentando alterações significativas.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> VE–VCO₂ (painéis de cima) e VE/VCO₂ com setas de AT e VCP (painéis de baixo)<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   },
+   {
+    "src": "img/wass-4-32.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.32</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> array de 9 painéis do TCPE<br><b>Legenda original do livro:</b> <i>Nine-panel graphical array used to describe the cardiovascular, ventilatory, ventilation-perfusion matching, and metabolic responses to exercise. The study is from a 55-year-old male patient. The responses are normal. The diagonal line drawn on panel 1 is the slope of the normal increase in V̇O2 for the work rate increase (10 mL/min/W). The × in panel 3 is the predicted peak V̇O2 and predicted peak heart rate (HR).</i>"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "area": "Ergoespirometria · ventilação/limiares",
+  "aberta": true,
+  "stem": "Em relação a um teste ergoespirométrico máximo, em esteira rolante, feito por um corredor de rua amador, responda as perguntas a seguir: a) Qual o comportamento esperado da curva de Ventilação neste teste, quando se atinge e depois se ultrapassa o Limiar Ventilatório (LV) I, até chegar ao LV II? Justifique objetiva e sucintamente. b) A carga onde se estabeleceu o LV II pode ser denominada como “Ponto de Compensação Respiratória”? Justifique objetiva e sucintamente. c) Em treinos realizados por este avaliado, no mesmo tipo de ergômetro em que fez este teste, com carga submáxima constante, situada acima do seu LV II, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente. d) Sendo a frequência cardíaca em LV II, neste teste, de 165 bpm, e o avaliado venha a fazer treino em cicloergômetro de membros inferiores, numa carga em que se mantenha nesse mesmo nível de batimentos, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente.",
+  "stemHtml": "<p>Em relação a um teste ergoespirométrico máximo, em esteira rolante, feito por um corredor de rua amador, responda as perguntas a seguir:<br>a) Qual o comportamento esperado da curva de Ventilação neste teste, quando se atinge e depois se ultrapassa o Limiar Ventilatório (LV) I, até chegar ao LV II? Justifique objetiva e sucintamente.<br>b) A carga onde se estabeleceu o LV II pode ser denominada como “Ponto de Compensação Respiratória”? Justifique objetiva e sucintamente.<br>c) Em treinos realizados por este avaliado, no mesmo tipo de ergômetro em que fez este teste, com carga submáxima constante, situada acima do seu LV II, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente.<br>d) Sendo a frequência cardíaca em LV II, neste teste, de 165 bpm, e o avaliado venha a fazer treino em cicloergômetro de membros inferiores, numa carga em que se mantenha nesse mesmo nível de batimentos, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente.</p>",
+  "resposta": "<p><b>a)</b> Acima de LV I haverá quebra de linearidade da curva de ventilação, com significativo incremento, por estímulo do excesso de CO2 produzido pelo tamponamento de ácido que começa a acumular depois de LV I, mantendo esse padrão até a carga de LV II.</p><p><b>b)</b> Sim. No LV II, temos a última (e maior) carga do teste onde o tamponamento da acidose provocada pelo esforço progressivo se mostra eficiente, com o nível de ventilação sendo adequado para eliminação do excesso de CO2 produzido nesse processo, mantendo o equilíbrio ácido-base e o avaliado compensado metabolicamente.</p><p><b>c)</b> Espera-se que o indivíduo faça acidose progressiva, pois acima do LV II ocorre falência dos sistemas de tamponamento.</p><p><b>d)</b> Espera-se que o indivíduo entre em acidose progressiva, porque o desempenho de um corredor, numa bicicleta ergométrica, é menor e, portanto, tenda a apresentar nível de FC mais baixo de LV II do que em esteira. Por isso, ao treinar com a FC de LV II da esteira, estará acima deste limiar quando o fizer em bicicleta ergométrica, onde haverá falha de tamponamento e consequente acidose.</p>",
+  "introHtml": "<p>Em relação a um teste ergoespirométrico máximo, em esteira rolante, feito por um corredor de rua amador, responda as perguntas a seguir:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual o comportamento esperado da curva de Ventilação neste teste, quando se atinge e depois se ultrapassa o Limiar Ventilatório (LV) I, até chegar ao LV II? Justifique objetiva e sucintamente.",
+    "r": "<p>Acima de LV I haverá quebra de linearidade da curva de ventilação, com significativo incremento, por estímulo do excesso de CO2 produzido pelo tamponamento de ácido que começa a acumular depois de LV I, mantendo esse padrão até a carga de LV II.</p>"
+   },
+   {
+    "l": "b",
+    "t": "A carga onde se estabeleceu o LV II pode ser denominada como “Ponto de Compensação Respiratória”? Justifique objetiva e sucintamente.",
+    "r": "<p>Sim. No LV II, temos a última (e maior) carga do teste onde o tamponamento da acidose provocada pelo esforço progressivo se mostra eficiente, com o nível de ventilação sendo adequado para eliminação do excesso de CO2 produzido nesse processo, mantendo o equilíbrio ácido-base e o avaliado compensado metabolicamente.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Em treinos realizados por este avaliado, no mesmo tipo de ergômetro em que fez este teste, com carga submáxima constante, situada acima do seu LV II, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente.",
+    "r": "<p>Espera-se que o indivíduo faça acidose progressiva, pois acima do LV II ocorre falência dos sistemas de tamponamento.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Sendo a frequência cardíaca em LV II, neste teste, de 165 bpm, e o avaliado venha a fazer treino em cicloergômetro de membros inferiores, numa carga em que se mantenha nesse mesmo nível de batimentos, qual situação metabólica é esperada, com relação ao equilíbrio ácido-base? Justifique objetiva e sucintamente.",
+    "r": "<p>Espera-se que o indivíduo entre em acidose progressiva, porque o desempenho de um corredor, numa bicicleta ergométrica, é menor e, portanto, tenda a apresentar nível de FC mais baixo de LV II do que em esteira. Por isso, ao treinar com a FC de LV II da esteira, estará acima deste limiar quando o fizer em bicicleta ergométrica, onde haverá falha de tamponamento e consequente acidose.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> comportamento de VE e VE/VCO₂ nos limiares (AT/VCP)<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   },
+   {
+    "src": "img/wass-4-19.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.19</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> PCO₂ arterial × end-tidal nos limiares<br><b>Legenda original do livro:</b> <i>Pattern of change in arterial and end-tidal (ET) PCO2 and arterial–end-tidal P CO 2 difference in normal subjects (A) and in patients with obstructive (B) and restrictive (C) lung diseases for increasing work rate exercise. All have normal resting PaCO2 values.</i>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Emergências · concussão/cervical",
+  "aberta": true,
+  "stem": "Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Está consciente, porém com muita dor no pescoço. Você suspeita de uma fratura na coluna cervical. a) Como você faria o atendimento? b) Você consegue determinar, no exame físico, se o atleta tem lesão neurológica periférica? Como? c) Faça o exame físico de uma lesão a nível de C5-C6? d) Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê? e) Em caso afirmativo, como você colocaria o colar?",
+  "stemHtml": "<p>Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Está consciente, porém com muita dor no pescoço. Você suspeita de uma fratura na coluna cervical.<br>a) Como você faria o atendimento?<br>b) Você consegue determinar, no exame físico, se o atleta tem lesão neurológica periférica? Como?<br>c) Faça o exame físico de uma lesão a nível de C5-C6?<br>d) Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê?<br>e) Em caso afirmativo, como você colocaria o colar?</p>",
+  "resposta": "<p><b>a)</b> O candidato deve relatar que o atendimento segue os protocolos de comcussão, mesmo o atleta estando orientado, pois, aparentemente, esse foi o mecanismo.</p><p><b>b)</b> Sim, através da pesquisa da sensibilidade periférica dos membros superiores e inferiores, além dos dedos das mãos e dos pés. Também com testes motores como movimento dos dedos, dos punhos e pés (pedir para fechar a mão, fazer “sinal de positivo”, fazer a extensão dos dedos das mãos, a extensão do hálux, flexão ou extensão dos dedos dos pés, etc, sempre comparando com o lado contralateral.</p><p><b>c)</b> Nervo musculocutâneo. Palpar os processos espinhosos da coluna cervidal e anotar pontos de dor (neste caso, nos processos espinhosos de C5 e C6). Pesquisar principalmente a raiz de C5 (C5-C6), que é a função do músculo bíceps braquial (flexão do cotovelo e reflexo bicipital), pesquisando ainda perda sensitiva na face lateral do antebraço (Nervo cutâneo lateral do antebraço – ramo do nervo musculocutâneo).</p><p><b>d)</b> Sim, porque nas concussões há uma incidência relatamente alta de lesões da coluna cervical, como fraturas, ainda mais com a queixa do atleta, que refere dor na região cervical.</p><p><b>e)</b> Um dos atendentes imobiliza a cabeça, que vai colocar o colar, abre o colar ao máximo possível e passa por baixo do pescoço, fechando em seguida.</p>",
+  "introHtml": "<p>Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Está consciente, porém com muita dor no pescoço. Você suspeita de uma fratura na coluna cervical.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você faria o atendimento?",
+    "r": "<p>O candidato deve relatar que o atendimento segue os protocolos de comcussão, mesmo o atleta estando orientado, pois, aparentemente, esse foi o mecanismo.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Você consegue determinar, no exame físico, se o atleta tem lesão neurológica periférica? Como?",
+    "r": "<p>Sim, através da pesquisa da sensibilidade periférica dos membros superiores e inferiores, além dos dedos das mãos e dos pés. Também com testes motores como movimento dos dedos, dos punhos e pés (pedir para fechar a mão, fazer “sinal de positivo”, fazer a extensão dos dedos das mãos, a extensão do hálux, flexão ou extensão dos dedos dos pés, etc, sempre comparando com o lado contralateral.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Faça o exame físico de uma lesão a nível de C5-C6?",
+    "r": "<p>Nervo musculocutâneo. Palpar os processos espinhosos da coluna cervidal e anotar pontos de dor (neste caso, nos processos espinhosos de C5 e C6). Pesquisar principalmente a raiz de C5 (C5-C6), que é a função do músculo bíceps braquial (flexão do cotovelo e reflexo bicipital), pesquisando ainda perda sensitiva na face lateral do antebraço (Nervo cutâneo lateral do antebraço – ramo do nervo musculocutâneo).</p>"
+   },
+   {
+    "l": "d",
+    "t": "Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê?",
+    "r": "<p>Sim, porque nas concussões há uma incidência relatamente alta de lesões da coluna cervical, como fraturas, ainda mais com a queixa do atleta, que refere dor na região cervical.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Em caso afirmativo, como você colocaria o colar?",
+    "r": "<p>Um dos atendentes imobiliza a cabeça, que vai colocar o colar, abre o colar ao máximo possível e passa por baixo do pescoço, fechando em seguida.</p>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Emergências · PCR",
+  "aberta": true,
+  "stem": "O jogo estava sendo disputado do seu lado esquerdo da quadra e alguém grita que há um jogador caído e desacordado, no seu lado direito da quadra. Ninguém viu como foi a queda, pois todos estavam prestando atenção à jogada. Conduza o atendimento a este atleta.",
+  "stemHtml": "<p>O jogo estava sendo disputado do seu lado esquerdo da quadra e alguém grita que há um jogador caído e desacordado, no seu lado direito da quadra. Ninguém viu como foi a queda, pois todos estavam prestando atenção à jogada. Conduza o atendimento a este atleta.</p>",
+  "resposta": "<p>Aqui, o candidato deverá relatar o atendimento de parada cardiorrespiratória. Já que a queda do paciente não foi testemunhada, deve-se considerar como uma PCR, até prova em contrário. O profissional deve chamar o atleta pelo nome, observar se há movimentos respiratórios, movimento do tórax, checar pulso carotídeo, solicitar a disponibilidade de um Desfibrilador Externo Automático (DEA) e atendimento de UTI móvel. Na ausência de pulso, deve-se iniciar as manobras de Ressuscitação Cardiopulmonar (ATENÇÃO: explicar os passos da RCP básica).</p>"
+ },
+ {
+  "n": 7,
+  "area": "Emergências · fratura de perna",
+  "aberta": true,
+  "stem": "Atleta de patinação sofre uma queda em uma competição e é evidenciada uma fratura no terço médio da perna direita. Fratura fechada. Conduza o atendimento a este atleta.",
+  "stemHtml": "<p>Atleta de patinação sofre uma queda em uma competição e é evidenciada uma fratura no terço médio da perna direita. Fratura fechada. Conduza o atendimento a este atleta.</p>",
+  "resposta": "<p>O candidato deve observar as deformidades na perna do atleta (são muito evidentes, porque a crista anterior da tíbia é subcutânea). Deve solicitar o afastamento das pessoas que não estejam envolvidas no atendimento. Deve palpar os pulsos periféricos distais à fratura e pesquisar a perfusão dos dedos. Deve imobilizar o membro inferior acima do joelho e abaixo do tornozelo (de preferência, se houver imobilizadores disponíveis); caso não haja, imobilizar no mínimo a perna. Providenciar remoção imediata para uma unidade hospitalar, para realização de exames complementares de imagem e estabelecimento de conduta subsequente.</p>"
+ },
+ {
+  "n": 8,
+  "area": "Reabilitação cardíaca · modelos de treino",
+  "aberta": true,
+  "stem": "FCT, masculino, 59 anos. Hipertensão e Dislipidemia. Em 12/2015 teve um IAM inferior  Cineangiocoronariografia que mostrou uma oclusão proximal da artéria Coronária Direita  Angioplastia com implante de stent farmacológico, com sucesso. Vinha apresentando, antes do evento agudo, dor torácica típica aos médios esforços, permanecendo assintomático após a Angioplastia. Uso regular de: Bisoprolol 5mg 1x; AAS 100mg 1x; Clopidogrel 75mg 1x; Rosuvastatina 20mg 1x. Procurou o Serviço de Reabilitação Cardíaca (RC) para iniciar o programa de exercícios. Pergunta-se: a) Quais são os modelos de treinamento aeróbio que podem ser propostos durante o Programa de RC. b) Como usar as variáveis das figuras acima para prescrever esses exercícios. c) Vamos supor que ele apresentasse dor no peito durante o exame entre os limiares I e II, estivesse plenamente medicado, e não fosse possível nenhuma abordagem invasiva para resolver essa questão. Seria possível algum tipo de estratégia de treinamento diferente nesse caso?",
+  "stemHtml": "<p>FCT, masculino, 59 anos. Hipertensão e Dislipidemia. Em 12/2015 teve um IAM inferior  Cineangiocoronariografia que mostrou uma oclusão proximal da artéria Coronária Direita  Angioplastia com implante de stent farmacológico, com sucesso. Vinha apresentando, antes do evento agudo, dor torácica típica aos médios esforços, permanecendo assintomático após a Angioplastia. Uso regular de: Bisoprolol 5mg 1x; AAS 100mg 1x; Clopidogrel 75mg 1x; Rosuvastatina 20mg 1x. Procurou o Serviço de Reabilitação Cardíaca (RC) para iniciar o programa de exercícios.</p><p>Pergunta-se:<br>a) Quais são os modelos de treinamento aeróbio que podem ser propostos durante o Programa de RC.<br>b) Como usar as variáveis das figuras acima para prescrever esses exercícios.<br>c) Vamos supor que ele apresentasse dor no peito durante o exame entre os limiares I e II, estivesse plenamente medicado, e não fosse possível nenhuma abordagem invasiva para resolver essa questão. Seria possível algum tipo de estratégia de treinamento diferente nesse caso?</p>",
+  "resposta": "<p>a. Dissertar sobre treinamento contínuo e intervalado de alta intensidade. b. Usar as FC entre LI-LII para o treinamento contínuo e acima do LII para o intervalado. c. Treinamento em isquemia – dor no peito. Pré-condicionamento isquêmico.</p>",
+  "introHtml": "<p>FCT, masculino, 59 anos. Hipertensão e Dislipidemia. Em 12/2015 teve um IAM inferior  Cineangiocoronariografia que mostrou uma oclusão proximal da artéria Coronária Direita  Angioplastia com implante de stent farmacológico, com sucesso. Vinha apresentando, antes do evento agudo, dor torácica típica aos médios esforços, permanecendo assintomático após a Angioplastia. Uso regular de: Bisoprolol 5mg 1x; AAS 100mg 1x; Clopidogrel 75mg 1x; Rosuvastatina 20mg 1x. Procurou o Serviço de Reabilitação Cardíaca (RC) para iniciar o programa de exercícios. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são os modelos de treinamento aeróbio que podem ser propostos durante o Programa de RC.",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "Como usar as variáveis das figuras acima para prescrever esses exercícios.",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Vamos supor que ele apresentasse dor no peito durante o exame entre os limiares I e II, estivesse plenamente medicado, e não fosse possível nenhuma abordagem invasiva para resolver essa questão. Seria possível algum tipo de estratégia de treinamento diferente nesse caso?",
+    "r": ""
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-4-32.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.32</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> 9 painéis — usar a FC nos limiares (AT/VCP) para definir zonas de treino<br><b>Legenda original do livro:</b> <i>Nine-panel graphical array used to describe the cardiovascular, ventilatory, ventilation-perfusion matching, and metabolic responses to exercise. The study is from a 55-year-old male patient. The responses are normal. The diagonal line drawn on panel 1 is the slope of the normal increase in V̇O2 for the work rate increase (10 mL/min/W). The × in panel 3 is the predicted peak V̇O2 and predicted peak heart rate (HR).</i>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Ergoespirometria · isquemia (pulso O₂)",
+  "aberta": true,
+  "stem": "DAK, 69 anos, masculino, hígido. Joga vôlei 90 minutos 4 X por semana. Procurou serviço de Medicina do Exercício e do Esporte para APP e para melhorar seu condicionamento aeróbio. Sem queixas. Apresentou exame físico sem particularidades, PA 130/94, LDL 168, Glicemia de jejum 88, HbA1C 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em esteira ergométrica, com traçado eletrocardiográfico em repouso e ao esforço Baseado na análise destes resultados, responda: a) A resposta de Pulso de O2 (figura 1) está normal? b) Em função do eletrocardiograma ser normal, o atleta está liberado para continuar sua prática esportiva? c) Nas figuras 2, 3 e 4, foram marcados 2 pontos (A e B) nas curvas de: ventilação, equivalentes ventilatórios de O2 e CO2 e PetO2 e PetCO2. Como são denominados estes dois pontos (A e B)? d) Que outro gráfico poderia auxiliar na identificação do ponto A? e) Em qual faixa de intensidade (velocidade e FC você prescreveria exercícios de caminhada/corrida para este paciente?",
+  "stemHtml": "<p>DAK, 69 anos, masculino, hígido. Joga vôlei 90 minutos 4 X por semana. Procurou serviço de Medicina do Exercício e do Esporte para APP e para melhorar seu condicionamento aeróbio. Sem queixas. Apresentou exame físico sem particularidades, PA 130/94, LDL 168, Glicemia de jejum 88, HbA1C 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em esteira ergométrica, com traçado eletrocardiográfico em repouso e ao esforço</p><p>Baseado na análise destes resultados, responda:<br>a) A resposta de Pulso de O2 (figura 1) está normal?<br>b) Em função do eletrocardiograma ser normal, o atleta está liberado para continuar sua prática esportiva?<br>c) Nas figuras 2, 3 e 4, foram marcados 2 pontos (A e B) nas curvas de: ventilação, equivalentes ventilatórios de O2 e CO2 e PetO2 e PetCO2. Como são denominados estes dois pontos (A e B)?<br>d) Que outro gráfico poderia auxiliar na identificação do ponto A?<br>e) Em qual faixa de intensidade (velocidade e FC você prescreveria exercícios de caminhada/corrida para este paciente?</p>",
+  "resposta": "<p><b>a)</b> Não está normal. Há um achatamento na curva de Pulso de O2, que pode estar associada a disfunção ventricular esquerda desencadeada pelo esforço.</p><p><b>b)</b> Não está liberado. Podemos estar diante de um falso negativo eletrocardiográfico, com isquemia identificada pelo platô do pulso de O2. Faz-se necessária investigação adicional para descartar isquemia miocárdica induzida por exercício.</p><p><b>c)</b> Ponto A: Limiar ventilatório 1 ou Limiar anaeróbio; ponto B: Limiar ventilatório 2 ou ponto de compensação respiratória.</p><p><b>d)</b> VCO2 x VO2. Método do V slope.</p><p><b>e)</b> Entre os Limiares ventilatórios 1 e 2 (pontos A e B).</p>",
+  "introHtml": "<p>DAK, 69 anos, masculino, hígido. Joga vôlei 90 minutos 4 X por semana. Procurou serviço de Medicina do Exercício e do Esporte para APP e para melhorar seu condicionamento aeróbio. Sem queixas. Apresentou exame físico sem particularidades, PA 130/94, LDL 168, Glicemia de jejum 88, HbA1C 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em esteira ergométrica, com traçado eletrocardiográfico em repouso e ao esforço Baseado na análise destes resultados, responda:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "A resposta de Pulso de O2 (figura 1) está normal?",
+    "r": "<p>Não está normal. Há um achatamento na curva de Pulso de O2, que pode estar associada a disfunção ventricular esquerda desencadeada pelo esforço.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Em função do eletrocardiograma ser normal, o atleta está liberado para continuar sua prática esportiva?",
+    "r": "<p>Não está liberado. Podemos estar diante de um falso negativo eletrocardiográfico, com isquemia identificada pelo platô do pulso de O2. Faz-se necessária investigação adicional para descartar isquemia miocárdica induzida por exercício.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Nas figuras 2, 3 e 4, foram marcados 2 pontos (A e B) nas curvas de: ventilação, equivalentes ventilatórios de O2 e CO2 e PetO2 e PetCO2. Como são denominados estes dois pontos (A e B)?",
+    "r": "<p>Ponto A: Limiar ventilatório 1 ou Limiar anaeróbio; ponto B: Limiar ventilatório 2 ou ponto de compensação respiratória.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Que outro gráfico poderia auxiliar na identificação do ponto A?",
+    "r": "<p>VCO2 x VO2. Método do V slope.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Em qual faixa de intensidade (velocidade e FC você prescreveria exercícios de caminhada/corrida para este paciente?",
+    "r": "<p>Entre os Limiares ventilatórios 1 e 2 (pontos A e B).</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-7-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.7</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> pulso de O₂ achatado = disfunção de VE ao esforço<br><b>Legenda original do livro:</b> <i>Values of V̇O2, heart rate, and O2 pulse for five individuals during incremental cycle ergometer tests. For clarity, the resting, unloaded pedaling, and recovery data are not shown. A: Isopleths for O2 pulse at 5, 10, 15, and 20 mL per beat. The three large solid circles are maximal exercise target values (each of which depends on each patient’s age, gender, size, activity level, and exercise mode) and are labeled A for patients 1 and 5, B for patients 2 and 3, and C for patient 4. The responses for patients 1 and 2 are normal.</i>"
+   },
+   {
+    "src": "img/wass-8-3.png",
+    "cap": "📖 Wasserman · <b>Fig. 8.3</b> (Cap. 8 · pp. 181–193) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> fluxograma: VO₂ baixo/AT normal → isquemia<br><b>Legenda original do livro:</b> <i>Flowchart 3 for conditions in which peak V̇O2 is low but the anaerobic threshold (AT) is normal. If the supporting measurements do not fit well, try a closely related branch point leading to a different diagnosis in which the supporting measurements fit better.</i>"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Bioenergética · vias do ATP",
+  "aberta": true,
+  "stem": "A quantidade de ATP no organismo de um atleta, em um dado momento, é suficiente para não mais do que alguns poucos segundos de exercício de alta intensidade. Desta forma, é necessário que haja vias metabólicas para ressíntese do ATP. Estabeleça, para cada uma das provas ou atos esportivos abaixo, a via de ressíntese de ATP predominante: a) Atletismo – corrida de 100 metros b) Natação – prova de 200 metros borboleta c) Ciclismo – quilômetro contra o relógio d) Moutain-bike – prova de cross-country e) Atletismo – salto triplo f) Natação – “tiro” de 25 metros estilo livre g) Atletismo – prova de 800 metros h) Patinação de velocidade (gelo) – prova de 1.000 metros i) Remo – single skiff j) Canoagem – C-1 prova 200 de metros",
+  "stemHtml": "<p>A quantidade de ATP no organismo de um atleta, em um dado momento, é suficiente para não mais do que alguns poucos segundos de exercício de alta intensidade. Desta forma, é necessário que haja vias metabólicas para ressíntese do ATP. Estabeleça, para cada uma das provas ou atos esportivos abaixo, a via de ressíntese de ATP predominante:<br>a) Atletismo – corrida de 100 metros<br>b) Natação – prova de 200 metros borboleta<br>c) Ciclismo – quilômetro contra o relógio<br>d) Moutain-bike – prova de cross-country<br>e) Atletismo – salto triplo<br>f) Natação – “tiro” de 25 metros estilo livre<br>g) Atletismo – prova de 800 metros<br>h) Patinação de velocidade (gelo) – prova de 1.000 metros<br>i) Remo – single skiff<br>j) Canoagem – C-1 prova 200 de metros</p>",
+  "resposta": "<p><b>a)</b> Anaeróbia alática</p><p><b>b)</b> Anaeróbia lática</p><p><b>c)</b> Anaeróbia lática</p><p><b>d)</b> Aeróbia</p><p><b>e)</b> Anaeróbia alática</p><p><b>f)</b> Anaeróbia alática</p><p><b>g)</b> Anaeróbia lática</p><p><b>h)</b> Anaeróbia lática</p><p><b>i)</b> Aeróbia</p><p><b>j)</b> Anaeróbia lática</p>",
+  "introHtml": "<p>A quantidade de ATP no organismo de um atleta, em um dado momento, é suficiente para não mais do que alguns poucos segundos de exercício de alta intensidade. Desta forma, é necessário que haja vias metabólicas para ressíntese do ATP. Estabeleça, para cada uma das provas ou atos esportivos abaixo, a via de ressíntese de ATP predominante:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Atletismo – corrida de 100 metros",
+    "r": "<p>Anaeróbia alática</p>"
+   },
+   {
+    "l": "b",
+    "t": "Natação – prova de 200 metros borboleta",
+    "r": "<p>Anaeróbia lática</p>"
+   },
+   {
+    "l": "c",
+    "t": "Ciclismo – quilômetro contra o relógio",
+    "r": "<p>Anaeróbia lática</p>"
+   },
+   {
+    "l": "d",
+    "t": "Moutain-bike – prova de cross-country",
+    "r": "<p>Aeróbia</p>"
+   },
+   {
+    "l": "e",
+    "t": "Atletismo – salto triplo",
+    "r": "<p>Anaeróbia alática</p>"
+   },
+   {
+    "l": "f",
+    "t": "Natação – “tiro” de 25 metros estilo livre",
+    "r": "<p>Anaeróbia alática</p>"
+   },
+   {
+    "l": "g",
+    "t": "Atletismo – prova de 800 metros",
+    "r": "<p>Anaeróbia lática</p>"
+   },
+   {
+    "l": "h",
+    "t": "Patinação de velocidade (gelo) – prova de 1.000 metros",
+    "r": "<p>Anaeróbia lática</p>"
+   },
+   {
+    "l": "i",
+    "t": "Remo – single skiff",
+    "r": "<p>Aeróbia</p>"
+   },
+   {
+    "l": "j",
+    "t": "Canoagem – C-1 prova 200 de metros",
+    "r": "<p>Anaeróbia lática</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-5-8.png",
+    "cap": "📖 McArdle · <b>Fig. 5.8</b> (p. 162)",
+    "capFull": "<b>O que a figura mostra:</b> ATP + fosfocreatina (anaeróbio alático)<br><b>Legenda original do livro:</b> <i>Adenosine triphosphate (ATP) and phosphocreatine (PCr) are anaerobic sources of phosphate-bond energy. The energy liberated from the hydrolysis (splitting) of PCr powers the union of ADP and P i to reform ATP (the creatine kinase reaction). Oxidation reactions (donating electrons) and reduction reactions (accepting electrons) remain coupled because every oxidation coincides with a reduction. In essence, cellular oxidation–reduction constitutes the mechanism for energy metabolism. The stored carbohydrate, fat, and protein molecules continually provide hydrogen atoms for this process.</i>"
+   },
+   {
+    "src": "img/mca-5-13.png",
+    "cap": "📖 McArdle · <b>Fig. 5.13</b> (p. 170)",
+    "capFull": "<b>O que a figura mostra:</b> glicólise (anaeróbio lático)<br><b>Legenda original do livro:</b> <i>Glycolysis. Ten enzymatically controlled chemical reactions involve the anaerobic breakdown of glucose to two molecules of pyruvate. Lactate forms when NADH oxidation does not keep pace with its formation in glycolysis. skeletal muscle remains impermeable to NADH formed in the cytoplasm during glycolysis. Consequently, the electrons from extramitochondrial NADH shuttle indirectly into the mitochondria. In skeletal muscle, this route ends with electrons passing to FAD to form FADH2 at a point below the first ATP formatio (see Fig. 5.10A).</i>"
+   },
+   {
+    "src": "img/metab-integracao.png",
+    "after": true,
+    "cap": "🔎 <b>Integração metabólica</b> — glicose / lipídio / proteína → acetil-CoA → Krebs → ATP · <i>diagrama do material (base McArdle)</i>"
+   }
+  ]
+ }
+]

@@ -1,0 +1,888 @@
+[
+ {
+  "n": 1,
+  "area": "Ortopedia · ombro (luxação)",
+  "gab": "B",
+  "stem": "Em relação à luxação do ombro (escápulo-umeral), a mais comum é a anterior. Podemos afirmar que:",
+  "opts": {
+   "A": "A redução sempre é fácil, podendo ser realizada ao lado do campo por qualquer membro da equipe técnica",
+   "B": "Uma complicação muito frequente é a lesão do labrum anterior e inferior (lesão de Bankart)",
+   "C": "A ocorrência de fratura de clavícula distal é frequente",
+   "D": "Em praticantes de esporte acima de 50 anos o tratamento será sempre cirúrgico",
+   "E": "Todas estão erradas"
+  },
+  "com": "Franz: a redução NÃO é sempre fácil — grupos musculares em espasmo sustentam a articulação luxada; às vezes só reduz quando o paciente relaxa. E não pode ser feita por qualquer um. O que é frequente é a lesão de Bankart: acometimento do labrum na porção ANTERIOR e INFERIOR da glenoide. Decorar o par: luxação anterior → pensa em BANKART (labrum ântero-inferior) e HILL-SACHS (impactação óssea na porção POSTERIOR da cabeça do úmero). O direcionamento cirúrgico vem da recidiva (luxa a qualquer movimento overhead), não da idade.",
+  "figs": [
+   {
+    "src": "img/aula4-15.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> luxação do ombro e complicações associadas"
+   },
+   {
+    "src": "img/aula4-12.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> lesão de Hill-Sachs na luxação anterior"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Ortopedia · ombro (SLAP)",
+  "gab": "A",
+  "stem": "Atleta arremessador (handebol/beisebol) ou tenista no saque, com dor no ombro por sobrecarga repetitiva. A lesão da inserção da cabeça longa do bíceps no labrum superior é chamada de:",
+  "opts": {
+   "A": "Lesão de SLAP (Superior Labrum Anterior to Posterior)",
+   "B": "Lesão de Bankart",
+   "C": "Lesão de Hill-Sachs",
+   "D": "Lesão de Chassaignac",
+   "E": "Capsulite adesiva"
+  },
+  "com": "Franz: SLAP = Superior Labrum Anterior to Posterior. É overuse do arremessador — a cabeça longa do bíceps é intra-articular e se insere no labrum superior (‘meio-dia’ do relógio da glenoide). Não confundir com Chassaignac (pronação dolorosa da criança). Os dois testes: YERGASON — flexão de cotovelo a 90° em PRONAÇÃO, pede supinação contra resistência; SPEED — cotovelo em EXTENSÃO total e antebraço SUPINADO, eleva o braço contra resistência. Mnemônico do Franz: Yergason = flexionado; Speed = esticado e supinado.",
+  "figs": [
+   {
+    "src": "img/aula4-11.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> diferenciação anatômica e clínica das lesões SLAP e Bankart"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Ortopedia · ombro (manguito rotador)",
+  "gab": "C",
+  "stem": "Sobre os músculos do manguito rotador e seus testes semiológicos, assinale a associação CORRETA:",
+  "opts": {
+   "A": "Supraespinhoso — teste de Gerber (take-off)",
+   "B": "Subescapular — teste de Jobe (lata vazia)",
+   "C": "Supraespinhoso — teste de Jobe; subescapular — teste de Gerber",
+   "D": "Redondo menor — responsável pela rotação interna",
+   "E": "O manguito rotador é formado por três músculos"
+  },
+  "com": "Franz: são QUATRO — supraespinhoso, infraespinhoso, subescapular e redondo menor. Funções e testes: SUPRAespinhoso = abdução/elevação lateral (primeiros 15–30°) → teste de JOBE (‘esvaziar a lata’). SUBESCAPULAR = rotação interna → teste de GERBER / take-off (dorso da mão nas costas, empurra contra resistência). INFRAespinhoso = rotação externa → cotovelo a 90°, resiste à rotação externa. REDONDO MENOR = rotação externa e adução."
+ },
+ {
+  "n": 4,
+  "area": "Ortopedia · ombro (capsulite adesiva)",
+  "gab": "D",
+  "stem": "Paciente adulto jovem, DIABÉTICO, praticante de musculação, com dor no ombro e rigidez progressiva, sem causa aparente. Hipótese diagnóstica mais provável:",
+  "opts": {
+   "A": "Lesão de SLAP",
+   "B": "Síndrome do impacto subacromial",
+   "C": "Luxação recidivante",
+   "D": "Capsulite adesiva (ombro congelado)",
+   "E": "Tendinite calcária do supraespinhoso"
+  },
+  "com": "Franz: o GATILHO da questão é a palavra DIABÉTICO. Jovem + diabético + dor no ombro = capsulite adesiva, praticamente sem escapatória. É patologia inflamatória crônica com fibrose e espessamento da cápsula → rigidez progressiva. Costuma ser AUTOLIMITADA e o tratamento NÃO é preferencialmente cirúrgico. Já caiu duas ou três vezes nos últimos cinco/seis anos.",
+  "figs": [
+   {
+    "src": "img/aula4-16.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> capsulite adesiva no paciente diabético"
+   },
+   {
+    "src": "img/aula4-23.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> capsulite adesiva: causas, prevalência e tratamento"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Ortopedia · ombro (síndrome do impacto)",
+  "gab": "B",
+  "stem": "Paciente com dor crônica no ombro, que piora à noite e o impede de deitar sobre o lado afetado. O quadro é característico de:",
+  "opts": {
+   "A": "Capsulite adesiva",
+   "B": "Síndrome do impacto subacromial",
+   "C": "Lesão de SLAP",
+   "D": "Lesão de Bankart",
+   "E": "Tendinopatia do bíceps distal"
+  },
+  "com": "Franz: o marcador da síndrome do impacto é a DOR NOTURNA e a dificuldade de deitar sobre o ombro. Guarde o pareamento do ombro: capsulite adesiva → jovem DIABÉTICO; síndrome do impacto → DOR NOTURNA; SLAP → arremessador/overuse; Bankart e Hill-Sachs → luxação.",
+  "figs": [
+   {
+    "src": "img/aula4-22.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> dor noturna na síndrome do impacto"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Ortopedia · joelho (LCA)",
+  "gab": "A",
+  "stem": "A manobra MAIS SENSÍVEL para avaliar a insuficiência do ligamento cruzado anterior é:",
+  "opts": {
+   "A": "Teste de Lachman",
+   "B": "Teste da gaveta anterior",
+   "C": "Teste de McMurray",
+   "D": "Compressão de Apley",
+   "E": "Teste de Thessaly"
+  },
+  "com": "Franz repetiu várias vezes — decore as angulações: LACHMAN = flexão de 30°, segura o terço distal do fêmur e faz a anteriorização da tíbia (é o MAIS SENSÍVEL). GAVETA ANTERIOR = flexão de 90°, senta discretamente no pé e anterioriza a tíbia. PIVOT SHIFT = segura na topografia dos maléolos, faz rotação interna + valgo e empurra para a flexão (é o mais ESPECÍFICO, mas na prática só fica evidente com o paciente sedado no centro cirúrgico — por isso a prova enfatiza Lachman). Pérola: Lachman 30° · gaveta 90°. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). No exame do LCA cite os três (Lachman, gaveta, pivot), mas o que MANDA é o Lachman. 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)»."
+ },
+ {
+  "n": 7,
+  "area": "Ortopedia · joelho (menisco)",
+  "gab": "C",
+  "stem": "Quais manobras são utilizadas para avaliar a integridade meniscal?",
+  "opts": {
+   "A": "Lachman e gaveta anterior",
+   "B": "Jobe e Gerber",
+   "C": "McMurray e compressão de Apley",
+   "D": "Cozen e Yergason",
+   "E": "FADIR e FABER"
+  },
+  "com": "Franz: McMURRAY — paciente em decúbito dorsal, flexão do joelho e movimento de ROTAÇÃO enquanto estende; os côndilos comprimem o menisco e o paciente refere dor na interlinha. APLEY (compressão) — paciente em decúbito VENTRAL, flexão de 90°, aplica-se sobrecarga AXIAL e rotação; é um ‘McMurray adaptado’. Ele disse que na prática usa muito mais o Apley que o McMurray. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)»."
+ },
+ {
+  "n": 8,
+  "area": "Ortopedia · joelho (hemartrose)",
+  "gab": "A",
+  "stem": "Hemartrose aguda após entorse do joelho indica maior possibilidade de lesão de qual estrutura?",
+  "opts": {
+   "A": "Ligamento cruzado anterior",
+   "B": "Menisco medial",
+   "C": "Ligamento colateral medial",
+   "D": "Tendão patelar",
+   "E": "Cartilagem patelar"
+  },
+  "com": "Franz: o cruzado anterior tem uma artéria própria (geniculada/‘espiralada’) de pequeno calibre — quando o ligamento rompe, sangra dentro da articulação e dá hemartrose AGUDA. Questão que se repete ano após ano. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)».",
+  "figs": [
+   {
+    "src": "img/aula4-20.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> lesão do LCA e hemartrose"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Ortopedia · joelho (menisco — tratamento)",
+  "gab": "D",
+  "stem": "Sobre o tratamento das lesões meniscais, assinale a alternativa CORRETA:",
+  "opts": {
+   "A": "A lesão meniscal no atleta deve ser sempre tratada cirurgicamente, visando o retorno precoce",
+   "B": "A meniscectomia é o tratamento de escolha no atleta pelo menor tempo de recuperação",
+   "C": "A lesão da raiz do menisco permite carga imediata após a cirurgia",
+   "D": "A sutura meniscal tem recuperação mais prolongada, mas deve ser a escolha sempre que houver condições biológicas favoráveis à cicatrização",
+   "E": "Após a sutura não se usa imobilizador nem muletas"
+  },
+  "com": "Franz: a ideia é PRESERVAR o menisco ao máximo. A meniscectomia devolve o atleta mais rápido, mas cobra o preço da artropatia degenerativa precoce — ele citou dados de que procedimento intra-articular evolui com artrose em ~70% dos casos em 5 anos e praticamente 100% em 10. Duas situações que direcionam à cirurgia: o FLAP que trava a articulação e a lesão em ALÇA DE BALDE. O conceito de zona vermelha/branca (vascularização) explica o potencial de cicatrização, mas ele nunca viu cair em prova. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). Menisco: preservar ao máximo; opera só quando TRAVA (flap/alça de balde). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)».",
+  "figs": [
+   {
+    "src": "img/aula4-24.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> sutura de menisco — escolha para preservação apesar da recuperação prolongada"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Ortopedia · joelho (menisco com travamento)",
+  "gab": "C",
+  "stem": "Paciente com lesão meniscal medial há 5 semanas, com dor e TRAVAMENTO articular. Qual a conduta?",
+  "opts": {
+   "A": "Conduta expectante",
+   "B": "Infiltração intra-articular",
+   "C": "Reparação cirúrgica",
+   "D": "Meniscectomia total",
+   "E": "Exercício isométrico isolado"
+  },
+  "com": "Franz: o que define a indicação cirúrgica no menisco é o BLOQUEIO ARTICULAR — o fragmento (flap) ou a alça de balde travando o joelho. Reparação cirúrgica não é sinônimo de meniscectomia total: pode-se suturar ou retirar apenas o fragmento. Meniscectomia total está errada. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). Menisco: opera só o que TRAVA — sutura ou retira o fragmento, nunca meniscectomia total à toa. 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)».",
+  "figs": [
+   {
+    "src": "img/aula4-37.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> indicação cirúrgica na lesão meniscal com travamento articular"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "area": "Ortopedia · joelho (condromalácia)",
+  "gab": "B",
+  "stem": "Sobre a condromalácia (condropatia) patelar, é correto afirmar:",
+  "opts": {
+   "A": "A patela se articula com a tíbia e com o fêmur",
+   "B": "Decorre do desgaste da cartilagem da face interna da patela contra os côndilos femorais, favorecido pelo valgo dinâmico",
+   "C": "É diagnosticada exclusivamente por radiografia simples",
+   "D": "Não apresenta graduação de gravidade",
+   "E": "O tratamento inicial é sempre cirúrgico"
+  },
+  "com": "Franz: a patela se articula EXCLUSIVAMENTE com o fêmur. Na flexo-extensão ela desliza entre os côndilos; se há valgo dinâmico (ex.: agachamento mal executado) ocorre cisalhamento da cartilagem da face interna → condropatia, que tem graus podendo chegar ao osso subcondral. Manobra clínica que ele ensinou: com o joelho estendido, empurra-se a patela para baixo e pede-se a contração do quadríceps — na condropatia o paciente ‘grita de dor’ (é o teste ‘de trair’). — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)».",
+  "figs": [
+   {
+    "src": "img/aula4-17.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> explicação biomecânica da condromalácia patelar"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "area": "Ortopedia · joelho (dor anterior)",
+  "gab": "A",
+  "stem": "Corredor com dor anterior do joelho, que piora ao subir escadas, com dor à palpação do POLO INFERIOR DA PATELA. Diagnóstico mais provável:",
+  "opts": {
+   "A": "Tendinopatia patelar",
+   "B": "Condromalácia patelar",
+   "C": "Tendinopatia anserina (pata de ganso)",
+   "D": "Lesão meniscal medial",
+   "E": "Bursite pré-patelar"
+  },
+  "com": "Franz: dor no POLO INFERIOR DA PATELA que piora com a exigência do quadríceps (subir escada) = tendinopatia patelar. A condropatia entraria no diferencial, mas a topografia precisa aponta para o tendão. Diferencie da PATA DE GANSO: dor medial, logo ABAIXO da interlinha, à dígito-pressão — os três tendões são SARTÓRIO, GRÁCIL e SEMITENDINOSO. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Joelho)».",
+  "figs": [
+   {
+    "src": "img/aula4-40.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> tendinite patelar como diagnóstico da dor anterior do joelho"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "area": "Ortopedia · tornozelo (entorse)",
+  "gab": "B",
+  "stem": "Assinale o tipo de entorse de tornozelo mais comum e a lesão ligamentar mais associada, respectivamente:",
+  "opts": {
+   "A": "Eversão — ligamento deltoide",
+   "B": "Inversão — ligamento talofibular anterior",
+   "C": "Inversão — ligamento calcaneofibular",
+   "D": "Eversão — ligamento talofibular posterior",
+   "E": "Inversão — ligamento tibiofibular posterior"
+  },
+  "com": "Franz: entorse em INVERSÃO é o mais comum e o ligamento mais acometido é o TALOFIBULAR ANTERIOR; em segundo, o CALCANEOFIBULAR; o talofibular posterior é o menos acometido. Na eversão, pensa-se no DELTOIDE. Ele reforçou os cuidados semiológicos: inspeção (edema, equimose gravitacional que vai aparecendo com os dias), palpação da BASE DO 5º METATARSO (avulsão pela tração do fibular curto) e avaliação da SINDESMOSE. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). Entorse ligamentar isolado = conservador; sindesmose = cirúrgico. 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Tornozelo & pé)».",
+  "figs": [
+   {
+    "src": "img/aula4-09.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> movimentos do tornozelo por plano anatômico"
+   },
+   {
+    "src": "img/aula4-10.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> anatomia da entorse por inversão e critérios cirúrgicos"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "area": "Ortopedia · tornozelo (sindesmose)",
+  "gab": "D",
+  "stem": "No entorse de tornozelo, qual achado é o principal NORTEADOR para indicação de tratamento CIRÚRGICO?",
+  "opts": {
+   "A": "Presença de edema importante",
+   "B": "Equimose maleolar",
+   "C": "Lesão isolada do ligamento talofibular anterior",
+   "D": "Lesão da sindesmose tibiofibular",
+   "E": "Incapacidade de apoio no dia do trauma"
+  },
+  "com": "Franz repetiu como highlight: lesão ligamentar isolada NÃO é indicação cirúrgica — mas se houver LESÃO DE SINDESMOSE, é cirúrgico, indiscutível. Não existe padrão-ouro clínico para a sindesmose: avalia-se com radiografia sob estresse (às vezes com sedação), teste de Cotton no intraoperatório ou compressão tíbio-fibular. Em prova discursiva de fratura de tornozelo, SEMPRE cite a avaliação da sindesmose. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). Sindesmose lesada → cirúrgico, indiscutível. Pista no enunciado: traço ESPIRAL (mecanismo torsional). 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Tornozelo & pé)».",
+  "figs": [
+   {
+    "src": "img/aula4-26.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> fratura de tornozelo — exames iniciais e decisão cirúrgica"
+   },
+   {
+    "src": "img/aula4-27.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> conduta cirúrgica com ênfase na lesão da sindesmose"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "area": "Ortopedia · tornozelo (fase aguda)",
+  "gab": "C",
+  "stem": "No entorse de tornozelo, a conduta da FASE 1 (aguda) do tratamento é:",
+  "opts": {
+   "A": "Fortalecimento muscular",
+   "B": "Treino proprioceptivo em plataforma instável",
+   "C": "Proteção, repouso, gelo, compressão e elevação (PRICE)",
+   "D": "Alongamento intensivo",
+   "E": "Treino pliométrico"
+  },
+  "com": "Franz: na fase aguda é difícil fugir do PRICE — proteção, repouso, gelo, compressão e elevação. Fortalecimento, propriocepção, alongamento e pliometria são de fases posteriores; com o paciente em quadro álgico não se coloca em plataforma instável. — ✎ Raciocínio-mestre do Franz: o foco da medicina do esporte é EVITAR a cirurgia, mas o que é cirúrgico é INDISCUTÍVEL; na discursiva responda como MÉDICO DO ESPORTE, com objetividade — direcione a conduta e NÃO descreva o ato cirúrgico (tipo de enxerto, parafuso, osteossíntese). Fase 1 = PRICE; fratura com desvio >2mm ou espiral → cirúrgico + abordar sindesmose. 🖼️ Veja o pôster de parede «Ortopedia — como pensar (Tornozelo & pé)».",
+  "figs": [
+   {
+    "src": "img/aula4-21.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> protocolo PRICE na fase aguda da entorse"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "area": "Ortopedia · Aquiles (Thompson)",
+  "gab": "A",
+  "stem": "O teste de Thompson é considerado POSITIVO quando:",
+  "opts": {
+   "A": "A compressão do tríceps sural NÃO produz flexão plantar do pé",
+   "B": "A compressão do tríceps sural produz flexão plantar do pé",
+   "C": "Há dor à palpação insercional do tendão",
+   "D": "Há limitação da dorsiflexão",
+   "E": "Há crepitação ao movimento"
+  },
+  "com": "Pegadinha que o Marcelo levantou e o Franz reforçou: o teste é POSITIVO quando NÃO há movimento do pé — ou seja, quando ENCONTRA a lesão (ruptura completa do Aquiles). Muita gente erra chamando de ‘negativo’. Mesma lógica do Babinski e do Glasgow: o número/achado ‘positivo’ é o que indica a alteração."
+ },
+ {
+  "n": 17,
+  "area": "Ortopedia · Aquiles (ruptura)",
+  "gab": "D",
+  "stem": "Sobre a ruptura do tendão de Aquiles no esportista, é correto afirmar:",
+  "opts": {
+   "A": "A maioria dos casos ocorre em homens entre 60 e 80 anos",
+   "B": "Menos de 2% dos casos são negligenciados no primeiro atendimento",
+   "C": "O tratamento nunca pode ser conservador",
+   "D": "Fatores predisponentes incluem infiltrações prévias no tendão",
+   "E": "Todas as alternativas estão erradas"
+  },
+  "com": "Franz: predomina em atletas mais JOVENS, não em idosos. O negligenciamento no primeiro atendimento é COMUM (falta inspeção e palpação). O tratamento nem sempre é cirúrgico — depende do grau da lesão e da projeção prognóstica do paciente. E as INFILTRAÇÕES são fator predisponente reconhecido; a literatura vem mostrando as repercussões deletérias da abordagem simplista com corticoide e anti-inflamatório, em favor da mecanoterapia — com destaque para o TREINO EXCÊNTRICO nas tendinopatias.",
+  "figs": [
+   {
+    "src": "img/aula4-18.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> fatores de risco para ruptura do tendão de Aquiles"
+   },
+   {
+    "src": "img/aula4-19.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> fatores de risco (continuação)"
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "area": "Ortopedia · cotovelo (epicondilite)",
+  "gab": "C",
+  "stem": "Trabalhador que carrega peso e joga tênis ocasionalmente, com dor crônica na face LATERAL do cotovelo, que piora com a extensão do punho contra resistência. Qual a estrutura mais provavelmente lesionada?",
+  "opts": {
+   "A": "Flexor ulnar do carpo",
+   "B": "Pronador redondo",
+   "C": "Extensor radial curto do carpo",
+   "D": "Tendão distal do bíceps",
+   "E": "Ligamento colateral ulnar"
+  },
+  "com": "Franz: caiu em dois anos seguidos. Epicondilite LATERAL (tennis elbow) → EXTENSOR RADIAL CURTO DO CARPO. Manobra de COZEN: cotovelo fletido a 90° em PRONAÇÃO, pede-se extensão do punho contra resistência → dor no epicôndilo lateral. Contraste: epicondilite MEDIAL (golfer's elbow) → avalia-se em SUPINAÇÃO, com flexão do punho contra resistência (flexores).",
+  "figs": [
+   {
+    "src": "img/aula4-25.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> epicondilite lateral e estrutura afetada"
+   },
+   {
+    "src": "img/aula4-39.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> tendão envolvido na epicondilite lateral"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "area": "Ortopedia · cotovelo (bíceps distal)",
+  "gab": "B",
+  "stem": "O teste de Hook é utilizado para avaliar a integridade de qual estrutura?",
+  "opts": {
+   "A": "Ligamento colateral ulnar",
+   "B": "Tendão distal do bíceps",
+   "C": "Ligamento anular",
+   "D": "Tendão do tríceps",
+   "E": "Nervo ulnar"
+  },
+  "com": "Franz: na fossa antecubital, o examinador ‘engancha’ o dedo buscando ativamente o tendão distal do bíceps — se houver ruptura total, não se palpa o tendão. Comum em atletas de luta; o tratamento resolutivo é cirúrgico. Ele comentou que foi a primeira vez que viu essa questão em prova.",
+  "figs": [
+   {
+    "src": "img/aula4-41.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> utilidade clínica do teste de Hook"
+   },
+   {
+    "src": "img/aula4-42.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> teste de Hook para o tendão distal do bíceps"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "area": "Ortopedia · úmero (nervo radial)",
+  "gab": "A",
+  "stem": "Atleta de ginástica artística, 10 anos, sofreu queda com fratura supracondilar do úmero do tipo póstero-medial. Essa lesão está mais frequentemente associada à lesão de qual nervo?",
+  "opts": {
+   "A": "Nervo radial",
+   "B": "Nervo ulnar",
+   "C": "Nervo mediano",
+   "D": "Nervo musculocutâneo",
+   "E": "Nervo axilar"
+  },
+  "com": "Franz: é anatomia pura — o SULCO RADIAL fica na face posterior do úmero, por isso fraturas de úmero (supracondilares e diafisárias) se associam à lesão do NERVO RADIAL. Questão antiga que continua caindo."
+ },
+ {
+  "n": 21,
+  "area": "Ortopedia · quadril (IFA)",
+  "gab": "C",
+  "stem": "Qual movimento está mais comumente associado ao desencadeamento de dor no impacto femoroacetabular?",
+  "opts": {
+   "A": "Flexão, abdução e rotação externa (FABER)",
+   "B": "Extensão e rotação externa",
+   "C": "Flexão, adução e rotação interna (FADIR)",
+   "D": "Abdução isolada",
+   "E": "Rotação externa isolada"
+  },
+  "com": "Franz: decore o par. FADIR = Flexion, ADduction, Internal Rotation → dor INGUINAL, avalia IMPACTO FEMOROACETABULAR. FABER = Flexion, ABduction, External Rotation → repercussão na SACROILÍACA. É o teste mais específico para dor sacroilíaca. Caiu exatamente isso no ano passado.",
+  "figs": [
+   {
+    "src": "img/aula4-38.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> testes FADIR e FABER — diagnóstico diferencial"
+   },
+   {
+    "src": "img/aula4-45.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> FABER × FADIR: sacroilíaca × impacto do quadril"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "area": "Ortopedia · quadril (IFA — conduta)",
+  "gab": "D",
+  "stem": "Atleta com impacto femoroacetabular tipo CAM, deformidade óssea acentuada e ângulo alfa de 60°, SEM melhora após tratamento conservador bem conduzido. Conduta mais indicada:",
+  "opts": {
+   "A": "Manter conservador por mais 6 meses",
+   "B": "Infiltração com corticoide",
+   "C": "Repouso absoluto",
+   "D": "Tratamento cirúrgico (osteoplastia/artroscopia do quadril)",
+   "E": "Apenas fortalecimento do glúteo médio"
+  },
+  "com": "Franz: a filosofia do médico do esporte é evitar a cirurgia ao máximo — mas quando o conservador BEM CONDUZIDO falha, insistir mais seis meses num atleta não faz sentido: indica-se a cirurgia. Os subtipos do IFA: CAM (deformidade femoral, ↑ ângulo alfa), PINCER (sobrecobertura acetabular) e MISTO (o mais comum na prática).",
+  "figs": [
+   {
+    "src": "img/aula4-36.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> abordagem cirúrgica do impacto femoroacetabular após falha do conservador"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "area": "Ortopedia · fratura por estresse",
+  "gab": "B",
+  "stem": "Qual o exame de imagem mais sensível para o diagnóstico PRECOCE de fratura por estresse?",
+  "opts": {
+   "A": "Cintilografia óssea",
+   "B": "Ressonância magnética",
+   "C": "Radiografia simples",
+   "D": "Ultrassonografia",
+   "E": "Tomografia computadorizada"
+  },
+  "com": "Franz: essa mudou com o tempo — há cinco ou mais anos a resposta esperada era CINTILOGRAFIA; hoje o padrão é a RESSONÂNCIA MAGNÉTICA. Atenção às questões cuja resposta ‘envelhece’.",
+  "figs": [
+   {
+    "src": "img/aula4-43.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> ressonância como padrão no diagnóstico precoce de fratura por estresse"
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "area": "Ortopedia · pé (fasciíte plantar)",
+  "gab": "C",
+  "stem": "A fasciíte plantar caracteriza-se por:",
+  "opts": {
+   "A": "Dor no dorso do pé durante a corrida",
+   "B": "Melhora com a compressão digital do calcâneo",
+   "C": "Dor no calcâneo, intensa aos primeiros passos pela manhã, que melhora ao caminhar e piora no fim do dia",
+   "D": "Dor referida no maléolo medial",
+   "E": "Dor exclusivamente noturna, sem relação com o apoio"
+  },
+  "com": "Franz: quem já teve reconhece — você acorda ‘travado’, os primeiros passos doem muito, melhora ao longo da caminhada e volta a piorar no fim do dia. A dor é no calcâneo (sola), com queimação, e a compressão digital INCOMODA (não melhora).",
+  "figs": [
+   {
+    "src": "img/aula4-50.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> sintomas da fasceíte plantar"
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "area": "Ortopedia · mão (Jersey finger)",
+  "gab": "B",
+  "stem": "A lesão conhecida como 'Jersey finger' refere-se a:",
+  "opts": {
+   "A": "Avulsão do tendão extensor comum dos dedos",
+   "B": "Avulsão do tendão flexor profundo dos dedos",
+   "C": "Ruptura do tendão extensor central",
+   "D": "Lesão do ligamento escafossemilunar",
+   "E": "Fratura-luxação do semilunar"
+  },
+  "com": "Franz: o mecanismo é o clássico do esporte de agarramento — você segura o kimono/camisa do adversário (jersey), o dedo está em flexão forçada e há um movimento abrupto de extensão → AVULSÃO DO FLEXOR PROFUNDO. O atleta perde a capacidade de fletir a interfalangiana distal.",
+  "figs": [
+   {
+    "src": "img/aula4-51.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> definição e mecanismo do Jersey Finger"
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "area": "Ortopedia · lesão muscular (retorno)",
+  "gab": "C",
+  "stem": "Jogador de futebol retorna à atividade 10 dias após lesão grau 2 do reto femoral e, na segunda partida, apresenta nova dor no mesmo local. Qual o fator de risco mais provável?",
+  "opts": {
+   "A": "Idade avançada",
+   "B": "Uso prévio de PRP",
+   "C": "Retorno precoce ao esporte",
+   "D": "Treinamento excêntrico",
+   "E": "Aquecimento prolongado"
+  },
+  "com": "Franz: é a realidade de quem trabalha com futebol — recidiva por retorno precoce. Lesão GRAU 2 significa acometimento de ~5% a 50% da estrutura muscular, podendo ter gap palpável e hematoma; grau 3 é a lesão completa. O grande desafio atual não é o exame de imagem, e sim o CRITÉRIO DE ALTA — hoje baseado em TESTES FUNCIONAIS.",
+  "figs": [
+   {
+    "src": "img/aula4-46.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> recorrência de lesão por retorno precoce"
+   },
+   {
+    "src": "img/aula4-48.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> recidiva de lesão muscular por retorno precoce"
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "area": "Emergências · coluna cervical",
+  "gab": "D",
+  "stem": "O colar cervical é usado para limitar os movimentos da coluna cervical no trauma esportivo. Seu uso é CONTRAINDICADO quando:",
+  "opts": {
+   "A": "O atleta está consciente e orientado",
+   "B": "Há dor cervical à palpação",
+   "C": "O atleta está com capacete",
+   "D": "Não é possível obter o alinhamento neutro da cabeça",
+   "E": "O transporte será em maca rígida"
+  },
+  "com": "Franz: o único cenário em que NÃO se coloca o colar é quando não se consegue alinhar a cabeça (dor intensa, deformidade, resistência) — forçar o alinhamento causa dano. No restante, coloca-se o colar e transporta-se em MACA RÍGIDA, que é o padrão."
+ },
+ {
+  "n": 28,
+  "area": "Emergências · trauma torácico",
+  "gab": "D",
+  "stem": "Em uma suspeita de fratura de costela em esporte de contato, são condutas adequadas de primeiros socorros, EXCETO:",
+  "opts": {
+   "A": "Retirar o atleta das atividades",
+   "B": "Aplicar gelo local",
+   "C": "Encaminhar ao hospital para exame de imagem",
+   "D": "Pedir que o atleta incline o tronco para o lado da lesão",
+   "E": "Acionar a equipe de resgate se houver dificuldade respiratória"
+  },
+  "com": "Franz: a única errada é mandar o atleta mobilizar o tronco — não se sabe o traço da fratura nem se há espícula óssea que possa lesar estruturas nobres (pleura/pulmão). O resto é conduta padrão: retirar da atividade, gelo, hospital com imagem e resgate se houver dispneia."
+ },
+ {
+  "n": 29,
+  "area": "Ortopedia · lombalgia",
+  "gab": "E",
+  "stem": "Sobre a dor lombar no adulto/atleta, assinale a alternativa correta:",
+  "opts": {
+   "A": "É a segunda maior causa de consulta médica, atrás apenas dos quadros gripais",
+   "B": "Estima-se que a maioria dos adultos apresente dor lombar em algum momento da vida",
+   "C": "Na maioria das vezes é autolimitada",
+   "D": "Raramente é prenúncio de doença grave",
+   "E": "Todas as alternativas estão corretas"
+  },
+  "com": "Franz: todas corretas. Ele destacou os sinais de alarme que mudam a conduta: paciente com neoplasia ou fator de risco para câncer, e alteração em teste neurológico — aí sim vale aprofundar a investigação."
+ },
+ {
+  "n": 30,
+  "area": "Atualização · o que mudou",
+  "gab": "B",
+  "stem": "Sobre atualizações recentes que podem ser cobradas na prova de 2026, assinale a CORRETA:",
+  "opts": {
+   "A": "O bloqueio de ramo direito completo isolado no atleta continua dispensando investigação",
+   "B": "O Conselho Federal de Medicina aprovou o uso de PRP para osteoartrite de joelho, discopatia lombar, epicondilite lateral e reparo meniscal",
+   "C": "O uso de ácido hialurônico intra-articular é considerado conduta de escolha na prova de título",
+   "D": "Hormônios para modulação da composição corporal passaram a ser liberados",
+   "E": "Não houve mudanças recentes relevantes"
+  },
+  "com": "Franz trouxe as duas atualizações de propósito: (1) o BRD COMPLETO, que até então era tolerado no atleta, passou a demandar investigação — pode ser manifestação de cardiomiopatia arritmogênica do VD; (2) o CFM aprovou o PRP para osteoartrite de joelho, discopatia lombar, epicondilite lateral e reparo meniscal. Ele lembrou que quando o CFM ‘cornetou’ a prescrição de hormônio para composição corporal, aquilo caiu na prova do ano seguinte — então atualização do conselho tende a virar questão. E o recado: na prova da Sociedade, responda o que é consensual/institucional, não o que a prática de mercado faz.",
+  "inferido": true
+ },
+ {
+  "n": 31,
+  "area": "Cardio · bloqueios AV",
+  "gab": "C",
+  "stem": "Sobre os bloqueios atrioventriculares, assinale a alternativa CORRETA:",
+  "opts": {
+   "A": "No BAV de 1º grau o intervalo PR aumenta progressivamente até bloquear uma onda P",
+   "B": "No Mobitz I o PR é constante e uma onda P falha de forma imprevisível",
+   "C": "No Mobitz I o PR aumenta progressivamente até que uma onda P seja bloqueada; no Mobitz II o PR é constante e a falha é súbita",
+   "D": "No BAV total a relação P-QRS é constante",
+   "E": "O Mobitz II é mais benigno que o Mobitz I"
+  },
+  "com": "A mnemônica do Dr. André (guarde essa): imagine um PLANTONISTA cujo plantão começa às 19h. BAV de 1º grau = chega SEMPRE às 19h20 — atrasado, mas constante e previsível. MOBITZ I (Wenckebach) = chega 19h20, depois 19h40, depois 20h... e uma hora não vai; atraso progressivo com falha PREVISÍVEL. MOBITZ II = chega sempre 19h20 e, do nada, FALTA. BAVT = totalmente desorganizado, vai quando não é o plantão dele e falta quando é. Regra de malignidade: o PREVISÍVEL (1º grau e Mobitz I) é mais benigno; o IMPREVISÍVEL (Mobitz II e BAVT) tende à malignidade."
+ },
+ {
+  "n": 32,
+  "area": "Cardio · ECG do atleta",
+  "gab": "D",
+  "stem": "Sobre os achados eletrocardiográficos do atleta e a conduta segundo os Critérios Internacionais:",
+  "opts": {
+   "A": "Bradicardia sinusal de 25 bpm em atleta assintomático é achado normal",
+   "B": "Dois achados borderline juntos dispensam investigação",
+   "C": "O bloqueio de ramo esquerdo isolado dispensa investigação",
+   "D": "Bradicardia sinusal é normal até 30 bpm; abaixo disso é patológica",
+   "E": "O BRD incompleto exige investigação"
+  },
+  "com": "Dr. André: quadro VERDE (normal) → não faz nada. AMARELO (borderline) → 1 isolado libera, 2 ou mais investiga como se fosse anormal. VERMELHO → sempre investiga. Bradicardia entre 30 e 50 bpm é normal no atleta; ABAIXO DE 30 é patológica. BRD INCOMPLETO é normal. Bloqueio de ramo ESQUERDO sempre investiga.",
+  "figs": [
+   {
+    "src": "img/aula4-01.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> quadro dos achados normais, borderline e anormais no ECG do atleta"
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "area": "Cardio · atualização (BRD)",
+  "gab": "B",
+  "stem": "Sobre o bloqueio de ramo direito COMPLETO isolado no atleta, considerando as evidências mais recentes:",
+  "opts": {
+   "A": "Continua sendo achado normal, sem necessidade de investigação",
+   "B": "Estudos recentes o associam a fibrose ventricular e à displasia arritmogênica do VD, indicando investigação",
+   "C": "É classificado como anormal desde 2017",
+   "D": "Só tem significado se associado a bradicardia",
+   "E": "É achado exclusivo de atletas de endurance"
+  },
+  "com": "Ponto de ATUALIZAÇÃO que Franz e André destacaram de propósito: a tabela de 2017 classifica o BRD completo como BORDERLINE (isolado, liberava). Nos últimos um a dois meses saíram estudos/consenso associando o BRD à FIBROSE ventricular e à DISPLASIA ARRITMOGÊNICA DO VD — ele pode ser a manifestação elétrica da doença. André: 'parece que o BRD não é tão inocente quanto sempre achávamos'. Para a prova: a tabela de 2017 ainda vale, MAS se a questão citar estudo recente indicando investigar o BRD, isso está CERTO.",
+  "figs": [
+   {
+    "src": "img/aula4-05.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> displasia arritmogênica do VD e sua relação com o bloqueio de ramo direito"
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "area": "Cardio · teste ergométrico",
+  "gab": "A",
+  "stem": "Quais padrões de infradesnivelamento do segmento ST indicam isquemia INDEPENDENTEMENTE da magnitude?",
+  "opts": {
+   "A": "Horizontal e descendente",
+   "B": "Ascendente e convexo",
+   "C": "Ascendente e horizontal",
+   "D": "Convexo e descendente",
+   "E": "Todos exigem pelo menos 2 mm"
+  },
+  "com": "Dr. André: são quatro morfologias — ascendente, horizontal, convexo e descendente, todas abaixo do ponto J. HORIZONTAL e DESCENDENTE são típicas de isquemia até que se prove o contrário, independentemente da amplitude. ASCENDENTE e CONVEXO precisam de maior magnitude para valer como critério.",
+  "figs": [
+   {
+    "src": "img/aula4-01.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> padrões de infradesnivelamento de ST e critérios de isquemia"
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "area": "Cardio · síncope",
+  "gab": "B",
+  "stem": "Paciente apaga DURANTE o incremento de carga de um teste ergométrico. A origem mais provável e seu significado:",
+  "opts": {
+   "A": "Vagal — baixo potencial de malignidade",
+   "B": "Cardíaca — maior potencial de malignidade",
+   "C": "Ortostática — sem significado clínico",
+   "D": "Neurogênica — conduta expectante",
+   "E": "Psicogênica"
+  },
+  "com": "Dr. André: o divisor de águas é o MOMENTO. Síncope DURANTE o esforço = origem CARDÍACA, alto potencial de malignidade. Síncope APÓS o esforço (ou após carga emocional intensa, ou após refeição copiosa) = VAGAL/neurogênica, benigna. 'Durante o esforço não se pensa em deitar e levantar as pernas — pensa-se em evento cardíaco.'",
+  "figs": [
+   {
+    "src": "img/aula4-02.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> síncope de origem cardíaca × vagal"
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "area": "Cardio · PCR",
+  "gab": "C",
+  "stem": "Na parada cardiorrespiratória de origem CARDÍACA, a sequência correta de atendimento é:",
+  "opts": {
+   "A": "A-B-C, como no trauma",
+   "B": "A-C-B",
+   "C": "C-A-B — compressões primeiro",
+   "D": "B-C-A",
+   "E": "Depende da idade da vítima"
+  },
+  "com": "Dr. André: no TRAUMA usa-se ABC; no evento CARDIOLÓGICO é C-A-B — antes de tudo, comprima o peito ('na dúvida, massagem não faz mal a ninguém'). Depois via aérea e ventilação. ATENÇÃO À PEGADINHA que ele antecipou: já caiu prova em que a alternativa trazia C-A-B mas descrevia o 'A' de forma errada (como desobstrução, e não abertura de via aérea) — leia a descrição, não só a sigla."
+ },
+ {
+  "n": 37,
+  "area": "Cardio · morte súbita",
+  "gab": "B",
+  "stem": "Sobre a causa de morte súbita relacionada ao esporte conforme a faixa etária:",
+  "opts": {
+   "A": "Acima de 35 anos predominam as canalopatias",
+   "B": "Acima de 35 anos predomina a doença aterosclerótica; abaixo de 35 a miocardiopatia hipertrófica é a mais incidente",
+   "C": "Abaixo de 35 anos predomina a doença coronariana",
+   "D": "A displasia arritmogênica é a causa mais comum em qualquer idade",
+   "E": "A causa permanece indeterminada na maioria dos casos"
+  },
+  "com": "Dr. André: acima de 35 anos não precisa procurar muito — é DOENÇA ATEROSCLERÓTICA. Abaixo de 35, a mais incidente é a MIOCARDIOPATIA HIPERTRÓFICA. E o dado que justifica o rastreamento: mais de 85% dos casos de CMH têm ALTERAÇÃO no ECG de 12 derivações — por isso o eletro é exame básico obrigatório.",
+  "figs": [
+   {
+    "src": "img/aula4-03.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> achados de ECG na miocardiopatia hipertrófica"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "area": "Cardio · CMH × coração de atleta",
+  "gab": "D",
+  "stem": "Sobre a diferenciação entre miocardiopatia hipertrófica (CMH) e 'coração de atleta':",
+  "opts": {
+   "A": "Ambas cursam com hipertrofia concêntrica",
+   "B": "O coração de atleta reduz o VO₂ máximo",
+   "C": "A CMH regride com o destreinamento",
+   "D": "A CMH é concêntrica (cresce para dentro, reduzindo a cavidade) e o coração de atleta é excêntrico, revertendo com o destreinamento",
+   "E": "O ECG é normal na CMH na maioria dos casos"
+  },
+  "com": "Dr. André: na CMH o coração cresce para FORA e para DENTRO — hipertrofia CONCÊNTRICA, que reduz a cavidade. No CORAÇÃO DE ATLETA o aumento é EXCÊNTRICO, sem alteração septal, sem alteração no ECG e sem prejuízo do VO₂ — e quando o atleta se aposenta o coração 'volta às configurações de fábrica'. O achado clássico da CMH no ECG é a INVERSÃO DE ONDA T GIGANTE e 'bizarra', principalmente de V2 a V6. O risco é ARRÍTMICO ventricular (TV/FV).",
+  "figs": [
+   {
+    "src": "img/aula4-04.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> tabela comparativa CMH × coração de atleta"
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "area": "Cardio · esteroides × CMH",
+  "gab": "C",
+  "stem": "Sobre a relação entre esteroides anabolizantes e miocardiopatia hipertrófica:",
+  "opts": {
+   "A": "O uso de esteroides é causa reconhecida de miocardiopatia hipertrófica",
+   "B": "Ambas são condições genéticas",
+   "C": "A CMH é doença GENÉTICA; o esteroide causa hipertrofia ventricular (concêntrica), que é condição distinta",
+   "D": "A hipertrofia por esteroide é sempre excêntrica",
+   "E": "Nenhuma das duas altera a fração de ejeção"
+  },
+  "com": "Dr. André chamou de 'pegadinha fácil de cair em prova': as duas cursam com ventrículo aumentado e podem reduzir a fração de ejeção, MAS a CMH é GENÉTICA — não se adquire por esteroide (pode-se ter o genótipo sem a expressão fenotípica). Franz complementou: a hipertrofia do usuário de esteroide é CONCÊNTRICA porque se associa ao treino de força (sobrecarga de PÓS-carga); no endurance a sobrecarga é de PRÉ-carga. Ele relatou caso real de FE de 30% em usuário de múltiplos EAA por 8 meses, revertida a ~55% em 12 meses de washout — e destacou que a RESSONÂNCIA é mais sensível que o eco (mostrou fibrose/realce tardio); o 'eco com strain caiu na moda da blogueiragem'."
+ },
+ {
+  "n": 40,
+  "area": "Cardio · canalopatias (Brugada)",
+  "gab": "A",
+  "stem": "O padrão de Brugada tipo 1 no eletrocardiograma caracteriza-se por:",
+  "opts": {
+   "A": "Elevação do segmento ST com descida 'em tobogã' seguida de onda T negativa, em V1–V2 (podendo chegar a V3)",
+   "B": "Infradesnivelamento de ST na parede inferior",
+   "C": "Onda épsilon ao final do QRS",
+   "D": "Intervalo QT encurtado",
+   "E": "Onda T gigante invertida de V2 a V6"
+  },
+  "com": "Dr. André: 'bateu o olho no escorregador, você está diante de Brugada'. É a elevação do ST que cai como um tobogã até formar a T negativa, mais incidente em V1–V2 (pode aparecer em V3; além disso, não). O tipo 1 é o que importa — os tipos 2 e 3 são pouco incidentes e a conversão farmacológica não é assunto de prova. Franz descreveu do jeito do leigo: 'vai ter R e R linha, como um chifrinho, e o chifrinho desce no escorregador em inversão de onda T'. As canalopatias NÃO têm alteração estrutural — o coração é normal ao eco."
+ },
+ {
+  "n": 41,
+  "area": "Cardio · canalopatias (QT longo)",
+  "gab": "B",
+  "stem": "Sobre a síndrome do QT longo, assinale a CORRETA:",
+  "opts": {
+   "A": "O ECG costuma ser normal",
+   "B": "Favorece arritmia ventricular (TV/FV) e pode ter causa medicamentosa, como cloroquina e azitromicina",
+   "C": "É a canalopatia menos frequente",
+   "D": "Não há relação com fármacos",
+   "E": "O tratamento inicial da arritmia é a massagem cardíaca"
+  },
+  "com": "Dr. André: no QT longo o ECG SEMPRE está alterado — 'é gritante'. Favorece TV/FV, que são ritmos CHOCÁVEIS (massagem não reverte, precisa de desfibrilador). Ele destacou CLOROQUINA e AZITROMICINA como causas medicamentosas (relevância pós-COVID; a cloroquina também em região de malária). ATENÇÃO à divergência de valores: André citou QTc > 450 ms (homens) e > 470 ms (mulheres); já os Critérios Internacionais de ECG no atleta (Drezner 2017) usam ≥ 470 (H) e ≥ 480 (M) — vale conhecer os dois."
+ },
+ {
+  "n": 42,
+  "area": "Cardio · DAVD",
+  "gab": "C",
+  "stem": "O achado eletrocardiográfico que mais caracteriza a displasia arritmogênica do ventrículo direito é:",
+  "opts": {
+   "A": "Onda T gigante invertida",
+   "B": "Supra de ST em tobogã",
+   "C": "Onda épsilon",
+   "D": "PR curto com onda delta",
+   "E": "Onda Q patológica"
+  },
+  "com": "Dr. André: a DAVD é a TROCA do tecido — o músculo do VD é substituído por FIBROSE e GORDURA, comprometendo a contratilidade e criando substrato ARRÍTMICO. O achado que a caracteriza é a ONDA ÉPSILON (pequena deflexão logo após o fim do QRS). Sintomas clássicos: palpitação e síncope — e às vezes o primeiro sintoma é a morte súbita. Acomete faixa mais jovem que a CMH. É a fibrose da DAVD que hoje liga o BRD à necessidade de investigação.",
+  "figs": [
+   {
+    "src": "img/aula4-06.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> onda épsilon como achado característico da DAVD"
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "area": "Cardio · miocardite",
+  "gab": "D",
+  "stem": "Atleta com diagnóstico de miocardite. Qual o tempo de repouso e os critérios para retorno à atividade esportiva?",
+  "opts": {
+   "A": "2 semanas, desde que assintomático",
+   "B": "4 semanas, sem necessidade de exames",
+   "C": "1 mês, apenas com ECG normal",
+   "D": "3 a 6 meses, com ECG normal, eco com FE preservada, RM sem realce tardio, troponina/PCR negativas e ausência de arritmia ao esforço",
+   "E": "Retorno imediato após a resolução dos sintomas"
+  },
+  "com": "Dr. André: repouso ABSOLUTO. O padrão é 3 A 6 MESES — 'se é de três a seis, por prudência, fica seis'. Critérios de retorno: ECG normal, eco com fração de ejeção preservada, RM cardíaca SEM realce tardio (sem fibrose), marcadores negativos (troponina, PCR) e teste de esforço sem arritmia, síncope ou precordialgia. Existem estudos novos falando em 4 semanas, MAS 'se cair na prova, a gente discute 3 a 6 meses'. A incidência disparou pós-COVID (de 1–10 para até ~150 casos/100 mil/ano), mais em homens e mais ligada à INFECÇÃO do que à vacina. Contraindicação absoluta ao exercício = quadro infeccioso ATIVO. Hoje tende a se chamar 'síndrome inflamatória miopericárdica'.",
+  "figs": [
+   {
+    "src": "img/aula4-07.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> aumento da incidência de miocardite pós-COVID e recomendação de repouso"
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "area": "Cardio · miocardite (arritmia)",
+  "gab": "B",
+  "stem": "Na miocardite, o distúrbio de ritmo associado à morte súbita, por fenômeno de reentrada, ocorre em qual nível?",
+  "opts": {
+   "A": "Atrial — fibrilação atrial",
+   "B": "Ventricular — taquicardia ou fibrilação ventricular",
+   "C": "Juncional",
+   "D": "Sinusal",
+   "E": "Não há relação com arritmia"
+  },
+  "com": "Franz sintetizou a dúvida do grupo: o fenômeno de REENTRADA na miocardite gera arritmia de nível VENTRICULAR — 'você não chega nem a ter onda P'. É TV ou FV, ambas revertidas por DESFIBRILAÇÃO (diferente da AESP e da assistolia, que não são chocáveis). Detalhe: o supradesnivelamento DIFUSO (em todas as derivações) é mais característico de PERICARDITE. O ECG na miocardite pode até ser normal — o diagnóstico vem da troponina e da RM com realce."
+ },
+ {
+  "n": 45,
+  "area": "Cardio · CDI no atleta",
+  "gab": "C",
+  "stem": "Sobre o cardiodesfibrilador implantável (CDI) no atleta, assinale a CORRETA:",
+  "opts": {
+   "A": "O objetivo do CDI é permitir o retorno ao esporte de alto rendimento",
+   "B": "O choque inadvertido não ocorre na prática",
+   "C": "O CDI existe para evitar a morte; o retorno ao alto rendimento é decisão conjunta e 30–40% dos atletas param após um choque",
+   "D": "Não há contraindicação em esportes de contato",
+   "E": "Todos os países permitem atletas com CDI no futebol"
+  },
+  "com": "Dr. André foi enfático: 'o CDI é para você não morrer tomando banho, não é para continuar no alto rendimento'. Numa coorte de 2017 com 440 atletas portadores, a taxa foi de ~3 choques por pessoa/ano, mais frequentes DURANTE o esforço (atividade simpática alta) do que no repouso — e 30–40% interromperam as atividades após um choque, mesmo quando apropriado. Esportes com risco de TRAUMA TORÁCICO são contraindicação. Caso Eriksen: a ITÁLIA proíbe atleta de futebol com CDI (ele teve de mudar de país). Risco relevante: o CHOQUE INADVERTIDO.",
+  "figs": [
+   {
+    "src": "img/aula4-08.png",
+    "cap": "🖼 Slide da aula · Aula 4 (23/07)",
+    "capFull": "<b>Slide:</b> uso de CDI em atletas — 30–40% interrompem a carreira após choque"
+   }
+  ]
+ }
+]

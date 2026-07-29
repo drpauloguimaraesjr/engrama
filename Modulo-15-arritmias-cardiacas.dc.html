@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 15 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Arritmias<br>cardíacas</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Um método visual para reconhecer e classificar</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O atlas de ritmos do curso. Em vez de decorar dezenas de traçados soltos, você aprende <strong style="font-weight:600">um algoritmo de leitura em cinco perguntas</strong> que classifica quase qualquer ECG — rápido ou lento, regular ou irregular, QRS estreito ou largo, com ou sem onda P. A partir daí, cada arritmia vira um padrão reconhecível. Construído a partir de Ellestad (distúrbios de ritmo no teste de esforço), das diretrizes de arritmias no atleta (ESC 2020; AHA/ACC) e dos Critérios Internacionais de ECG em atletas.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">5</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Perguntas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">O roteiro decorável: atividade → frequência → ritmo → largura do QRS → onda P.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Origens</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">QRS estreito = supraventricular; QRS largo = ventricular até prova em contrário.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Bandeira</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Síncope de esforço = investigue antes de liberar. Nunca ignore.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O ritmo cardíaco atravessa todo o curso: as arritmias induzidas pelo esforço aparecem no <strong style="font-weight:600">ECG de esforço</strong> (M5); as variantes benignas do <strong style="font-weight:600">coração de atleta</strong> e o ECG do atleta vêm do M3; a <strong style="font-weight:600">morte súbita</strong> e suas causas arritmogênicas, do M4; e a fibrilação ventricular fecha a <strong style="font-weight:600">cadeia de sobrevivência</strong> das emergências (M14). Aqui reunimos tudo num método único de reconhecimento. Símbolos: FC frequência cardíaca; QRS complexo ventricular; BAV bloqueio atrioventricular; TSV taquicardia supraventricular; TV taquicardia ventricular; FA fibrilação atrial; FV fibrilação ventricular.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>O método de leitura em 5 perguntas</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Sinusal normal e variantes do atleta</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Taquiarritmias supraventriculares</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Fibrilação atrial em detalhe</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Taquiarritmias ventriculares</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Bradiarritmias e bloqueios AV</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Arritmias e exercício no atleta</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e o roteiro dos 5 passos</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Atlas do ritmo cardíaco</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">O coração do módulo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O método de leitura em 5 perguntas</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Diante de qualquer traçado, não se pergunte "que arritmia é essa?". Pergunte, sempre na mesma ordem, <strong style="font-weight:600">cinco coisas</strong>. Cada resposta corta o campo de possibilidades pela metade, e ao fim das cinco você chegou a um diagnóstico ou a um pequeno grupo de candidatos. É um roteiro decorável que funciona no consultório, na ergometria e na emergência.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As perguntas são: <strong style="font-weight:600">(1)</strong> há atividade elétrica organizada — existe QRS? <strong style="font-weight:600">(2)</strong> a frequência é rápida (&gt;100), normal ou lenta (&lt;60)? <strong style="font-weight:600">(3)</strong> o ritmo é regular ou irregular? <strong style="font-weight:600">(4)</strong> o QRS é estreito (≤120 ms, origem supraventricular) ou largo (&gt;120 ms, origem ventricular ou aberrância)? <strong style="font-weight:600">(5)</strong> há onda P — e qual a relação P:QRS?</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 440" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma do método de leitura de ECG em cinco perguntas">
+        <defs>
+          <marker id="mf1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">As 5 perguntas — o algoritmo que classifica quase todo traçado</text>
+        <!-- Q1 -->
+        <rect x="200" y="30" width="220" height="40" rx="4" fill="#1c1c1a"/>
+        <text x="310" y="49" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fafaf8">1 · Há QRS / atividade elétrica?</text>
+        <text x="310" y="63" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c9c6bd">não → assistolia / AESP · avalie o paciente</text>
+        <line x1="310" y1="70" x2="310" y2="92" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <!-- Q2 -->
+        <rect x="200" y="94" width="220" height="38" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="112" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1c1c1a">2 · Frequência?</text>
+        <text x="310" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">lenta &lt;60 · normal · rápida &gt;100</text>
+        <line x1="120" y1="132" x2="120" y2="160" stroke="#6e6e68" stroke-width="1.4"/>
+        <line x1="120" y1="132" x2="120" y2="132" stroke="#6e6e68" stroke-width="1.4"/>
+        <path d="M200,113 L130,113 L130,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <path d="M420,113 L500,113 L500,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <line x1="310" y1="132" x2="310" y2="160" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <text x="150" y="150" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">LENTA</text>
+        <text x="322" y="150" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">NORMAL</text>
+        <text x="470" y="150" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">RÁPIDA</text>
+        <!-- three branch boxes -->
+        <rect x="70" y="162" width="120" height="40" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="130" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Bradiarritmia</text>
+        <text x="130" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">P:QRS? bloqueio?</text>
+        <rect x="250" y="162" width="120" height="40" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="310" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Ritmo de base</text>
+        <text x="310" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">P + QRS 1:1?</text>
+        <rect x="430" y="162" width="120" height="40" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="490" y="180" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">Taquiarritmia</text>
+        <text x="490" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">siga p/ Q3–Q5</text>
+        <!-- Q3 regular/irregular from taqui -->
+        <line x1="490" y1="202" x2="490" y2="224" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <rect x="360" y="226" width="260" height="34" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="490" y="247" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">3 · Regular ou irregular?</text>
+        <!-- Q4 -->
+        <line x1="490" y1="260" x2="490" y2="282" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <rect x="360" y="284" width="260" height="34" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="490" y="300" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">4 · QRS estreito ou largo?</text>
+        <text x="490" y="313" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">≤120 ms supra · &gt;120 ms ventric.</text>
+        <!-- branch estreito/largo -->
+        <path d="M420,301 L330,301 L330,330" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <path d="M560,318 L560,330" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <rect x="250" y="332" width="160" height="46" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="330" y="350" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">QRS estreito</text>
+        <text x="330" y="364" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">TSV · flutter · FA</text>
+        <text x="330" y="374" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">(5 · onda P?)</text>
+        <rect x="480" y="332" width="140" height="46" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="550" y="350" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">QRS largo</text>
+        <text x="550" y="364" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">TV até prova</text>
+        <text x="550" y="374" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">em contrário</text>
+        <!-- Q5 note bottom -->
+        <line x1="330" y1="378" x2="330" y2="400" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf1)"/>
+        <rect x="150" y="402" width="360" height="30" rx="4" fill="#1c1c1a"/>
+        <text x="330" y="421" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fafaf8">5 · Onda P e relação P:QRS → diagnóstico</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cada resposta estreita o campo; ao fim das cinco perguntas o traçado está classificado.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A ordem é fixa e não muda: <strong style="font-weight:600">QRS? → rápido/lento → regular/irregular → estreito/largo → P?</strong> Quem decora a sequência classifica qualquer traçado sem depender de memória fotográfica de padrões.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">O normal e o quase-normal</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sinusal normal e variantes do atleta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">ritmo sinusal normal</strong> é a referência: cada QRS precedido por uma onda P, P positiva em DII, intervalo PR e frequência regulares entre 60 e 100 bpm. Antes de chamar qualquer coisa de "arritmia", confirme que não se trata de uma <strong style="font-weight:600">variante fisiológica</strong> — especialmente no atleta treinado, onde o alto <strong style="font-weight:600">tônus vagal</strong> em repouso produz achados que assustam quem não os conhece.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">São comuns e <strong style="font-weight:600">benignos</strong> em atletas: <strong style="font-weight:600">bradicardia sinusal</strong> (FC de repouso pode chegar a 30–40 bpm), <strong style="font-weight:600">arritmia sinusal respiratória</strong> (a FC acelera na inspiração e desacelera na expiração), <strong style="font-weight:600">marcapasso atrial migratório</strong>, <strong style="font-weight:600">ritmo juncional de escape</strong>, <strong style="font-weight:600">BAV de 1º grau</strong> e <strong style="font-weight:600">Mobitz I (Wenckebach)</strong> noturno. O traço comum é que <em>desaparecem com o exercício ou com a manobra vagal-oposta</em> — o esforço aumenta o tônus simpático e "normaliza" o traçado (link M3).</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Achado vagal <strong style="font-weight:600">some ao subir a FC</strong> (esforço, atropina, ficar de pé) → provável benigno.</li>
+        <li style="margin-bottom:6px">Achado que <strong style="font-weight:600">piora ou aparece no esforço</strong> → suspeite de patologia e investigue.</li>
+        <li style="margin-bottom:0">Bradicardia sinusal e Mobitz I noturnos são esperados no atleta; Mobitz II e BAVT nunca são "de atleta".</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A regra do vago no atleta: bradicardia sinusal, arritmia sinusal respiratória, BAV 1º grau e Mobitz I são <strong style="font-weight:600">benignos e reversíveis com o esforço</strong>. Se o "bloqueio" some ao acelerar a FC, é vagal, não doença de condução.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">QRS estreito · origem alta</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Taquiarritmias supraventriculares</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Se a frequência é rápida e o <strong style="font-weight:600">QRS é estreito</strong>, a origem está acima do feixe de His — é uma taquiarritmia <strong style="font-weight:600">supraventricular</strong>. A próxima pergunta separa os principais diagnósticos: o ritmo é regular ou irregular, e há onda P (ou ondas atriais organizadas)?</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">taquicardia sinusal</strong> é regular, com P normal; a <strong style="font-weight:600">TSV paroxística</strong> (por reentrada nodal, TRNAV, ou por via acessória, TRAV) é rápida, regular e de início/fim súbitos, com P ausente ou retrógrada; o <strong style="font-weight:600">flutter atrial</strong> mostra ondas F em "dente de serra" a ~300/min, geralmente conduzidas 2:1 (ventrículo a ~150); a <strong style="font-weight:600">fibrilação atrial</strong> — a mais comum — é <strong style="font-weight:600">irregularmente irregular</strong> e sem onda P. Merece atenção a <strong style="font-weight:600">síndrome de Wolff-Parkinson-White (WPW)</strong>: PR curto + onda delta pela pré-excitação por via acessória — importante no atleta porque uma FA conduzida rapidamente pela via acessória pode degenerar em FV.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Arritmia</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">QRS</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Ritmo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Onda P / atrial</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Taquicardia sinusal</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estreito</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Regular</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">P normal antes de cada QRS.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">TSV paroxística<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">TRNAV / TRAV</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estreito</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Regular, ~150–250</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">P ausente ou retrógrada; início/fim súbitos.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Flutter atrial</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estreito</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Regular (se condução fixa)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ondas F em <strong style="font-weight:600">dente de serra</strong> ~300/min; 2:1 → FC ~150.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Fibrilação atrial</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Estreito</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#c25646;font-weight:600">Irregularmente irregular</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Sem onda P</strong>; linha de base fibrilatória.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="árvore de decisão QRS estreito versus largo separando supraventricular de ventricular">
+        <defs>
+          <marker id="mt3" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A largura do QRS decide a origem — a bifurcação central do método</text>
+        <!-- root -->
+        <rect x="220" y="30" width="180" height="40" rx="4" fill="#1c1c1a"/>
+        <text x="310" y="48" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fafaf8">Taquicardia · mede o QRS</text>
+        <text x="310" y="62" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c9c6bd">limiar: 120 ms (3 quadradinhos)</text>
+        <path d="M260,70 L155,70 L155,96" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <path d="M360,70 L465,70 L465,96" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <text x="150" y="88" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">≤120 ms</text>
+        <text x="470" y="88" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">&gt;120 ms</text>
+        <!-- left narrow -->
+        <rect x="60" y="98" width="190" height="40" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="155" y="116" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#3b5bdb">QRS estreito · supraventricular</text>
+        <text x="155" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">origem acima do His</text>
+        <!-- right wide -->
+        <rect x="370" y="98" width="190" height="40" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="465" y="116" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">QRS largo · ventricular</text>
+        <text x="465" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">TV até prova em contrário</text>
+        <!-- narrow: regular/irregular -->
+        <path d="M110,138 L110,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <path d="M200,138 L200,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <rect x="52" y="162" width="116" height="50" rx="4" fill="#fff" stroke="#3b5bdb" stroke-width="1"/>
+        <text x="110" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">REGULAR</text>
+        <text x="110" y="195" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">TSV · flutter</text>
+        <text x="110" y="207" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">taqui sinusal</text>
+        <rect x="176" y="162" width="116" height="50" rx="4" fill="#fff" stroke="#3b5bdb" stroke-width="1"/>
+        <text x="234" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">IRREGULAR</text>
+        <text x="234" y="195" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Fibrilação</text>
+        <text x="234" y="207" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">atrial</text>
+        <!-- wide: mono/poly -->
+        <path d="M420,138 L420,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <path d="M510,138 L510,160" fill="none" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mt3)"/>
+        <rect x="362" y="162" width="116" height="50" rx="4" fill="#fff" stroke="#c25646" stroke-width="1"/>
+        <text x="420" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">REGULAR</text>
+        <text x="420" y="195" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">TV mono-</text>
+        <text x="420" y="207" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">mórfica</text>
+        <rect x="486" y="162" width="116" height="50" rx="4" fill="#fff" stroke="#c25646" stroke-width="1"/>
+        <text x="544" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">CAÓTICO</text>
+        <text x="544" y="195" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">TV poli /</text>
+        <text x="544" y="207" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">Torsades · FV</text>
+        <!-- bottom note -->
+        <rect x="120" y="238" width="380" height="44" rx="4" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="310" y="257" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Pistas de TV (não de TSV com aberrância):</text>
+        <text x="310" y="272" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">dissociação AV · batimentos de captura/fusão · concordância precordial</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Estreito vs largo é a bifurcação-mãe; ritmo e onda P completam o diagnóstico.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Taquicardia estreita e <strong style="font-weight:600">regular a ~150</strong> = pense em <strong style="font-weight:600">flutter 2:1</strong> até provar o contrário (as ondas F escondidas no QRS/T). <strong style="font-weight:600">WPW</strong> = PR curto + onda delta; risco de FA pré-excitada degenerar em FV no atleta.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">A mais comum</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fibrilação atrial em detalhe</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fibrilação atrial (FA)</strong> é a arritmia sustentada mais comum. Duas marcas a definem no traçado: o ritmo é <strong style="font-weight:600">irregularmente irregular</strong> (intervalos R-R sem qualquer padrão) e <strong style="font-weight:600">não há onda P</strong> — a linha de base mostra ondulações fibrilatórias finas ou grosseiras. O QRS é estreito, salvo aberrância.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O risco clínico principal não é a frequência em si, mas o <strong style="font-weight:600">tromboembolismo</strong>: os átrios que não contraem formam trombos que podem embolizar (AVC). A necessidade de anticoagulação é estimada pelo escore <strong style="font-weight:600">CHA₂DS₂-VASc</strong> (insuficiência cardíaca, hipertensão, idade, diabetes, AVC prévio, doença vascular, sexo). No campo esportivo, chama atenção a associação entre <strong style="font-weight:600">endurance de longa data e alto volume</strong> e maior incidência de FA — uma das poucas situações em que "muito exercício" aumenta um risco cardiovascular específico.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="painel comparando traçado sinusal normal com fibrilação atrial">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Sinusal (regular, com P) × fibrilação atrial (irregular, sem P)</text>
+        <!-- grid background top -->
+        <rect x="10" y="30" width="600" height="86" fill="#fdfbf6"/>
+        <g stroke="#f0ead9" stroke-width="0.7">
+          <line x1="10" y1="47" x2="610" y2="47"/><line x1="10" y1="64" x2="610" y2="64"/><line x1="10" y1="81" x2="610" y2="81"/><line x1="10" y1="98" x2="610" y2="98"/>
+        </g>
+        <text x="16" y="42" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">SINUSAL</text>
+        <!-- sinus rhythm polyline: P-QRS-T repeated, regular; P bumps -->
+        <polyline fill="none" stroke="#1c1c1a" stroke-width="1.6" points="10,88 40,88 48,80 56,88 66,88 70,92 74,58 78,104 82,88 110,88 118,80 126,88 136,88 140,92 144,58 148,104 152,88 180,88 188,80 196,88 206,88 210,92 214,58 218,104 222,88 250,88 258,80 266,88 276,88 280,92 284,58 288,104 292,88 320,88 328,80 336,88 346,88 350,92 354,58 358,104 362,88 390,88 398,80 406,88 416,88 420,92 424,58 428,104 432,88 460,88 468,80 476,88 486,88 490,92 494,58 498,104 502,88 530,88 538,80 546,88 556,88 560,92 564,58 568,104 572,88 600,88"/>
+        <!-- P labels -->
+        <text x="48" y="74" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#4e8a6b">P</text>
+        <!-- grid background bottom -->
+        <rect x="10" y="130" width="600" height="86" fill="#fdfbf6"/>
+        <g stroke="#f0ead9" stroke-width="0.7">
+          <line x1="10" y1="147" x2="610" y2="147"/><line x1="10" y1="164" x2="610" y2="164"/><line x1="10" y1="181" x2="610" y2="181"/><line x1="10" y1="198" x2="610" y2="198"/>
+        </g>
+        <text x="16" y="142" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">FIBRILAÇÃO ATRIAL</text>
+        <!-- AF: irregular RR, fibrillatory baseline, no P. Fine wavy baseline + irregular QRS spikes -->
+        <polyline fill="none" stroke="#c25646" stroke-width="1.6" points="10,190 22,187 34,192 46,186 55,190 59,194 63,160 67,206 71,190 88,188 100,192 112,187 124,191 130,190 134,194 138,158 142,206 146,190 170,188 182,192 190,187 198,191 206,190 210,194 214,162 218,206 222,190 240,188 252,192 264,187 276,191 288,190 292,194 296,158 300,206 304,190 326,188 338,192 350,187 356,190 360,194 364,160 368,206 372,190 398,188 410,192 422,187 430,191 436,190 440,194 444,158 448,206 452,190 476,188 488,192 500,187 508,190 512,194 516,162 520,206 524,190 548,188 560,192 570,187 578,190 582,194 586,160 590,206 594,190 610,188"/>
+        <!-- irregular RR arrows/markers under -->
+        <text x="20" y="232" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">R-R desiguais →</text>
+        <line x1="63" y1="222" x2="138" y2="222" stroke="#6e6e68" stroke-width="0.8"/><text x="100" y="234" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">curto</text>
+        <line x1="214" y1="222" x2="296" y2="222" stroke="#6e6e68" stroke-width="0.8"/><text x="255" y="234" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">longo</text>
+        <line x1="364" y1="222" x2="444" y2="222" stroke="#6e6e68" stroke-width="0.8"/><text x="404" y="234" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">médio</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">No sinusal, cada QRS tem sua P e o R-R é constante; na FA, sem P e R-R caótico.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">FA = irregularmente irregular, sem onda P.</strong> É a assinatura que dispensa qualquer outra pista. O risco a lembrar é o <strong style="font-weight:600">tromboembólico</strong> (CHA₂DS₂-VASc); a curiosidade esportiva é a associação com <strong style="font-weight:600">endurance de longa data</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">QRS largo · perigo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Taquiarritmias ventriculares</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quando a origem está <strong style="font-weight:600">abaixo do His</strong>, o QRS alarga (&gt;120 ms) porque o impulso não usa o sistema de condução rápido. A forma mais leve é a <strong style="font-weight:600">extrassístole ventricular (ESV)</strong>: um QRS largo prematuro, sem P precedente. Podem ser <strong style="font-weight:600">isoladas</strong>, em <strong style="font-weight:600">bigeminismo</strong> (uma ESV a cada batimento sinusal), <strong style="font-weight:600">pareadas</strong> (duas seguidas) ou em salvas.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Três ou mais ESV seguidas = <strong style="font-weight:600">taquicardia ventricular (TV)</strong>. Classifica-se por <strong style="font-weight:600">duração</strong> (não-sustentada &lt;30 s × sustentada ≥30 s ou com instabilidade) e por <strong style="font-weight:600">morfologia</strong> (monomórfica, QRS uniformes × polimórfica, QRS variáveis). A <strong style="font-weight:600">Torsades de Pointes</strong> é uma TV polimórfica que "torce" em torno da linha de base, típica do <strong style="font-weight:600">QT longo</strong>. A <strong style="font-weight:600">fibrilação ventricular (FV)</strong> é elétrica caótica, sem QRS reconhecível — significa <strong style="font-weight:600">parada cardíaca</strong> e aciona a cadeia de sobrevivência: RCP e desfibrilação imediatas (M14).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grade de mini-traçados de flutter, TV monomórfica e fibrilação ventricular">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Reconhecimento de padrões — três traçados-chave</text>
+        <!-- Panel 1: Flutter -->
+        <rect x="10" y="28" width="600" height="70" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="41" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">FLUTTER — dente de serra ~300/min, condução 2:1</text>
+        <!-- sawtooth F waves + QRS every 2 -->
+        <polyline fill="none" stroke="#3b5bdb" stroke-width="1.5" points="10,80 26,58 26,80 42,58 42,80 50,80 54,50 58,92 62,80 78,58 78,80 94,58 94,80 102,80 106,50 110,92 114,80 130,58 130,80 146,58 146,80 154,80 158,50 162,92 166,80 182,58 182,80 198,58 198,80 206,80 210,50 214,92 218,80 234,58 234,80 250,58 250,80 258,80 262,50 266,92 270,80 286,58 286,80 302,58 302,80 310,80 314,50 318,92 322,80 338,58 338,80 354,58 354,80 362,80 366,50 370,92 374,80 390,58 390,80 406,58 406,80 414,80 418,50 422,92 426,80 442,58 442,80 458,58 458,80 466,80 470,50 474,92 478,80 494,58 494,80 510,58 510,80 518,80 522,50 526,92 530,80 546,58 546,80 562,58 562,80 570,80 574,50 578,92 582,80 598,58 598,80 610,70"/>
+        <!-- Panel 2: TV monomorphic -->
+        <rect x="10" y="108" width="600" height="70" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="121" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">TV MONOMÓRFICA — QRS largos, regulares, uniformes</text>
+        <!-- wide regular sine-like QRS -->
+        <polyline fill="none" stroke="#c25646" stroke-width="1.7" points="10,158 30,158 42,132 54,178 66,158 86,158 98,132 110,178 122,158 142,158 154,132 166,178 178,158 198,158 210,132 222,178 234,158 254,158 266,132 278,178 290,158 310,158 322,132 334,178 346,158 366,158 378,132 390,178 402,158 422,158 434,132 446,178 458,158 478,158 490,132 502,178 514,158 534,158 546,132 558,178 570,158 590,158 602,132 610,150"/>
+        <!-- Panel 3: VF -->
+        <rect x="10" y="188" width="600" height="72" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="201" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">FIBRILAÇÃO VENTRICULAR — caótico, sem QRS · PARADA</text>
+        <!-- chaotic irregular waveform -->
+        <polyline fill="none" stroke="#c25646" stroke-width="1.6" points="10,232 22,214 30,246 40,220 48,240 58,210 66,250 78,226 86,208 96,244 104,222 116,238 126,212 134,248 146,224 154,206 164,242 174,228 184,216 194,246 204,220 214,236 224,210 234,250 244,226 254,212 264,244 274,222 284,238 294,214 304,248 314,224 324,208 334,242 344,228 354,216 364,246 374,220 384,238 394,212 404,250 414,226 424,210 434,244 444,222 454,236 464,214 474,248 484,224 494,208 504,242 514,228 524,218 534,246 544,222 554,236 564,212 574,250 584,226 594,214 604,244 610,230"/>
+        <!-- x-axis note -->
+        <text x="16" y="278" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">Escala: 25 mm/s · leia da esquerda para a direita, como a fita de ECG.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Padrão treina o olho: dente de serra = flutter; largo/regular = TV; caos = FV.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Toda taquicardia de <strong style="font-weight:600">QRS largo</strong> é <strong style="font-weight:600">TV até prova em contrário</strong> — tratar como TV é mais seguro que assumir aberrância.</li>
+        <li style="margin-bottom:6px">Pistas de TV (não TSV com aberrância): <strong style="font-weight:600">dissociação AV</strong>, <strong style="font-weight:600">batimentos de captura/fusão</strong> e <strong style="font-weight:600">concordância</strong> precordial.</li>
+        <li style="margin-bottom:0">FV = ausência de débito → RCP + desfibrilação imediatas (cadeia de sobrevivência, M14).</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">QRS largo + taquicardia = trate como TV até prova em contrário.</strong> Errar para o lado da TV protege o paciente; assumir "TSV com aberrância" numa TV real pode ser fatal.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Frequência lenta · condução</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Bradiarritmias e bloqueios AV</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quando a frequência é lenta, a chave está na <strong style="font-weight:600">relação entre P e QRS</strong> — o grau de bloqueio atrioventricular (AV). Eles formam uma <strong style="font-weight:600">escada de gravidade crescente</strong>: <strong style="font-weight:600">BAV de 1º grau</strong> (PR &gt; 200 ms, mas toda P conduz); <strong style="font-weight:600">Mobitz I / Wenckebach</strong> (o PR alonga progressivamente até uma P bloquear — depois recomeça); <strong style="font-weight:600">Mobitz II</strong> (P bloqueia de forma súbita, sem alongamento prévio do PR — mais grave, tende a progredir); e <strong style="font-weight:600">BAV total / 3º grau</strong> (dissociação AV completa — P e QRS marcham independentes, um ritmo de escape sustenta os ventrículos).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 310" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada dos bloqueios AV do primeiro grau ao BAV total com desenho do intervalo PR">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A escada dos bloqueios AV — gravidade crescente (o PR conta a história)</text>
+        <!-- Degrau 1: 1st degree -->
+        <rect x="10" y="28" width="600" height="60" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="41" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">1º GRAU — PR longo fixo (&gt;200 ms); toda P conduz · costuma ser vagal/benigno</text>
+        <!-- P (green bumps) + QRS with long fixed PR -->
+        <polyline fill="none" stroke="#1c1c1a" stroke-width="1.5" points="20,72 46,72 52,64 58,72 92,72 96,76 100,54 104,86 108,72 150,72 156,64 162,72 196,72 200,76 204,54 208,86 212,72 254,72 260,64 266,72 300,72 304,76 308,54 312,86 316,72 358,72 364,64 370,72 404,72 408,76 412,54 416,86 420,72 462,72 468,64 474,72 508,72 512,76 516,54 520,86 524,72 566,72 572,64 578,72 600,72"/>
+        <text x="52" y="60" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#4e8a6b">P</text>
+        <!-- Degrau 2: Mobitz I -->
+        <rect x="10" y="96" width="600" height="60" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="109" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">MOBITZ I / WENCKEBACH — PR alonga até uma P bloquear (↯) · geralmente benigno</text>
+        <!-- increasing PR then dropped QRS -->
+        <polyline fill="none" stroke="#1c1c1a" stroke-width="1.5" points="20,140 40,140 46,132 52,140 60,140 64,144 68,122 72,154 76,140 120,140 126,132 132,140 148,140 152,144 156,122 160,154 164,140 210,140 216,132 222,140 246,140 250,144 254,122 258,154 262,140 310,140 316,132 322,140 360,140 380,140 386,132 392,140 400,140 404,144 408,122 412,154 416,140 460,140 466,132 472,140 480,140 484,144 488,122 492,154 496,140 560,140 566,132 572,140 600,140"/>
+        <text x="340" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">↯ P bloqueada</text>
+        <!-- Degrau 3: Mobitz II -->
+        <rect x="10" y="164" width="600" height="60" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="177" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">MOBITZ II — PR fixo, mas P bloqueia de repente (↯) · mais grave → marcapasso</text>
+        <polyline fill="none" stroke="#1c1c1a" stroke-width="1.5" points="20,208 44,208 50,200 56,208 64,208 68,212 72,190 76,222 80,208 130,208 136,200 142,208 150,208 154,212 158,190 162,222 166,208 216,208 222,200 228,208 236,208 240,212 244,190 248,222 252,208 302,208 308,200 314,208 360,208 366,200 372,208 380,208 384,212 388,190 392,222 396,208 446,208 452,200 458,208 466,208 470,212 474,190 478,222 482,208 532,208 538,200 544,208 552,208 556,212 560,190 564,222 568,208 600,208"/>
+        <text x="330" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">↯ súbita</text>
+        <!-- Degrau 4: BAVT -->
+        <rect x="10" y="232" width="600" height="62" fill="#fdfbf6" stroke="#e7e6e2" stroke-width="0.8"/>
+        <text x="16" y="245" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">BAV TOTAL / 3º GRAU — dissociação AV: P e QRS independentes · marcapasso</text>
+        <!-- P train (green small bumps, regular fast) independent from QRS (wide slow) -->
+        <g stroke="#4e8a6b" stroke-width="1.1" fill="none">
+          <polyline points="20,282 40,282 44,274 48,282 70,282 74,274 78,282 100,282 104,274 108,282 130,282 134,274 138,282 160,282 164,274 168,282 190,282 194,274 198,282 220,282 224,274 228,282 250,282 254,274 258,282 280,282 284,274 288,282 310,282 314,274 318,282 340,282 344,274 348,282 370,282 374,274 378,282 400,282 404,274 408,282 430,282 434,274 438,282 460,282 464,274 468,282 490,282 494,274 498,282 520,282 524,274 528,282 550,282 554,274 558,282 580,282 584,274 588,282 600,282"/>
+        </g>
+        <g stroke="#c25646" stroke-width="1.6" fill="none">
+          <polyline points="20,288 60,288 74,264 88,288 160,288 174,264 188,288 300,288 314,264 328,288 420,288 434,264 448,288 540,288 554,264 568,288 600,288"/>
+        </g>
+        <text x="70" y="260" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#4e8a6b">P (verde) e QRS (vermelho) marcham sem relação</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Suba a escada pelo PR: fixo longo → alonga → cai de repente → dissociação total.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">Mobitz II e BAVT = marcapasso;</strong> <strong style="font-weight:600">Mobitz I costuma ser vagal/benigno.</strong> A distinção decisiva é se o PR alonga antes de bloquear (Wenckebach) ou cai sem aviso (Mobitz II). No atleta, o bloqueio benigno some com o esforço.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">O olhar esportivo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Arritmias e exercício no atleta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A grande pergunta prática é distinguir o <strong style="font-weight:600">benigno adaptativo</strong> da <strong style="font-weight:600">bandeira vermelha</strong>. O eixo mais útil é o comportamento com o esforço: achados vagais <strong style="font-weight:600">somem quando a FC sobe</strong>; achados patológicos <strong style="font-weight:600">aparecem ou pioram no exercício</strong>. A <strong style="font-weight:600">síncope de esforço</strong> é o sintoma que nunca se ignora — investigar antes de liberar.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa benigno no atleta versus bandeira vermelha">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa de decisão — benigno no atleta × bandeira vermelha</text>
+        <!-- left column benign -->
+        <rect x="10" y="30" width="292" height="200" rx="5" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="26" y="52" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#4e8a6b">Benigno no atleta</text>
+        <text x="26" y="67" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">some ao subir a FC · vagal</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">
+          <text x="26" y="92">• Bradicardia sinusal (30–40 repouso)</text>
+          <text x="26" y="112">• Arritmia sinusal respiratória</text>
+          <text x="26" y="132">• Marcapasso atrial migratório</text>
+          <text x="26" y="152">• Ritmo juncional de escape</text>
+          <text x="26" y="172">• BAV 1º grau</text>
+          <text x="26" y="192">• Mobitz I noturno</text>
+          <text x="26" y="212">• ESV isoladas que somem no esforço</text>
+        </g>
+        <!-- right column red flag -->
+        <rect x="318" y="30" width="292" height="200" rx="5" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="334" y="52" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#c25646">Bandeira vermelha</text>
+        <text x="334" y="67" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">aparece/piora no esforço · investigue</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">
+          <text x="334" y="92">• Síncope de esforço</text>
+          <text x="334" y="112">• Taquicardia ventricular (qualquer)</text>
+          <text x="334" y="132">• FA em jovem sem causa</text>
+          <text x="334" y="152">• WPW sintomático (delta + palpitação)</text>
+          <text x="334" y="172">• ESV que aumentam com o esforço</text>
+          <text x="334" y="192">• Mobitz II / BAV total</text>
+          <text x="334" y="212">• QT longo / história familiar de MSC</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Regra de ouro: benigno some com o esforço; bandeira vermelha aparece ou piora com ele.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">investigação</strong> escalona conforme a suspeita: <strong style="font-weight:600">Holter</strong> (24 h ou mais, para arritmias intermitentes), <strong style="font-weight:600">ergometria</strong> (comportamento no esforço — o teste que "provoca" o achado), <strong style="font-weight:600">ecocardiograma</strong> (estrutura, para excluir cardiomiopatias) e <strong style="font-weight:600">ressonância cardíaca</strong> (fibrose, displasia arritmogênica). A <strong style="font-weight:600">elegibilidade</strong> esportiva segue as diretrizes (ESC 2020; AHA/ACC): a maioria das variantes benignas não restringe; síncope de esforço, TV, WPW sintomático e cardiomiopatias exigem avaliação e, muitas vezes, restrição ou tratamento antes do retorno.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Achado</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Comportamento no esforço</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b;font-weight:600">Bradicardia / Mobitz I / BAV 1º grau</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Some ao acelerar a FC</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Benigno; sem restrição.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b;font-weight:600">ESV isoladas</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reduzem no esforço</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Geralmente benignas; observar.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#c25646;font-weight:600">Síncope de esforço</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ocorre durante/logo após o esforço</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Investigar antes de liberar (eco, Holter, RM).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#c25646;font-weight:600">ESV que aumentam / TV</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Aparecem/pioram no esforço</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Suspender competição; avaliação completa.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#c25646;font-weight:600">WPW sintomático / QT longo</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Risco de degeneração maligna</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Restrição até estratificação/tratamento.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e o roteiro dos 5 passos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Feche o módulo — e o curso — com o roteiro que classifica qualquer traçado. Aplique <strong style="font-weight:600">na ordem, sempre</strong>. Ao fim das cinco perguntas você tem um diagnóstico ou um pequeno grupo de candidatos, e sabe se está diante de algo benigno ou de uma bandeira vermelha.</p>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Há QRS / atividade elétrica?</strong> Sem QRS organizado → parada (assistolia, AESP, FV) → cadeia de sobrevivência.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Rápido, normal ou lento?</strong> &gt;100 = taquiarritmia · &lt;60 = bradiarritmia (foque na relação P:QRS).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Regular ou irregular?</strong> Irregularmente irregular + sem P = fibrilação atrial.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">QRS estreito ou largo?</strong> ≤120 ms = supraventricular · &gt;120 ms = ventricular (TV até prova em contrário).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Onda P e relação P:QRS?</strong> P antes de cada QRS = sinusal · dente de serra = flutter · P dissociada = BAVT.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">No atleta:</strong> benigno some com o esforço; bandeira vermelha aparece/piora. Síncope de esforço = investigue antes de liberar.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Este é o <strong style="font-weight:600">último módulo do curso</strong> — o fecho do arco que começou na bioenergética (M1) e passou pela entrega de O₂, pela avaliação, pela morte súbita e pelas emergências. Com o método dos 5 passos, o ritmo cardíaco deixa de ser um mosaico de traçados a decorar e vira um <strong style="font-weight:600">algoritmo</strong> que você carrega para o consultório, a beira do campo e a sala de emergência. O próximo passo é <em>seu</em>: treine o olho revendo traçados reais e reaplicando o roteiro até ele virar automático.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003. (Cap. 13: distúrbios de ritmo e condução no teste de esforço.)</li>
+      <li style="margin-bottom:8px">Pelliccia A, Sharma S, Gati S, et al. <em>2020 ESC Guidelines on sports cardiology and exercise in patients with cardiovascular disease.</em> European Heart Journal. 2021;42(1):17-96.</li>
+      <li style="margin-bottom:8px">Zipes DP, Link MS, Ackerman MJ, et al. <em>Eligibility and Disqualification Recommendations for Competitive Athletes with Cardiovascular Abnormalities: Task Force 9 — Arrhythmias and Conduction Defects (AHA/ACC).</em> Circulation. 2015;132(22):e315-e325.</li>
+      <li style="margin-bottom:8px">Sharma S, Drezner JA, Baggish A, et al. <em>International Recommendations for Electrocardiographic Interpretation in Athletes.</em> Journal of the American College of Cardiology. 2017;69(8):1057-1075.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 15 — Arritmias cardíacas</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

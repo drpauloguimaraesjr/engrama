@@ -1,0 +1,6 @@
+/* ============================================================
+   tokens.css — entry point para o compilador do design system.
+   As definições reais vivem em colors_and_type.css (linkado
+   diretamente por todos os preview cards e UI kits).
+   ============================================================ */
+@import url('./colors_and_type.css');

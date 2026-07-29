@@ -1,0 +1,250 @@
+/* ============================================================
+   Paulo Guimarães · Design System
+   colors_and_type.css — Foundation tokens
+   
+   Source: Eva Effects Showcase (Next.js codebase) +
+           NutriBuddy product brand guide.
+   ============================================================ */
+
+/* ---------------- Fonts ---------------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ========== COLOR — Base (HSL components, shadcn-style) ========== */
+  --hsl-background:       45 10% 96%; /* @kind color */
+  --hsl-foreground:       45  5% 10%; /* @kind color */
+  --hsl-card:              0  0% 100%; /* @kind color */
+  --hsl-card-foreground:  45  5% 10%; /* @kind color */
+  --hsl-popover:           0  0% 100%; /* @kind color */
+  --hsl-popover-foreground:45 5% 10%; /* @kind color */
+  --hsl-primary:          45 80% 55%; /* @kind color */     /* warm gold */
+  --hsl-primary-foreground:45 5% 10%; /* @kind color */
+  --hsl-secondary:        45 10% 90%; /* @kind color */
+  --hsl-secondary-foreground:45 5% 10%; /* @kind color */
+  --hsl-muted:            45 10% 92%; /* @kind color */
+  --hsl-muted-foreground: 45  5% 45%; /* @kind color */
+  --hsl-accent:           45 10% 92%; /* @kind color */
+  --hsl-accent-foreground:45  5% 10%; /* @kind color */
+  --hsl-destructive:       0 84% 60%; /* @kind color */
+  --hsl-destructive-foreground: 0 0% 98%; /* @kind color */
+  --hsl-border:           45 10% 88%; /* @kind color */
+  --hsl-input:            45 10% 88%; /* @kind color */
+  --hsl-ring:             45 80% 55%; /* @kind color */
+
+  /* ========== COLOR — Semantic (resolved) ========== */
+  --bg:            hsl(var(--hsl-background));      /* warm cream page */
+  --bg-card:       hsl(var(--hsl-card));            /* pure white paper */
+  --bg-muted:      hsl(var(--hsl-muted));           /* taupe panels */
+  --bg-accent:     hsl(var(--hsl-accent));
+  --bg-cream:      #f8f6f2;                         /* paper / logo stage */
+  --bg-paper:      #fdfcf9;                         /* lightest paper */
+  --bg-ink:        #1a1a18;                         /* near-black editorial ink */
+
+  --fg:            hsl(var(--hsl-foreground));      /* editorial near-black */
+  --fg-muted:      hsl(var(--hsl-muted-foreground));/* warm grey */
+  --fg-on-ink:     #f8f6f2;
+  --fg-on-primary: hsl(var(--hsl-primary-foreground));
+
+  --border:        hsl(var(--hsl-border));
+  --border-strong: #b0afa8;                         /* code scrollbar strong */
+  --border-soft:   #d0cfc8;                         /* sidebar scrollbar soft */
+
+  --primary:       hsl(var(--hsl-primary));         /* warm gold */
+  --primary-soft:  hsl(45 80% 92%);
+  --accent:        hsl(var(--hsl-accent));
+  --destructive:   hsl(var(--hsl-destructive));
+  --ring:          hsl(var(--hsl-ring));
+
+  /* NutriBuddy brand accent (used in product sidebar + icon tile) */
+  --brand-sky:     #0ea5e9;
+  --brand-sky-fg:  #ffffff;
+
+  /* Editorial life accents — use in SMALL proportions (≈20%) against neutrals */
+  --accent-terracotta: #c75146;
+  --accent-sage:       #5b7553;
+  --accent-indigo:     #2d4a6b;
+  --accent-ocre:       #d4a373;
+  --accent-lavanda:    #8a6e9e;
+
+  /* Chart scale */
+  --chart-1: hsl(45 80% 55%);
+  --chart-2: hsl(160 60% 45%);
+  --chart-3: hsl(220 70% 50%);
+  --chart-4: hsl(280 65% 60%);
+  --chart-5: hsl(340 75% 55%);
+
+  /* ========== TYPOGRAPHY — Families ========== */
+  --font-serif:   'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans:    'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+
+  /* ========== TYPOGRAPHY — Scale ========== */
+  --fs-xs:    0.75rem; /* @kind font */   /* 12 */
+  --fs-sm:    0.875rem; /* @kind font */  /* 14 */
+  --fs-base:  1rem; /* @kind font */      /* 16 */
+  --fs-lg:    1.125rem; /* @kind font */  /* 18 */
+  --fs-xl:    1.25rem; /* @kind font */   /* 20 */
+  --fs-2xl:   1.5rem; /* @kind font */    /* 24 */
+  --fs-3xl:   1.875rem; /* @kind font */  /* 30 */
+  --fs-4xl:   2.25rem; /* @kind font */   /* 36 */
+  --fs-5xl:   3rem; /* @kind font */      /* 48 */
+  --fs-display:4.5rem; /* @kind font */   /* 72 — hero editorial */
+
+  /* Weights */
+  --fw-normal: 400; /* @kind font */
+  --fw-medium: 500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold: 700; /* @kind font */
+
+  /* Tracking */
+  --tracking-tighter: -0.05em; /* @kind font */
+  --tracking-tight:   -0.025em; /* @kind font */
+  --tracking-normal:   0em; /* @kind font */
+  --tracking-wide:     0.025em; /* @kind font */
+  --tracking-wider:    0.05em; /* @kind font */
+  --tracking-widest:   0.1em; /* @kind font */
+
+  /* ========== SPACING ========== */
+  --space-0:  0px;
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ========== RADII ========== */
+  --radius:      0.5rem;
+  --radius-sm:   calc(var(--radius) - 4px);
+  --radius-md:   calc(var(--radius) - 2px);
+  --radius-lg:   var(--radius);
+  --radius-xl:   0.75rem;
+  --radius-2xl:  1rem;
+  --radius-full: 9999px;
+  /* NOTE: the product commonly uses radius-sm (2px) for sharp editorial feel
+     and radius-xl for hero cards. Buttons use radius-md. */
+
+  /* ========== SHADOWS ========== */
+  --shadow-xs: 0 1px 2px 0 rgba(26,26,24,0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(26,26,24,0.06), 0 1px 2px -1px rgba(26,26,24,0.04);
+  --shadow-md: 0 4px 6px -1px rgba(26,26,24,0.08), 0 2px 4px -2px rgba(26,26,24,0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(26,26,24,0.08), 0 4px 6px -4px rgba(26,26,24,0.04);
+  --shadow-inner: inset 0 2px 4px 0 rgba(26,26,24,0.04);
+  /* Logo glyph uses a characteristic double drop-shadow for print feel */
+  --shadow-logo: drop-shadow(0 0 1px rgba(0,0,0,.9))
+                 drop-shadow(0 0 1px rgba(0,0,0,.9))
+                 drop-shadow(0 4px 6px rgba(0,0,0,.3));
+
+  /* ========== MOTION ========== */
+  --dur-fastest: 50ms; /* @kind other */
+  --dur-fast:    150ms; /* @kind other */
+  --dur-normal:  200ms; /* @kind other */
+  --dur-slow:    300ms; /* @kind other */
+  --dur-slower:  400ms; /* @kind other */
+  --ease-out:    cubic-bezier(0, 0, 0.2, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1); /* @kind other */
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275); /* @kind other */
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55); /* @kind other */
+}
+
+/* -------- Dark theme (ink inversion) -------- */
+.dark, [data-theme="dark"] {
+  --hsl-background: 45 5% 8%; /* @kind color */
+  --hsl-foreground: 45 5% 95%; /* @kind color */
+  --hsl-card:       45 5% 12%; /* @kind color */
+  --hsl-card-foreground: 45 5% 95%; /* @kind color */
+  --hsl-popover:    45 5% 12%; /* @kind color */
+  --hsl-popover-foreground: 45 5% 95%; /* @kind color */
+  --hsl-secondary:  45 5% 20%; /* @kind color */
+  --hsl-secondary-foreground: 45 5% 95%; /* @kind color */
+  --hsl-muted:      45 5% 20%; /* @kind color */
+  --hsl-muted-foreground: 45 5% 60%; /* @kind color */
+  --hsl-accent:     45 5% 20%; /* @kind color */
+  --hsl-accent-foreground: 45 5% 95%; /* @kind color */
+  --hsl-border:     45 5% 20%; /* @kind color */
+  --hsl-input:      45 5% 20%; /* @kind color */
+  --bg-cream:       #18171a;
+  --bg-paper:       #1f1e1b;
+}
+
+/* ============================================================
+   SEMANTIC TYPE — apply these classes for editorial consistency
+   ============================================================ */
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.t-display {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-display);
+  line-height: 1.02;
+  letter-spacing: var(--tracking-tight);
+}
+.t-h1 {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-5xl);
+  line-height: 1.05;
+  letter-spacing: var(--tracking-tight);
+}
+.t-h2 {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-3xl);
+  line-height: 1.15;
+}
+.t-h3 {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-2xl);
+  line-height: 1.25;
+}
+.t-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-normal);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  color: var(--fg-muted);
+}
+.t-body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--fg);
+}
+.t-body-muted {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--fg-muted);
+}
+.t-small {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  color: var(--fg-muted);
+}
+.t-code, code, pre {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+.t-numeral {
+  /* Editorial numbered index, oversized serif */
+  font-family: var(--font-serif);
+  font-size: var(--fs-5xl);
+  color: hsl(var(--hsl-muted-foreground) / 0.3);
+  line-height: 1;
+}

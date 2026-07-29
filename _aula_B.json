@@ -1,0 +1,296 @@
+[
+  {
+    "fonte": "TEME 2022 · aptidão CR",
+    "area": "Fisiologia do exercício",
+    "gab": "E",
+    "inferido": false,
+    "stem": "A aptidão cardiorrespiratória (ACR) tem se demonstrado como um importante marcador de risco cardiovascular. Assinale a opção INCORRETA:",
+    "opts": {
+      "A": "A ACR está inversamente associada com a mortalidade geral e cardiovascular",
+      "B": "A ACR está inversamente associada com o risco de Infarto Agudo do Miocárdio",
+      "C": "A ACR está inversamente associada com o risco de Acidente Vascular Encefálico isquêmico",
+      "D": "A ACR guarda associação inversa com o risco de Diabetes Mellitus do tipo II",
+      "E": "A ACR não guarda relação com o risco de desenvolver Insuficiência Cardíaca"
+    },
+    "com": "A INCORRETA é E. A aptidão cardiorrespiratória é fator protetor também para insuficiência cardíaca — todas as associações são inversas/protetoras. Atenção à leitura 'correta' x 'incorreta'."
+  },
+  {
+    "fonte": "TEME 2022 · diabetes",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": true,
+    "stem": "Sobre diabetes e exercício físico, assinale a alternativa INCORRETA:",
+    "opts": {
+      "A": "Modificações no estilo de vida, com a prática de exercícios físicos e melhora da dieta, reduzem a progressão da resistência à insulina e ao diabetes, mais que o uso isolado de metformina",
+      "B": "O exercício físico regular pode reduzir a glicemia, a insulinemia e o estado pró-trombótico, reduzindo incidência de complicações micro e macrovasculares",
+      "C": "O exercício aeróbio moderado e de longa duração é o mais indicado para diabéticos em uso de insulina, para evitar ocorrência de hipoglicemia durante e após o esforço",
+      "D": "Esportes de contato são contraindicados de forma absoluta para pacientes com retinopatia proliferativa",
+      "E": "Tanto exercício aeróbio como anaeróbio podem causar hipoglicemia tardia na recuperação"
+    },
+    "com": "Franz aponta C como a INCORRETA (achou o enunciado 'esquisito', daí inferido). A e B corretas (exercício ≥ metformina). D: retinopatia proliferativa é estágio avançado. E: correto (músculo capta mais glicose). DM1 pode fazer alta intensidade."
+  },
+  {
+    "fonte": "TEME 2021 · Q9",
+    "area": "Populações especiais & clínica",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Ana, 58 anos, foi diagnosticada com Diabetes tipo 2 há seis meses. Ela está comprometida em controlar sua condição por meio de mudanças no estilo de vida, incluindo a prática regular de exercícios físicos, baseando-se em diretrizes internacionais, como a do ACSM. Com base nelas, qual das seguintes opções de programa de exercícios seria a mais apropriada para Ana iniciar sua jornada, para controlar o Diabetes e melhorar sua saúde geral?",
+    "opts": {
+      "A": "Focar em exercícios de flexibilidade e técnicas de relaxamento, como yoga ou Pilates, para reduzir o estresse e controlar os níveis de açúcar no sangue",
+      "B": "Iniciar com exercícios aeróbios, de intensidade moderada, por, no mínimo, 150 minutos semanais, combinando com treinamento de força para os principais grupos musculares por, pelo menos, 2 vezes por semana",
+      "C": "Engajar-se em treinamento de força de alta intensidade para aumentar a massa muscular e melhorar a sensibilidade periférica à insulina, evitando os exercícios aeróbios",
+      "D": "Realizar atividades de alta intensidade e curta duração, como corridas curtas ou HIIT, para maximizar a queima de açúcar no sangue",
+      "E": "Limitar a atividade física a caminhadas leves e ocasionais, visando minimizar o risco de hipoglicemia induzida pelo exercício"
+    },
+    "com": "Gabarito B. Posicionamento do ACSM para adultos: aeróbio moderado ≥150 min/sem + força ≥2x/sem. Paciente sedentária não começa em alta intensidade; 'queima de açúcar' não é linguagem de prova."
+  },
+  {
+    "fonte": "TEME 2021 · Q61",
+    "area": "Fisiologia do exercício",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Entre os benefícios esperados como consequência da prática regular de exercícios predominantemente aeróbios, podemos citar os fatores abaixo, EXCETO:",
+    "opts": {
+      "A": "Aumento do consumo máximo de oxigênio",
+      "B": "Aumento da atividade simpática",
+      "C": "Melhora da função endotelial",
+      "D": "Elevação do tônus vagal cardíaco",
+      "E": "Redução dos marcadores inflamatórios sistêmicos"
+    },
+    "com": "A EXCETO é B. Em repouso, o exercício crônico ATENUA o simpático e ELEVA o tônus vagal (por isso a FC de repouso cai). Durante o exercício há predomínio simpático, mas a pergunta é sobre a adaptação crônica."
+  },
+  {
+    "fonte": "TEME 2020 · Q6",
+    "area": "Fisiologia do exercício",
+    "gab": "A",
+    "inferido": false,
+    "stem": "Qual das seguintes afirmativas é correta em relação aos efeitos da atividade física regular na prevenção de doenças e na mortalidade?",
+    "opts": {
+      "A": "O aumento do consumo máximo de oxigênio (VO2 máx) está relacionado à redução da mortalidade geral e cardiovascular, mesmo em indivíduos com fatores de risco",
+      "B": "Exercício físico melhora exclusivamente os componentes metabólicos e não tem impacto na função endotelial",
+      "C": "O gasto energético semanal recomendado para benefícios cardiovasculares é inferior a 500 kcal",
+      "D": "A prática de exercícios físicos reduz a variabilidade da frequência cardíaca",
+      "E": "O VO2 máx não tem associação com risco cardiovascular em indivíduos saudáveis"
+    },
+    "com": "Gabarito A. Maior VO2 máx = menor mortalidade geral e CV, mesmo com fatores de risco. B errada (o exercício MELHORA a função endotelial). C: o '500 kcal' é arbitrário. D errada: o exercício AUMENTA a variabilidade da FC. E errada."
+  },
+  {
+    "fonte": "TEME 2020 · Q11",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": true,
+    "stem": "Modificações no estilo de vida podem impactar positivamente no tratamento de doenças crônicas. Em relação ao Diabetes tipo 2, qual das afirmativas é verdadeira?",
+    "opts": {
+      "A": "O exercício físico regular tem eficácia semelhante à metformina na melhora da resistência à insulina",
+      "B": "A atividade física tem efeito modesto na prevenção de complicações microvasculares",
+      "C": "A prática de exercícios físicos regulares pode ser mais eficaz do que o uso de metformina na melhora da resistência à insulina",
+      "D": "Não há evidência robusta de que o exercício físico tenha impacto na morbidade do Diabetes tipo 2",
+      "E": "O treinamento de força não tem papel relevante no controle glicêmico de diabéticos"
+    },
+    "com": "Gabarito C (inferido do comentário). Franz: 'exercício é mais eficaz até que a metformina na resistência insulínica' (referência ao Diabetes Prevention Program). A visão da Sociedade Brasileira de Medicina do Esporte é pró-exercício."
+  },
+  {
+    "fonte": "Q11 · morte súbita jovens",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Estão entre as causas mais comuns na literatura, para morte súbita cardíaca em atletas jovens (abaixo de 35 anos), EXCETO:",
+    "opts": {
+      "A": "Displasia arritmogênica do ventrículo direito",
+      "B": "Dupla via nodal",
+      "C": "Cardiomiopatia hipertrófica",
+      "D": "Síndrome do QT longo",
+      "E": "Miocardite aguda"
+    },
+    "com": "A EXCETO é B. Dupla via nodal não tem contexto de morte súbita. As demais (displasia arritmogênica do VD, cardiomiopatia hipertrófica, QT longo/canalopatias, miocardite) são causas clássicas no jovem."
+  },
+  {
+    "fonte": "Q15 · reabilitação DAC",
+    "area": "Reabilitação cardíaca",
+    "gab": "A",
+    "inferido": false,
+    "stem": "Quanto ao treinamento de pacientes portadores de Doença Arterial Coronariana obstrutiva em Programas de Reabilitação Cardiovascular, assinale a resposta CORRETA:",
+    "opts": {
+      "A": "Os exercícios aeróbicos podem contribuir para a redução da placa aterosclerótica",
+      "B": "O treinamento no limiar isquêmico nunca deve ser executado nesse grupo",
+      "C": "Os coronariopatas com disfunção sistólica grave do VE, mesmo compensados, devem evitar praticar exercícios",
+      "D": "Os exercícios de alta intensidade podem contribuir para a deterioração da função sistólica do VE",
+      "E": "Os efeitos agudos dos exercícios nos vasos têm relação com a diminuição da apoptose"
+    },
+    "com": "Gabarito A. O aeróbico pode reduzir placa: gasto >2.200 kcal/semana = regressão; ~1.500 = manutenção; ~1.000 = meta de guideline (mortalidade geral, não redução de placa). B errada (o treino no limiar pode ser feito sob supervisão, induz neovascularização). C errada (devem reabilitar)."
+  },
+  {
+    "fonte": "Q23 · envelhecimento",
+    "area": "Populações especiais & clínica",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Marque a alternativa INCORRETA:",
+    "opts": {
+      "A": "O envelhecimento bem sucedido é chamado Senescência e diz respeito às quedas naturais e fisiológicas esperadas com o passar dos anos",
+      "B": "O idoso tem perda de fibras tipo II menos expressiva que as do tipo I",
+      "C": "Senilidade é a perda de capacidades, decorrente do envelhecimento patológico",
+      "D": "O treino de propriocepção e equilíbrio é importante para evitar quedas em idosos",
+      "E": "O teste foot up and go é importante para avaliar agilidade e equilíbrio dinâmico, que são importantes, por exemplo, ao entrar e sair de um carro ou ao pegar ônibus"
+    },
+    "com": "A INCORRETA é B. O idoso perde MAIS as fibras tipo II (glicolíticas/rápidas). Senescência = envelhecimento fisiológico; senilidade = patológico."
+  },
+  {
+    "fonte": "Q41 · dor lombar",
+    "area": "Ortopedia esportiva",
+    "gab": "E",
+    "inferido": false,
+    "stem": "Um atleta adulto com dor lombar:",
+    "opts": {
+      "A": "Estima-se que 84% dos adultos tenham dor lombar em um momento da vida",
+      "B": "Na maioria das vezes é autolimitada",
+      "C": "Raramente é um prenúncio de doenças graves",
+      "D": "Pacientes com câncer ou fatores de risco para câncer e déficits neurológicos devem ser submetidos imediatamente a exames de imagens",
+      "E": "Todas estão certas"
+    },
+    "com": "Gabarito E. Lombalgia é a principal causa de consulta; ~84% dos adultos têm em algum momento; geralmente autolimitada. Câncer + déficit neurológico = red flag → imagem imediata (risco de metástase óssea na coluna)."
+  },
+  {
+    "fonte": "Q43 · Aquiles",
+    "area": "Ortopedia esportiva",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Diante de uma ruptura do tendão de Aquiles em esportistas, é CORRETO afirmar que:",
+    "opts": {
+      "A": "A maioria dos casos ocorre em homens, entre 60 e 80 anos de idade",
+      "B": "Em torno de 2% dos casos são negligenciados no primeiro atendimento",
+      "C": "O tratamento nunca pode ser conservador",
+      "D": "Alguns fatores predisponentes podem contribuir para maior incidência dessa lesão, como infiltrações",
+      "E": "Todas as alternativas acima estão erradas"
+    },
+    "com": "Gabarito D. Fatores predisponentes = infiltrações (corticoide) e fluoroquinolonas; espessamento do tendão favorece ruptura. A costuma ser em mais jovens; B é subestimado (na prática ~20% negligenciados, confundidos com entorse). Ruptura total em atleta → cirúrgico."
+  },
+  {
+    "fonte": "Q51 · miocardite pós-Covid",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Um atleta de triathlon contraiu COVID-19 e após 15 dias da confirmação começou a apresentar quadro compatível com miocardite que depois foi confirmado por exames complementares (troponina elevada e ressonância magnética cardíaca com fibrose). Qual a recomendação em relação ao retorno à prática esportiva para este atleta?",
+    "opts": {
+      "A": "Ele está definitivamente impedido de retornar a atividades competitivas",
+      "B": "Deve ser afastado de esportes competitivos por um período de 3 a 6 meses e ser liberado para retorno aos treinos de triathlon se estiver assintomático e com teste de esforço, marcadores de dano miocárdico e função ventricular esquerda normais",
+      "C": "Deve evitar exercícios da classe IA da classificação de esportes da 36ª Conferência de Bethesda",
+      "D": "Deve ser afastado de esportes competitivos por um período de 3 a 6 semanas e ser liberado para retorno aos treinos de triathlon se estiver assintomático e com teste de esforço, marcadores de dano miocárdico e função ventricular esquerda normais",
+      "E": "As alternativas C e D estão corretas"
+    },
+    "com": "Gabarito B. Na miocardite projeta-se ~6 meses de afastamento (individualizado), não semanas, com liberação condicionada a assintomático e exames normais (teste de esforço, marcadores e função ventricular)."
+  },
+  {
+    "fonte": "Q55 · morte súbita >35",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Qual é a causa mais frequente de morte súbita relacionada com a prática de esportes em indivíduos acima de 35 anos de idade?",
+    "opts": {
+      "A": "Miocardite pós vacina contra COVID-19",
+      "B": "Doença arterial coronariana obstrutiva",
+      "C": "Displasia arritmogênica do ventrículo direito",
+      "D": "Miocardiopatia hipertrófica",
+      "E": "As alternativas A e B estão corretas"
+    },
+    "com": "Gabarito B. Acima de 35 anos a causa mais frequente é doença arterial coronariana obstrutiva (aterosclerótica). Abaixo de 35 anos predomina a cardiomiopatia hipertrófica (além de canalopatias e displasia arritmogênica do VD)."
+  },
+  {
+    "fonte": "Q56 · mecanismo miocardite",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "A",
+    "inferido": false,
+    "stem": "O mecanismo de morte súbita relacionada com a prática de esportes na vigência de miocardite aguda envolve:",
+    "opts": {
+      "A": "Arritmias ventriculares por mecanismo de reentrada",
+      "B": "Arritmias supraventriculares com condução aberrante",
+      "C": "Bloqueio atrioventricular total",
+      "D": "Tamponamento cardíaco",
+      "E": "Assistolia"
+    },
+    "com": "Gabarito A. O estímulo inflamatório cria substrato de reentrada ventricular (QRS largo), levando a taquicardia/fibrilação ventricular."
+  },
+  {
+    "fonte": "Q63 · síncope",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "C",
+    "inferido": true,
+    "stem": "Atletas portadores de condições clínicas nas quais haja risco de síncope devem ser orientados a evitar as seguintes modalidades esportivas, EXCETO:",
+    "opts": {
+      "A": "Esqui aquático",
+      "B": "Ciclismo",
+      "C": "Boliche",
+      "D": "Nado sincronizado",
+      "E": "Automobilismo"
+    },
+    "com": "Gabarito C (inferido). O boliche é a modalidade liberada (EXCETO) por baixo risco caso ocorra síncope. As demais têm alto risco se houver síncope (queda em água, trânsito etc.). Franz considera a pergunta 'um pouco infeliz'."
+  },
+  {
+    "fonte": "Q65 · reabilitação indicações",
+    "area": "Reabilitação cardíaca",
+    "gab": "E",
+    "inferido": true,
+    "stem": "Com relação às indicações da Reabilitação Cardiopulmonar e Metabólica, assinale a questão CORRETA:",
+    "opts": {
+      "A": "Cardiopatas com cardio-desfibrilador implantável (CDI)",
+      "B": "Transplante cardíaco",
+      "C": "Intolerância aos esforços em pacientes pós COVID-19 grave",
+      "D": "Doença valvar mitral associada a fibrilação atrial",
+      "E": "Todas as anteriores"
+    },
+    "com": "Gabarito E (inferido). Todas são indicações de reabilitação cardiovascular — CDI, transplante cardíaco, intolerância pós-Covid e valvopatia com fibrilação atrial."
+  },
+  {
+    "fonte": "Q75 · fratura de estresse",
+    "area": "Ortopedia esportiva",
+    "gab": "E",
+    "inferido": false,
+    "stem": "A fratura por estresse ocorre mais frequentemente:",
+    "opts": {
+      "A": "na pelve",
+      "B": "no fêmur",
+      "C": "no metatarso",
+      "D": "na fíbula",
+      "E": "na tíbia"
+    },
+    "com": "Gabarito E (tíbia). Principais locais de fratura por estresse são de membros inferiores: tíbia, fíbula, metatarso e calcâneo (além de pelve/fêmur). Fator de risco principal: erro de treino e recuperação inadequada."
+  },
+  {
+    "fonte": "Q91 · paralímpico amputado",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": false,
+    "stem": "Sobre o Esporte Paralímpico, em atletas amputados, assinale a alternativa INCORRETA:",
+    "opts": {
+      "A": "Laceração de coto pela prótese é uma situação bastante comum",
+      "B": "Podem ter sensação de dor no membro amputado, apesar da inexistência do mesmo, conhecida como dor em \"membro fantasma\"",
+      "C": "Não há tratamento para a dor em \"membro fantasma\"",
+      "D": "Atletas que usam prótese podem ter lesões causadas pelo próprio esporte, como também provocadas por uma biomecânica inadequada ou por mau ajuste de sua prótese",
+      "E": "A avaliação da composição corporal pelos métodos chamados de duplamente indiretos apresenta dificuldades e limitações para aplicação nesta população"
+    },
+    "com": "A INCORRETA é C. Há tratamento para a dor em membro fantasma. As demais são verdadeiras."
+  },
+  {
+    "fonte": "Q97 · câncer/proteção",
+    "area": "Populações especiais & clínica",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Sobre a relação entre atividade física/exercício físico e efeito protetor para determinadas patologias, é CORRETO afirmar:",
+    "opts": {
+      "A": "Há relação direta entre maior nível de atividade física e maior incidência de diversos tipos de câncer",
+      "B": "Não existem evidências de que o exercício físico tenha papel preventivo na incidência de diversos tipos de câncer",
+      "C": "Obesos, pela tendência de apresentarem hiperinsulinemia, mostram menor incidência de determinados tipos de câncer, pelo efeito protetor que este hormônio proporciona",
+      "D": "O exercício físico, de forma geral, não consegue impedir totalmente a perda de densidade mineral óssea, que ocorre de forma intensa e rápida logo após a menopausa, pela deficiência estrogênica",
+      "E": "Todas as alternativas acima são corretas"
+    },
+    "com": "Gabarito D. O exercício ameniza a osteoporose, mas não neutraliza a perda óssea por deficiência de estrogênio como o hormônio faz. Para o metabolismo ósseo o mais indicado é o de força/contra-resistência (efeito piezoelétrico). Câncer com evidência sólida: mama e cólon."
+  },
+  {
+    "fonte": "TABELA · Testes ortopédicos",
+    "area": "Ortopedia esportiva",
+    "gab": "",
+    "inferido": false,
+    "stem": "__TABELA_TESTES__",
+    "opts": {},
+    "com": "Hook=bíceps distal · Cozen/Mill/Maudsley=epicondilite lateral · Finkelstein=De Quervain · Phalen=túnel do carpo · Tinel=compressão nervosa · FADIR=impacto femoroacetabular · FABER(Patrick)=quadril/sacroilíaca"
+  }
+]

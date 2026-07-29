@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#78776e">PHSLS · Módulo 3 · APH Esportivo</div>
+    <div style="height:2px;background:#1a1a18;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-weight:600;font-size:54px;line-height:1;letter-spacing:-.02em;margin:0;color:#1a1a18">APH em<br>Ambientes Extremos</h1>
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:#57564e;margin:14px 0 0;line-height:1.25">Lesões por calor e por frio no esporte — fisiologia, risco e protocolos</p>
+    <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Guia de estudo do curso <strong style="font-weight:600">Prehospital Sports Life Support (PHSLS)</strong>. Baseado na aula do Dr. Hassan A. Yassine Neto e nas diretrizes ACSM (2021), diretrizes de hipotermia e congelamento e AHA 2020/2025. Duas ameaças opostas, uma mesma lógica: reconhecer cedo, agir no campo e proteger a temperatura central.</p>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;color:#a5a299;margin:26px 0 0">CURSO PHSLS · 2026 · DR. HASSAN A. YASSINE NETO</p>
+  </section>
+
+  <!-- ============ PARTE I ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#c75146;letter-spacing:.02em">Parte I</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Lesões por Calor</h2>
+  </div>
+
+  <!-- 01 Termorregulação -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Fisiologia térmica</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Termorregulação no atleta</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">O corpo dissipa calor por quatro vias. Em repouso, radiação e convecção bastam; no esforço intenso e no ambiente quente, a <strong style="font-weight:600">evaporação do suor</strong> torna-se o único motor de resfriamento que mantém o atleta vivo — cada grama de suor evaporado retira cerca de <strong style="font-weight:600">0,58 kcal</strong>.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Mecanismo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Como perde calor</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Evaporação</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Domina no exercício. Suor que evapora retira ~0,58 kcal/g. Bloqueada pela umidade alta.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Radiação</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Troca com o ambiente por infravermelho. Inverte-se sob sol direto (ganho de calor).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Convecção</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Ar (ou água) em movimento carrega calor da pele. Depende de vento e ventilação.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Condução</td><td style="padding:7px 10px;color:#3a392f">Contato direto com superfícies. Menor no calor seco; crítica na água gelada (resfriamento).</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#f8f1f0;border:1px solid #ecdcd9;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c75146;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f">
+        <li style="margin-bottom:6px">No <strong style="font-weight:600">calor seco</strong> a pressão de vapor do suor supera a do ar: o calor escapa livremente pela evaporação.</li>
+        <li style="margin-bottom:0">No <strong style="font-weight:600">calor úmido</strong> o ambiente saturado bloqueia a evaporação — o suor escorre sem transferir calor e o motor de resfriamento desliga.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 02 Tempestade perfeita + IBUTG -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Estresse térmico</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">A "tempestade perfeita" e o IBUTG</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">A hipertermia surge quando a produção metabólica esmaga a capacidade do ambiente de absorver calor. Três forças se somam: <strong style="font-weight:600">carga metabólica</strong> (esforço intenso, VO₂ elevado), <strong style="font-weight:600">carga ambiental</strong> (sol, temperatura, umidade, pouca ventilação) e <strong style="font-weight:600">falha no resfriamento</strong> (desidratação &gt;2%, roupas isolantes, sudorese disfuncional).</p>
+    <ol style="margin:0;padding:0;list-style:none;font-family:'Inter',sans-serif;font-size:14px;line-height:1.5;color:#26251f">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#c75146;flex:none;width:22px">01</span><span><strong style="font-weight:600">Carga metabólica.</strong> Esforço físico intenso, VO₂ máx elevado, baixa eficiência individual, repetição de provas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#c75146;flex:none;width:22px">02</span><span><strong style="font-weight:600">Carga ambiental.</strong> Radiação solar direta, alta temperatura, umidade alta (bloqueio evaporativo), baixa ventilação.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#c75146;flex:none;width:22px">03</span><span><strong style="font-weight:600">Falha no resfriamento.</strong> Desidratação &gt;2%, roupas isolantes, baixo condicionamento, disfunção da sudorese.</span></li>
+    </ol>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:14px 0 12px">O <strong style="font-weight:600">IBUTG</strong> (Índice de Bulbo Úmido Termômetro de Globo) é a métrica padrão-ouro para autorizar ou suspender atividade: integra temperatura, umidade, vento e radiação solar num único número — um verdadeiro semáforo térmico.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">IBUTG</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Zona</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#5b7553;font-weight:700">≤22,2 °C</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Verde</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Risco baixo. Atividade normal.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#b58a12;font-weight:700">22,3–25,6 °C</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Amarelo</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Risco moderado. Aumentar descanso e hidratação.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#c75146;font-weight:700">27,9–30,0 °C</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Vermelho</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Risco altíssimo. Reduzir intensidade; vigiar indivíduos de risco.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;color:#1a1a18;font-weight:700">≥32,3 °C</td><td style="padding:7px 10px;color:#3a392f">Preto</td><td style="padding:7px 10px;color:#3a392f">Cancelar exercício extremo. Estresse incompensável para todos.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 03 Cascata fisiopatológica -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Fisiopatologia</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">A cascata do golpe de calor (T&gt;40 °C)</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Acima de 40 °C a destruição é progressiva e em quatro fases. Cada minuto conta: o dano celular segue uma curva tempo-temperatura.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 300" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <defs>
+          <marker id="hc" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c75146"/></marker>
+        </defs>
+        <text x="320" y="26" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" font-weight="600" fill="#1a1a18">Cascata fisiopatológica do golpe de calor</text>
+        <text x="320" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">temperatura central acima de 40 °C — a destruição avança em quatro fases</text>
+        <!-- Fase 1 -->
+        <rect x="10" y="66" width="150" height="200" rx="5" fill="#f8f6f2" stroke="#e2ded4"/>
+        <rect x="10" y="66" width="150" height="26" rx="5" fill="#f8f6f2" stroke="none"/>
+        <text x="22" y="84" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#c75146">FASE 1</text>
+        <text x="22" y="110" font-size="11.5" font-weight="600" fill="#1a1a18">Colapso</text>
+        <text x="22" y="125" font-size="11.5" font-weight="600" fill="#1a1a18">termorregulatório</text>
+        <text x="22" y="148" font-size="10" fill="#57564e">Sudorese falha.</text>
+        <text x="22" y="163" font-size="10" fill="#57564e">Queda drástica da</text>
+        <text x="22" y="178" font-size="10" fill="#57564e">perfusão em órgãos</text>
+        <text x="22" y="193" font-size="10" fill="#57564e">nobres.</text>
+        <!-- Fase 2 -->
+        <rect x="170" y="66" width="150" height="200" rx="5" fill="#f8f1f0" stroke="#ecdcd9"/>
+        <text x="182" y="84" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#c75146">FASE 2</text>
+        <text x="182" y="110" font-size="11.5" font-weight="600" fill="#1a1a18">Lesão celular</text>
+        <text x="182" y="125" font-size="11.5" font-weight="600" fill="#1a1a18">direta</text>
+        <text x="182" y="148" font-size="10" fill="#57564e">Desnaturação proteica.</text>
+        <text x="182" y="163" font-size="10" fill="#57564e">Queda de ATP</text>
+        <text x="182" y="178" font-size="10" fill="#57564e">(dano mitocondrial).</text>
+        <text x="182" y="193" font-size="10" fill="#57564e">Falha das HSPs →</text>
+        <text x="182" y="208" font-size="10" fill="#57564e">apoptose e necrose.</text>
+        <!-- Fase 3 -->
+        <rect x="330" y="66" width="150" height="200" rx="5" fill="#f8f1f0" stroke="#ecdcd9"/>
+        <text x="342" y="84" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#c75146">FASE 3</text>
+        <text x="342" y="110" font-size="11.5" font-weight="600" fill="#1a1a18">Tempestade</text>
+        <text x="342" y="125" font-size="11.5" font-weight="600" fill="#1a1a18">inflamatória</text>
+        <text x="342" y="148" font-size="10" fill="#57564e">Liberação massiva de</text>
+        <text x="342" y="163" font-size="10" fill="#57564e">citocinas: IL-1, IL-6,</text>
+        <text x="342" y="178" font-size="10" fill="#57564e">TNF-α.</text>
+        <text x="342" y="193" font-size="10" fill="#57564e">Permeabilidade</text>
+        <text x="342" y="208" font-size="10" fill="#57564e">vascular extrema.</text>
+        <!-- Fase 4 -->
+        <rect x="490" y="66" width="140" height="200" rx="5" fill="#c75146" stroke="#c75146"/>
+        <text x="502" y="84" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#f8e6e3">FASE 4</text>
+        <text x="502" y="110" font-size="11.5" font-weight="700" fill="#fff">Falência</text>
+        <text x="502" y="125" font-size="11.5" font-weight="700" fill="#fff">múltipla (MODS)</text>
+        <text x="502" y="148" font-size="10" fill="#f8e6e3">Cérebro: edema, coma.</text>
+        <text x="502" y="163" font-size="10" fill="#f8e6e3">Intestino: translocação</text>
+        <text x="502" y="178" font-size="10" fill="#f8e6e3">de endotoxinas (sepse).</text>
+        <text x="502" y="193" font-size="10" fill="#f8e6e3">Rins: NTA.</text>
+        <text x="502" y="208" font-size="10" fill="#f8e6e3">Músculo: rabdomiólise.</text>
+        <!-- arrows -->
+        <line x1="161" y1="166" x2="169" y2="166" stroke="#c75146" stroke-width="1.5" marker-end="url(#hc)"/>
+        <line x1="321" y1="166" x2="329" y2="166" stroke="#c75146" stroke-width="1.5" marker-end="url(#hc)"/>
+        <line x1="481" y1="166" x2="489" y2="166" stroke="#c75146" stroke-width="1.5" marker-end="url(#hc)"/>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">Colapso térmico → lesão celular → tempestade inflamatória → falência múltipla de órgãos.</figcaption>
+    </figure>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">Cada minuto acima de 40 °C "derrete" as defesas celulares do cérebro. A janela terapêutica é a própria curva tempo-temperatura — por isso resfriar é intervir na fisiopatologia, não apenas confortar.</p>
+    </aside>
+  </section>
+
+  <!-- 04 Matriz diagnóstica -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Diagnóstico de campo</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Matriz diagnóstica das lesões por calor</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Duas variáveis separam o benigno do letal: a <strong style="font-weight:600">temperatura central</strong> e o <strong style="font-weight:600">estado do SNC</strong>. O golpe de calor é a única condição com SNC alterado.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#78776e;font-weight:500">Condição</th>
+        <th style="text-align:left;padding:7px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#78776e;font-weight:500">Temp. central</th>
+        <th style="text-align:left;padding:7px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#78776e;font-weight:500">Estado do SNC</th>
+        <th style="text-align:left;padding:7px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#78776e;font-weight:500">Ação imediata</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Câimbras térmicas</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Normal</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Lúcido</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Repouso, alongamento, sódio oral.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Síncope térmica</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Normal</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Recupera deitado</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Elevar pernas, reidratar.</td></tr>
+        <tr><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Exaustão térmica</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">&lt;40 °C</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Preservado / fadiga</td><td style="padding:7px 8px;border-bottom:1px solid #e6e2d8;color:#3a392f">Parar, resfriar, fluidos VO/IV.</td></tr>
+        <tr><td style="padding:7px 8px;color:#fff;font-weight:700;background:#c75146">Golpe de calor</td><td style="padding:7px 8px;color:#c75146;font-weight:700;background:#f8f1f0">&gt;40 °C</td><td style="padding:7px 8px;color:#c75146;font-weight:700;background:#f8f1f0">ALTERADO (confusão, coma, convulsão)</td><td style="padding:7px 8px;color:#c75146;font-weight:700;background:#f8f1f0">RESFRIAMENTO AGRESSIVO IMEDIATO.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">Golpe de calor = T&gt;40 °C + SNC alterado.</strong> Confirmação diagnóstica pela temperatura <strong style="font-weight:600">retal</strong> — timpânica, axilar e oral subestimam a temperatura central e podem mascarar a emergência.</p>
+    </aside>
+  </section>
+
+  <!-- 05 Resfrie primeiro -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Paradigma de conduta</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Resfrie primeiro, transporte depois</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">No trauma vale o <em>"scoop and run"</em>: levar rápido ao centro cirúrgico. No golpe de calor a lógica se inverte para <strong style="font-weight:600">"stay and cool"</strong> — o campo se torna a sala de emergência. Resfrie completamente <strong style="font-weight:600">antes</strong> de autorizar a remoção.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Trauma padrão</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Golpe de calor</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f"><strong style="font-weight:600">Scoop and run</strong> — transporte imediato.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f"><strong style="font-weight:600">Stay and cool</strong> — resfriar no local.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Tempo de trânsito é risco aceitável.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Transporte quente sem resfriar é frequentemente fatal.</td></tr>
+        <tr><td style="padding:7px 10px;color:#3a392f">Prioridade: chegar ao hospital.</td><td style="padding:7px 10px;color:#3a392f">Prioridade: retal &lt;38,9 °C antes de sair.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0">A imersão precoce em água gelada reduz a mortalidade do golpe de calor de <strong style="font-weight:600">~50% para menos de 5%</strong>. O diagnóstico exige <strong style="font-weight:600">temperatura retal &gt;40 °C</strong> — não confie em outros sítios.</p>
+    </aside>
+  </section>
+
+  <!-- 06 Algoritmo de resfriamento -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Algoritmo de resfriamento</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Imersão em água gelada — alvo e freio</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">A imersão em água gelada é o padrão-ouro. Quatro parâmetros governam o procedimento: temperatura da água, ritmo, alvo e freio.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 330" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <defs>
+          <marker id="hi" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c75146"/></marker>
+          <linearGradient id="merc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#c75146"/><stop offset="1" stop-color="#e6a99f"/>
+          </linearGradient>
+        </defs>
+        <text x="320" y="26" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" font-weight="600" fill="#1a1a18">Algoritmo de imersão em água gelada</text>
+        <text x="320" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">alvo &lt;38,9 °C em 30 min · freio em 38,6 °C para não reverter em hipotermia</text>
+
+        <!-- thermometer -->
+        <g>
+          <rect x="70" y="70" width="30" height="180" rx="15" fill="#f1f5ee" stroke="#2d4a6b" stroke-width="1.5"/>
+          <circle cx="85" cy="270" r="26" fill="#c75146" stroke="#2d4a6b" stroke-width="1.5"/>
+          <rect x="77" y="150" width="16" height="112" fill="url(#merc)"/>
+          <circle cx="85" cy="270" r="18" fill="#c75146"/>
+          <!-- ticks -->
+          <line x1="100" y1="90" x2="112" y2="90" stroke="#57564e" stroke-width="1"/>
+          <text x="118" y="94" font-size="10" fill="#c75146" font-weight="700">42 °C</text>
+          <line x1="100" y1="150" x2="112" y2="150" stroke="#c75146" stroke-width="1.5"/>
+          <text x="118" y="154" font-size="10.5" fill="#c75146" font-weight="700">&gt;40 °C — golpe de calor</text>
+          <line x1="100" y1="196" x2="118" y2="196" stroke="#b58a12" stroke-width="1.5"/>
+          <text x="124" y="200" font-size="10.5" fill="#b58a12" font-weight="700">38,9 °C — ALVO (&lt;30 min)</text>
+          <line x1="100" y1="214" x2="118" y2="214" stroke="#2d4a6b" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <text x="124" y="218" font-size="10.5" fill="#2d4a6b" font-weight="700">38,6 °C — FREIO (parar)</text>
+          <line x1="100" y1="244" x2="112" y2="244" stroke="#57564e" stroke-width="1"/>
+          <text x="118" y="248" font-size="10" fill="#57564e">37 °C — normal</text>
+        </g>
+
+        <!-- parameters column -->
+        <g>
+          <rect x="356" y="72" width="272" height="44" rx="4" fill="#f8f1f0" stroke="#ecdcd9"/>
+          <text x="368" y="90" font-size="11" font-weight="700" fill="#c75146">Água</text>
+          <text x="368" y="106" font-size="10.5" fill="#3a392f">Manter entre ~2 °C e 15 °C.</text>
+
+          <rect x="356" y="124" width="272" height="44" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+          <text x="368" y="142" font-size="11" font-weight="700" fill="#1a1a18">Ritmo</text>
+          <text x="368" y="158" font-size="10.5" fill="#3a392f">Taxa-alvo ≈ −0,2 °C por minuto.</text>
+
+          <rect x="356" y="176" width="272" height="44" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+          <text x="368" y="194" font-size="11" font-weight="700" fill="#b58a12">Alvo</text>
+          <text x="368" y="210" font-size="10.5" fill="#3a392f">Retal &lt;38,9 °C em até 30 minutos.</text>
+
+          <rect x="356" y="228" width="272" height="44" rx="4" fill="#eef2f6" stroke="#d7e0e8"/>
+          <text x="368" y="246" font-size="11" font-weight="700" fill="#2d4a6b">Freio</text>
+          <text x="368" y="262" font-size="10.5" fill="#3a392f">Parar em 38,6 °C — evita reversão hipotérmica.</text>
+        </g>
+        <line x1="115" y1="290" x2="340" y2="290" stroke="#c75146" stroke-width="1.4" marker-end="url(#hi)"/>
+        <text x="230" y="305" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">resfriar até o freio, depois transportar</text>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">O alvo é resfriar rápido; o freio impede que a inércia térmica derrube o atleta em hipotermia.</figcaption>
+    </figure>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">O freio ("stop threshold") é a 38,6 °C.</strong> Interromper o resfriamento ativo nesse ponto evita que a inércia térmica leve à reversão hipotérmica letal. ABCDE: garantir A/B, expor e remover roupas (C/E), e o déficit neurológico (D) manda imergir.</p>
+    </aside>
+  </section>
+
+  <!-- 07 Hiponatremia -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c75146;margin-bottom:3px">Armadilha da hidratação</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Hiponatremia associada ao exercício</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">A hidratação excessiva com água pura é tão perigosa quanto a desidratação. A <strong style="font-weight:600">EAH/EAHE</strong> (hiponatremia associada ao exercício, com encefalopatia na forma grave) resulta de beber além da perda, diluindo o sódio plasmático. A defesa é <strong style="font-weight:600">hidratação tática</strong>, não máxima.</p>
+    <aside style="margin:12px 0 14px;background:#f8f1f0;border:1px solid #ecdcd9;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c75146;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.55;color:#3a392f">
+        <li style="margin-bottom:6px">Alvo de ingestão: <strong style="font-weight:600">400–800 mL/h</strong> durante o esforço.</li>
+        <li style="margin-bottom:6px">Incluir <strong style="font-weight:600">20–30 mmol/L de sódio</strong> para prevenir a diluição.</li>
+        <li style="margin-bottom:0">Regra de ouro: <strong style="font-weight:600">nunca perder &gt;2% do peso corporal</strong> — nem por desidratação, nem por sobre-hidratação.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 Prevenção calor -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#5b7553;margin-bottom:3px">Prevenção</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Três pilares contra o calor</h3></div>
+    </header>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Pilar</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Medida</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Aclimatação</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">7 a 14 dias de exposição gradual ao calor; melhora a eficiência da sudorese e a resposta cardiovascular.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Defesa hídrica</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">400–800 mL/h com 20–30 mmol/L de sódio; nunca perder &gt;2% do peso corporal.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Reconhecimento tático</td><td style="padding:7px 10px;color:#3a392f">Triagem implacável pelo estado neurológico + temperatura central (retal). Reconhecer o golpe de calor cedo.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#f1f5ee;border:1px solid #dbe3d4;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#5b7553;margin-bottom:9px">Frase-âncora</div>
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.5;color:#5b7553;margin:0">"O calor excessivo é um inimigo invisível. O reconhecimento rápido e o resfriamento imediato separam a fadiga extrema da fatalidade."</p>
+    </aside>
+  </section>
+
+  <!-- ============ PARTE II ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1a1a18;break-before:page">
+    <div style="font-family:'Playfair Display',serif;font-size:15px;color:#2d4a6b;letter-spacing:.02em">Parte II</div>
+    <h2 style="font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1a1a18">Lesões por Frio</h2>
+  </div>
+
+  <!-- 09 Balanço térmico -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Fisiologia térmica</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">A balança térmica no frio</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">A injúria por frio nasce de um desequilíbrio: a perda supera a produção. De um lado, metabolismo basal, termogênese ativa (exercício e <strong style="font-weight:600">calafrios</strong>) e conservação (vasoconstrição). De outro, o ambiente e os aceleradores de perda.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Produção / conservação</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Perda de calor</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Metabolismo basal contínuo.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Vento (Wind Chill), ar e água gelados.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Termogênese por calafrios — <strong style="font-weight:600">cessa ~31 °C</strong> por esgotamento.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Roupas molhadas e imersão (perda até <strong style="font-weight:600">25× mais rápida</strong>).</td></tr>
+        <tr><td style="padding:7px 10px;color:#3a392f">Vasoconstrição periférica; busca por abrigo.</td><td style="padding:7px 10px;color:#3a392f">Contato com materiais super-resfriados.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">O <strong style="font-weight:600">Wind Chill (WCT)</strong> estima a sensação térmica real: o vento remove o calor da pele muito mais rápido. Ar a −10 °C com vento a 30 km/h equivale a uma sensação de ~−20 °C.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500"> </th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#2d4a6b;font-weight:500">Frio seco</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#2d4a6b;font-weight:500">Frio úmido</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Mecanismo</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Convecção e radiação (Wind Chill).</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Condução direta (a água extrai o calor).</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Condutividade</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Menor.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Altíssima — imersão perde calor até 25× mais rápido.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Ameaças</td><td style="padding:7px 10px;color:#3a392f">Fissuras cutâneas, epistaxe, frostbite localizado.</td><td style="padding:7px 10px;color:#3a392f">NFCI / pé de trincheira; hipotermia ultra-rápida.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 10 Espectro clínico -->
+  <section id="s10">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">10</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Espectro clínico</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Três injúrias distintas</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">Distinga o que é <strong style="font-weight:600">sistêmico</strong> do que é <strong style="font-weight:600">local</strong>, e o que congela o tecido do que não congela.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Injúria</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Natureza</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Congela o tecido?</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Hipotermia acidental</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Sistêmica — temperatura central &lt;35 °C.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Não.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">NFCI (não-congelante)</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Localizada (perniose, pé de trincheira). Frio úmido acima de 0 °C, tecido &lt;15 °C.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Não.</td></tr>
+        <tr><td style="padding:7px 10px;color:#2d4a6b;font-weight:700">Congelamento (frostbite)</td><td style="padding:7px 10px;color:#3a392f">Localizada. Morte celular direta por cristais de gelo.</td><td style="padding:7px 10px;color:#2d4a6b;font-weight:700">Sim.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">O paradoxo da sobrevivência.</strong> Para proteger o núcleo (36,5 °C), o hipotálamo aciona vasoconstrição periférica intensa. Ela salva o cérebro e o coração, mas condena as extremidades à isquemia e ao frostbite — o corpo sacrifica a parte para salvar o todo.</p>
+    </aside>
+  </section>
+
+  <!-- 11 Estadiamento hipotermia -->
+  <section id="s11">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">11</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Triagem de campo</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Estadiamento da hipotermia acidental</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">A temperatura central estagia a gravidade. O marco clínico decisivo: quando os <strong style="font-weight:600">tremores cessam</strong>, a termogênese falhou — o paciente já não se aquece sozinho.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 340" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <defs>
+          <linearGradient id="cold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8aa7c4"/><stop offset="1" stop-color="#2d4a6b"/>
+          </linearGradient>
+        </defs>
+        <text x="320" y="26" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" font-weight="600" fill="#1a1a18">Estadiamento da hipotermia</text>
+        <text x="320" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">temperatura central — o marco é a cessação dos tremores aos ~32 °C</text>
+
+        <!-- vertical thermometer -->
+        <rect x="80" y="66" width="26" height="230" rx="13" fill="#eef2f6" stroke="#2d4a6b" stroke-width="1.5"/>
+        <circle cx="93" cy="308" r="22" fill="url(#cold)" stroke="#2d4a6b" stroke-width="1.5"/>
+        <rect x="86" y="200" width="14" height="100" fill="url(#cold)"/>
+        <circle cx="93" cy="308" r="15" fill="#2d4a6b"/>
+
+        <!-- levels -->
+        <line x1="106" y1="80" x2="120" y2="80" stroke="#57564e" stroke-width="1"/>
+        <text x="126" y="84" font-size="10.5" fill="#57564e">35 °C — limiar de hipotermia</text>
+
+        <rect x="200" y="70" width="428" height="52" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <text x="212" y="88" font-size="11" font-weight="700" fill="#1a1a18">LEVE (35–32 °C)</text>
+        <text x="212" y="104" font-size="10.5" fill="#3a392f">Consciência plena. <tspan font-weight="700" fill="#5b7553">Tremores presentes e rigorosos.</tspan></text>
+        <text x="212" y="118" font-size="10.5" fill="#3a392f">Autocuidado mantido.</text>
+
+        <line x1="106" y1="145" x2="198" y2="145" stroke="#c75146" stroke-width="1.6" stroke-dasharray="4 2"/>
+        <text x="126" y="141" font-size="10" fill="#c75146" font-weight="700">32 °C — TREMORES CESSAM</text>
+
+        <rect x="200" y="130" width="428" height="52" rx="4" fill="#eef2f6" stroke="#d7e0e8"/>
+        <text x="212" y="148" font-size="11" font-weight="700" fill="#2d4a6b">MODERADA (32–28 °C)</text>
+        <text x="212" y="164" font-size="10.5" fill="#3a392f">Consciência comprometida. <tspan font-weight="700" fill="#c75146">Tremores cessam (falência metabólica).</tspan></text>
+        <text x="212" y="178" font-size="10.5" fill="#3a392f">Marco clínico de gravidade.</text>
+
+        <line x1="106" y1="205" x2="120" y2="205" stroke="#57564e" stroke-width="1"/>
+        <rect x="200" y="190" width="428" height="52" rx="4" fill="#eef2f6" stroke="#d7e0e8"/>
+        <text x="212" y="208" font-size="11" font-weight="700" fill="#2d4a6b">GRAVE (&lt;28 °C)</text>
+        <text x="212" y="224" font-size="10.5" fill="#3a392f">Inconsciência. Sinais vitais mínimos.</text>
+        <text x="212" y="238" font-size="10.5" fill="#3a392f">Alto risco de fibrilação ventricular.</text>
+
+        <line x1="106" y1="270" x2="120" y2="270" stroke="#57564e" stroke-width="1"/>
+        <rect x="200" y="250" width="428" height="52" rx="4" fill="#2d4a6b" stroke="#2d4a6b"/>
+        <text x="212" y="268" font-size="11" font-weight="700" fill="#fff">MORTE APARENTE (&lt;24 °C)</text>
+        <text x="212" y="284" font-size="10.5" fill="#dce6f0">Ausência de sinais vitais. Avaliar rigorosamente</text>
+        <text x="212" y="298" font-size="10.5" fill="#dce6f0">antes de declarar óbito por hipotermia.</text>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">Termômetro de gravidade — a cessação dos tremores aos ~32 °C marca a virada para o quadro grave.</figcaption>
+    </figure>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">Tremores que cessam ~32 °C são o marco de gravidade</strong> — indicam falência metabólica, não melhora. E "<strong style="font-weight:600">ninguém está morto até estar quente e morto</strong>": na morte aparente (&lt;24 °C), reavalie rigorosamente antes de declarar óbito.</p>
+    </aside>
+  </section>
+
+  <!-- 12 Cascata do frostbite -->
+  <section id="s12">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">12</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Fisiopatologia</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">A cascata do congelamento</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">O frostbite lesa em três tempos — e o segundo, o reaquecimento, é tão destrutivo quanto o gelo.</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Fase</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Evento</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#2d4a6b;font-weight:700">1 · Congelamento</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Estase capilar → cristais de gelo extracelulares → osmose inversa (desidratação celular) → ruptura de membranas e morte celular direta.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#c75146;font-weight:700">2 · Reperfusão / reaquecimento</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Retorno do fluxo → lesão isquemia-reperfusão → radicais livres → trombose microvascular → agravamento da isquemia.</td></tr>
+        <tr><td style="padding:7px 10px;color:#2d4a6b;font-weight:700">3 · Inflamação / necrose</td><td style="padding:7px 10px;color:#3a392f">Infiltrado inflamatório → bolhas (claras ou hemorrágicas) → gangrena e morte de tecidos profundos.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#eef2f6;border:1px solid #d7e0e8;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#2d4a6b;margin-bottom:9px">Frase-âncora</div>
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.5;color:#2d4a6b;margin:0">"O tecido morre não apenas pelo gelo, mas pelo retorno do sangue."</p>
+    </aside>
+  </section>
+
+  <!-- 13 Classificação frostbite -->
+  <section id="s13">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">13</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Classificação</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">Os quatro graus do frostbite</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 10px">A profundidade da lesão define o grau — e o tipo de bolha é o melhor pista clínica: clara é superficial, hemorrágica é profunda.</p>
+
+    <figure style="margin:14px 0;break-inside:avoid;background:#fdfcf9;border:1px solid #e2ded4;padding:16px 14px 12px">
+      <svg viewBox="0 0 640 300" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+        <text x="320" y="26" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" font-weight="600" fill="#1a1a18">Profundidade da lesão — 4 graus do frostbite</text>
+        <text x="320" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#78776e">quanto mais profunda a camada atingida, maior o grau e o risco de amputação</text>
+
+        <!-- skin layers on the left -->
+        <g>
+          <rect x="30" y="70" width="120" height="34" fill="#f8f1f0" stroke="#e2ded4"/>
+          <text x="90" y="91" text-anchor="middle" font-size="10" fill="#57564e">Epiderme</text>
+          <rect x="30" y="104" width="120" height="40" fill="#f6ede9" stroke="#e2ded4"/>
+          <text x="90" y="128" text-anchor="middle" font-size="10" fill="#57564e">Derme superficial</text>
+          <rect x="30" y="144" width="120" height="46" fill="#eee0da" stroke="#e2ded4"/>
+          <text x="90" y="171" text-anchor="middle" font-size="10" fill="#57564e">Derme profunda</text>
+          <rect x="30" y="190" width="120" height="60" fill="#e3d3cb" stroke="#e2ded4"/>
+          <text x="90" y="216" text-anchor="middle" font-size="10" fill="#57564e">Subcutâneo /</text>
+          <text x="90" y="230" text-anchor="middle" font-size="10" fill="#57564e">músculo / osso</text>
+        </g>
+
+        <!-- grade bars -->
+        <rect x="180" y="70" width="448" height="42" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <rect x="180" y="70" width="6" height="42" fill="#8aa7c4"/>
+        <text x="196" y="88" font-size="11" font-weight="700" fill="#1a1a18">Grau 1 — superficial</text>
+        <text x="196" y="104" font-size="10.5" fill="#3a392f">Epiderme. Pele branca/cerosa, dormência, eritema ao redor.</text>
+
+        <rect x="180" y="116" width="448" height="42" rx="4" fill="#f8f6f2" stroke="#e2ded4"/>
+        <rect x="180" y="116" width="6" height="42" fill="#6b8bab"/>
+        <text x="196" y="134" font-size="11" font-weight="700" fill="#1a1a18">Grau 2 — superficial</text>
+        <text x="196" y="150" font-size="10.5" fill="#3a392f">Derme superficial. Bolhas com fluido claro; sem perda de tecido.</text>
+
+        <rect x="180" y="162" width="448" height="42" rx="4" fill="#eef2f6" stroke="#d7e0e8"/>
+        <rect x="180" y="162" width="6" height="42" fill="#41618a"/>
+        <text x="196" y="180" font-size="11" font-weight="700" fill="#2d4a6b">Grau 3 — profundo</text>
+        <text x="196" y="196" font-size="10.5" fill="#3a392f">Toda a derme. Bolhas hemorrágicas (até 24 h). Perda de espessura total.</text>
+
+        <rect x="180" y="208" width="448" height="46" rx="4" fill="#2d4a6b" stroke="#2d4a6b"/>
+        <text x="196" y="228" font-size="11" font-weight="700" fill="#fff">Grau 4 — profundo</text>
+        <text x="196" y="244" font-size="10.5" fill="#dce6f0">Subcutâneo, músculo e osso. Risco iminente de amputação.</text>
+
+        <!-- connectors -->
+        <line x1="150" y1="87" x2="180" y2="91" stroke="#c9c3b6" stroke-width="1"/>
+        <line x1="150" y1="124" x2="180" y2="137" stroke="#c9c3b6" stroke-width="1"/>
+        <line x1="150" y1="167" x2="180" y2="183" stroke="#c9c3b6" stroke-width="1"/>
+        <line x1="150" y1="220" x2="180" y2="231" stroke="#c9c3b6" stroke-width="1"/>
+      </svg>
+      <figcaption style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#78776e;margin-top:8px;text-align:center">Do grau 1 (epiderme) ao grau 4 (osso): bolha clara = superficial; bolha hemorrágica = profunda.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 14 ABCDE adaptado ao frio -->
+  <section id="s14">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">14</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#2d4a6b;margin-bottom:3px">Protocolo de resgate</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">ABCDE adaptado ao frio</h3></div>
+    </header>
+    <p style="font-family:'Inter',sans-serif;font-size:14.5px;line-height:1.62;color:#26251f;margin:0 0 12px">O miocárdio frio é elétricamente irritável: qualquer estímulo brusco pode desencadear fibrilação ventricular. O manuseio é <strong style="font-weight:600">ultra-suave</strong>, e o reaquecimento, lento e do centro para a periferia.</p>
+    <ol style="margin:0;padding:0;list-style:none;font-family:'Inter',sans-serif;font-size:14px;line-height:1.5;color:#26251f">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#2d4a6b;flex:none;width:22px">01</span><span><strong style="font-weight:600">Parar o resfriamento.</strong> Remover do vento, trocar imediatamente as roupas molhadas, isolar de superfícies geladas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#2d4a6b;flex:none;width:22px">02</span><span><strong style="font-weight:600">Manuseio ultra-suave.</strong> Movimentos bruscos podem precipitar FV no miocárdio frio.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#2d4a6b;flex:none;width:22px">03</span><span><strong style="font-weight:600">Verificar pulso e respiração por até 1 minuto</strong> na hipotermia grave antes de iniciar compressões — a bradicardia extrema pode ser suficiente.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ece9e0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#2d4a6b;flex:none;width:22px">04</span><span><strong style="font-weight:600">Reaquecer 0,75–1,0 °C/h.</strong> Leve: aquecimento passivo + líquidos quentes e açucarados. Evitar o "afterdrop" — não aquecer a periferia antes do centro.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#2d4a6b;flex:none;width:22px">05</span><span><strong style="font-weight:600">Frostbite:</strong> imersão em água morna (37–39 °C) por 15–30 min com analgesia prévia. <strong style="font-weight:600">Termômetro timpânico</strong> se a temperatura central não estiver disponível.</span></li>
+    </ol>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:12px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#5b7553;font-weight:500">Executar</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#c75146;font-weight:500">Jamais executar</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Remover roupas molhadas; reaquecer lento (0,75–1,0 °C/h).</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Aquecer a periferia antes do centro (afterdrop).</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Imersão em água morna (37–39 °C) com analgesia.</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Fogueiras, aquecedores diretos, bolsas muito quentes (queimam tecido insensível).</td></tr>
+        <tr><td style="padding:7px 10px;color:#3a392f">Analgesia rigorosa antes de reaquecer.</td><td style="padding:7px 10px;color:#3a392f">Esfregar/massagear área congelada; reaquecer com risco de recongelamento.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#f8f6f2;border:1px solid #e2ded4;border-top:2.5px solid #b58a12;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b58a12;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'Inter',sans-serif;font-size:13.5px;line-height:1.55;color:#3a392f;margin:0"><strong style="font-weight:600">Manuseio ultra-suave</strong> (risco de FV) e <strong style="font-weight:600">reaquecimento de 0,75–1,0 °C/h</strong> são as duas travas de segurança do frio. Arritmias são comuns durante o reaquecimento — monitorize.</p>
+    </aside>
+  </section>
+
+  <!-- 15 Prevenção frio -->
+  <section id="s15">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e2ded4;break-after:avoid">
+      <div style="font-family:'Playfair Display',serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">15</div>
+      <div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#5b7553;margin-bottom:3px">Prevenção</div>
+      <h3 style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1a1a18">O escudo térmico</h3></div>
+    </header>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'Inter',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Pilar</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#78776e;font-weight:500">Medida</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Proteção térmica ativa</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Múltiplas camadas (layering) à prova de vento; luvas finas sob medida — destreza sem comprometer a perfusão.</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#1a1a18;font-weight:600">Mitigação de exposição</td><td style="padding:7px 10px;border-bottom:1px solid #e6e2d8;color:#3a392f">Remover imediatamente qualquer líquido da pele; isolamento absoluto de superfícies e materiais gelados.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1a1a18;font-weight:600">Manutenção metabólica</td><td style="padding:7px 10px;color:#3a392f">Exercício moderado constante para manter o tônus da circulação periférica; aquecedores portáteis só em extremos controlados.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#f1f5ee;border:1px solid #dbe3d4;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#5b7553;margin-bottom:9px">Frase-âncora</div>
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.5;color:#5b7553;margin:0">"A sobrevivência no frio extremo não é um acidente; é uma ciência da preparação."</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1a1a18;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'Inter',sans-serif;font-size:13px;line-height:1.6;color:#3a392f">
+      <li style="margin-bottom:8px">Yassine Neto HA. <em>APH em Ambientes Extremos — Lesões por Calor e por Frio no Esporte.</em> Curso PHSLS, 2026.</li>
+      <li style="margin-bottom:8px">American College of Sports Medicine. <em>ACSM's Guidelines for Exercise Testing and Prescription / Exertional Heat Illness &amp; Cold Injury Position Stands.</em> 2021.</li>
+      <li style="margin-bottom:8px">Wilderness Medical Society / diretrizes internacionais. <em>Prevenção e tratamento da hipotermia acidental e do congelamento (frostbite).</em></li>
+      <li style="margin-bottom:0">American Heart Association. <em>Guidelines for CPR &amp; ECC.</em> 2020 · atualização 2025.</li>
+    </ol>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#a5a299;margin:16px 0 0;letter-spacing:.04em">PHSLS · GUIA DE ESTUDO · MÓDULO 3 — AMBIENTES EXTREMOS · hayneto@gmail.com</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

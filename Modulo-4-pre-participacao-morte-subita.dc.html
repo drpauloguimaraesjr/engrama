@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 4 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Avaliação pré-participação<br>e morte súbita no esporte</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Triagem, ECG e prevenção</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">A morte súbita cardíaca no atleta é rara, mas devastadora — e boa parte é potencialmente detectável antes da tragédia. Este módulo organiza a avaliação pré-participação (APP): o que rastrear, como interpretar o ECG do atleta, quando investigar e como preparar a resposta de emergência. Construído a partir de Corrado et al. (triagem italiana), dos Critérios Internacionais de ECG em atletas (Drezner/Sharma), das recomendações AHA/ACC e ESC 2020, e de Ellestad.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">35</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Corte etário</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Causas de MS mudam aos <em>~35 anos</em> — cardiomiopatias/canalopatias × doença coronariana.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">14</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Elementos AHA</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">História + exame físico em 14 itens — o modelo americano <em>sem</em> ECG obrigatório.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">±</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">ECG</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">O ponto de debate: acrescentar o ECG à triagem — sensibilidade × custo × falsos-positivos.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este módulo é a ponte entre a fisiologia e a emergência. Ele se apoia no <strong style="font-weight:600">coração de atleta</strong> (M3), que ensina a distinguir o ECG de adaptação do ECG de doença — a base para uma triagem confiável. Quando a triagem vem alterada, a investigação avança para a <strong style="font-weight:600">ergometria e o TECP</strong> (M5); e o pior desfecho, a morte súbita, liga tudo às <strong style="font-weight:600">emergências no esporte</strong> (M14).</p>
+      <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.7;color:#6e6e68;margin:10px 0 0">MS · morte súbita &nbsp;·&nbsp; APP · avaliação pré-participação &nbsp;·&nbsp; CMH · cardiomiopatia hipertrófica &nbsp;·&nbsp; DAC · doença arterial coronariana &nbsp;·&nbsp; DEA · desfibrilador externo automático</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Objetivos e componentes da APP</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Causas de MS por faixa etária</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Modelos de triagem: AHA × Itália</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>ECG na triagem: fisiológico × alerta</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Sintomas e sinais de alarme</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Investigação após triagem alterada</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Prevenção terciária: PAE, DEA e RCP</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Triagem, ECG e prevenção da morte súbita</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fundamento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Objetivos e componentes da APP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">avaliação pré-participação (APP)</strong> é a triagem sistemática do atleta antes da prática competitiva. Seus três objetivos são claros: <strong style="font-weight:600">detectar condições de risco de morte súbita</strong> (e outras que ameacem a saúde), <strong style="font-weight:600">orientar a elegibilidade</strong> para a modalidade (liberar, restringir ou tratar antes) e <strong style="font-weight:600">documentar</strong> a avaliação de forma padronizada e defensável.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os componentes básicos são universais: <strong style="font-weight:600">história pessoal e familiar</strong> dirigida (sintomas de esforço, antecedentes cardíacos, MS precoce na família) somada ao <strong style="font-weight:600">exame físico</strong> (sopros, pulsos, fenótipo marfanoide, pressão arterial). A discussão — que ocupa todo o módulo — é se, e quando, acrescentar o <strong style="font-weight:600">ECG de 12 derivações</strong> a esse núcleo.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 176" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="os três pilares da avaliação pré-participação">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os três objetivos da APP e seus componentes</text>
+        <rect x="14" y="34" width="182" height="120" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="105" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#1c1c1a">Detectar</text>
+        <text x="105" y="78" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">condições de risco</text>
+        <text x="105" y="93" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">de morte súbita</text>
+        <text x="105" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">antes do evento</text>
+        <rect x="219" y="34" width="182" height="120" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#1c1c1a">Orientar</text>
+        <text x="310" y="78" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">a elegibilidade</text>
+        <text x="310" y="93" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">para a modalidade</text>
+        <text x="310" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">liberar · restringir · tratar</text>
+        <rect x="424" y="34" width="182" height="120" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="515" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#1c1c1a">Documentar</text>
+        <text x="515" y="78" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">de forma</text>
+        <text x="515" y="93" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">padronizada</text>
+        <text x="515" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">registro defensável</text>
+        <text x="310" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Base comum: história pessoal e familiar + exame físico  ±  ECG de 12 derivações</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A APP não "certifica saúde absoluta": reduz risco identificando as condições rastreáveis.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Nenhum protocolo de APP tem sensibilidade de 100% — condições como anomalias coronarianas podem escapar de história, exame e até do ECG. A APP <strong style="font-weight:600">reduz</strong>, mas não elimina, o risco; por isso a <strong style="font-weight:600">prevenção terciária</strong> (DEA + RCP no local) é parte indissociável da estratégia.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Etiologia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Causas de MS por faixa etária</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As causas de morte súbita no esporte têm distribuição <strong style="font-weight:600">bimodal</strong>, com corte prático em torno dos <strong style="font-weight:600">35 anos</strong>. No atleta <strong style="font-weight:600">jovem (&lt;35 anos)</strong> predominam doenças estruturais congênitas e elétricas herdadas; no atleta <strong style="font-weight:600">mais velho (≥35 anos)</strong>, a <strong style="font-weight:600">doença arterial coronariana (DAC)</strong> é, isolada, a causa dominante.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="distribuição bimodal das causas de morte súbita por idade">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Causa dominante de MS × idade do atleta (distribuição bimodal)</text>
+        <line x1="60" y1="40" x2="60" y2="238" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="60" y1="238" x2="600" y2="238" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(22,140) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">contribuição relativa</text>
+        <text x="330" y="272" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Idade do atleta</text>
+        <!-- divider at 35 -->
+        <line x1="330" y1="40" x2="330" y2="238" stroke="#1c1c1a" stroke-width="1" stroke-dasharray="4 3"/>
+        <text x="330" y="52" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">~35 anos</text>
+        <!-- x labels -->
+        <text x="195" y="253" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">&lt; 35 anos</text>
+        <text x="465" y="253" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">≥ 35 anos</text>
+        <!-- young area: cardiomyopathies/channelopathies, high left falling -->
+        <path d="M60,70 C150,74 250,120 330,168 L330,238 L60,238 Z" fill="#c25646" opacity="0.16"/>
+        <polyline points="60,70 150,74 250,120 330,168" fill="none" stroke="#c25646" stroke-width="2.6"/>
+        <!-- older area: coronary disease, low left rising -->
+        <path d="M330,196 C410,120 500,80 600,66 L600,238 L330,238 Z" fill="#3b5bdb" opacity="0.14"/>
+        <polyline points="330,196 410,120 500,80 600,66" fill="none" stroke="#3b5bdb" stroke-width="2.6"/>
+        <text x="120" y="104" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">Cardiomiopatias e</text>
+        <text x="120" y="120" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">canalopatias congênitas</text>
+        <text x="592" y="104" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">Doença arterial</text>
+        <text x="592" y="120" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">coronariana (DAC)</text>
+        <text x="60" y="292" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#57564e">&lt;35 a: CMH · anomalias de coronária · DAVD · canalopatias (QT longo, Brugada, CPVT) · miocardite · commotio cordis · Marfan · WPW.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Duas populações, duas estratégias: rastrear doença herdada no jovem; DAC (e seus fatores de risco) no veterano.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Faixa</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Mecanismo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Principais condições</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">&lt; 35 anos<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">jovem</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Doença estrutural congênita e arritmia herdada</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">CMH</strong>, anomalias congênitas de coronária, <strong style="font-weight:600">DAVD</strong>, canalopatias (QT longo, <strong style="font-weight:600">Brugada</strong>, TV catecolaminérgica/CPVT), miocardite, <strong style="font-weight:600">commotio cordis</strong>, Marfan/dissecção aórtica, WPW.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">≥ 35 anos<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">veterano / master</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Isquemia / placa aterosclerótica</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Doença arterial coronariana (DAC)</strong> é a causa dominante — o esforço é o gatilho sobre substrato isquêmico.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">No <strong style="font-weight:600">jovem</strong>, a <strong style="font-weight:600">CMH</strong> é classicamente a mais citada; anomalias de coronária e canalopatias completam o quadro — muitas com pistas no ECG.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Commotio cordis</strong> é a exceção "elétrica pura": coração estruturalmente normal, fibrilação por impacto no tórax em janela vulnerável.</li>
+        <li style="margin-bottom:0">No <strong style="font-weight:600">≥35 anos</strong>, o teste ergométrico e a estratificação de risco coronariano ganham peso — daí a ponte com o M5.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Estratégia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Modelos de triagem: AHA × Itália</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Há dois grandes paradigmas. O <strong style="font-weight:600">modelo AHA/ACC (Estados Unidos)</strong> apoia-se em <strong style="font-weight:600">história e exame físico estruturados em 14 elementos</strong> (histórias pessoal e familiar + achados de exame), sem ECG de rotina. O <strong style="font-weight:600">modelo europeu/italiano</strong>, sistematizado por <strong style="font-weight:600">Corrado et al.</strong>, adiciona o <strong style="font-weight:600">ECG de 12 derivações obrigatório</strong> — abordagem associada a redução da incidência de MS em atletas na região do Vêneto ao longo do programa de rastreamento.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="comparação entre modelo AHA e modelo italiano de triagem">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Dois modelos de triagem — o mesmo núcleo, um acréscimo decisivo</text>
+        <!-- AHA -->
+        <rect x="14" y="34" width="286" height="192" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="157" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#1c1c1a">Modelo AHA / ACC</text>
+        <text x="157" y="72" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Estados Unidos</text>
+        <rect x="34" y="86" width="246" height="34" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1"/>
+        <text x="157" y="107" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#1c1c1a">História + exame físico · 14 elementos</text>
+        <text x="157" y="146" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#57564e">ECG não obrigatório de rotina</text>
+        <text x="157" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">+ menor custo / mais acessível</text>
+        <text x="157" y="196" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">– menor sensibilidade</text>
+        <!-- Italy -->
+        <rect x="320" y="34" width="286" height="192" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="463" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#1c1c1a">Modelo europeu / italiano</text>
+        <text x="463" y="72" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Corrado et al. · Vêneto</text>
+        <rect x="340" y="86" width="246" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1"/>
+        <text x="463" y="107" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#1c1c1a">História + exame físico</text>
+        <rect x="340" y="128" width="246" height="30" fill="#3b5bdb"/>
+        <text x="463" y="148" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fff">+ ECG de 12 derivações obrigatório</text>
+        <text x="463" y="184" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">+ maior sensibilidade (↓ MS no Vêneto)</text>
+        <text x="463" y="202" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">– custo, falsos-positivos, disponibilidade</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O debate não é "se rastrear", mas se incluir o ECG — trade-off entre sensibilidade, custo e falsos-positivos.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O ECG <strong style="font-weight:600">aumenta a sensibilidade</strong> para CMH, canalopatias e pré-excitação — condições muitas vezes silenciosas na história e no exame.</li>
+        <li style="margin-bottom:6px">O preço é o <strong style="font-weight:600">falso-positivo</strong>: sem critérios adequados, o coração de atleta gera alarmes desnecessários, custo e ansiedade.</li>
+        <li style="margin-bottom:0">Por isso os <strong style="font-weight:600">Critérios Internacionais de ECG</strong> (seção 04) são o que torna o rastreamento com ECG viável e específico.</li>
+      </ul>
+    </aside>
+
+    <!-- OS 14 ELEMENTOS DA AHA -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin:22px 0 4px">Os 14 elementos do modelo AHA/ACC — para saber de cor</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#57564e;margin:0 0 12px">Estrutura <strong style="font-weight:600">7 + 3 + 4</strong>: 7 de história pessoal, 3 de história familiar, 4 de exame físico.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:0 0 8px">
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #3b5bdb;padding:12px 14px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#3b5bdb;margin-bottom:8px">História pessoal · 7</div>
+        <ol style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:4px">Dor/desconforto torácico aos esforços</li>
+          <li style="margin-bottom:4px">Síncope/pré-síncope inexplicada (esp. ao esforço)</li>
+          <li style="margin-bottom:4px">Dispneia/fadiga ou palpitações desproporcionais ao exercício</li>
+          <li style="margin-bottom:4px">Sopro cardíaco já detectado</li>
+          <li style="margin-bottom:4px">Pressão arterial elevada (HAS)</li>
+          <li style="margin-bottom:4px">Restrição prévia de esporte</li>
+          <li style="margin-bottom:0">Exames cardíacos prévios pedidos por médico</li>
+        </ol>
+      </div>
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:12px 14px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin-bottom:8px">História familiar · 3</div>
+        <ol start="8" style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:4px">Morte precoce (&lt; 50 anos) por doença cardíaca em parente</li>
+          <li style="margin-bottom:4px">Incapacidade por doença cardíaca em parente próximo &lt; 50 anos</li>
+          <li style="margin-bottom:0">Cardiopatia hereditária conhecida: CMH/dilatada, QT longo/canalopatia, Marfan, arritmias</li>
+        </ol>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:8.5px;color:#c0872e;margin-top:8px">regra dos &ldquo;3 × 50&rdquo;</div>
+      </div>
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #4e8a6b;padding:12px 14px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#4e8a6b;margin-bottom:8px">Exame físico · 4</div>
+        <ol start="11" style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:4px"><strong style="font-weight:600">S</strong>opro — decúbito + de pé/Valsalva (obstrução da via de saída do VE)</li>
+          <li style="margin-bottom:4px"><strong style="font-weight:600">F</strong>emorais — excluir coarctação de aorta</li>
+          <li style="margin-bottom:4px"><strong style="font-weight:600">M</strong>arfan — estigmas físicos</li>
+          <li style="margin-bottom:0"><strong style="font-weight:600">PA</strong> braquial (sentado, dois braços)</li>
+        </ol>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:8.5px;color:#4e8a6b;margin-top:8px">mnemônica &ldquo;S-F-M-PA&rdquo;</div>
+      </div>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:6px 0 0"><strong style="font-weight:600">7 pessoal + 3 familiar + 4 exame = 14.</strong> É o modelo <em>sem ECG de rotina</em> — o ponto de atrito com a Itália.</figcaption>
+  </section>
+
+  <!-- 03b · EVIDÊNCIA & POLÍTICAS -->
+  <section id="s3b" style="break-before:page">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">✦</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Evidência &amp; políticas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O estudo do Vêneto e o que as entidades exigem</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 16px">O argumento a favor do ECG na triagem nasceu de <strong style="font-weight:600">dois grandes programas de rastreamento no futebol</strong>. Eles sustentam a posição europeia — e explicam por que <strong style="font-weight:600">FIFA e UEFA</strong> tornaram o ECG obrigatório, enquanto os EUA (AHA) resistem.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px">
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #4e8a6b;padding:14px 16px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#4e8a6b;margin-bottom:7px">Itália · Vêneto — Corrado et al., JAMA 2006</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Sob o programa italiano de ECG obrigatório (lei de 1982), a incidência de morte súbita cardiovascular em jovens atletas caiu de <strong style="font-weight:600">~3,6 → ~0,4 por 100.000/ano</strong> em 25 anos — <strong style="font-weight:600">redução de ~89%</strong> —, enquanto nos <em>não-atletas</em> (não rastreados) permaneceu estável. O ganho veio sobretudo da detecção de <strong style="font-weight:600">cardiomiopatias</strong>. Desenho <strong style="font-weight:600">observacional</strong> de uma única região — não randomizado: é a principal crítica dos EUA.</p>
+      </div>
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #3b5bdb;padding:14px 16px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#3b5bdb;margin-bottom:7px">Inglaterra · Programa da FA — Malhotra et al., NEJM 2018</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">11.168 jogadores</strong> de base (~16 anos) rastreados com ECG + ecocardiograma: <strong style="font-weight:600">0,38%</strong> tinham condições associadas a MS. Alerta importante: <strong style="font-weight:600">parte dos que morreram tinha exame normal aos 16 anos</strong> — uma triagem única não basta. Daí a recomendação de <strong style="font-weight:600">repetir aos 18, 20 e 25 anos</strong>.</p>
+      </div>
+    </div>
+
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin:0 0 8px">O ECG na triagem — como cada entidade se posiciona</div>
+    <table style="width:100%;border-collapse:collapse;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b;margin:0 0 6px;break-inside:avoid">
+      <thead>
+        <tr style="border-bottom:2px solid #1c1c1a">
+          <th style="text-align:left;padding:7px 8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#57564e;font-weight:500">Entidade</th>
+          <th style="text-align:center;padding:7px 8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#57564e;font-weight:500;width:88px">ECG obrigatório?</th>
+          <th style="text-align:left;padding:7px 8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#57564e;font-weight:500">Como funciona</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #eeede9">
+          <td style="padding:8px;font-weight:600">FIFA <span style="color:#6e6e68;font-weight:400">(PCMA)</span></td>
+          <td style="padding:8px;text-align:center;color:#4e8a6b;font-weight:600">Sim</td>
+          <td style="padding:8px">Obrigatório desde a Copa de 2006: história + exame + <strong style="font-weight:600">ECG de 12 derivações</strong>; eco, laboratório e teste de esforço conforme necessidade.</td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9;background:#faf9f6">
+          <td style="padding:8px;font-weight:600">UEFA <span style="color:#6e6e68;font-weight:400">(Champions/Europa League)</span></td>
+          <td style="padding:8px;text-align:center;color:#4e8a6b;font-weight:600">Sim</td>
+          <td style="padding:8px"><strong style="font-weight:600">ECG anual</strong> para todos os jogadores; <strong style="font-weight:600">ecocardiograma a cada 2 anos</strong> nas competições de elite; teste de esforço recomendado (regs. 2024).</td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9">
+          <td style="padding:8px;font-weight:600">Inglaterra — The FA <span style="color:#6e6e68;font-weight:400">(base da Premier League)</span></td>
+          <td style="padding:8px;text-align:center;color:#4e8a6b;font-weight:600">Sim</td>
+          <td style="padding:8px">Rastreamento obrigatório desde 1997, aos <strong style="font-weight:600">~16 anos</strong> (questionário + exame + ECG + eco, custeado pela <strong style="font-weight:600">CRY</strong>); reavaliar aos 18, 20 e 25.</td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9;background:#faf9f6">
+          <td style="padding:8px;font-weight:600">CIO <span style="color:#6e6e68;font-weight:400">(Lausanne, 2004)</span></td>
+          <td style="padding:8px;text-align:center;color:#c0872e;font-weight:600">Recomenda</td>
+          <td style="padding:8px">Recomenda triagem cardiovascular <strong style="font-weight:600">com ECG de 12 derivações</strong> para atletas de competição.</td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9">
+          <td style="padding:8px;font-weight:600">Brasil — SBC/SBMEE <span style="color:#6e6e68;font-weight:400">(diretriz 2019)</span></td>
+          <td style="padding:8px;text-align:center;color:#c0872e;font-weight:600">Recomenda</td>
+          <td style="padding:8px">APP para todos, com <strong style="font-weight:600">ECG de repouso</strong> no núcleo; atleta de elite: ECG + eco + ergométrico/TECP. <strong style="font-weight:600">Sem mandato federativo</strong> (CBF) específico — lacuna reconhecida.</td>
+        </tr>
+        <tr>
+          <td style="padding:8px;font-weight:600">EUA — AHA/ACC</td>
+          <td style="padding:8px;text-align:center;color:#c25646;font-weight:600">Não (rotina)</td>
+          <td style="padding:8px"><strong style="font-weight:600">14 elementos</strong> de história e exame físico; ECG <strong style="font-weight:600">não</strong> é obrigatório de rotina (custo, falsos-positivos, escala populacional).</td>
+        </tr>
+      </tbody>
+    </table>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:6px 0 0">Mnemônica: <strong style="font-weight:600">Europa e federações internacionais → ECG obrigatório</strong> (Itália, FIFA, UEFA, FA); <strong style="font-weight:600">EUA → só história + exame</strong>; Brasil → recomendação, sem mandato.</figcaption>
+
+    <!-- FIGURAS DE RITMOS · reservar espaço aqui: inserir exemplos de ECG/ritmos cardíacos da APP quando o Dr. Paulo enviar as imagens -->
+
+    <aside style="margin:16px 0 4px;background:#fbf3e6;border:1px solid #ecd9b3;padding:13px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Quem <strong style="font-weight:600">inclui o ECG</strong> na triagem: modelo <strong style="font-weight:600">italiano/europeu (Corrado)</strong>, FIFA, UEFA, The FA e o CIO. Quem <strong style="font-weight:600">não inclui de rotina</strong>: modelo <strong style="font-weight:600">americano (AHA/ACC)</strong>. A evidência-mãe é o Vêneto (JAMA 2006), reforçada pelo programa inglês (NEJM 2018).</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Interpretação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">ECG na triagem: fisiológico × alerta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A chave para usar o ECG na triagem é <strong style="font-weight:600">separar adaptação de doença</strong>. O treinamento produz alterações elétricas benignas (o "coração de atleta" do M3) que <strong style="font-weight:600">não</strong> exigem investigação. Os <strong style="font-weight:600">Critérios Internacionais de ECG em atletas</strong> (Drezner, Sharma et al., 2017) codificam essa distinção, reduzindo drasticamente os falsos-positivos.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="tabela-diagrama de achados de ECG fisiológicos versus achados de alerta">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Achados de ECG: adaptação fisiológica × sinais de alerta</text>
+        <!-- physiologic column -->
+        <rect x="14" y="34" width="286" height="200" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.4"/>
+        <rect x="14" y="34" width="286" height="28" fill="#4e8a6b"/>
+        <text x="157" y="53" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#fff">Fisiológico — não investigar</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">
+          <text x="30" y="86">• Bradicardia sinusal</text>
+          <text x="30" y="110">• Repolarização precoce</text>
+          <text x="30" y="134">• Voltagem de HVE isolada (critério)</text>
+          <text x="30" y="158">• BRD incompleto</text>
+          <text x="30" y="182">• Ritmo juncional / BAV 1º grau</text>
+        </g>
+        <text x="30" y="214" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">adaptação vagal / remodelamento do treino</text>
+        <!-- alert column -->
+        <rect x="320" y="34" width="286" height="200" fill="#fbefec" stroke="#c25646" stroke-width="1.4"/>
+        <rect x="320" y="34" width="286" height="28" fill="#c25646"/>
+        <text x="463" y="53" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#fff">De alerta — investigar</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">
+          <text x="336" y="86">• Inversão de onda T · infra de ST</text>
+          <text x="336" y="110">• Onda Q patológica · BRE</text>
+          <text x="336" y="134">• QT longo ou QT curto</text>
+          <text x="336" y="158">• Pré-excitação (WPW)</text>
+          <text x="336" y="182">• Padrão Brugada · onda épsilon</text>
+        </g>
+        <text x="336" y="214" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">sugerem cardiomiopatia / canalopatia subjacente</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Critérios Internacionais: a coluna verde é esperada no atleta; a vermelha aciona ecocardiograma e demais exames.</figcaption>
+    </figure>
+
+    <!-- ATLAS DE ECG · imagens de referência (uso pessoal/privado) -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin:22px 0 4px">Atlas de ECG · assinaturas que não se pode perder</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#57564e;margin:0 0 12px">Referência visual das alterações citadas acima — do traçado normal às cardiopatias que matam o atleta jovem.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 16px">
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-ondas-pqrst.jpg" alt="Ondas do ECG: P, Q, R, S, T e U" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Anatomia da onda.</strong> P (átrio) · QRS (ventrículo) · T (repolarização) · U. A base para ler tudo o que segue.</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-conducao-brd.jpg" alt="Sistema de condução cardíaco e bloqueio de ramo direito" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Condução e BRD.</strong> Nó sinusal → NAV → His → ramos. O BRD <em>incompleto</em> é comum no atleta; o BRE é sempre sinal de alerta.</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-fontaine-arvc.jpg" alt="Posicionamento das derivações de Fontaine para detectar ARVC" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Derivações de Fontaine.</strong> Montagem que amplia a detecção da <strong style="font-weight:600">ARVC</strong> — a cardiopatia do Vêneto.</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-arvc-triade.jpg" alt="Tríade da ARVC no ECG: onda épsilon, inversão de T em V1-V3 e TAD maior que 55ms" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Tríade da ARVC.</strong> Onda <strong style="font-weight:600">épsilon</strong> (setas) · inversão de T em V1–V3 · <strong style="font-weight:600">TAD &gt; 55 ms</strong>.</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-brugada.jpg" alt="Padrão de Brugada tipo 1 no ECG" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Padrão de Brugada.</strong> Supra de ST &ldquo;em abóbada&rdquo; em V1–V2 com T negativa — canalopatia, risco de MS.</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;border:1px solid #e7e6e2;padding:10px;break-inside:avoid">
+        <img src="/img/ecg-tv-complexo-largo.jpg" alt="Taquicardia de complexo largo (taquicardia ventricular)" loading="lazy" style="width:100%;height:auto;display:block;border-radius:2px">
+        <figcaption style="font-family:'DM Sans',sans-serif;font-size:11.5px;line-height:1.45;color:#2e2e2b;margin-top:8px"><strong style="font-weight:600">Taquicardia de complexo largo.</strong> Padrão de <strong style="font-weight:600">TV</strong> — o ritmo que precede a maioria das mortes súbitas no esporte.</figcaption>
+      </figure>
+    </div>
+
+    <aside style="margin:4px 0 14px;background:#eef4ef;border:1px solid #cfe0d4;border-left:2.5px solid #4e8a6b;padding:13px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:6px">Por que a ARVC é o fio da meada do Vêneto</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Na <strong style="font-weight:600">ARVC</strong>, o miocárdio do <strong style="font-weight:600">ventrículo direito</strong> é substituído por <strong style="font-weight:600">tecido fibrogorduroso</strong> (na parede livre — o &ldquo;triângulo da displasia&rdquo;, <em>não</em> no feixe de His). Esse tecido é o <strong style="font-weight:600">substrato das arritmias ventriculares</strong> que causam a morte súbita, e é bem visualizado na <strong style="font-weight:600">ressonância cardíaca</strong>. Como é <strong style="font-weight:600">mais prevalente no Vêneto / norte da Itália</strong>, o programa italiano de triagem com ECG (Corrado) detectou muitos casos — o que ajuda a explicar a queda de ~89% na MS daquele estudo.</p>
+    </aside>
+
+    <div style="margin:16px 0;background:#f6f6f4;border:1px solid #e7e6e2;border-left:2.5px solid #c0872e;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:10px">O que é cada achado</div>
+
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#4e8a6b;margin:0 0 6px">Fisiológicos · adaptação (não investigar)</div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-family:'DM Sans',sans-serif;font-size:12.4px;line-height:1.45;color:#2e2e2b;margin:0 0 12px">
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Bradicardia sinusal</span><span>frequência de repouso baixa, nascida no nó sinusal — puro tônus vagal do treino (ritmo normal, só lento).</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Repolarização precoce</span><span>leve supradesnível de ST em repouso em coração normal; achado benigno comum no atleta.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Voltagem de HVE isolada</span><span>QRS de alta amplitude que cumpre um critério de voltagem (ex.: <strong style="font-weight:600">Sokolow-Lyon</strong>, SV1 + RV5/V6 ≥ 35 mm), <strong style="font-weight:600">sem</strong> nenhuma outra alteração → hipertrofia fisiológica.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">BRD incompleto</span><span>bloqueio incompleto do ramo direito (padrão rSr′ em V1, QRS &lt; 120 ms); frequente e benigno.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Ritmo juncional / BAV 1º grau</span><span>escape da junção AV e PR prolongado, também por tônus vagal; normalizam ao exercício.</span>
+      </div>
+
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#c25646;margin:0 0 6px">De alerta · investigar</div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-family:'DM Sans',sans-serif;font-size:12.4px;line-height:1.45;color:#2e2e2b">
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Inversão de T · infra de ST</span><span>repolarização anormal (T negativa, sobretudo ínfero-lateral); bandeira de cardiomiopatia.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Onda Q patológica · BRE</span><span>ondas Q largas/profundas (cicatriz ou desarranjo miocárdico) e bloqueio de ramo esquerdo.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">QT longo ou curto</span><span>canalopatias da repolarização (síndromes do QT longo / curto) — risco de arritmia maligna.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Pré-excitação (WPW)</span><span>PR curto + onda delta por uma via elétrica acessória <em>(ver destaque abaixo)</em>.</span>
+        <span style="color:#1c1c1a;font-weight:600;white-space:nowrap">Padrão Brugada · onda épsilon</span><span><strong style="font-weight:600">Brugada</strong>: canalopatia do sódio com supra peculiar em V1–V2. <strong style="font-weight:600">Onda épsilon</strong>: pequena deflexão logo após o QRS, marca da DAVD.</span>
+      </div>
+    </div>
+
+    <aside style="margin:16px 0;background:#edf0fc;border:1px solid #d3dcf7;border-left:2.5px solid #3b5bdb;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:8px">A fundo · o que é a pré-excitação (Wolff-Parkinson-White)</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">Normalmente o impulso do átrio só chega ao ventrículo passando pelo <strong style="font-weight:600">nó AV</strong>, que o atrasa de propósito. No <strong style="font-weight:600">WPW</strong> existe uma <strong style="font-weight:600">via elétrica extra (acessória)</strong> ligando átrio e ventrículo por fora do nó AV — o impulso "fura a fila" e ativa o ventrículo <strong style="font-weight:600">mais cedo</strong> (pré-excitação).</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">No ECG isso aparece como <strong style="font-weight:600">PR (PQ) curto</strong> + <strong style="font-weight:600">onda delta</strong> (a subida "borrada" no começo do QRS).</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0">Importa porque essa via acessória pode sustentar <strong style="font-weight:600">taquicardias por reentrada</strong> e é uma das causas de <strong style="font-weight:600">morte súbita no atleta jovem</strong> <span style="color:#6e6e68">(ver seção 2)</span> — por isso está na coluna de alerta.</p>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">voltagem isolada de HVE</strong> é adaptação e, sozinha, não investiga. Já a <strong style="font-weight:600">inversão de onda T</strong> (especialmente ínfero-lateral), o <strong style="font-weight:600">infra de ST</strong>, a <strong style="font-weight:600">onda Q patológica</strong> e a <strong style="font-weight:600">onda épsilon</strong> são bandeiras de cardiomiopatia (CMH/DAVD) e obrigam investigação.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Bandeiras vermelhas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sintomas e sinais de alarme</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Antes de qualquer exame, a <strong style="font-weight:600">anamnese dirigida</strong> captura os sinais mais valiosos. O maior deles é a <strong style="font-weight:600">síncope ou pré-síncope ao esforço</strong> — uma bandeira vermelha que exige investigação cardiológica antes de liberar o atleta. Somam-se a dor torácica de esforço, palpitações, dispneia desproporcional e a história familiar de MS precoce.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Achado</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Por que preocupa</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Síncope / pré-síncope <em>ao esforço</em></td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">Bandeira vermelha máxima</strong> — pode ser arritmia grave ou obstrução ao fluxo. Distingue-se da síncope vasovagal pós-esforço, mais benigna.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Dor torácica de esforço</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Isquemia (DAC no veterano) ou obstrução dinâmica (CMH no jovem).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Palpitações / dispneia desproporcional</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Sugerem arritmia ou disfunção estrutural subjacente.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Sopro que aumenta com Valsalva</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Achado clássico da <strong style="font-weight:600">obstrução da via de saída na CMH</strong> (menor pré-carga intensifica o sopro).</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">História familiar de MS &lt; 50 anos</td><td style="padding:7px 10px;color:#2e2e2b">Aponta doença herdada (CMH, canalopatia, DAVD, Marfan) — investigar o atleta.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Decore o discriminador: <strong style="font-weight:600">síncope DURANTE o esforço</strong> é sinal de alarme cardíaco até prova em contrário; síncope <strong style="font-weight:600">após</strong> o esforço, na recuperação, costuma ser vasovagal. O sopro da CMH <strong style="font-weight:600">aumenta</strong> com Valsalva/ortostatismo (o oposto dos sopros orgânicos que dependem de pré-carga).</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Investigação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fluxo da APP e investigação dirigida</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A APP funciona como <strong style="font-weight:600">funil</strong>: a triagem inicial (história + exame ± ECG) separa a maioria — liberada — dos poucos que precisam de <strong style="font-weight:600">investigação de segunda linha</strong>, escolhida conforme a suspeita: <strong style="font-weight:600">ecocardiograma</strong> (CMH, valvopatias, aorta), <strong style="font-weight:600">teste ergométrico</strong> (isquemia, arritmia de esforço), <strong style="font-weight:600">Holter</strong>, <strong style="font-weight:600">ressonância magnética cardíaca</strong> (DAVD, fibrose, miocardite) e <strong style="font-weight:600">teste genético</strong> quando cabível.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma da avaliação pré-participação da triagem à investigação de segunda linha">
+        <defs>
+          <marker id="fa" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.5"/></marker>
+          <marker id="fg" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.5"/></marker>
+          <marker id="fr" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Fluxo da APP — da triagem à decisão</text>
+        <!-- triage box -->
+        <rect x="200" y="30" width="220" height="48" fill="#1c1c1a"/>
+        <text x="310" y="50" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#fafaf8">Triagem inicial</text>
+        <text x="310" y="67" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c9c6bd">história + exame físico ± ECG</text>
+        <!-- split arrows -->
+        <path d="M250,78 L120,110" fill="none" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#fg)"/>
+        <path d="M370,78 L500,110" fill="none" stroke="#c25646" stroke-width="1.6" marker-end="url(#fr)"/>
+        <text x="150" y="98" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">normal</text>
+        <text x="470" y="98" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">alterado</text>
+        <!-- normal box -->
+        <rect x="14" y="114" width="212" height="46" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="120" y="134" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3f7355">Libera a prática</text>
+        <text x="120" y="151" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">reavaliar periodicamente</text>
+        <!-- abnormal box -->
+        <rect x="394" y="114" width="212" height="46" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="500" y="134" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#a83f30">Investigação dirigida</text>
+        <text x="500" y="151" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">segunda linha por suspeita</text>
+        <!-- funnel to exams -->
+        <line x1="500" y1="160" x2="500" y2="184" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#fa)"/>
+        <!-- exam boxes row -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="14" y="192" width="140" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="84" y="210" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Ecocardiograma</text>
+          <text x="84" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">CMH · valvas · aorta</text>
+          <rect x="164" y="192" width="140" height="42" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="234" y="210" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Teste ergométrico</text>
+          <text x="234" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">isquemia · arritmia</text>
+          <rect x="314" y="192" width="140" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="384" y="210" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Holter</text>
+          <text x="384" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">arritmia paroxística</text>
+          <rect x="464" y="192" width="142" height="42" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="535" y="210" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">RM cardíaca</text>
+          <text x="535" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">DAVD · fibrose · miocardite</text>
+        </g>
+        <!-- genetic -->
+        <line x1="310" y1="234" x2="310" y2="258" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#fa)"/>
+        <rect x="200" y="266" width="220" height="40" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+        <text x="310" y="285" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">Teste genético</text>
+        <text x="310" y="300" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3e6c4">conforme suspeita (canalopatia, CMH, DAVD)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A escolha do exame de segunda linha é <em>guiada pela suspeita</em>, não um pacote fixo para todos.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Ecocardiograma</strong> é o exame de escolha para CMH, valvopatias e diâmetro da aorta (Marfan).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Teste ergométrico</strong> (M5) é central no ≥35 anos e revela arritmias e alterações de ST induzidas pelo esforço.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">RM cardíaca</strong> caracteriza a DAVD e a fibrose miocárdica; o <strong style="font-weight:600">teste genético</strong> confirma canalopatias e orienta a família.</li>
+      </ul>
+    </aside>
+
+    <!-- PAINÉIS GENÉTICOS -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin:22px 0 4px">Que teste genético pedir — painéis dirigidos pela suspeita</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#57564e;margin:0 0 12px">Não há &ldquo;um teste&rdquo;: cada fenótipo tem seu painel de genes. Os de maior rendimento diagnóstico:</p>
+    <table style="width:100%;border-collapse:collapse;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b;margin:0 0 6px;break-inside:avoid">
+      <thead>
+        <tr style="border-bottom:2px solid #1c1c1a">
+          <th style="text-align:left;padding:7px 8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#57564e;font-weight:500;width:150px">Doença</th>
+          <th style="text-align:left;padding:7px 8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#57564e;font-weight:500">Genes-chave</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #eeede9">
+          <td style="padding:8px;font-weight:600">CMH <span style="color:#6e6e68;font-weight:400">(sarcômero)</span></td>
+          <td style="padding:8px"><strong style="font-weight:600">MYBPC3</strong> e <strong style="font-weight:600">MYH7</strong> (~50% dos casos) · TNNT2, TNNI3, TPM1, MYL2/3, ACTC1. <span style="color:#6e6e68">Fenocópias: GLA (Fabry), LAMP2 (Danon), PRKAG2, TTR (amiloidose).</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9;background:#faf9f6">
+          <td style="padding:8px;font-weight:600">DAVD / ARVC <span style="color:#6e6e68;font-weight:400">(desmossomo)</span></td>
+          <td style="padding:8px"><strong style="font-weight:600">PKP2</strong> (o mais comum) · DSP, DSG2, DSC2 · <strong style="font-weight:600">JUP</strong> (doença de Naxos). <span style="color:#6e6e68">Não-desmossômicos: TMEM43, PLN, DES.</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9">
+          <td style="padding:8px;font-weight:600">QT longo (SQTL)</td>
+          <td style="padding:8px"><strong style="font-weight:600">KCNQ1</strong> (LQT1) · <strong style="font-weight:600">KCNH2</strong> (LQT2) · <strong style="font-weight:600">SCN5A</strong> (LQT3) — os &ldquo;3 grandes&rdquo;, ~75%.</td>
+        </tr>
+        <tr style="border-bottom:1px solid #eeede9;background:#faf9f6">
+          <td style="padding:8px;font-weight:600">Brugada</td>
+          <td style="padding:8px"><strong style="font-weight:600">SCN5A</strong> (principal, ~20–30%).</td>
+        </tr>
+        <tr>
+          <td style="padding:8px;font-weight:600">CPVT</td>
+          <td style="padding:8px"><strong style="font-weight:600">RYR2</strong> (dominante) · CASQ2 (recessivo) — <strong style="font-weight:600">a canalopatia mais ligada à MS no esforço</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:6px 0 0">Mnemônica: <strong style="font-weight:600">CMH → sarcômero</strong> (MYBPC3/MYH7) · <strong style="font-weight:600">DAVD → desmossomo</strong> (PKP2) · <strong style="font-weight:600">canal → &ldquo;KCN/SCN/RYR&rdquo;</strong>.</figcaption>
+
+    <aside style="margin:14px 0;background:#fbf3e6;border:1px solid #ecd9b3;padding:13px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O teste genético <strong style="font-weight:600">não é rastreamento</strong> — só entra <strong style="font-weight:600">depois</strong> de um fenótipo suspeito (ECG, eco ou RM). Seu valor é <strong style="font-weight:600">confirmar o diagnóstico</strong> e permitir o <strong style="font-weight:600">rastreamento em cascata da família</strong> (identificar portadores assintomáticos).</p>
+    </aside>
+
+    <aside style="margin:16px 0;background:#edf0fc;border:1px solid #d3dcf7;border-left:2.5px solid #3b5bdb;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:8px">A fundo · por que a RM é o exame-chave na suspeita de DAVD</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">Na DAVD, o miocárdio do <strong style="font-weight:600">ventrículo direito</strong> é progressivamente <strong style="font-weight:600">substituído por tecido fibrogorduroso</strong>, criando um substrato elétrico instável de onde nascem arritmias ventriculares malignas — não raro, a <strong style="font-weight:600">primeira manifestação é a própria morte súbita</strong>.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">É essa <strong style="font-weight:600">substituição do tecido</strong> que torna a RM cardíaca superior: ela consegue <strong style="font-weight:600">caracterizar o próprio tecido</strong> (gordura/fibrose), algo que o ecocardiograma não faz diretamente — o eco depende de avaliar <strong style="font-weight:600">forma e movimento</strong> de um ventrículo de paredes finas e geometria complexa, por isso pode mostrar <strong style="font-weight:600">alterações de motilidade da parede</strong> ou <strong style="font-weight:600">morfologia anormal</strong> do VD, mas com menos detalhe estrutural que a RM.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#6e6e68;margin:0">Base: Brukner &amp; Khan, capítulo de morte súbita cardíaca.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Prevenção terciária</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">PAE, DEA e cadeia de sobrevivência</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Como nenhuma triagem é perfeita, todo local de prática precisa de um <strong style="font-weight:600">plano de ação de emergência (PAE)</strong>: reconhecimento imediato da parada, <strong style="font-weight:600">RCP</strong> precoce e <strong style="font-weight:600">desfibrilação</strong> rápida com <strong style="font-weight:600">DEA</strong> acessível. O determinante de sobrevida na parada por FV é o <strong style="font-weight:600">tempo até a desfibrilação</strong> — cada minuto de atraso reduz de forma expressiva a chance de sobreviver.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 200" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cadeia de sobrevivência do reconhecimento à assistência avançada">
+        <defs><marker id="cs" markerWidth="10" markerHeight="10" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.8"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cadeia de sobrevivência no esporte — cada elo salva minutos</text>
+        <!-- 4 links -->
+        <g font-family="'DM Sans',sans-serif">
+          <circle cx="88" cy="96" r="40" fill="#fbefec" stroke="#c25646" stroke-width="1.6"/>
+          <text x="88" y="90" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Reconhecer</text>
+          <text x="88" y="106" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">parada + chamar</text>
+          <text x="88" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">1</text>
+
+          <circle cx="238" cy="96" r="40" fill="#fbefec" stroke="#c25646" stroke-width="1.6"/>
+          <text x="238" y="92" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">RCP</text>
+          <text x="238" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">compressões</text>
+          <text x="238" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">2</text>
+
+          <circle cx="388" cy="96" r="40" fill="#fbefec" stroke="#c25646" stroke-width="1.6"/>
+          <text x="388" y="92" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">DEA</text>
+          <text x="388" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">desfibrilação</text>
+          <text x="388" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">3</text>
+
+          <circle cx="538" cy="96" r="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.6"/>
+          <text x="538" y="92" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">SAV</text>
+          <text x="538" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">suporte avançado</text>
+          <text x="538" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">4</text>
+        </g>
+        <line x1="130" y1="96" x2="196" y2="96" stroke="#c25646" stroke-width="1.8" marker-end="url(#cs)"/>
+        <line x1="280" y1="96" x2="346" y2="96" stroke="#c25646" stroke-width="1.8" marker-end="url(#cs)"/>
+        <line x1="430" y1="96" x2="496" y2="96" stroke="#c25646" stroke-width="1.8" marker-end="url(#cs)"/>
+        <text x="313" y="190" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Meta: primeiro choque em poucos minutos — o PAE define quem faz o quê e onde está o DEA.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A sobrevida depende de encurtar o intervalo colapso → desfibrilação; o PAE é o que garante isso na prática.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O <strong style="font-weight:600">tempo até a desfibrilação</strong> é o preditor mais forte de sobrevida na parada por fibrilação ventricular.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Commotio cordis</strong>: impacto precordial (bola, taco, cotovelo) numa janela vulnerável do ciclo cardíaco desencadeia FV em coração normal — tratamento é RCP + DEA imediatos.</li>
+        <li style="margin-bottom:0">Ter DEA no local e uma equipe treinada no PAE é <strong style="font-weight:600">prevenção terciária</strong> — a rede de segurança quando a triagem não capturou a doença.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">APP = detectar + orientar + documentar.</strong> Núcleo: história pessoal e familiar + exame físico ± ECG.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">MS é bimodal (~35 a):</strong> &lt;35 CMH/anomalia de coronária/DAVD/canalopatias/commotio; ≥35 DAC domina.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">AHA (14 elementos, sem ECG) × Itália (ECG obrigatório, Corrado).</strong> Trade-off sensibilidade × custo × falso-positivo.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">ECG:</strong> fisiológico (bradicardia, repolarização precoce, HVE isolada, BRD incompleto) × alerta (T invertida, infra ST, Q, BRE, QT, WPW, épsilon).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Bandeira vermelha:</strong> síncope AO esforço; sopro que aumenta com Valsalva (CMH); HF de MS &lt;50 anos.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Investigação por suspeita:</strong> ecocardio, ergometria, Holter, RM cardíaca, teste genético.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Prevenção terciária:</strong> PAE + DEA + RCP; o tempo até a desfibrilação decide a sobrevida.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Quando a triagem levanta uma suspeita, o exame que a coloca sob esforço controlado é o <strong style="font-weight:600">teste ergométrico</strong>. O <strong style="font-weight:600">M5</strong> detalha a ergometria — protocolos, respostas de FC/PA/ST e critérios de interrupção — a ferramenta de segunda linha citada aqui e o alicerce do TECP (M6).</p>
+    </aside>
+  </section>
+
+  <!-- ============ REVISÃO RÁPIDA / VÉSPERA ============ -->
+  <section data-screen-label="Revisão rápida" style="margin-top:34px;break-before:page">
+    <div style="background:#1c1c1a;color:#f6f6f4;padding:18px 20px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:#e0b050;margin-bottom:14px">Revisão rápida · véspera — só as mnemônicas</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 22px">
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">AHA — 14 pontos</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4"><strong style="font-weight:600;color:#fff">7 + 3 + 4</strong> = 7 história pessoal · 3 familiar · 4 exame físico. <em>Sem ECG de rotina.</em></p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">Exame físico — &ldquo;S-F-M-PA&rdquo;</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4"><strong style="font-weight:600;color:#fff">S</strong>opro (Valsalva) · <strong style="font-weight:600;color:#fff">F</strong>emorais (coarctação) · <strong style="font-weight:600;color:#fff">M</strong>arfan · <strong style="font-weight:600;color:#fff">PA</strong> braquial.</p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">Familiar — &ldquo;3 × 50&rdquo;</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4">Morte &lt; 50 · incapacidade &lt; 50 · cardiopatia hereditária conhecida.</p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">Políticas de ECG</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4"><strong style="font-weight:600;color:#fff">Europa/FIFA/UEFA/FA → ECG obrigatório</strong>; EUA (AHA) → só história+exame; Brasil → recomenda, sem mandato. Base: Vêneto (JAMA 2006, −89%).</p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">Genes por doença</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4"><strong style="font-weight:600;color:#fff">CMH → sarcômero</strong> (MYBPC3/MYH7) · <strong style="font-weight:600;color:#fff">DAVD → desmossomo</strong> (PKP2) · <strong style="font-weight:600;color:#fff">canal → KCN/SCN/RYR</strong> (RYR2 = CPVT, MS no esforço).</p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#8fb89a;margin-bottom:5px">ECG — alertas × adaptação</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.55;margin:0;color:#eceae4">Alerta: T invertida, Q patológica, BRE, QT longo/curto, WPW, Brugada, épsilon. Fisiológico: bradicardia, repolarização precoce, BRD incompleto.</p>
+        </div>
+      </div>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Um olhar antes da prova: se lembrar destes seis blocos, cobre o essencial do Módulo 4.</figcaption>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Corrado D, Basso C, Pavei A, et al. Trends in sudden cardiovascular death in young competitive athletes after implementation of a preparticipation screening program. <em>JAMA.</em> 2006;296(13):1593-1601. (Triagem italiana — Vêneto.)</li>
+      <li style="margin-bottom:8px">Malhotra A, Dhutia H, Finocchiaro G, et al. Outcomes of cardiac screening in adolescent soccer players. <em>N Engl J Med.</em> 2018;379(6):524-534. (Programa da The FA — 11.168 jogadores.)</li>
+      <li style="margin-bottom:8px">FIFA (F-MARC) — Pre-Competition Medical Assessment (PCMA); UEFA Medical Regulations, ed. 2024; SBC/SBMEE — <em>Atualização da Diretriz em Cardiologia do Esporte e do Exercício.</em> Arq Bras Cardiol. 2019. (Políticas de rastreamento por entidade.)</li>
+      <li style="margin-bottom:8px">Drezner JA, Sharma S, Baggish A, et al. International criteria for electrocardiographic interpretation in athletes. <em>Br J Sports Med / Eur Heart J.</em> 2017. (Critérios Internacionais de ECG.)</li>
+      <li style="margin-bottom:8px">Maron BJ, Levine BD, Washington RL, et al. <em>AHA/ACC Scientific Statement:</em> Eligibility and Disqualification Recommendations for Competitive Athletes — Preparticipation Screening (Task Force). <em>Circulation.</em> 2015.</li>
+      <li style="margin-bottom:8px">Pelliccia A, Sharma S, Gati S, et al. <em>2020 ESC Guidelines on sports cardiology and exercise in patients with cardiovascular disease.</em> Eur Heart J. 2021;42(1):17-96.</li>
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003. (Aplicações no esporte e na pediatria.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 4 — Avaliação pré-participação e morte súbita no esporte</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

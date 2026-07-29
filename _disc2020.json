@@ -1,0 +1,366 @@
+[
+ {
+  "n": 1,
+  "area": "Doping & AUT",
+  "aberta": true,
+  "stem": "Atleta de 53 anos, da modalidade Tiro Esportivo, hipertenso e diabético tipo II, é internado por Síndrome Coronariana Aguda com Supradesnível do Segmento ST. Submetido a Cineangiocoronariografia (CAT) de urgência (Delta T de 3 horas) e Angioplastia primária da artéria coronária descendente anterior. Apresenta ainda lesões de 60% na artéria coronária direita e 40% no ramo marginal esquerdo, não abordadas. Recebeu alta em uso de: Valsartana 320mg/dia; Anlodipino 5mg/dia; Bisoprolol 10mg 1x/dia; AAS 100mg/dia; Prasugrel 10mg/dia; Rosuvastatina 20mg/dia; Empaglifozina 25mg 1x/dia; Metformina XR 1.000mg/dia; Pantoprazol 20mg/dia. Considerando-se a possibilidade de controle antidopagem, pergunta-se: a) Qual(is) dos medicamentos acima faz(em) parte da Lista de Substâncias Proibidas da WADA atualmente em vigor? Qual(is) é(são) a(s) categoria(s)? b) Para qual(is) medicamento(s) você solicitaria uma AUT e qual seria a justificativa? c) Após 3 meses e observando uma HbA1c de 8,0%, qual seria a sua opção para ajuste do tratamento? Associar inibidor de DPP-4 e Pioglitazona ou iniciar Insulina Glargina? Justifique. d) Após 6 meses, é realizada uma Cintilografia de perfusão miocárdica de esforço, que mostra isquemia de parede inferior. Novo CAT não mostra lesões obstrutivas passíveis de tratamento intervencionista. Você decide associar Trimetazidina MR 35mg 12/12h. Qual é a sua providência, como médico assistente do atleta? Justifique.",
+  "stemHtml": "<p>Atleta de 53 anos, da modalidade Tiro Esportivo, hipertenso e diabético tipo II, é internado por Síndrome Coronariana Aguda com Supradesnível do Segmento ST. Submetido a Cineangiocoronariografia (CAT) de urgência (Delta T de 3 horas) e Angioplastia primária da artéria coronária descendente anterior. Apresenta ainda lesões de 60% na artéria coronária direita e 40% no ramo marginal esquerdo, não abordadas. Recebeu alta em uso de: Valsartana 320mg/dia; Anlodipino 5mg/dia; Bisoprolol 10mg 1x/dia; AAS 100mg/dia; Prasugrel 10mg/dia; Rosuvastatina 20mg/dia; Empaglifozina 25mg 1x/dia; Metformina XR 1.000mg/dia; Pantoprazol 20mg/dia. Considerando-se a possibilidade de controle antidopagem, pergunta-se:<br>a) Qual(is) dos medicamentos acima faz(em) parte da Lista de Substâncias Proibidas da WADA atualmente em vigor? Qual(is) é(são) a(s) categoria(s)?<br>b) Para qual(is) medicamento(s) você solicitaria uma AUT e qual seria a justificativa?<br>c) Após 3 meses e observando uma HbA1c de 8,0%, qual seria a sua opção para ajuste do tratamento? Associar inibidor de DPP-4 e Pioglitazona ou iniciar Insulina Glargina? Justifique.<br>d) Após 6 meses, é realizada uma Cintilografia de perfusão miocárdica de esforço, que mostra isquemia de parede inferior. Novo CAT não mostra lesões obstrutivas passíveis de tratamento intervencionista. Você decide associar Trimetazidina MR 35mg 12/12h. Qual é a sua providência, como médico assistente do atleta? Justifique.</p>",
+  "resposta": "<p><b>a)</b> Bisoprolol – P1 Betabloqueador</p><p><b>b)</b> Bisoprolol – proibido para a modalidade Tiro; justificativa: reduz mortalidade pós-IAM, não havendo outra classe terapêutica alternativa para obter este resultado</p><p><b>c)</b> São possíveis duas respostas: associar Inibidor DPP-4 e glitazona, pois a Insulina é substância proibida; ou optar pela Insulina, mas tendo que solicitar AUT e justificar essa opção (em princípio infactível, pois não foram esgotadas outras opções terapêuticas – há possibilidades remotas da Comissão de AUT da ABCD autorizar)</p><p><b>d)</b> Solicitar AUT para Trimetazidina, pois é substância proibida – Categoria S4</p>",
+  "introHtml": "<p>Atleta de 53 anos, da modalidade Tiro Esportivo, hipertenso e diabético tipo II, é internado por Síndrome Coronariana Aguda com Supradesnível do Segmento ST. Submetido a Cineangiocoronariografia (CAT) de urgência (Delta T de 3 horas) e Angioplastia primária da artéria coronária descendente anterior. Apresenta ainda lesões de 60% na artéria coronária direita e 40% no ramo marginal esquerdo, não abordadas. Recebeu alta em uso de: Valsartana 320mg/dia; Anlodipino 5mg/dia; Bisoprolol 10mg 1x/dia; AAS 100mg/dia; Prasugrel 10mg/dia; Rosuvastatina 20mg/dia; Empaglifozina 25mg 1x/dia; Metformina XR 1.000mg/dia; Pantoprazol 20mg/dia. Considerando-se a possibilidade de controle antidopagem, pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual(is) dos medicamentos acima faz(em) parte da Lista de Substâncias Proibidas da WADA atualmente em vigor? Qual(is) é(são) a(s) categoria(s)?",
+    "r": "<p>Bisoprolol – P1 Betabloqueador</p>"
+   },
+   {
+    "l": "b",
+    "t": "Para qual(is) medicamento(s) você solicitaria uma AUT e qual seria a justificativa?",
+    "r": "<p>Bisoprolol – proibido para a modalidade Tiro; justificativa: reduz mortalidade pós-IAM, não havendo outra classe terapêutica alternativa para obter este resultado</p>"
+   },
+   {
+    "l": "c",
+    "t": "Após 3 meses e observando uma HbA1c de 8,0%, qual seria a sua opção para ajuste do tratamento? Associar inibidor de DPP-4 e Pioglitazona ou iniciar Insulina Glargina? Justifique.",
+    "r": "<p>São possíveis duas respostas: associar Inibidor DPP-4 e glitazona, pois a Insulina é substância proibida; ou optar pela Insulina, mas tendo que solicitar AUT e justificar essa opção (em princípio infactível, pois não foram esgotadas outras opções terapêuticas – há possibilidades remotas da Comissão de AUT da ABCD autorizar)</p>"
+   },
+   {
+    "l": "d",
+    "t": "Após 6 meses, é realizada uma Cintilografia de perfusão miocárdica de esforço, que mostra isquemia de parede inferior. Novo CAT não mostra lesões obstrutivas passíveis de tratamento intervencionista. Você decide associar Trimetazidina MR 35mg 12/12h. Qual é a sua providência, como médico assistente do atleta? Justifique.",
+    "r": "<p>Solicitar AUT para Trimetazidina, pois é substância proibida – Categoria S4</p>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Morte súbita & ECG do atleta",
+  "aberta": true,
+  "stem": "Um atleta de futebol de 23 anos, previamente assintomático, após um episódio de síncope durante um treino, realiza o ECG em anexo. Pergunta-se: a) Qual é a sua principal hipótese diagnóstica? b) Que exames cardiológicos adicionais você solicitaria na investigação? c) Que alterações patológicas esperaria encontrar nesses exames? d) Em se confirmando a sua hipótese diagnóstica principal, qual seria a sua conduta quanto ao retorno do atleta à prática de esportes?",
+  "stemHtml": "<p>Um atleta de futebol de 23 anos, previamente assintomático, após um episódio de síncope durante um treino, realiza o ECG em anexo. Pergunta-se:<br>a) Qual é a sua principal hipótese diagnóstica?<br>b) Que exames cardiológicos adicionais você solicitaria na investigação?<br>c) Que alterações patológicas esperaria encontrar nesses exames?<br>d) Em se confirmando a sua hipótese diagnóstica principal, qual seria a sua conduta quanto ao retorno do atleta à prática de esportes?</p>",
+  "resposta": "<p><b>a)</b> Cardiomiopatia hipertrófica</p><p><b>b)</b> Ecodopplercardiograma e RM cardíaca. Opcionais: Holter; Teste de Esforço</p><p><b>c)</b> Eco – hipertrofia septal assimétrica importante; RM cardíaca – presença de realce tardio com padrão não coronariano (fibrose); Holter: arritmias ventriculares frequentes; Teste de Esforço: idem</p><p><b>d)</b> Afastamento da modalidade futebol, eventualmente redirecionando o atleta para as modalidades da categoria I-A (Conferência de Bethesda)</p>",
+  "introHtml": "<p>Um atleta de futebol de 23 anos, previamente assintomático, após um episódio de síncope durante um treino, realiza o ECG em anexo. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual é a sua principal hipótese diagnóstica?",
+    "r": "<p>Cardiomiopatia hipertrófica</p>"
+   },
+   {
+    "l": "b",
+    "t": "Que exames cardiológicos adicionais você solicitaria na investigação?",
+    "r": "<p>Ecodopplercardiograma e RM cardíaca. Opcionais: Holter; Teste de Esforço</p>"
+   },
+   {
+    "l": "c",
+    "t": "Que alterações patológicas esperaria encontrar nesses exames?",
+    "r": "<p>Eco – hipertrofia septal assimétrica importante; RM cardíaca – presença de realce tardio com padrão não coronariano (fibrose); Holter: arritmias ventriculares frequentes; Teste de Esforço: idem</p>"
+   },
+   {
+    "l": "d",
+    "t": "Em se confirmando a sua hipótese diagnóstica principal, qual seria a sua conduta quanto ao retorno do atleta à prática de esportes?",
+    "r": "<p>Afastamento da modalidade futebol, eventualmente redirecionando o atleta para as modalidades da categoria I-A (Conferência de Bethesda)</p>"
+   }
+  ],
+  "figs": [
+   "img/ecg-2020q2-cmh.webp"
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Reabilitação cardíaca & zona isquêmica",
+  "aberta": true,
+  "stem": "Um paciente de 76 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica, cujo último CAT (há um ano) mostra DAC grave e difusa e sem possibilidade de tratamento intervencionista, é submetido a Cintilografia de perfusão miocárdica de esforço, com angina ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se: a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? b) Associaria ou não exercícios de fortalecimento muscular? Justifique. c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica? d) O treinamento em zona isquêmica poderia trazer benefícios adicionais com segurança?",
+  "stemHtml": "<p>Um paciente de 76 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica, cujo último CAT (há um ano) mostra DAC grave e difusa e sem possibilidade de tratamento intervencionista, é submetido a Cintilografia de perfusão miocárdica de esforço, com angina ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se:<br>a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade?<br>b) Associaria ou não exercícios de fortalecimento muscular? Justifique.<br>c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?<br>d) O treinamento em zona isquêmica poderia trazer benefícios adicionais com segurança?</p>",
+  "resposta": "<p><b>a)</b> Treinamento aeróbico abaixo da frequência de 125bpm – menos 10 a 15 batimentos ou 10 a 20% a menos. A princípio o treinamento deve ser contínuo pela aptidão física e idade, mas podendo também ser intervalado. O treinamento em zona isquêmica é uma ótima opção, mas depende de supervisão médica, e de um grupo com experiência nessa ação.</p><p><b>b)</b> Sim. Prepara o indivíduo para executar melhor as atividades aeróbicas, diminui o risco de lesões mio-osteoarticulares, parece ter efeito na vasculatura periférica, melhorando a reatividade vascular</p><p><b>c)</b> O pior dos cenários é não praticar atividade. Se não tiver acesso a uma Reabilitação Cardíaca formal prescreveria exercícios extramuros sem problemas. Geralmente é o que ocorre, pois a disponibilidade de Serviços de RC supervisionados é muito pequena. Se puder fazer em um centro supervisionado seria melhor, pois seria possível fazer também treinamento em zona isquêmica. Muito importante no caso de fazer exercícios extramuros, receber orientações sobre medidas de segurança (piora da dor, cansaço desproporcional entre outros), e procurar seu MA nesse caso.</p><p><b>d)</b> Sim, desde que seja orientado por uma equipe treinada e experiente, com supervisão médica. Pode trazer mudanças estruturais no coração como: melhora da circulação colateral, diminuição da apoptose, formação de neovascularização, estabilidade da doença aterosclerótica, remodelamento ventricular positivo, incremento da reatividade vascular. Consegue-se aumentar o limiar isquêmico. É seguro desde que seja realizado em ambiente controlado, por pessoas experientes, mantendo dor fraca. O treinamento deve ser feito com monitor de ECG durante as atividades aeróbicas. É seguro, não aumentando o risco de arritmias, disfunção ventricular, parada cardíaca, ou outra complicação grave. A prova funcional realizada antes do ingresso no programa pode ajudar a identificar os casos especiais de maior risco, como por exemplo, arritmia complexa durante a dor anginosa.</p>",
+  "introHtml": "<p>Um paciente de 76 anos, fisicamente ativo, hipertenso e coronariopata, previamente submetido a cirurgia de revascularização miocárdica, cujo último CAT (há um ano) mostra DAC grave e difusa e sem possibilidade de tratamento intervencionista, é submetido a Cintilografia de perfusão miocárdica de esforço, com angina ao esforço (a partir de 7 METs, com FC de 125bpm), sem arritmias e com defeito de perfusão reversível de parede anterior de leve intensidade, com CF de 9 METs. O tratamento clínico está plenamente otimizado, não havendo margem para ajustes. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade?",
+    "r": "<p>Treinamento aeróbico abaixo da frequência de 125bpm – menos 10 a 15 batimentos ou 10 a 20% a menos. A princípio o treinamento deve ser contínuo pela aptidão física e idade, mas podendo também ser intervalado. O treinamento em zona isquêmica é uma ótima opção, mas depende de supervisão médica, e de um grupo com experiência nessa ação.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Associaria ou não exercícios de fortalecimento muscular? Justifique.",
+    "r": "<p>Sim. Prepara o indivíduo para executar melhor as atividades aeróbicas, diminui o risco de lesões mio-osteoarticulares, parece ter efeito na vasculatura periférica, melhorando a reatividade vascular</p>"
+   },
+   {
+    "l": "c",
+    "t": "Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?",
+    "r": "<p>O pior dos cenários é não praticar atividade. Se não tiver acesso a uma Reabilitação Cardíaca formal prescreveria exercícios extramuros sem problemas. Geralmente é o que ocorre, pois a disponibilidade de Serviços de RC supervisionados é muito pequena. Se puder fazer em um centro supervisionado seria melhor, pois seria possível fazer também treinamento em zona isquêmica. Muito importante no caso de fazer exercícios extramuros, receber orientações sobre medidas de segurança (piora da dor, cansaço desproporcional entre outros), e procurar seu MA nesse caso.</p>"
+   },
+   {
+    "l": "d",
+    "t": "O treinamento em zona isquêmica poderia trazer benefícios adicionais com segurança?",
+    "r": "<p>Sim, desde que seja orientado por uma equipe treinada e experiente, com supervisão médica. Pode trazer mudanças estruturais no coração como: melhora da circulação colateral, diminuição da apoptose, formação de neovascularização, estabilidade da doença aterosclerótica, remodelamento ventricular positivo, incremento da reatividade vascular. Consegue-se aumentar o limiar isquêmico. É seguro desde que seja realizado em ambiente controlado, por pessoas experientes, mantendo dor fraca. O treinamento deve ser feito com monitor de ECG durante as atividades aeróbicas. É seguro, não aumentando o risco de arritmias, disfunção ventricular, parada cardíaca, ou outra complicação grave. A prova funcional realizada antes do ingresso no programa pode ajudar a identificar os casos especiais de maior risco, como por exemplo, arritmia complexa durante a dor anginosa.</p>"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "area": "Emergências · TCE/cervical",
+  "aberta": true,
+  "stem": "Atleta de esporte de contato tem trauma craniano ;choque de ͞cabeça com cabeça͟Ϳ e permanece desorientado por aproximadamente 30 segundos. Em seguida, encontra-se orientado e com dor no pescoço, acompanhada por queixa de parestesia nos pés. Pergunta-se: a) Qual é a conduta inicial de atendimento? b) Se estiver de capacete, tira ou não? c) Como será a sua avaliação neurológica? d) Considerando pleno acesso a qualquer forma de investigação, qual exame de imagem será o mais adequado?",
+  "stemHtml": "<p>Atleta de esporte de contato tem trauma craniano ;choque de ͞cabeça com cabeça͟Ϳ e permanece desorientado por aproximadamente 30 segundos. Em seguida, encontra-se orientado e com dor no pescoço, acompanhada por queixa de parestesia nos pés. Pergunta-se:<br>a) Qual é a conduta inicial de atendimento?<br>b) Se estiver de capacete, tira ou não?<br>c) Como será a sua avaliação neurológica?<br>d) Considerando pleno acesso a qualquer forma de investigação, qual exame de imagem será o mais adequado?</p>",
+  "resposta": "<p><b>a)</b> Avaliar a necessidade e aplicar o A, B, C, D, E – A (air); B (breath); C (circulação); D (disability); E (exposure) Avaliar o grau de orientação do atleta com as perguntas de orientação no espaço e no tempo. Importante a imobilização da cervical e a forma de colocar o colar. É importante a colocação do colar porque sempre que atendemos um TCE e existe dor cervical, há uma fratura cervical até prova em contrário.</p><p><b>b)</b> Sim. Retirar o capacete com a técnica da &quot;pegada do colar&quot;.</p><p><b>c)</b> Pode-se aplicar o SCAT5 Avaliação neurológica de acordo com os dermátomos (pedir para movimentar os dedos das mãos e o polegar, os dedos dos pés e o hálux). Realizar testes mesmo com o atleta imobilizado de sensibilidade nos membros inferiores e superiores (mesmo não sabendo os dermátomos deve saber que a comparação com o lado contralateral pode indicar lesão medular)</p><p><b>d)</b> Pode ser um RX porém uma TC de coluna cervical é o ideal. A RM cerebral é necessária.</p>",
+  "introHtml": "<p>Atleta de esporte de contato tem trauma craniano ;choque de ͞cabeça com cabeça͟Ϳ e permanece desorientado por aproximadamente 30 segundos. Em seguida, encontra-se orientado e com dor no pescoço, acompanhada por queixa de parestesia nos pés. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual é a conduta inicial de atendimento?",
+    "r": "<p>Avaliar a necessidade e aplicar o A, B, C, D, E – A (air); B (breath); C (circulação); D (disability); E (exposure) Avaliar o grau de orientação do atleta com as perguntas de orientação no espaço e no tempo. Importante a imobilização da cervical e a forma de colocar o colar. É importante a colocação do colar porque sempre que atendemos um TCE e existe dor cervical, há uma fratura cervical até prova em contrário.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Se estiver de capacete, tira ou não?",
+    "r": "<p>Sim. Retirar o capacete com a técnica da &quot;pegada do colar&quot;.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Como será a sua avaliação neurológica?",
+    "r": "<p>Pode-se aplicar o SCAT5 Avaliação neurológica de acordo com os dermátomos (pedir para movimentar os dedos das mãos e o polegar, os dedos dos pés e o hálux). Realizar testes mesmo com o atleta imobilizado de sensibilidade nos membros inferiores e superiores (mesmo não sabendo os dermátomos deve saber que a comparação com o lado contralateral pode indicar lesão medular)</p>"
+   },
+   {
+    "l": "d",
+    "t": "Considerando pleno acesso a qualquer forma de investigação, qual exame de imagem será o mais adequado?",
+    "r": "<p>Pode ser um RX porém uma TC de coluna cervical é o ideal. A RM cerebral é necessária.</p>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Emergências · afogamento",
+  "aberta": true,
+  "stem": "Você é o médico responsável pelos atendimentos de uma prova de maratona aquática. Os Bombeiros foram acionados para fazer o resgate de um dos competidores em alto mar. Checaram o Nível de Consciência (no momento está conscienteͿ e trouxeram até a ͞Área seca͕͟ onde você já estava esperando o competidor para realizar o atendimento. Pergunta-se: a) Quais são as suas providências iniciais? b) Após as medidas iniciais, você classificou o competidor como ͞Afogamento grau ϰ͘͟ Descreva objetivamente a situação encontrada quanto à responsividade; quanto à presença ou não de tosse; de espuma saindo pelo nariz e boca; e de pulso radial. c) Com base na classificação do grau de afogamento, quais seriam as próximas providências? d) Após os procedimentos anteriores, qual é o próximo passo?",
+  "stemHtml": "<p>Você é o médico responsável pelos atendimentos de uma prova de maratona aquática. Os Bombeiros foram acionados para fazer o resgate de um dos competidores em alto mar. Checaram o Nível de Consciência (no momento está conscienteͿ e trouxeram até a ͞Área seca͕͟ onde você já estava esperando o competidor para realizar o atendimento. Pergunta-se:<br>a) Quais são as suas providências iniciais?<br>b) Após as medidas iniciais, você classificou o competidor como ͞Afogamento grau ϰ͘͟ Descreva objetivamente a situação encontrada quanto à responsividade; quanto à presença ou não de tosse; de espuma saindo pelo nariz e boca; e de pulso radial.<br>c) Com base na classificação do grau de afogamento, quais seriam as próximas providências?<br>d) Após os procedimentos anteriores, qual é o próximo passo?</p>",
+  "resposta": "<p><b>a)</b> Posicione a cabeça do competidor no mesmo nível do tronco, não tente retirar a água do pulmão; isto aumenta a ocorrência de vômitos e retarda o início da ventilação e oxigenação. Se posicione de costas para o mar, com a cabeça do competidor voltada para o lado esquerdo, facilitando as manobras de primeiros socorros.</p><p><b>b)</b> Paciente segue responsivo (ainda consciente); Paciente não tosse; com grande quantidade de espuma saindo pela boca e nariz; pulso radial ausente</p><p><b>c)</b> Ofertar oxigênio via máscara facial de alto fluxo, a 15 litros/min; observe a respiração, pois pode ocorrer parada respiratória; coloque-o em decúbito lateral, sobre o lado direito.</p><p><b>d)</b> Remoção de Ambulância até o Hospital e internação em UTI.</p>",
+  "introHtml": "<p>Você é o médico responsável pelos atendimentos de uma prova de maratona aquática. Os Bombeiros foram acionados para fazer o resgate de um dos competidores em alto mar. Checaram o Nível de Consciência (no momento está conscienteͿ e trouxeram até a ͞Área seca͕͟ onde você já estava esperando o competidor para realizar o atendimento. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são as suas providências iniciais?",
+    "r": "<p>Posicione a cabeça do competidor no mesmo nível do tronco, não tente retirar a água do pulmão; isto aumenta a ocorrência de vômitos e retarda o início da ventilação e oxigenação. Se posicione de costas para o mar, com a cabeça do competidor voltada para o lado esquerdo, facilitando as manobras de primeiros socorros.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Após as medidas iniciais, você classificou o competidor como ͞Afogamento grau ϰ͘͟ Descreva objetivamente a situação encontrada quanto à responsividade; quanto à presença ou não de tosse; de espuma saindo pelo nariz e boca; e de pulso radial.",
+    "r": "<p>Paciente segue responsivo (ainda consciente); Paciente não tosse; com grande quantidade de espuma saindo pela boca e nariz; pulso radial ausente</p>"
+   },
+   {
+    "l": "c",
+    "t": "Com base na classificação do grau de afogamento, quais seriam as próximas providências?",
+    "r": "<p>Ofertar oxigênio via máscara facial de alto fluxo, a 15 litros/min; observe a respiração, pois pode ocorrer parada respiratória; coloque-o em decúbito lateral, sobre o lado direito.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Após os procedimentos anteriores, qual é o próximo passo?",
+    "r": "<p>Remoção de Ambulância até o Hospital e internação em UTI.</p>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Fisiologia · VO₂ e mortalidade",
+  "aberta": true,
+  "stem": "Considerando os benefícios clínicos da prática regular do exercício físico, estabeleça e explique sucintamente a relação entre: a) VO2 máximo e mortalidade geral b) Gasto energético semanal acumulado e mortalidade geral c) Prática regular de exercícios aeróbicos e função endotelial d) Prática regular de exercícios aeróbicos e modulação do sistema nervoso autônomo sobre o coração",
+  "stemHtml": "<p>Considerando os benefícios clínicos da prática regular do exercício físico, estabeleça e explique sucintamente a relação entre:<br>a) VO2 máximo e mortalidade geral<br>b) Gasto energético semanal acumulado e mortalidade geral<br>c) Prática regular de exercícios aeróbicos e função endotelial<br>d) Prática regular de exercícios aeróbicos e modulação do sistema nervoso autônomo sobre o coração</p>",
+  "resposta": "<p><b>a)</b> Estudos epidemiológicos mostram uma associação entre o aumento do VO2 máximo e a redução da mortalidade geral</p><p><b>b)</b> Estudos epidemiológicos mostram uma associação entre um gasto energético semanal igual ou superior a 2.000kcal (pode-se citar o exemplo do estudo clássico do Prof. Paffenbarger, mas basta estabelecer a associação) e a redução da mortalidade geral</p><p><b>c)</b> A prática regular de exercícios aeróbicos aumenta a produção de óxido nítrico, melhorando a função endotelial</p><p><b>d)</b> A prática regular de exercícios aeróbicos aumenta o tônus vagal cardíaco e reduz o tônus simpático, com efeito anti-arrítmico</p>",
+  "introHtml": "<p>Considerando os benefícios clínicos da prática regular do exercício físico, estabeleça e explique sucintamente a relação entre:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "VO2 máximo e mortalidade geral",
+    "r": "<p>Estudos epidemiológicos mostram uma associação entre o aumento do VO2 máximo e a redução da mortalidade geral</p>"
+   },
+   {
+    "l": "b",
+    "t": "Gasto energético semanal acumulado e mortalidade geral",
+    "r": "<p>Estudos epidemiológicos mostram uma associação entre um gasto energético semanal igual ou superior a 2.000kcal (pode-se citar o exemplo do estudo clássico do Prof. Paffenbarger, mas basta estabelecer a associação) e a redução da mortalidade geral</p>"
+   },
+   {
+    "l": "c",
+    "t": "Prática regular de exercícios aeróbicos e função endotelial",
+    "r": "<p>A prática regular de exercícios aeróbicos aumenta a produção de óxido nítrico, melhorando a função endotelial</p>"
+   },
+   {
+    "l": "d",
+    "t": "Prática regular de exercícios aeróbicos e modulação do sistema nervoso autônomo sobre o coração",
+    "r": "<p>A prática regular de exercícios aeróbicos aumenta o tônus vagal cardíaco e reduz o tônus simpático, com efeito anti-arrítmico</p>"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "area": "Ergoespirometria · isquemia",
+  "aberta": true,
+  "stem": "LPRA, 65 anos, tenista. Joga 90 minutos (simples e duplas) 5 vezes por semana. Procurou Serviço de Medicina do Exercício e do Esporte para APP. Assintomático. Apresentou exame físico sem particularidades, PA: 130x94mmHg, LDL 168, Glicemia de jejum 88, HbA1c 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em cicloergômetro, com ECG em repouso e ao esforço normais. Os gráficos de outras respostas ao esforço são apresentados em anexo. Baseado na análise destes resultados, responda: a) As respostas de Pulso de O2 e Delta VO2/Delta W estão normais? b) Em função do ECG ser normal, o atleta está liberado para continuar sua prática esportiva? c) Baseado nas curvas abaixo, qual seria sua hipótese diagnóstica? d) Se este teste fosse realizado em esteira ergométrica, qual das curvas abaixo não estaria disponível para a interpretação do teste?",
+  "stemHtml": "<p>LPRA, 65 anos, tenista. Joga 90 minutos (simples e duplas) 5 vezes por semana. Procurou Serviço de Medicina do Exercício e do Esporte para APP. Assintomático. Apresentou exame físico sem particularidades, PA: 130x94mmHg, LDL 168, Glicemia de jejum 88, HbA1c 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em cicloergômetro, com ECG em repouso e ao esforço normais. Os gráficos de outras respostas ao esforço são apresentados em anexo. Baseado na análise destes resultados, responda:<br>a) As respostas de Pulso de O2 e Delta VO2/Delta W estão normais?<br>b) Em função do ECG ser normal, o atleta está liberado para continuar sua prática esportiva?<br>c) Baseado nas curvas abaixo, qual seria sua hipótese diagnóstica?<br>d) Se este teste fosse realizado em esteira ergométrica, qual das curvas abaixo não estaria disponível para a interpretação do teste?</p>",
+  "resposta": "<p><b>a)</b> Estão anormais. Curva de pulso descendente e Delta VO2/Delta W com platô.</p><p><b>b)</b> O atleta necessita de investigação adicional antes de ser liberado.</p><p><b>c)</b> Hipótese - isquemia miocárdica induzida por esforço. Falso negativo eletrocardiográfico.</p><p><b>d)</b> Delta VO2/Delta W.</p>",
+  "introHtml": "<p>LPRA, 65 anos, tenista. Joga 90 minutos (simples e duplas) 5 vezes por semana. Procurou Serviço de Medicina do Exercício e do Esporte para APP. Assintomático. Apresentou exame físico sem particularidades, PA: 130x94mmHg, LDL 168, Glicemia de jejum 88, HbA1c 5,1. Foi submetido a um Teste Cardiopulmonar de Exercício em cicloergômetro, com ECG em repouso e ao esforço normais. Os gráficos de outras respostas ao esforço são apresentados em anexo. Baseado na análise destes resultados, responda:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "As respostas de Pulso de O2 e Delta VO2/Delta W estão normais?",
+    "r": "<p>Estão anormais. Curva de pulso descendente e Delta VO2/Delta W com platô.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Em função do ECG ser normal, o atleta está liberado para continuar sua prática esportiva?",
+    "r": "<p>O atleta necessita de investigação adicional antes de ser liberado.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Baseado nas curvas abaixo, qual seria sua hipótese diagnóstica?",
+    "r": "<p>Hipótese - isquemia miocárdica induzida por esforço. Falso negativo eletrocardiográfico.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Se este teste fosse realizado em esteira ergométrica, qual das curvas abaixo não estaria disponível para a interpretação do teste?",
+    "r": "<p>Delta VO2/Delta W.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-7-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.7</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> pulso de O₂ de 5 indivíduos (curva achatada = disfunção/isquemia)<br><b>Legenda original do livro:</b> <i>Values of V̇O2, heart rate, and O2 pulse for five individuals during incremental cycle ergometer tests. For clarity, the resting, unloaded pedaling, and recovery data are not shown. A: Isopleths for O2 pulse at 5, 10, 15, and 20 mL per beat. The three large solid circles are maximal exercise target values (each of which depends on each patient’s age, gender, size, activity level, and exercise mode) and are labeled A for patients 1 and 5, B for patients 2 and 3, and C for patient 4. The responses for patients 1 and 2 are normal.</i>"
+   },
+   {
+    "src": "img/wass-4-5.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.5</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> relação VO₂–carga: posição, inclinação e linearidade<br><b>Legenda original do livro:</b> <i>Position displacement (A), slope (B), and linearity (C) of the V̇O2–work rate relationship. Obesity displaces the V̇O2–work rate relationship upward, but the slope is unchanged (A). A decreased slope of the V̇O2–work rate relationship (B) reflects inadequate O2 availability to the exercising muscles, such as when peripheral blood flow is impaired. The linearity of the V̇O2–work rate relationship (C) can be altered in patients with cardiovascular diseases (slope becomes more shallow) because of impaired O 2 flow to the exercising muscles, or in very fit people (slope becomes steeper; see text).</i>"
+   },
+   {
+    "src": "img/wass-8-3.png",
+    "cap": "📖 Wasserman · <b>Fig. 8.3</b> (Cap. 8 · pp. 181–193) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> fluxograma: VO₂ pico baixo com AT normal → isquemia miocárdica<br><b>Legenda original do livro:</b> <i>Flowchart 3 for conditions in which peak V̇O2 is low but the anaerobic threshold (AT) is normal. If the supporting measurements do not fit well, try a closely related branch point leading to a different diagnosis in which the supporting measurements fit better.</i>"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "area": "Ortopedia · fratura/vascular",
+  "aberta": true,
+  "stem": "Você está como médico em um evento de basquetebol e se depara com a seguinte situação: Um dos atletas, em um contato com um atleta do time oponente, sofreu queda ao solo queixando-se de fortes dores na perna esquerda, sendo que, deitado no chão, grita para ninguém tocar em sua perna. No atendimento, você nota deformidade e aumento brusco do volume da perna. Na mobilização da perna, há crepitação no 1/3 médio. Os pulsos periféricos (a. ttíbial posterior e a. dorsal do pé) não estão palpáveis e o enchimento capilar está lento quando comparado com o outro pé. Diante desta situação: a) Qual é o diagnóstico? b) É necessário imobilizar? Em caso afirmativo, como? c) Qual é a urgência em levar o atleta para atendimento hospitalar? d) Que exames você consideraria fundamentais na avaliação hospitalar do atleta?",
+  "stemHtml": "<p>Você está como médico em um evento de basquetebol e se depara com a seguinte situação: Um dos atletas, em um contato com um atleta do time oponente, sofreu queda ao solo queixando-se de fortes dores na perna esquerda, sendo que, deitado no chão, grita para ninguém tocar em sua perna. No atendimento, você nota deformidade e aumento brusco do volume da perna. Na mobilização da perna, há crepitação no 1/3 médio. Os pulsos periféricos (a. ttíbial posterior e a. dorsal do pé) não estão palpáveis e o enchimento capilar está lento quando comparado com o outro pé. Diante desta situação:<br>a) Qual é o diagnóstico?<br>b) É necessário imobilizar? Em caso afirmativo, como?<br>c) Qual é a urgência em levar o atleta para atendimento hospitalar?<br>d) Que exames você consideraria fundamentais na avaliação hospitalar do atleta?</p>",
+  "resposta": "<p><b>a)</b> Diagnóstico: fratura da ttíbia, possivelmente da fibula também, com lesão vascular.</p><p><b>b)</b> Sim, deve-se fazer imobilizacão, principalmente para não agravar a lesão vascular no transporte. De preferência com brace pela praticidade na colocação, ou com tala gessada. É importante deixar os dedos de fora da imobilização para controle periódico da perfusão periférica.</p><p><b>c)</b> Fraturas com lesão vascular SEMPRE são emergências. Para evitar necrose tecidual e minimizar a perda de volume do paciente.</p><p><b>d)</b> Um RX sempre é necessário em caso de fratura ou suspeita desta. Doppler arterial ou arteriografia são mandatórios neste caso.</p>",
+  "introHtml": "<p>Você está como médico em um evento de basquetebol e se depara com a seguinte situação: Um dos atletas, em um contato com um atleta do time oponente, sofreu queda ao solo queixando-se de fortes dores na perna esquerda, sendo que, deitado no chão, grita para ninguém tocar em sua perna. No atendimento, você nota deformidade e aumento brusco do volume da perna. Na mobilização da perna, há crepitação no 1/3 médio. Os pulsos periféricos (a. ttíbial posterior e a. dorsal do pé) não estão palpáveis e o enchimento capilar está lento quando comparado com o outro pé. Diante desta situação:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual é o diagnóstico?",
+    "r": "<p>Diagnóstico: fratura da ttíbia, possivelmente da fibula também, com lesão vascular.</p>"
+   },
+   {
+    "l": "b",
+    "t": "É necessário imobilizar? Em caso afirmativo, como?",
+    "r": "<p>Sim, deve-se fazer imobilizacão, principalmente para não agravar a lesão vascular no transporte. De preferência com brace pela praticidade na colocação, ou com tala gessada. É importante deixar os dedos de fora da imobilização para controle periódico da perfusão periférica.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Qual é a urgência em levar o atleta para atendimento hospitalar?",
+    "r": "<p>Fraturas com lesão vascular SEMPRE são emergências. Para evitar necrose tecidual e minimizar a perda de volume do paciente.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Que exames você consideraria fundamentais na avaliação hospitalar do atleta?",
+    "r": "<p>Um RX sempre é necessário em caso de fratura ou suspeita desta. Doppler arterial ou arteriografia são mandatórios neste caso.</p>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Bioenergética · vias do ATP",
+  "aberta": true,
+  "stem": "Quanto às vias de ressíntese de ATP (Anaeróbia alática, anaeróbia lática [glicolítica] e aeróbia): a) Compare-as em termos de velocidade de produção de energia (moles de ATP / minuto) b) Comente sobre o fator limitador principal para cada uma dessas vias c) Dê o tempo aproximado de duração de um esforço máximo, no qual haja o predomínio de cada uma dessas vias em relação às demais d) Dê dois exemplos de provas olímpicas nas quais haja o predomínio de cada uma dessas vias",
+  "stemHtml": "<p>Quanto às vias de ressíntese de ATP (Anaeróbia alática, anaeróbia lática [glicolítica] e aeróbia):<br>a) Compare-as em termos de velocidade de produção de energia (moles de ATP / minuto)<br>b) Comente sobre o fator limitador principal para cada uma dessas vias<br>c) Dê o tempo aproximado de duração de um esforço máximo, no qual haja o predomínio de cada uma dessas vias em relação às demais<br>d) Dê dois exemplos de provas olímpicas nas quais haja o predomínio de cada uma dessas vias</p>",
+  "resposta": "<p><b>a)</b> Da mais rápida para a mais lenta: Anaeróbia alática (AA), Anaeróbia lática (AL) e Aeróbia (A)</p><p><b>b)</b> AA: quantidade de substrato (ATP-Fosfocreatina); AL: queda do pH no interior da fibra muscular, o que reduz a atividade da Fosfofrutoquinase, enzima-chave na glicólise; A: capacidade oxidativa</p><p><b>c)</b> AA: 10 a 15 segundos; AL: 30 segundos a 2 minutos; A: &gt; 2 a 3 minutos</p><p><b>d)</b> AA: exemplos – 100m no atletismo, saltos e arremessos, qualquer outra prova com duração de até 10 a 15 segundos; AL: exemplos – 400 e 800m no atletismo, 100 e 200m na natação, quilômetro contra o relógio (ciclismo), qualquer outra prova intensa com duração entre 30 segundos e 2 a 3 minutos; A: exemplos – 5.000 e 10.000 no atletismo, 800 e 1.500m na natação; triatlo e ciclismo de estrada, ou qualquer outro exemplo compatível</p>",
+  "introHtml": "<p>Quanto às vias de ressíntese de ATP (Anaeróbia alática, anaeróbia lática [glicolítica] e aeróbia):</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Compare-as em termos de velocidade de produção de energia (moles de ATP / minuto)",
+    "r": "<p>Da mais rápida para a mais lenta: Anaeróbia alática (AA), Anaeróbia lática (AL) e Aeróbia (A)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Comente sobre o fator limitador principal para cada uma dessas vias",
+    "r": "<p>AA: quantidade de substrato (ATP-Fosfocreatina); AL: queda do pH no interior da fibra muscular, o que reduz a atividade da Fosfofrutoquinase, enzima-chave na glicólise; A: capacidade oxidativa</p>"
+   },
+   {
+    "l": "c",
+    "t": "Dê o tempo aproximado de duração de um esforço máximo, no qual haja o predomínio de cada uma dessas vias em relação às demais",
+    "r": "<p>AA: 10 a 15 segundos; AL: 30 segundos a 2 minutos; A: &gt; 2 a 3 minutos</p>"
+   },
+   {
+    "l": "d",
+    "t": "Dê dois exemplos de provas olímpicas nas quais haja o predomínio de cada uma dessas vias",
+    "r": "<p>AA: exemplos – 100m no atletismo, saltos e arremessos, qualquer outra prova com duração de até 10 a 15 segundos; AL: exemplos – 400 e 800m no atletismo, 100 e 200m na natação, quilômetro contra o relógio (ciclismo), qualquer outra prova intensa com duração entre 30 segundos e 2 a 3 minutos; A: exemplos – 5.000 e 10.000 no atletismo, 800 e 1.500m na natação; triatlo e ciclismo de estrada, ou qualquer outro exemplo compatível</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-5-7.png",
+    "cap": "📖 McArdle · <b>Fig. 5.7</b> (p. 162)",
+    "capFull": "<b>O que a figura mostra:</b> ATP como moeda energética de todo trabalho biológico<br><b>Legenda original do livro:</b> <i>Adenosine triphosphate (ATP) represents the energy currency that powers all forms of biologic work. anaerobic energy resources invariably provides the energy to perform these relatively short-duration activities. Adenosine Triphosphate: A Limited Currency A limited quantity of ATP serves as the energy currency for all cells. In fact, at any one time, the body stores only 80 to 100 g (3.5 oz) of ATP. This provides enough intramuscular stored energy for several seconds of explosive, all-out exercise. A limited quantity of “stored” ATP represents an additional advantage because of its molecule’s heaviness.</i>"
+   },
+   {
+    "src": "img/mca-5-8.png",
+    "cap": "📖 McArdle · <b>Fig. 5.8</b> (p. 162)",
+    "capFull": "<b>O que a figura mostra:</b> ATP + fosfocreatina = sistema anaeróbio alático (fosfagênio)<br><b>Legenda original do livro:</b> <i>Adenosine triphosphate (ATP) and phosphocreatine (PCr) are anaerobic sources of phosphate-bond energy. The energy liberated from the hydrolysis (splitting) of PCr powers the union of ADP and P i to reform ATP (the creatine kinase reaction). Oxidation reactions (donating electrons) and reduction reactions (accepting electrons) remain coupled because every oxidation coincides with a reduction. In essence, cellular oxidation–reduction constitutes the mechanism for energy metabolism. The stored carbohydrate, fat, and protein molecules continually provide hydrogen atoms for this process.</i>"
+   },
+   {
+    "src": "img/mca-5-13.png",
+    "cap": "📖 McArdle · <b>Fig. 5.13</b> (p. 170)",
+    "capFull": "<b>O que a figura mostra:</b> glicólise: 10 reações → lactato = anaeróbio lático<br><b>Legenda original do livro:</b> <i>Glycolysis. Ten enzymatically controlled chemical reactions involve the anaerobic breakdown of glucose to two molecules of pyruvate. Lactate forms when NADH oxidation does not keep pace with its formation in glycolysis. skeletal muscle remains impermeable to NADH formed in the cytoplasm during glycolysis. Consequently, the electrons from extramitochondrial NADH shuttle indirectly into the mitochondria. In skeletal muscle, this route ends with electrons passing to FAD to form FADH2 at a point below the first ATP formatio (see Fig. 5.10A).</i>"
+   },
+   {
+    "src": "img/metab-integracao.png",
+    "after": true,
+    "cap": "🔎 <b>Integração metabólica</b> — glicose / lipídio / proteína → acetil-CoA → Krebs → ATP · <i>diagrama do material (base McArdle)</i>"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Ergoespirometria · VO₂ pico/MET",
+  "aberta": true,
+  "stem": "Em relação às variáveis clínicas e metabólicas analisadas em um Teste de potência aeróbica máxima, realizado em esteira rolante: a) Defina consumo de oxigênio de pico (VO2 de pico) b) Defina equivalente metabólico (MET) c) Explique as relações esperadas (previstas) do consumo máximo de oxigênio conforme o sexo e a idade do avaliado d) Explique metabolicamente o fator mais importante responsável pelo comportamento exponencial (alinear) da ventilação acima do primeiro Limiar de Lactato (e, por consequência, do aumento do VE/VO2)",
+  "stemHtml": "<p>Em relação às variáveis clínicas e metabólicas analisadas em um Teste de potência aeróbica máxima, realizado em esteira rolante:<br>a) Defina consumo de oxigênio de pico (VO2 de pico)<br>b) Defina equivalente metabólico (MET)<br>c) Explique as relações esperadas (previstas) do consumo máximo de oxigênio conforme o sexo e a idade do avaliado<br>d) Explique metabolicamente o fator mais importante responsável pelo comportamento exponencial (alinear) da ventilação acima do primeiro Limiar de Lactato (e, por consequência, do aumento do VE/VO2)</p>",
+  "resposta": "<p><b>a)</b> É a taxa máxima na qual o O2 pode ser captado e consumido pelo organismo durante o Teste. Depende da interação entre o sistema respiratório, circulatório e os músculos esqueléticos</p><p><b>b)</b> Um MET equivale ao consumo de oxigênio em repouso, correspondendo a 3,5ml⸱kg-1⸱min-1</p><p><b>c)</b> O consumo máximo de oxigênio varia inversamente com a idade, sendo maior nos homens do que nas mulheres</p><p><b>d)</b> É porque é produzido CO2 eǆƚƌa͕ ͞meƚabſlico͕͟ como ƌeƐƵlƚado do ƐiƐƚema de tamponamento do Ácido lático pelo bicarbonato de sódio, gerando lactato de sódio e ácido carbônico, que por sua vez gera CO2 + H2O</p><ul><li>--</li></ul>",
+  "introHtml": "<p>Em relação às variáveis clínicas e metabólicas analisadas em um Teste de potência aeróbica máxima, realizado em esteira rolante:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Defina consumo de oxigênio de pico (VO2 de pico)",
+    "r": "<p>É a taxa máxima na qual o O2 pode ser captado e consumido pelo organismo durante o Teste. Depende da interação entre o sistema respiratório, circulatório e os músculos esqueléticos</p>"
+   },
+   {
+    "l": "b",
+    "t": "Defina equivalente metabólico (MET)",
+    "r": "<p>Um MET equivale ao consumo de oxigênio em repouso, correspondendo a 3,5ml⸱kg-1⸱min-1</p>"
+   },
+   {
+    "l": "c",
+    "t": "Explique as relações esperadas (previstas) do consumo máximo de oxigênio conforme o sexo e a idade do avaliado",
+    "r": "<p>O consumo máximo de oxigênio varia inversamente com a idade, sendo maior nos homens do que nas mulheres</p>"
+   },
+   {
+    "l": "d",
+    "t": "Explique metabolicamente o fator mais importante responsável pelo comportamento exponencial (alinear) da ventilação acima do primeiro Limiar de Lactato (e, por consequência, do aumento do VE/VO2)",
+    "r": "<p>É porque é produzido CO2 eǆƚƌa͕ ͞meƚabſlico͕͟ como ƌeƐƵlƚado do ƐiƐƚema de tamponamento do Ácido lático pelo bicarbonato de sódio, gerando lactato de sódio e ácido carbônico, que por sua vez gera CO2 + H2O</p><ul><li>--</li></ul>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-6-5.png",
+    "cap": "📖 McArdle · <b>Fig. 6.5</b> (p. 191)",
+    "capFull": "<b>O que a figura mostra:</b> atingimento do VO₂máx (platô ao subir a intensidade)<br><b>Legenda original do livro:</b> <i>Attainment of maximal oxygen uptake (V. O 2max) while running up hills of increasing slope. This occurs in the region where a further increase in exercise intensity does not produce an additional or the expected increase in oxygen uptake. Yellow and orange dots represent measured values for oxygen uptake during the run up each hill.</i>"
+   },
+   {
+    "src": "img/mca-6-2.png",
+    "cap": "📖 McArdle · <b>Fig. 6.2</b> (p. 187)",
+    "capFull": "<b>O que a figura mostra:</b> curso temporal do consumo de O₂ até o steady-state<br><b>Legenda original do livro:</b> <i>Time course of oxygen uptake during continuous jogging at a slow pace. The dots along the curve represent measured values of oxygen uptake determined by open-circuit spirometry. instantaneously to a steady rate at the start of exercise. Instead, oxygen uptake remains considerably below the steady-rate level in the first minute of exercis even though the exercise energy requirement remains essentially unchanged throughout the activity period. The temporary “lag” in oxygen uptake occurs because ATP and PCr provide the muscles’ immediate energy requirements without the need for oxygen.</i>"
+   }
+  ]
+ }
+]

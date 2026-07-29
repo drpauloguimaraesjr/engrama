@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 10 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Exercício na doença crônica<br>e reabilitação cardíaca</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Do cardiopata ao doente metabólico</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O exercício como terapia — não apenas como diagnóstico. Aqui a avaliação construída nos módulos de ergometria e TECP (M4–M6) e a prescrição de treino (M7) convergem na aplicação clínica: reabilitação cardíaca por fases, retorno pós-infarto, prognóstico da insuficiência cardíaca, e o exercício no controle da hipertensão, do diabetes, da síndrome metabólica, da DPOC e da doença arterial periférica. Construído a partir de Myers (NEJM 2002), do estudo FRIEND, de Wasserman/Whipp, de Ellestad e de McArdle.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">12%</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Por MET</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Cada +1 MET na capacidade aeróbia reduz a mortalidade em ~12% (Myers, NEJM 2002).</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Fases</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Reabilitação cardíaca: I intra-hospitalar → II supervisionada → III/IV manutenção.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">14</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">mL·kg⁻¹·min⁻¹</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">V̇O₂ de pico abaixo do qual se avalia transplante na insuficiência cardíaca.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O exercício percorre o curso como <strong style="font-weight:600">fisiologia</strong> (M1–M2), depois como <strong style="font-weight:600">medida diagnóstica</strong> na ergometria e no TECP (M4–M6), e como <strong style="font-weight:600">prescrição</strong> no indivíduo saudável (M7). Aqui ele fecha o ciclo como <strong style="font-weight:600">terapia</strong>: a mesma avaliação que estratifica o risco agora orienta o tratamento do cardiopata e do doente metabólico. Símbolos: V̇O₂ consumo de O₂; VE/VCO₂ slope inclinação da eficiência ventilatória; MET equivalente metabólico; TECP teste de exercício cardiopulmonar.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Exercício como remédio: V̇O₂ como sinal vital</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Reabilitação cardíaca: as fases</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Pós-infarto e pós-revascularização</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Insuficiência cardíaca e classes de Weber</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Hipertensão e resposta pressórica</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Diabetes, metabólica, DPOC e DAP</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Estratificação de risco e síntese</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#3b5bdb;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O exercício como terapia</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Prognóstico</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Exercício como remédio: V̇O₂ como sinal vital</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">capacidade aeróbia</strong> — a maior taxa de captação de O₂ (V̇O₂máx) — é o índice mais robusto de saúde cardiovascular. No estudo de referência de <strong style="font-weight:600">Myers e colaboradores (NEJM, 2002)</strong>, a capacidade de exercício medida em esteira foi o <strong style="font-weight:600">preditor mais forte de mortalidade</strong> em homens, superando fatores de risco clássicos como hipertensão, tabagismo e diabetes. A relação é dose-resposta: cada incremento de <strong style="font-weight:600">1 MET</strong> na capacidade funcional associou-se a uma redução de mortalidade de <strong style="font-weight:600">~12%</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Por isso a aptidão cardiorrespiratória passou a ser tratada como um verdadeiro <strong style="font-weight:600">sinal vital</strong>. Para interpretar um valor absoluto de V̇O₂ é preciso compará-lo com o esperado para sexo, idade e peso: o <strong style="font-weight:600">estudo FRIEND</strong> (<em>Fitness Registry and the Importance of Exercise National Database</em>) forneceu os valores de referência normativos que hoje contextualizam o resultado individual.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="capacidade de exercício em METs e risco relativo de mortalidade">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Capacidade de exercício (MET) × risco relativo de mortalidade</text>
+        <line x1="52" y1="34" x2="52" y2="200" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="200" x2="596" y2="200" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,117) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Risco relativo</text>
+        <text x="324" y="238" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Capacidade de exercício (MET)</text>
+        <!-- x ticks -->
+        <text x="120" y="214" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">&lt;5</text>
+        <text x="230" y="214" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">5–8</text>
+        <text x="380" y="214" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">8–10</text>
+        <text x="520" y="214" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">&gt;10</text>
+        <!-- bars: falling risk with rising fitness -->
+        <rect x="90" y="52" width="60" height="148" fill="#3b5bdb" opacity="0.85"/>
+        <rect x="200" y="96" width="60" height="104" fill="#3b5bdb" opacity="0.68"/>
+        <rect x="350" y="140" width="60" height="60" fill="#3b5bdb" opacity="0.52"/>
+        <rect x="490" y="172" width="60" height="28" fill="#3b5bdb" opacity="0.38"/>
+        <text x="120" y="46" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">4,0×</text>
+        <text x="230" y="90" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">2,6×</text>
+        <text x="380" y="134" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">1,6×</text>
+        <text x="520" y="166" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">1,0×</text>
+        <!-- trend arrow -->
+        <text x="470" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-style="italic" fill="#57564e">cada +1 MET ≈ −12% mortalidade</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Esquema qualitativo (Myers, NEJM 2002): quanto maior a capacidade em MET, menor o risco de morte.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A capacidade de exercício supera os fatores de risco clássicos como preditor de mortalidade.</li>
+        <li style="margin-bottom:6px">Cada <strong style="font-weight:600">+1 MET</strong> ganho no treino carrega significado prognóstico, não só de desempenho.</li>
+        <li style="margin-bottom:0">Compare o V̇O₂ medido com o previsto (FRIEND) — o valor absoluto isolado diz pouco.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Myers J et al. (<strong style="font-weight:600">NEJM 2002</strong>): a <strong style="font-weight:600">capacidade de exercício</strong> é o preditor mais forte de mortalidade entre homens encaminhados para teste de esforço; cada <strong style="font-weight:600">1 MET</strong> a mais reduz o risco em cerca de <strong style="font-weight:600">12%</strong>. Valores de referência: estudo <strong style="font-weight:600">FRIEND</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Reabilitação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Reabilitação cardíaca: as fases</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação cardiovascular é um programa estruturado e multidisciplinar, organizado em fases que acompanham o paciente do leito hospitalar à autonomia. A <strong style="font-weight:600">Fase I</strong> é <strong style="font-weight:600">intra-hospitalar</strong>, iniciada logo após o evento agudo (mobilização precoce, orientação). A <strong style="font-weight:600">Fase II</strong> é <strong style="font-weight:600">ambulatorial supervisionada e monitorizada</strong> (ECG/telemetria), o núcleo do treino. As <strong style="font-weight:600">Fases III e IV</strong> são de <strong style="font-weight:600">manutenção</strong>, com transição para o ambiente comunitário e domiciliar, com supervisão progressivamente menor.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo das fases da reabilitação cardíaca">
+        <defs><marker id="mtl" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Linha do tempo — da alta hospitalar à manutenção</text>
+        <!-- timeline axis -->
+        <line x1="40" y1="150" x2="596" y2="150" stroke="#3b5bdb" stroke-width="1.8" marker-end="url(#mtl)"/>
+        <!-- phase I -->
+        <circle cx="110" cy="150" r="5" fill="#3b5bdb"/>
+        <rect x="52" y="52" width="116" height="70" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="110" y="72" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">Fase I</text>
+        <text x="110" y="90" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.2" fill="#3b5bdb">intra-hospitalar</text>
+        <text x="110" y="105" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">pós-evento agudo</text>
+        <text x="110" y="117" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">mobilização precoce</text>
+        <text x="110" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">dias</text>
+        <!-- phase II -->
+        <circle cx="290" cy="150" r="5" fill="#3b5bdb"/>
+        <rect x="230" y="44" width="120" height="78" fill="#dbe5ef" stroke="#3b5bdb" stroke-width="1.4"/>
+        <text x="290" y="64" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">Fase II</text>
+        <text x="290" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.2" fill="#3b5bdb">ambulatorial</text>
+        <text x="290" y="96" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">supervisionada</text>
+        <text x="290" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">monitorizada (ECG)</text>
+        <text x="290" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">semanas–meses</text>
+        <!-- phase III/IV -->
+        <circle cx="500" cy="150" r="5" fill="#3b5bdb"/>
+        <rect x="440" y="52" width="120" height="70" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="500" y="72" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">Fase III/IV</text>
+        <text x="500" y="90" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.2" fill="#3b5bdb">manutenção</text>
+        <text x="500" y="105" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">comunitária /</text>
+        <text x="500" y="117" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">domiciliar</text>
+        <text x="500" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">longo prazo</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A supervisão é máxima na Fase II (monitorizada) e diminui à medida que o paciente ganha autonomia.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação não é só exercício. Seus quatro <strong style="font-weight:600">componentes centrais</strong> atuam em conjunto: treino físico, educação do paciente, controle dos fatores de risco e suporte psicossocial. O programa completo <strong style="font-weight:600">reduz mortalidade e reinternações</strong> e melhora qualidade de vida.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componente</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que inclui</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Exercício</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Aeróbio + resistido individualizado, com progressão e monitorização conforme o risco.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Educação</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Conhecimento da doença, adesão medicamentosa, sinais de alarme, nutrição.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Fatores de risco</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Controle de PA, lipídios, glicemia, tabagismo, peso.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Suporte psicossocial</td><td style="padding:7px 10px;color:#2e2e2b">Manejo de ansiedade e depressão, retorno ao trabalho e à atividade sexual.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">Fase I</strong> = intra-hospitalar; <strong style="font-weight:600">Fase II</strong> = ambulatorial supervisionada e <strong style="font-weight:600">monitorizada</strong>; <strong style="font-weight:600">Fases III/IV</strong> = manutenção comunitária/domiciliar. A reabilitação cardíaca <strong style="font-weight:600">reduz mortalidade e reinternações</strong> — é intervenção de classe I.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cardiopatia isquêmica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Pós-infarto e pós-revascularização</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Após um <strong style="font-weight:600">infarto (IAM)</strong>, uma <strong style="font-weight:600">angioplastia</strong> ou uma <strong style="font-weight:600">cirurgia de revascularização</strong>, o primeiro passo é a <strong style="font-weight:600">estratificação de risco</strong>. Ela combina a função ventricular (fração de ejeção), a presença de isquemia residual, arritmias e a capacidade funcional obtida em teste de esforço. Dessa estratificação decorre a intensidade e o grau de monitorização do treino.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A prescrição é <strong style="font-weight:600">individualizada</strong> e o retorno é <strong style="font-weight:600">progressivo</strong>: começa-se com intensidades baixas a moderadas, ancoradas em uma frequência cardíaca-alvo derivada do teste (idealmente abaixo do limiar isquêmico), aumentando volume antes de intensidade. Pacientes de <strong style="font-weight:600">baixo risco</strong> podem migrar mais cedo para programas menos supervisionados; os de <strong style="font-weight:600">alto risco</strong> permanecem monitorizados por mais tempo.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Estrato</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Marcadores</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta no treino</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b;font-weight:600">Baixo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">FE preservada, sem isquemia/arritmia, boa capacidade funcional.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Progressão mais rápida; supervisão menor; transição precoce para domiciliar.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#c0872e;font-weight:600">Moderado</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">FE limítrofe, isquemia leve, capacidade funcional reduzida.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Progressão cautelosa; monitorização mantida na Fase II.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#c25646;font-weight:600">Alto</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">FE baixa, isquemia extensa, arritmia ao esforço, resposta hemodinâmica anormal.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Monitorização prolongada; intensidade conservadora abaixo do limiar isquêmico.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O teste de esforço define a <strong style="font-weight:600">FC-alvo</strong> segura — treine abaixo do limiar de isquemia.</li>
+        <li style="margin-bottom:6px">Aumente <strong style="font-weight:600">volume antes de intensidade</strong>; o retorno é progressivo, nunca abrupto.</li>
+        <li style="margin-bottom:0">Quanto maior o risco, maior o tempo de <strong style="font-weight:600">supervisão monitorizada</strong>.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Insuficiência cardíaca</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Insuficiência cardíaca e classes de Weber</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na <strong style="font-weight:600">insuficiência cardíaca (IC)</strong>, o TECP é a ferramenta prognóstica de referência e um critério objetivo para <strong style="font-weight:600">listagem de transplante</strong>. Dois parâmetros comandam: o <strong style="font-weight:600">V̇O₂ de pico</strong> (teto funcional) e o <strong style="font-weight:600">VE/VCO₂ slope</strong> (inclinação da eficiência ventilatória — quanto maior, pior). A <strong style="font-weight:600">classificação de Weber</strong> estratifica a gravidade pelo V̇O₂ de pico.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 270" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="classes de Weber por V̇O₂ de pico com limiar de transplante">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Classes de Weber — V̇O₂ de pico (mL·kg⁻¹·min⁻¹)</text>
+        <line x1="60" y1="34" x2="60" y2="220" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="60" y1="220" x2="600" y2="220" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(22,127) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">V̇O₂ pico</text>
+        <!-- y ticks -->
+        <text x="54" y="42" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">24</text>
+        <text x="54" y="94" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">20</text>
+        <text x="54" y="140" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">16</text>
+        <text x="54" y="197" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">10</text>
+        <text x="54" y="224" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">0</text>
+        <!-- bars (scale: y=220 is 0, y=42 is ~24; 1 unit ≈ 7.4px) -->
+        <!-- A: >20 (draw at 22 -> y ~57) -->
+        <rect x="92" y="57" width="90" height="163" fill="#4e8a6b" opacity="0.8"/>
+        <text x="137" y="51" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#4e8a6b">A</text>
+        <text x="137" y="240" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">&gt;20</text>
+        <text x="137" y="252" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#6e6e68">leve</text>
+        <!-- B: 16-20 (draw at 18 -> y ~87) -->
+        <rect x="212" y="87" width="90" height="133" fill="#c0872e" opacity="0.72"/>
+        <text x="257" y="81" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#c0872e">B</text>
+        <text x="257" y="240" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">16–20</text>
+        <text x="257" y="252" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#6e6e68">moderada</text>
+        <!-- C: 10-16 (draw at 13 -> y ~124) -->
+        <rect x="332" y="124" width="90" height="96" fill="#c25646" opacity="0.68"/>
+        <text x="377" y="118" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#c25646">C</text>
+        <text x="377" y="240" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">10–16</text>
+        <text x="377" y="252" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#6e6e68">grave</text>
+        <!-- D: <10 (draw at 8 -> y ~161) -->
+        <rect x="452" y="161" width="90" height="59" fill="#7a2b23" opacity="0.85"/>
+        <text x="497" y="155" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#7a2b23">D</text>
+        <text x="497" y="240" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">&lt;10</text>
+        <text x="497" y="252" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#6e6e68">muito grave</text>
+        <!-- transplant threshold line at 14 -> y = 220 - 14*7.42 ≈ 116 -->
+        <line x1="60" y1="116" x2="600" y2="116" stroke="#1c1c1a" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <text x="600" y="112" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">limiar de transplante · V̇O₂ &lt;14</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">V̇O₂ pico &lt;14 (ou &lt;12 sob betabloqueador) motiva avaliação para transplante cardíaco.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Weber <strong style="font-weight:600">A</strong> &gt;20 · <strong style="font-weight:600">B</strong> 16–20 · <strong style="font-weight:600">C</strong> 10–16 · <strong style="font-weight:600">D</strong> &lt;10 mL·kg⁻¹·min⁻¹ — quanto menor o V̇O₂ pico, pior o prognóstico.</li>
+        <li style="margin-bottom:6px">V̇O₂ pico <strong style="font-weight:600">&lt;14</strong> (ou <strong style="font-weight:600">&lt;12</strong> em uso de betabloqueador) sugere avaliação para transplante.</li>
+        <li style="margin-bottom:0">O <strong style="font-weight:600">VE/VCO₂ slope</strong> alto agrava o prognóstico mesmo com V̇O₂ pico limítrofe.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Mesmo na IC, o exercício é terapêutico: o treino aeróbio supervisionado <strong style="font-weight:600">melhora a capacidade funcional e a qualidade de vida</strong>, com segurança comprovada em pacientes estáveis. É indicação estabelecida, não contraindicação.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Na IC, o <strong style="font-weight:600">V̇O₂ de pico</strong> e o <strong style="font-weight:600">VE/VCO₂ slope</strong> são os dois marcadores prognósticos do TECP. Decore a régua de Weber e o corte de transplante: <strong style="font-weight:600">V̇O₂ pico &lt;14</strong> (&lt;12 se betabloqueado).</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Hipertensão</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Hipertensão e resposta pressórica</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">exercício aeróbio regular</strong> é uma das intervenções não farmacológicas mais eficazes contra a hipertensão: reduz a pressão arterial em média <strong style="font-weight:600">~5–7 mmHg</strong> (sistólica e diastólica) — magnitude clinicamente relevante, comparável à de um anti-hipertensivo isolado. O treino resistido também contribui, mas exige cuidados.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Durante o teste, avalia-se a <strong style="font-weight:600">resposta pressórica ao esforço</strong>: a sistólica deve subir progressivamente com a carga; uma <strong style="font-weight:600">resposta hipertensiva exagerada</strong> ou uma <strong style="font-weight:600">queda paradoxal</strong> da sistólica são achados de alerta. No treino <strong style="font-weight:600">resistido</strong>, o cuidado é evitar a <strong style="font-weight:600">manobra de Valsalva</strong> — a apneia contra glote fechada eleva a PA de forma abrupta.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Exercício aeróbio reduz a PA em <strong style="font-weight:600">~5–7 mmHg</strong>. No resistido, oriente <strong style="font-weight:600">expiração na fase de esforço</strong> e evite Valsalva. Queda da sistólica ao esforço progressivo é sinal de alarme (disfunção ventricular/isquemia).</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Doença metabólica e pulmonar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Diabetes, metabólica, DPOC e DAP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">diabetes</strong> e na <strong style="font-weight:600">síndrome metabólica</strong>, o exercício melhora a <strong style="font-weight:600">sensibilidade à insulina</strong> — efeito que persiste horas após a sessão. O cuidado central é a <strong style="font-weight:600">hipoglicemia</strong>, sobretudo em quem usa insulina ou secretagogos: ajuste de dose, monitorização glicêmica e carboidrato disponível. Na <strong style="font-weight:600">obesidade</strong>, o exercício combinado à restrição calórica sustenta o emagrecimento e preserva massa magra.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A lógica se estende além do coração e do metabolismo. Na <strong style="font-weight:600">DPOC</strong>, a <strong style="font-weight:600">reabilitação pulmonar</strong> (treino + educação + fisioterapia respiratória) melhora dispneia, capacidade de exercício e qualidade de vida. Na <strong style="font-weight:600">doença arterial periférica (DAP)</strong> com claudicação, o treino supervisionado de caminhada <strong style="font-weight:600">aumenta a distância de claudicação</strong> — é terapia de primeira linha.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa dos benefícios do exercício por doença crônica">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Benefícios do exercício por condição crônica</text>
+        <!-- central hub -->
+        <circle cx="310" cy="128" r="42" fill="#3b5bdb"/>
+        <text x="310" y="123" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">Exercício</text>
+        <text x="310" y="139" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#cdd8e4">como terapia</text>
+        <!-- spokes -->
+        <line x1="270" y1="112" x2="150" y2="60" stroke="#d3dcf7" stroke-width="1.4"/>
+        <line x1="270" y1="144" x2="150" y2="196" stroke="#d3dcf7" stroke-width="1.4"/>
+        <line x1="350" y1="112" x2="470" y2="60" stroke="#d3dcf7" stroke-width="1.4"/>
+        <line x1="350" y1="144" x2="470" y2="196" stroke="#d3dcf7" stroke-width="1.4"/>
+        <line x1="310" y1="86" x2="310" y2="46" stroke="#d3dcf7" stroke-width="1.4"/>
+        <line x1="310" y1="170" x2="310" y2="210" stroke="#d3dcf7" stroke-width="1.4"/>
+        <!-- node: Diabetes (top-left) -->
+        <rect x="52" y="40" width="118" height="40" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.1"/>
+        <text x="111" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Diabetes</text>
+        <text x="111" y="71" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.8" fill="#4e8a6b">↑ sensibilidade insulina</text>
+        <!-- node: Obesidade / metabólica (bottom-left) -->
+        <rect x="52" y="176" width="118" height="40" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.1"/>
+        <text x="111" y="193" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Metabólica</text>
+        <text x="111" y="207" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.8" fill="#4e8a6b">emagrecimento</text>
+        <!-- node: HAS (top center) -->
+        <rect x="251" y="24" width="118" height="26" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+        <text x="310" y="41" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Hipertensão · PA −5–7</text>
+        <!-- node: DPOC (top-right) -->
+        <rect x="450" y="40" width="118" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+        <text x="509" y="57" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">DPOC</text>
+        <text x="509" y="71" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.8" fill="#3b5bdb">reabilitação pulmonar</text>
+        <!-- node: DAP (bottom-right) -->
+        <rect x="450" y="176" width="118" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+        <text x="509" y="193" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">DAP / claudicação</text>
+        <text x="509" y="207" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.8" fill="#3b5bdb">↑ distância de marcha</text>
+        <!-- node: IC (bottom center) -->
+        <rect x="251" y="206" width="118" height="26" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+        <text x="310" y="223" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">IC · ↑ capacidade/QV</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Uma mesma intervenção, benefícios específicos por doença — do coração ao pulmão e ao metabolismo.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Diabetes: o ganho de <strong style="font-weight:600">sensibilidade à insulina</strong> vem acompanhado do risco de <strong style="font-weight:600">hipoglicemia</strong> — monitore.</li>
+        <li style="margin-bottom:6px">DPOC: pense em <strong style="font-weight:600">reabilitação pulmonar</strong>, não apenas exercício isolado.</li>
+        <li style="margin-bottom:0">DAP: o treino de caminhada é <strong style="font-weight:600">tratamento</strong>, aumentando a distância percorrida antes da dor.</li>
+      </ul>
+    </aside>
+
+    <h4 style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;color:#1c1c1a;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.04em">6.1 · Avaliação pré-operatória de ressecção pulmonar</h4>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A ergoespirometria também estratifica o <strong style="font-weight:600">risco cirúrgico</strong> antes de uma ressecção pulmonar (ex.: pneumonectomia), quando a espirometria isolada não basta. O <strong style="font-weight:600">V̇O₂ de pico</strong> é o melhor preditor de complicações e mortalidade pós-operatórias: <strong style="font-weight:600">&gt; 15–20 mL·kg⁻¹·min⁻¹</strong> indica risco baixo; <strong style="font-weight:600">10–15</strong>, risco aumentado (individualizar); <strong style="font-weight:600">&lt; 10</strong>, risco proibitivo — associado a mortalidade elevada, motivando considerar alternativas não cirúrgicas.</p>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Pré-op de ressecção pulmonar pelo <strong style="font-weight:600">V̇O₂ de pico</strong>: <strong style="font-weight:600">&gt; 15</strong> risco baixo · <strong style="font-weight:600">10–15</strong> risco aumentado · <strong style="font-weight:600">&lt; 10</strong> risco proibitivo (mortalidade ~40–50% em algumas séries).</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Segurança e síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Estratificação de risco e síntese</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Antes de prescrever exercício ao cardiopata, um fluxo simples de decisão define <strong style="font-weight:600">quem pode treinar, com que intensidade e com quanta supervisão</strong> — e quando parar. A estratificação combina estabilidade clínica, função ventricular, isquemia, arritmia e capacidade funcional.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma de estratificação de risco para prescrição de exercício">
+        <defs><marker id="mfx" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Fluxograma — estratificação para prescrição de exercício</text>
+        <!-- start -->
+        <rect x="220" y="30" width="180" height="38" rx="4" fill="#3b5bdb"/>
+        <text x="310" y="53" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#fff">Paciente estável?</text>
+        <!-- arrow down -->
+        <line x1="310" y1="68" x2="310" y2="92" stroke="#3b5bdb" stroke-width="1.5" marker-end="url(#mfx)"/>
+        <!-- no branch left (unstable) -->
+        <rect x="20" y="94" width="170" height="46" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="105" y="112" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Instável / sintomas em repouso</text>
+        <text x="105" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.2" fill="#7a2b23">NÃO treinar · estabilizar/encaminhar</text>
+        <line x1="222" y1="49" x2="192" y2="100" stroke="#c25646" stroke-width="1.3" marker-end="url(#mfx)"/>
+        <text x="188" y="66" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">não</text>
+        <!-- estratifica box -->
+        <rect x="205" y="94" width="210" height="40" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="310" y="111" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Estratificar risco (FE, isquemia,</text>
+        <text x="310" y="126" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">arritmia, capacidade funcional)</text>
+        <text x="418" y="90" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">sim</text>
+        <!-- three risk outputs -->
+        <line x1="310" y1="134" x2="310" y2="158" stroke="#3b5bdb" stroke-width="1.5" marker-end="url(#mfx)"/>
+        <rect x="30" y="160" width="168" height="52" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="114" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">Baixo risco</text>
+        <text x="114" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">supervisão mínima</text>
+        <text x="114" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">progressão mais rápida</text>
+        <rect x="226" y="160" width="168" height="52" rx="4" fill="#fafaf8" stroke="#c0872e" stroke-width="1.3"/>
+        <text x="310" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c0872e">Risco moderado</text>
+        <text x="310" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">Fase II monitorizada</text>
+        <text x="310" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">intensidade moderada</text>
+        <rect x="422" y="160" width="168" height="52" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="506" y="178" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Alto risco</text>
+        <text x="506" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">monitorização prolongada</text>
+        <text x="506" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">intensidade conservadora</text>
+        <line x1="270" y1="140" x2="120" y2="158" stroke="#3b5bdb" stroke-width="1.2" marker-end="url(#mfx)"/>
+        <line x1="350" y1="140" x2="500" y2="158" stroke="#3b5bdb" stroke-width="1.2" marker-end="url(#mfx)"/>
+        <!-- stop criteria box -->
+        <rect x="90" y="238" width="440" height="46" rx="4" fill="#1c1c1a"/>
+        <text x="310" y="256" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" letter-spacing=".08em" fill="#f8e6b0">CRITÉRIOS DE INTERRUPÇÃO</text>
+        <text x="310" y="272" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#f0eee6">angina · queda da PA · dispneia desproporcional · arritmia · síncope · ↓ SpO₂</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A supervisão e a intensidade seguem o risco; os critérios de interrupção valem para todos os estratos.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Paciente <strong style="font-weight:600">instável</strong> ou sintomático em repouso: estabilizar e encaminhar antes de qualquer treino.</li>
+        <li style="margin-bottom:6px">Interrompa o exercício diante de <strong style="font-weight:600">angina, queda de PA, arritmia, síncope, dispneia desproporcional ou dessaturação</strong>.</li>
+        <li style="margin-bottom:0">Encaminhe ao especialista quando houver isquemia extensa, arritmia grave ou IC avançada (V̇O₂ pico baixo).</li>
+      </ul>
+    </aside>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">V̇O₂ é sinal vital:</strong> +1 MET ≈ −12% mortalidade (Myers, NEJM 2002); referência = FRIEND.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Reabilitação por fases:</strong> I intra-hospitalar → II supervisionada/monitorizada → III/IV manutenção. Reduz mortalidade e reinternações.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Pós-IAM/revascularização:</strong> estratificar risco → prescrição individualizada → retorno progressivo.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">IC:</strong> Weber A&gt;20 · B 16–20 · C 10–16 · D&lt;10; transplante se V̇O₂ pico &lt;14 (&lt;12 se betabloqueado); VE/VCO₂ slope prognóstico.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">HAS:</strong> aeróbio reduz PA ~5–7 mmHg; no resistido evite Valsalva; observe a resposta pressórica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Metabólico/pulmonar:</strong> DM ↑ insulina (cuidado hipoglicemia); DPOC → reabilitação pulmonar; DAP → treino ↑ claudicação.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Estabelecido o exercício como terapia na doença crônica, o <strong style="font-weight:600">M11</strong> leva a mesma lógica de avaliação e prescrição a populações especiais — do atleta jovem ao idoso, passando por gestante, criança e ambiente extremo.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Myers J, Prakash M, Froelicher V, et al. Exercise capacity and mortality among men referred for exercise testing. <em>N Engl J Med.</em> 2002;346(11):793-801.</li>
+      <li style="margin-bottom:8px">Kaminsky LA, Arena R, Myers J, et al. Fitness Registry and the Importance of Exercise National Database (<em>FRIEND</em>) — valores de referência de V̇O₂. <em>Mayo Clin Proc.</em> 2015 e cohortes subsequentes.</li>
+      <li style="margin-bottom:8px">Wasserman K, Hansen JE, Sue DY, et al. <em>Principles of Exercise Testing and Interpretation.</em> 5ª ed. Lippincott Williams &amp; Wilkins, 2012. (Aplicações clínicas do TECP; insuficiência cardíaca.)</li>
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003. (Insuficiência cardíaca, pós-IAM e reabilitação.)</li>
+      <li style="margin-bottom:8px">McArdle WD, Katch FI, Katch VL. <em>Exercise Physiology: Nutrition, Energy, and Human Performance.</em> (Cap. 18: aspectos clínicos e doença crônica.)</li>
+      <li style="margin-bottom:8px">Weber KT, Janicki JS. Cardiopulmonary exercise testing for evaluation of chronic cardiac failure. <em>Am J Cardiol.</em> 1985. (Classes A–D.) · Diretrizes de reabilitação cardiovascular (AHA/AACVPR; SBC).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 10 — Exercício na doença crônica e reabilitação cardíaca</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

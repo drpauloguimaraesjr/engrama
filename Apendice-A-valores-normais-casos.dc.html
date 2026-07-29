@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Apêndice A</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Valores normais<br>e casos-modelo</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Referência rápida do teste cardiopulmonar de exercício</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Uma folha de consulta para a interpretação do TECP: as faixas de referência dos parâmetros centrais, as fórmulas e conversões úteis, quatro casos-modelo comentados no estilo Wasserman e um roteiro de leitura em seis passos. Não é um módulo numerado — é o apêndice que se usa <em>ao lado</em> do laudo. Construído a partir de Wasserman &amp; Whipp (<em>Principles of Exercise Testing and Interpretation</em>) e da declaração ATS/ACCP.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">10+</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Parâmetros</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">V̇O₂, limiar, reservas, pulso de O₂, V̇E/V̇CO₂, trocas — com faixas típicas.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Casos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Normal, cardiovascular, ventilatório e descondicionamento, lado a lado.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">6</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Passos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Um roteiro fixo para ler qualquer TECP do esforço ao padrão.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este apêndice se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este apêndice é a <strong style="font-weight:600">referência de bolso</strong> que complementa o <strong style="font-weight:600">M5</strong> (ergometria) e o <strong style="font-weight:600">M6</strong> (ergoespirometria): ali se aprende a <em>medir</em> e a <em>construir</em> as curvas; aqui se reúnem os <strong style="font-weight:600">números de referência</strong> e os <strong style="font-weight:600">padrões de laudo</strong> para consulta rápida na prova e na prática. Símbolos: V̇O₂ consumo de O₂; V̇CO₂ produção de CO₂; V̇E ventilação; LA limiar anaeróbio; RER = V̇CO₂/V̇O₂; VVM ventilação voluntária máxima.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Como usar este apêndice</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Parâmetros centrais e faixas de referência</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Equações e conversões úteis</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Casos-modelo comentados</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Roteiro de leitura em 6 passos</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Síntese e uso na prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Apêndice de consulta</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Valores normais e casos-modelo do TECP</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Instruções</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Como usar este apêndice</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O que é "normal" no TECP <strong style="font-weight:600">não é um número único</strong>: depende de <strong style="font-weight:600">idade, sexo, tamanho corporal</strong> (massa, estatura) e do <strong style="font-weight:600">laboratório</strong> — do equipamento, do protocolo e das equações de referência adotadas. Por isso o valor previsto individual sai das <strong style="font-weight:600">equações de referência da própria máquina</strong> (Wasserman, Hansen, ou outras), não de uma tabela genérica.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As faixas reunidas aqui são <strong style="font-weight:600">valores típicos de adultos</strong>, dados para <strong style="font-weight:600">orientação e para a prova</strong>. Use-as para reconhecer o padrão e para memorizar os pontos de corte clássicos — mas, no laudo real, sempre compare o medido com o <strong style="font-weight:600">previsto individual</strong> (em % do previsto), não com o valor absoluto.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Interprete quase tudo em <strong style="font-weight:600">% do previsto</strong>, não em valor absoluto. Um V̇O₂ de pico de 30 mL·kg⁻¹·min⁻¹ pode ser normal para um idoso e claramente reduzido para um jovem — a referência é sempre a equação ajustada por idade, sexo e tamanho.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tabela de referência</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Parâmetros centrais e faixas de referência</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os parâmetros abaixo são o núcleo de qualquer laudo de TECP. Cada linha traz o que a variável mede, a faixa típica de adulto e o corte que sinaliza anormalidade. Leia-a como um mapa: os primeiros itens dizem <em>se o esforço foi máximo</em>; os do meio, <em>o eixo cardiovascular</em>; os finais, <em>o eixo ventilatório e as trocas gasosas</em>.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Parâmetro</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que mede</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Faixa normal / valor típico</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Anormal se</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">V̇O₂máx / V̇O₂ pico</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Teto aeróbio global</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">&gt;84% do previsto</strong>. Não atletas: homens ~35–50, mulheres ~27–40 mL·kg⁻¹·min⁻¹; elite 70–85+.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">&lt;84% do previsto</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Limiar anaeróbio<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9.5px">LA / LV1</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Início do metabolismo anaeróbio</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">&gt;40% do V̇O₂máx previsto</strong>; tipicamente 45–65% do V̇O₂máx.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Precoce (&lt;40% do previsto)</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">RER de pico</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Marcador de esforço máximo</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Esforço máximo se <strong style="font-weight:600">&gt;1,10–1,15</strong>.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">&lt;1,10 sugere teste submáximo</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Reserva de FC</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">FC de pico vs. FCmáx prevista (220−idade)</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Normalmente <strong style="font-weight:600">esgotada</strong> (&lt;15 bpm de reserva).</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reserva ampla preservada (parada não cardíaca)</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Reserva ventilatória</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">V̇E de pico vs. VVM</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">&gt;20–30%</strong> (V̇E pico &lt;70–85% da VVM).</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Esgotada (&lt;15–20%) → limite ventilatório</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Pulso de O₂</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">V̇O₂/FC — proxy do volume sistólico</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Ascende</strong> ao longo do esforço; ~10–15 mL/batimento no pico.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Baixo ou em platô precoce</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">V̇E/V̇CO₂ (no LA ou nadir)</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Eficiência ventilatória</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Normal <strong style="font-weight:600">~25–34</strong>.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">&gt;34 → ineficiência / pior prognóstico</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">VD/VT</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fração de espaço morto</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Cai</strong> no esforço; &lt;0,20 no pico.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Elevado / não cai → distúrbio V/Q</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">PetCO₂</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">CO₂ expiratório final</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Sobe</strong> no exercício moderado (até o LA).</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Baixo/não sobe → hiperventilação, V/Q</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;vertical-align:top;color:#1c1c1a;font-weight:600">SpO₂</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Saturação periférica de O₂</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Mantém <strong style="font-weight:600">≥95%</strong> ao longo do esforço.</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Queda <strong style="font-weight:600">≥5%</strong> → dessaturação anormal</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Comece pela <strong style="font-weight:600">validade do esforço</strong>: RER, FC de pico e sintomas dizem se o teto medido é confiável.</li>
+        <li style="margin-bottom:6px">As <strong style="font-weight:600">reservas</strong> (de FC e ventilatória) apontam <em>qual eixo</em> limitou — a que se esgota é a suspeita.</li>
+        <li style="margin-bottom:0">Um <strong style="font-weight:600">V̇E/V̇CO₂ &gt;34</strong> é um dos achados de maior peso prognóstico, sobretudo na insuficiência cardíaca.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fórmulas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Equações e conversões úteis</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As relações abaixo permitem cruzar variáveis do laudo e verificar coerência interna: se o V̇O₂ de pico não bate com a carga alcançada, ou se o pulso de O₂ não condiz com V̇O₂ e FC, algo está inconsistente. Guarde as duas âncoras: <strong style="font-weight:600">1 MET = 3,5 mL·kg⁻¹·min⁻¹</strong> e a equação de Fick como esqueleto do transporte de O₂.</p>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">V̇O₂ = DC × dif(a−v̄)O₂ &nbsp;·&nbsp; pulso de O₂ = V̇O₂ ÷ FC &nbsp;·&nbsp; 1 MET = 3,5 mL·kg⁻¹·min⁻¹</div>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grandeza</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Fórmula / conversão</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Consumo de O₂ (Fick)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">V̇O₂ = débito cardíaco × diferença arteriovenosa de O₂ = FC × VS × dif(a−v̄)O₂.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Pulso de O₂</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Pulso de O₂ = V̇O₂ ÷ FC ≈ VS × dif(a−v̄)O₂ (proxy do volume sistólico).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">MET</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">1 MET = 3,5 mL·kg⁻¹·min⁻¹ · MET = V̇O₂ (mL·kg⁻¹·min⁻¹) ÷ 3,5.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">V̇O₂ em cicloergômetro</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">V̇O₂ (mL/min) ≈ carga (W) × 10 + V̇O₂ de repouso (~5,8 mL·kg⁻¹·min⁻¹).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Reserva de FC</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Reserva de FC = FCmáx prevista (≈220 − idade) − FC de pico atingida.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Reserva ventilatória</td><td style="padding:7px 10px;color:#2e2e2b">RV = (VVM − V̇E pico) ÷ VVM × 100 &nbsp;·&nbsp; VVM ≈ VEF₁ × 40.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A relação <strong style="font-weight:600">ΔV̇O₂/ΔWR ≈ 10 mL·min⁻¹·W⁻¹</strong> é uma verificação de coerência no cicloergômetro: um valor achatado sugere limitação de entrega de O₂ (isquemia, baixo débito). Pelo Fick, todo V̇O₂ baixo se explica por FC, volume sistólico ou extração periférica insuficientes.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Casos-modelo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Casos-modelo comentados</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quatro padrões de laudo, no estilo das apresentações de Wasserman. Cada cartão fixa o <em>gestalt</em> de um mecanismo de limitação — a combinação de V̇O₂, limiar, reservas e trocas gasosas que aponta para uma causa. A figura seguinte (heatmap) compara os quatro por parâmetro.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 14px">
+      <div style="background:#eef4ef;border:1px solid #d8e6dc;border-top:2.5px solid #4e8a6b;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#4e8a6b;margin-bottom:6px">Caso 1 · Normal</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b;margin:0 0 6px">V̇O₂máx <strong style="font-weight:600">normal</strong> (&gt;84% do previsto), LA em faixa normal (45–65%).</p>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li>Reservas cardíaca e ventilatória <strong style="font-weight:600">esgotadas de forma equilibrada</strong>.</li>
+          <li>Pulso de O₂ ascende normalmente; V̇E/V̇CO₂ ~25–34.</li>
+          <li>Trocas normais: VD/VT cai, SpO₂ mantida, PetCO₂ sobe.</li>
+        </ul>
+      </div>
+      <div style="background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Caso 2 · Limitação cardiovascular (ex.: IC)</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b;margin:0 0 6px">V̇O₂máx <strong style="font-weight:600">baixo</strong>, LA <strong style="font-weight:600">precoce</strong>.</p>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li>Pulso de O₂ <strong style="font-weight:600">em platô</strong> (baixo volume sistólico).</li>
+          <li>Reserva ventilatória <strong style="font-weight:600">preservada</strong>; reserva de FC pode estar reduzida.</li>
+          <li>V̇E/V̇CO₂ <strong style="font-weight:600">elevado</strong> (&gt;34) — mau prognóstico.</li>
+        </ul>
+      </div>
+      <div style="background:#edf0fc;border:1px solid #d3dcf7;border-top:2.5px solid #3b5bdb;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#3b5bdb;margin-bottom:6px">Caso 3 · Limitação ventilatória (ex.: DPOC)</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b;margin:0 0 6px">V̇O₂máx <strong style="font-weight:600">baixo</strong>, limitado pela mecânica pulmonar.</p>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li>Reserva ventilatória <strong style="font-weight:600">esgotada</strong> (&lt;30%, muitas vezes ~0).</li>
+          <li>Reserva de FC <strong style="font-weight:600">preservada</strong> (parou pela ventilação, não pelo coração).</li>
+          <li><strong style="font-weight:600">Dessaturação possível</strong> (SpO₂ cai ≥5%); LA às vezes indeterminável.</li>
+        </ul>
+      </div>
+      <div style="background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Caso 4 · Descondicionamento</div>
+        <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b;margin:0 0 6px">V̇O₂máx <strong style="font-weight:600">baixo</strong>, LA <strong style="font-weight:600">precoce</strong> — mas tudo o mais normal.</p>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li>Reservas cardíaca <strong style="font-weight:600">e</strong> ventilatória <strong style="font-weight:600">preservadas</strong>.</li>
+          <li>Sem alteração de trocas gasosas (V̇E/V̇CO₂, SpO₂, VD/VT normais).</li>
+          <li>Padrão de exclusão: baixa aptidão sem doença cardíaca ou pulmonar.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quadro comparativo dos quatro casos-modelo por parametro">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os 4 casos por parâmetro — ↑ alto · ↓ baixo · = normal</text>
+        <!-- column headers (cases) -->
+        <text x="300" y="46" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">Normal</text>
+        <text x="382" y="46" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Cardio</text>
+        <text x="464" y="46" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Ventil.</text>
+        <text x="546" y="46" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c0872e">Descond.</text>
+        <line x1="12" y1="54" x2="588" y2="54" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- rows -->
+        <g font-family="'DM Sans',sans-serif" font-size="11.5">
+          <!-- row template: label + 4 cells -->
+          <!-- Row 1: VO2max -->
+          <text x="14" y="78" fill="#1c1c1a">V̇O₂máx</text>
+          <rect x="264" y="64" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="80" text-anchor="middle" fill="#4e8a6b" font-weight="600">=</text>
+          <rect x="346" y="64" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="80" text-anchor="middle" fill="#c25646" font-weight="600">↓</text>
+          <rect x="428" y="64" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="80" text-anchor="middle" fill="#3b5bdb" font-weight="600">↓</text>
+          <rect x="510" y="64" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="80" text-anchor="middle" fill="#c0872e" font-weight="600">↓</text>
+          <!-- Row 2: LA -->
+          <text x="14" y="106" fill="#1c1c1a">Limiar anaeróbio</text>
+          <rect x="264" y="92" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="108" text-anchor="middle" fill="#4e8a6b" font-weight="600">=</text>
+          <rect x="346" y="92" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="108" text-anchor="middle" fill="#c25646" font-weight="600">↓</text>
+          <rect x="428" y="92" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="108" text-anchor="middle" fill="#3b5bdb" font-weight="600">↓/?</text>
+          <rect x="510" y="92" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="108" text-anchor="middle" fill="#c0872e" font-weight="600">↓</text>
+          <!-- Row 3: reserva FC -->
+          <text x="14" y="134" fill="#1c1c1a">Reserva de FC</text>
+          <rect x="264" y="120" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="136" text-anchor="middle" fill="#4e8a6b" font-weight="600">↓ esgot.</text>
+          <rect x="346" y="120" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="136" text-anchor="middle" fill="#c25646" font-weight="600">↓/=</text>
+          <rect x="428" y="120" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="136" text-anchor="middle" fill="#3b5bdb" font-weight="600">↑ preserv.</text>
+          <rect x="510" y="120" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="136" text-anchor="middle" fill="#c0872e" font-weight="600">↑ preserv.</text>
+          <!-- Row 4: reserva ventil -->
+          <text x="14" y="162" fill="#1c1c1a">Reserva ventilatória</text>
+          <rect x="264" y="148" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="164" text-anchor="middle" fill="#4e8a6b" font-weight="600">↓ esgot.</text>
+          <rect x="346" y="148" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="164" text-anchor="middle" fill="#c25646" font-weight="600">↑ preserv.</text>
+          <rect x="428" y="148" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="164" text-anchor="middle" fill="#3b5bdb" font-weight="600">↓ esgot.</text>
+          <rect x="510" y="148" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="164" text-anchor="middle" fill="#c0872e" font-weight="600">↑ preserv.</text>
+          <!-- Row 5: pulso O2 -->
+          <text x="14" y="190" fill="#1c1c1a">Pulso de O₂</text>
+          <rect x="264" y="176" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="192" text-anchor="middle" fill="#4e8a6b" font-weight="600">= sobe</text>
+          <rect x="346" y="176" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="192" text-anchor="middle" fill="#c25646" font-weight="600">↓ platô</text>
+          <rect x="428" y="176" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="192" text-anchor="middle" fill="#3b5bdb" font-weight="600">=</text>
+          <rect x="510" y="176" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="192" text-anchor="middle" fill="#c0872e" font-weight="600">=</text>
+          <!-- Row 6: VE/VCO2 -->
+          <text x="14" y="218" fill="#1c1c1a">V̇E/V̇CO₂</text>
+          <rect x="264" y="204" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="220" text-anchor="middle" fill="#4e8a6b" font-weight="600">=</text>
+          <rect x="346" y="204" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="220" text-anchor="middle" fill="#c25646" font-weight="600">↑</text>
+          <rect x="428" y="204" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="220" text-anchor="middle" fill="#3b5bdb" font-weight="600">↑</text>
+          <rect x="510" y="204" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="220" text-anchor="middle" fill="#c0872e" font-weight="600">=</text>
+          <!-- Row 7: SpO2 / trocas -->
+          <text x="14" y="246" fill="#1c1c1a">SpO₂ / trocas</text>
+          <rect x="264" y="232" width="72" height="24" fill="#eaf0e6" stroke="#d8e6dc"/><text x="300" y="248" text-anchor="middle" fill="#4e8a6b" font-weight="600">=</text>
+          <rect x="346" y="232" width="72" height="24" fill="#f7e9e7" stroke="#f0d9d3"/><text x="382" y="248" text-anchor="middle" fill="#c25646" font-weight="600">=</text>
+          <rect x="428" y="232" width="72" height="24" fill="#e9eff5" stroke="#d3dcf7"/><text x="464" y="248" text-anchor="middle" fill="#3b5bdb" font-weight="600">↓ dessat.</text>
+          <rect x="510" y="232" width="72" height="24" fill="#f4efe2" stroke="#e6ddc6"/><text x="546" y="248" text-anchor="middle" fill="#c0872e" font-weight="600">=</text>
+        </g>
+        <text x="10" y="280" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">"Preservada" = a reserva NÃO se esgotou (não foi o fator limitante). No normal, ambas as reservas se esgotam juntas.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Grade comparativa: a reserva que fica <em>preservada</em> aponta o eixo que NÃO limitou.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O truque discriminante é a <strong style="font-weight:600">reserva preservada</strong>: ventilatória preservada → suspeita cardiovascular; de FC preservada → suspeita ventilatória.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Descondicionamento</strong> é diagnóstico de exclusão: V̇O₂ e LA baixos <em>com</em> ambas as reservas preservadas e trocas normais.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Dessaturação + reserva ventilatória esgotada</strong> é a assinatura da limitação pulmonar.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Roteiro</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Roteiro de leitura em 6 passos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A sequência fixa transforma o laudo em diagnóstico funcional. Comece sempre validando o esforço; sem isso, todos os "baixos" seguintes são ambíguos. Depois desça o consumo, o limiar, e os dois eixos — até chegar ao padrão. As duas figuras abaixo resumem, primeiro, o painel de reservas, depois o fluxograma dos seis passos.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="painel de bolso das reservas cardiaca e ventilatoria em cada padrao">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Painel de bolso — reservas que se esgotam (▍cheia) ou sobram (▯vazia)</text>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- legend -->
+          <rect x="14" y="26" width="12" height="12" fill="#c25646"/><text x="31" y="36" font-size="10" fill="#57564e">reserva de FC (cardíaca)</text>
+          <rect x="196" y="26" width="12" height="12" fill="#3b5bdb"/><text x="213" y="36" font-size="10" fill="#57564e">reserva ventilatória</text>
+          <text x="372" y="36" font-size="10" font-style="italic" fill="#6e6e68">barra cheia = esgotada (limitou) · vazia = preservada</text>
+          <!-- 4 columns -->
+          <!-- Normal -->
+          <text x="80" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Normal</text>
+          <rect x="52" y="70" width="24" height="100" fill="none" stroke="#c25646" stroke-width="1.3"/><rect x="52" y="70" width="24" height="100" fill="#c25646" opacity="0.85"/>
+          <rect x="88" y="70" width="24" height="100" fill="none" stroke="#3b5bdb" stroke-width="1.3"/><rect x="88" y="70" width="24" height="100" fill="#3b5bdb" opacity="0.85"/>
+          <text x="82" y="186" text-anchor="middle" font-size="9" fill="#6e6e68">ambas esgotadas</text>
+          <!-- Cardio -->
+          <text x="230" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Cardiovascular</text>
+          <rect x="202" y="70" width="24" height="100" fill="none" stroke="#c25646" stroke-width="1.3"/><rect x="202" y="120" width="24" height="50" fill="#c25646" opacity="0.85"/>
+          <rect x="238" y="70" width="24" height="100" fill="none" stroke="#3b5bdb" stroke-width="1.3"/>
+          <text x="232" y="186" text-anchor="middle" font-size="9" fill="#6e6e68">ventil. preservada</text>
+          <!-- Ventilatorio -->
+          <text x="382" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Ventilatório</text>
+          <rect x="354" y="70" width="24" height="100" fill="none" stroke="#c25646" stroke-width="1.3"/>
+          <rect x="390" y="70" width="24" height="100" fill="none" stroke="#3b5bdb" stroke-width="1.3"/><rect x="390" y="70" width="24" height="100" fill="#3b5bdb" opacity="0.85"/>
+          <text x="384" y="186" text-anchor="middle" font-size="9" fill="#6e6e68">FC preservada</text>
+          <!-- Descond -->
+          <text x="536" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Descondic.</text>
+          <rect x="508" y="70" width="24" height="100" fill="none" stroke="#c25646" stroke-width="1.3"/><rect x="508" y="140" width="24" height="30" fill="#c25646" opacity="0.4"/>
+          <rect x="544" y="70" width="24" height="100" fill="none" stroke="#3b5bdb" stroke-width="1.3"/><rect x="544" y="140" width="24" height="30" fill="#3b5bdb" opacity="0.4"/>
+          <text x="538" y="186" text-anchor="middle" font-size="9" fill="#6e6e68">ambas preservadas</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A barra <em>cheia</em> é a reserva que se esgotou (o fator limitante); a vazia sobrou.</figcaption>
+    </figure>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 340" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma do roteiro de leitura do TECP em seis passos">
+        <defs><marker id="mA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Roteiro de leitura — do esforço ao padrão</text>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- step 1 -->
+          <rect x="40" y="30" width="200" height="42" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="52" y="48" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#c0872e">1 · Esforço</text>
+          <text x="52" y="63" font-size="11" fill="#1c1c1a">Foi máximo? RER, FC, sintomas</text>
+          <line x1="140" y1="72" x2="140" y2="86" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mA)"/>
+          <!-- step 2 -->
+          <rect x="40" y="88" width="200" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="52" y="106" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#c0872e">2 · V̇O₂ de pico</text>
+          <text x="52" y="121" font-size="11" fill="#1c1c1a">% do previsto (&gt;84% normal)</text>
+          <line x1="140" y1="130" x2="140" y2="144" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mA)"/>
+          <!-- step 3 -->
+          <rect x="40" y="146" width="200" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="52" y="164" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#c0872e">3 · Limiar anaeróbio</text>
+          <text x="52" y="179" font-size="11" fill="#1c1c1a">Normal (45–65%) ou precoce?</text>
+          <line x1="140" y1="188" x2="140" y2="202" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mA)"/>
+          <!-- step 4 -->
+          <rect x="40" y="204" width="200" height="42" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+          <text x="52" y="222" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#c25646">4 · Eixo cardiovascular</text>
+          <text x="52" y="237" font-size="11" fill="#1c1c1a">Pulso de O₂ · FC/V̇O₂ · reserva FC</text>
+          <line x1="140" y1="246" x2="140" y2="260" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mA)"/>
+          <!-- step 5 -->
+          <rect x="40" y="262" width="200" height="42" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+          <text x="52" y="280" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#3b5bdb">5 · Eixo ventilatório</text>
+          <text x="52" y="295" font-size="11" fill="#1c1c1a">Reserva · V̇E/V̇CO₂ · SpO₂ · trocas</text>
+          <!-- arrow to step 6 (right) -->
+          <line x1="240" y1="283" x2="340" y2="200" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mA)"/>
+          <!-- step 6 integrate -->
+          <rect x="340" y="150" width="248" height="120" fill="#1c1c1a"/>
+          <text x="356" y="172" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#e6c766">6 · Integrar no padrão</text>
+          <text x="356" y="194" font-size="11.5" fill="#fafaf8">▸ Normal — reservas esgotam juntas</text>
+          <text x="356" y="212" font-size="11.5" fill="#fafaf8">▸ Cardíaco — pulso O₂ platô, V̇E/V̇CO₂↑</text>
+          <text x="356" y="230" font-size="11.5" fill="#fafaf8">▸ Ventilatório — RV esgotada, dessat.</text>
+          <text x="356" y="248" font-size="11.5" fill="#fafaf8">▸ Vascular — V̇E/V̇CO₂↑, VD/VT↑, PetCO₂↓</text>
+          <text x="356" y="266" font-size="11.5" fill="#fafaf8">▸ Descondic. — reservas preservadas</text>
+          <!-- connectors from steps 2-3 also feed -->
+          <text x="356" y="60" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Ordem fixa: validar o esforço primeiro;</text>
+          <text x="356" y="76" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">a reserva preservada aponta o eixo poupado;</text>
+          <text x="356" y="92" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">as trocas gasosas separam vascular de cardíaco.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Seis passos, sempre na mesma ordem — o padrão emerge no passo 6.</figcaption>
+    </figure>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">O esforço foi máximo?</strong> RER de pico (&gt;1,10–1,15), FC de pico e sintomas. Sem esforço máximo, os "baixos" seguintes são ambíguos.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">V̇O₂ de pico vs. previsto.</strong> &gt;84% = normal; abaixo disso, há limitação — os passos seguintes dizem qual.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Limiar anaeróbio.</strong> Normal (45–65% do V̇O₂máx) ou precoce (&lt;40% do previsto)? Precoce sugere problema de entrega de O₂.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Eixo cardiovascular.</strong> Pulso de O₂ (ascende? platô?), inclinação FC/V̇O₂, reserva de FC.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Eixo ventilatório.</strong> Reserva ventilatória, V̇E/V̇CO₂, SpO₂, VD/VT, PetCO₂ — trocas gasosas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Integrar no padrão.</strong> Normal · cardíaco · ventilatório · vascular · descondicionamento — pela combinação de reservas e trocas.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Nunca pule o <strong style="font-weight:600">passo 1</strong>. Um V̇O₂ de pico "baixo" com RER &lt;1,10 costuma significar <strong style="font-weight:600">esforço submáximo</strong> — não doença. Valide o esforço antes de interpretar qualquer teto.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e uso na prova</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na prova, este apêndice se resume a poucos automatismos: os cortes de normalidade, o esqueleto de Fick e o par reserva–padrão. Memorize os números-âncora e o discriminador central — <em>qual reserva ficou preservada</em>.</p>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Cortes-âncora:</strong> V̇O₂ &gt;84% do previsto · LA &gt;40% · RER &gt;1,10–1,15 · V̇E/V̇CO₂ &lt;34 · SpO₂ queda &lt;5%.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Sempre em % do previsto</strong>, ajustado por idade, sexo e tamanho — nunca em valor absoluto.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Fick é o esqueleto:</strong> V̇O₂ = FC × VS × dif(a−v̄)O₂; pulso de O₂ = V̇O₂/FC; 1 MET = 3,5 mL·kg⁻¹·min⁻¹.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">A reserva preservada nomeia o padrão:</strong> ventilatória preservada → cardíaco; FC preservada → ventilatório; ambas preservadas → descondicionamento.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Trocas gasosas separam vascular de cardíaco:</strong> V̇E/V̇CO₂↑ com VD/VT↑ e PetCO₂↓ apontam componente vascular pulmonar.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Como usar na prática</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Mantenha este apêndice ao lado do laudo: rode os <strong style="font-weight:600">seis passos</strong> na ordem, confira cada medida contra a <strong style="font-weight:600">tabela de referência</strong> e case o resultado com um dos <strong style="font-weight:600">quatro casos-modelo</strong>. Para a construção das curvas e limiares, volte ao M5 (ergometria) e ao M6 (ergoespirometria).</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Wasserman K, Hansen JE, Sue DY, Stringer WW, Whipp BJ, et al. <em>Principles of Exercise Testing and Interpretation.</em> 5ª ed. Lippincott Williams &amp; Wilkins, 2012. (Normal Values e Case Presentations.)</li>
+      <li style="margin-bottom:8px">American Thoracic Society / American College of Chest Physicians. <em>ATS/ACCP Statement on Cardiopulmonary Exercise Testing.</em> Am J Respir Crit Care Med. 2003;167(2):211-277.</li>
+      <li style="margin-bottom:8px">Balady GJ, Arena R, Sietsema K, et al. Clinician's Guide to Cardiopulmonary Exercise Testing in Adults: AHA Scientific Statement. <em>Circulation.</em> 2010;122(2):191-225.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Apêndice A — Valores normais e casos</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

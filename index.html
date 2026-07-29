@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicina do Esporte · Central de Estudo</title>
+<style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--paper:#f6f6f4;--cream:#fafaf8;--card:#fff;--ink:#1c1c1a;--body:#2e2e2b;--soft:#57564e;--mono:#6e6e68;--hair:#e7e6e2;--gold:#c0872e;--green:#4e8a6b;--red:#c25646;--blue:#3b5bdb;--serif:'Satoshi','DM Sans',sans-serif;--sans:'DM Sans',sans-serif;--jb:'IBM Plex Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans)}
+body{max-width:1020px;margin:0 auto;padding:42px 26px 90px}
+.eyebrow{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono)}
+.hr{height:2px;background:var(--ink);margin:16px 0 26px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,7vw,70px);line-height:1;letter-spacing:-.02em;margin:0;color:var(--ink)}
+.sub{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--soft);margin:14px 0 0;line-height:1.25}
+.lede{font-size:15px;line-height:1.68;color:var(--soft);margin:20px 0 0;max-width:49em}
+.sec-h{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono);margin:46px 0 4px;padding-top:16px;border-top:2px solid var(--ink)}
+.sec-lead{font-size:14px;color:var(--soft);margin:0 0 16px;line-height:1.6;max-width:46em}
+.guia{background:var(--ink);color:var(--paper);padding:28px;margin-top:12px;display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.guia h2{font-family:var(--serif);font-weight:600;font-size:30px;margin:0 0 8px;color:#fff}
+.guia p{font-size:14px;line-height:1.6;color:#e7e6e2;margin:0;max-width:34em}
+.guia .modes{font-family:var(--jb);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none;padding:16px 26px;background:var(--gold);color:#fff;border:1px solid var(--gold);transition:.15s;white-space:nowrap}
+.btn:hover{background:#b7801f;border-color:#b7801f}
+.startbar{margin:30px 0 0}
+.bkbanner{margin:16px 0 0;padding:22px 24px;background:#f4efe6;border:1px solid var(--hair);border-left:3px solid var(--blue)}
+.bkbanner .k{font-family:var(--jb);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.bkbanner h2{font-family:var(--serif);font-weight:600;font-size:27px;margin:6px 0 6px;color:var(--ink)}
+.bkbanner p{font-size:13.5px;line-height:1.6;color:var(--soft);margin:0;max-width:52em}
+.pgrp{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.02em;margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:11px}
+.mod{display:flex;gap:13px;background:var(--card);border:1px solid var(--hair);padding:14px 16px;text-decoration:none;color:inherit;transition:.15s;align-items:flex-start}
+.mod:hover{border-color:var(--gold);border-top:2.5px solid var(--gold)}
+.mnum{font-family:var(--serif);font-size:28px;color:rgba(120,119,110,.3);line-height:.9;flex:none;width:38px}
+.mt{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink);line-height:1.22}
+.ms{font-family:var(--serif);font-style:italic;font-size:12px;color:var(--soft);margin-top:3px;line-height:1.3}
+.mmeta{font-family:var(--jb);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+.stats{display:flex;gap:26px;margin:30px 0 4px;flex-wrap:wrap}
+.stat .n{font-family:var(--serif);font-size:30px;color:var(--ink);line-height:1}
+.stat .l{font-family:var(--jb);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+footer{margin-top:52px;padding-top:18px;border-top:2px solid var(--ink);font-family:var(--jb);font-size:9.5px;color:#9a9a93;letter-spacing:.04em;line-height:1.8}
+.topnav{display:flex;gap:0;border-bottom:2px solid var(--ink);margin:0 0 8px;position:sticky;top:0;background:var(--paper);z-index:20;padding-top:14px}
+.topnav a{font-family:var(--jb);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-2px}
+.topnav a:hover{color:var(--ink)}
+.tag{display:inline-block;font-family:var(--jb);font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;margin-top:6px}
+.tag.corr{color:var(--red);background:#fbefec;border:1px solid #f0d9d3}
+.tag.fiel{color:var(--green);background:#eef4ef;border:1px solid #d8e6dc}
+.temebanner{margin:16px 0 0;padding:22px 24px;background:#fbf3e4;border:1px solid #efe0c4;border-left:3px solid var(--gold)}
+.temebanner .k{font-family:var(--jb);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8a5a1e}
+.temebanner h2{font-family:var(--serif);font-weight:600;font-size:27px;margin:6px 0 6px;color:var(--ink)}
+.temebanner p{font-size:13.5px;line-height:1.6;color:var(--soft);margin:0 0 12px;max-width:52em}
+</style><style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .topnav{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;align-items:stretch}
+ .topnav::-webkit-scrollbar{display:none;height:0}
+ .topnav>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important}
+ .topnav>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head><body>
+  <nav class="topnav">
+    <a href="Cerebro.html" style="color:#1c1c1a;font-weight:700">&#129504; C&eacute;rebro de Estudo</a>
+    <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+    <a href="Ortopedia-Aprender.html">Ortopedia · Brukner &amp; Khan</a>
+    <a href="PHSLS-Interativo.html">PHSLS &middot; Emerg&ecirc;ncias</a>
+    <a href="PHSLS-Roteiros.html">Roteiros da Pr&aacute;tica</a>
+    <a href="TEME-Aprender.html">Preparatório TEME 2026</a>
+    <a href="TEME-Simulado.html">Simulado</a>
+    <a href="TEME-Provas.html">Provas Comentadas</a>
+    <a href="Baixar-PDFs.html" style="margin-left:auto">&#11015; Baixar PDFs</a>
+    <a href="Palacio.html">Palácio</a>
+    <a href="Arquivos.html" style="color:#b8b7b0">Arquivos</a>
+  </nav>
+  <div class="eyebrow">Medicina do Esporte · Central de Estudo · Prova de título de especialista</div>
+  <div class="hr"></div>
+  <h1>Medicina<br>do Esporte</h1>
+  <p class="sub">Curso ilustrado em 17 módulos + resumo de ortopedia (Brukner &amp; Khan) em 18 capítulos</p>
+  <p class="lede">Material de estudo e revisão em duas frentes: o <strong style="color:var(--body)">curso cardiopulmonar/fisiológico</strong> (17 módulos + guia interativo) e o <strong style="color:var(--body)">resumo do Brukner &amp; Khan, Clinical Sports Medicine</strong> — a referência de ortopedia do edital, em 18 capítulos. Construído a partir de McArdle, Wasserman/Whipp, Ellestad e Brukner &amp; Khan.</p>
+  <div class="stats">
+    <div class="stat"><div class="n">35</div><div class="l">Capítulos-resumo</div></div>
+    <div class="stat"><div class="n">411</div><div class="l">Páginas</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">Guias interativos</div></div>
+  </div>
+  <div class="startbar"><a class="btn" href="Cerebro.html" style="background:#1c1c1a;color:#fff;border-color:#1c1c1a">&#129504; C&eacute;rebro de Estudo — tudo por tema</a> <a class="btn" href="Medicina-do-Esporte-Aprender.html">→ Guia de aprendizado</a></div>
+
+  <div class="sec-h">01 · Guia interativo</div>
+  <p class="sec-lead">Aprenda módulo por módulo, com o conteúdo lido dentro do app, progresso salvo e checkpoint por módulo. Traz também flashcards, quiz e ferramentas clínicas. A aba <strong style="color:var(--body)">Ortopedia</strong> reúne os capítulos do Brukner &amp; Khan.</p>
+  <div class="guia">
+    <div>
+      <h2>Aprenda módulo por módulo</h2>
+      <p>Leia as lições ilustradas dentro do app, com progresso salvo e checkpoint (acerte ≥70% para dominar). Duas frentes: Cardiopulmonar e Ortopedia (Brukner &amp; Khan).</p>
+      <div class="modes">Trilha · Flashcards · Quiz · Ferramentas</div>
+    </div>
+    <div><a class="btn" href="Medicina-do-Esporte-Aprender.html">Abrir guia →</a></div>
+  </div>
+
+  <div class="sec-h">02 · Curso cardiopulmonar · apostilas ilustradas</div>
+  <p class="sec-lead">Os 17 módulos para ler na tela ou imprimir — figuras SVG, cartões "Ponto de prova" e "Como interpretar", tabelas e fórmulas.</p>
+  <div class="pgrp">Parte I · Fundamentos fisiológicos</div>
+<div class="grid">
+  <a class="mod" href="Modulo-1-sistemas-energeticos.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">01</div>
+    <div class="mbody"><div class="mt">Sistemas energéticos e bioenergética</div><div class="ms">Como o músculo obtém ATP — do fosfagênio à mitocôndria</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-2-respostas-ao-exercicio.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">02</div>
+    <div class="mbody"><div class="mt">Respostas agudas ao exercício</div><div class="ms">Cardiovascular, pulmonar e muscular</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-3-adaptacoes-coracao-de-atleta.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">03</div>
+    <div class="mbody"><div class="mt">Adaptações ao treinamento e coração de atleta</div><div class="ms">Do remodelamento fisiológico ao diagnóstico diferencial</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Parte II · Avaliação do atleta</div>
+<div class="grid">
+  <a class="mod" href="Modulo-4-pre-participacao-morte-subita.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">04</div>
+    <div class="mbody"><div class="mt">Avaliação pré-participação e morte súbita no esporte</div><div class="ms">Triagem, ECG e prevenção</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-5-teste-ergometrico.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">05</div>
+    <div class="mbody"><div class="mt">Teste ergométrico</div><div class="ms">Ergometria: protocolos, isquemia e probabilidade pré-teste</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-6-ergoespirometria.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">06</div>
+    <div class="mbody"><div class="mt">Ergoespirometria</div><div class="ms">Teste de Exercício Cardiopulmonar — TECP / CPET</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Parte III · Prescrição &amp; performance</div>
+<div class="grid">
+  <a class="mod" href="Modulo-7-prescricao-de-exercicio.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">07</div>
+    <div class="mbody"><div class="mt">Prescrição de exercício</div><div class="ms">FITT-VP, limiares e zonas de treino</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-8-performance-periodizacao.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">08</div>
+    <div class="mbody"><div class="mt">Performance, periodização e treinamento</div><div class="ms">Determinantes, cargas e o modelo HIIT × volume</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Parte IV · Temas especiais &amp; clínica</div>
+<div class="grid">
+  <a class="mod" href="Modulo-9-populacoes-especiais.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">09</div>
+    <div class="mbody"><div class="mt">Populações especiais</div><div class="ms">Mulher atleta, criança e adolescente, e o atleta master</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-10-cardiopatias-reabilitacao.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">10</div>
+    <div class="mbody"><div class="mt">Exercício na doença crônica e reabilitação cardíaca</div><div class="ms">Do cardiopata ao doente metabólico</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-11-ambiente-e-performance.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">11</div>
+    <div class="mbody"><div class="mt">Ambiente e performance</div><div class="ms">Calor, frio, altitude e imersão</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-12-doping-ergogenicos.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">12</div>
+    <div class="mbody"><div class="mt">Doping e recursos ergogênicos</div><div class="ms">Do suplemento baseado em evidência à substância proibida</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-13-lesoes-musculoesqueleticas.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">13</div>
+    <div class="mbody"><div class="mt">Lesões musculo-esqueléticas no esporte</div><div class="ms">Panorama: mecanismo, cicatrização e retorno ao esporte</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-14-concussao-emergencias.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">14</div>
+    <div class="mbody"><div class="mt">Concussão e emergências no esporte</div><div class="ms">Reconhecer, estabilizar e retornar com segurança</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-15-arritmias-cardiacas.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">15</div>
+    <div class="mbody"><div class="mt">Arritmias cardíacas</div><div class="ms">Um método visual para reconhecer e classificar</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-16-reabilitacao-cardiaca.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">16</div>
+    <div class="mbody"><div class="mt">Programa de reabilitação cardíaca</div><div class="ms">Fases, componentes e prescrição segura</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="Modulo-17-nutricao-esportiva.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">17</div>
+    <div class="mbody"><div class="mt">Nutrição esportiva</div><div class="ms">Substratos, dieta e hidratação para performance</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Apêndices · referência rápida</div>
+<div class="grid">
+  <a class="mod" href="Apendice-A-valores-normais-casos.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">A</div>
+    <div class="mbody"><div class="mt">Valores normais e casos-modelo</div><div class="ms">Referência rápida do teste cardiopulmonar de exercício</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+
+  <div class="sec-h">03 · Curso cardiopulmonar · baixar em PDF</div>
+  <p class="sec-lead">Versões prontas para impressão, Letter retrato — 197 páginas.</p>
+  <div class="pgrp">Parte I · Fundamentos fisiológicos</div>
+<div class="grid">
+  <a class="mod" href="Modulo-1-sistemas-energeticos.pdf" target="_blank" rel="noopener">
+    <div class="mnum">01</div>
+    <div class="mbody"><div class="mt">Sistemas energéticos e bioenergética</div><div class="ms">Como o músculo obtém ATP — do fosfagênio à mitocôndria</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-2-respostas-ao-exercicio.pdf" target="_blank" rel="noopener">
+    <div class="mnum">02</div>
+    <div class="mbody"><div class="mt">Respostas agudas ao exercício</div><div class="ms">Cardiovascular, pulmonar e muscular</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-3-adaptacoes-coracao-de-atleta.pdf" target="_blank" rel="noopener">
+    <div class="mnum">03</div>
+    <div class="mbody"><div class="mt">Adaptações ao treinamento e coração de atleta</div><div class="ms">Do remodelamento fisiológico ao diagnóstico diferencial</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Parte II · Avaliação do atleta</div>
+<div class="grid">
+  <a class="mod" href="Modulo-4-pre-participacao-morte-subita.pdf" target="_blank" rel="noopener">
+    <div class="mnum">04</div>
+    <div class="mbody"><div class="mt">Avaliação pré-participação e morte súbita no esporte</div><div class="ms">Triagem, ECG e prevenção</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-5-teste-ergometrico.pdf" target="_blank" rel="noopener">
+    <div class="mnum">05</div>
+    <div class="mbody"><div class="mt">Teste ergométrico</div><div class="ms">Ergometria: protocolos, isquemia e probabilidade pré-teste</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-6-ergoespirometria.pdf" target="_blank" rel="noopener">
+    <div class="mnum">06</div>
+    <div class="mbody"><div class="mt">Ergoespirometria</div><div class="ms">Teste de Exercício Cardiopulmonar — TECP / CPET</div>
+    <div class="mmeta">PDF · 21 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Parte III · Prescrição &amp; performance</div>
+<div class="grid">
+  <a class="mod" href="Modulo-7-prescricao-de-exercicio.pdf" target="_blank" rel="noopener">
+    <div class="mnum">07</div>
+    <div class="mbody"><div class="mt">Prescrição de exercício</div><div class="ms">FITT-VP, limiares e zonas de treino</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-8-performance-periodizacao.pdf" target="_blank" rel="noopener">
+    <div class="mnum">08</div>
+    <div class="mbody"><div class="mt">Performance, periodização e treinamento</div><div class="ms">Determinantes, cargas e o modelo HIIT × volume</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Parte IV · Temas especiais &amp; clínica</div>
+<div class="grid">
+  <a class="mod" href="Modulo-9-populacoes-especiais.pdf" target="_blank" rel="noopener">
+    <div class="mnum">09</div>
+    <div class="mbody"><div class="mt">Populações especiais</div><div class="ms">Mulher atleta, criança e adolescente, e o atleta master</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-10-cardiopatias-reabilitacao.pdf" target="_blank" rel="noopener">
+    <div class="mnum">10</div>
+    <div class="mbody"><div class="mt">Exercício na doença crônica e reabilitação cardíaca</div><div class="ms">Do cardiopata ao doente metabólico</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-11-ambiente-e-performance.pdf" target="_blank" rel="noopener">
+    <div class="mnum">11</div>
+    <div class="mbody"><div class="mt">Ambiente e performance</div><div class="ms">Calor, frio, altitude e imersão</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-12-doping-ergogenicos.pdf" target="_blank" rel="noopener">
+    <div class="mnum">12</div>
+    <div class="mbody"><div class="mt">Doping e recursos ergogênicos</div><div class="ms">Do suplemento baseado em evidência à substância proibida</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-13-lesoes-musculoesqueleticas.pdf" target="_blank" rel="noopener">
+    <div class="mnum">13</div>
+    <div class="mbody"><div class="mt">Lesões musculo-esqueléticas no esporte</div><div class="ms">Panorama: mecanismo, cicatrização e retorno ao esporte</div>
+    <div class="mmeta">PDF · 9 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-14-concussao-emergencias.pdf" target="_blank" rel="noopener">
+    <div class="mnum">14</div>
+    <div class="mbody"><div class="mt">Concussão e emergências no esporte</div><div class="ms">Reconhecer, estabilizar e retornar com segurança</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-15-arritmias-cardiacas.pdf" target="_blank" rel="noopener">
+    <div class="mnum">15</div>
+    <div class="mbody"><div class="mt">Arritmias cardíacas</div><div class="ms">Um método visual para reconhecer e classificar</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-16-reabilitacao-cardiaca.pdf" target="_blank" rel="noopener">
+    <div class="mnum">16</div>
+    <div class="mbody"><div class="mt">Programa de reabilitação cardíaca</div><div class="ms">Fases, componentes e prescrição segura</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="Modulo-17-nutricao-esportiva.pdf" target="_blank" rel="noopener">
+    <div class="mnum">17</div>
+    <div class="mbody"><div class="mt">Nutrição esportiva</div><div class="ms">Substratos, dieta e hidratação para performance</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Apêndices · referência rápida</div>
+<div class="grid">
+  <a class="mod" href="Apendice-A-valores-normais-casos.pdf" target="_blank" rel="noopener">
+    <div class="mnum">A</div>
+    <div class="mbody"><div class="mt">Valores normais e casos-modelo</div><div class="ms">Referência rápida do teste cardiopulmonar de exercício</div>
+    <div class="mmeta">PDF · 9 pág ↓</div></div></a>
+</div>
+
+
+  <div class="bkbanner">
+    <div class="k">Nova aba · complementar</div>
+    <h2>Ortopedia no Esporte · Brukner &amp; Khan</h2>
+    <p>Resumo em nível intermediário do <em>Clinical Sports Medicine</em> (3ª ed.), a referência de ortopedia do edital — 18 capítulos, da fisiologia da lesão às regiões da cabeça aos pés, fiéis ao texto do livro e com a lógica clínica "comum / menos comum / não pode passar".</p>
+  </div>
+  <div class="sec-h">04 · Ortopedia (Brukner &amp; Khan) · apostilas ilustradas</div>
+  <p class="sec-lead">Os 18 capítulos-resumo para ler ou imprimir.</p>
+  <div class="pgrp">Fundamentos · princípios da lesão</div>
+<div class="grid">
+  <a class="mod" href="BK-1-principios-lesoes.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">01</div>
+    <div class="mbody"><div class="mt">Princípios das lesões esportivas</div><div class="ms">Tipos de lesão, dor e condições que se disfarçam</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-2-biomecanica-prevencao-recuperacao.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">02</div>
+    <div class="mbody"><div class="mt">Biomecânica, prevenção e recuperação</div><div class="ms">Do gesto esportivo à carga de treino e ao descanso</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-3-diagnostico-imagem-tratamento.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">03</div>
+    <div class="mbody"><div class="mt">Diagnóstico, imagem e tratamento</div><div class="ms">Da avaliação clínica aos princípios de tratamento</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-4-core-reabilitacao.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">04</div>
+    <div class="mbody"><div class="mt">Core stability e reabilitação</div><div class="ms">Estabilidade central e o caminho de volta ao esporte</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Regional · da cabeça aos pés</div>
+<div class="grid">
+  <a class="mod" href="BK-5-concussao-cabeca-face-pescoco.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">05</div>
+    <div class="mbody"><div class="mt">Concussão, cabeça, face e pescoço</div><div class="ms">Da concussão à cervicalgia do atleta</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-6-ombro-cotovelo.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">06</div>
+    <div class="mbody"><div class="mt">Ombro, cotovelo e braço</div><div class="ms">Do impacto subacromial às epicondilalgias</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-7-punho-mao-dedos.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">07</div>
+    <div class="mbody"><div class="mt">Punho, mão e dedos</div><div class="ms">Da fratura do escafoide às lesões dos dedos</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-8-torax-lombar-gluteo.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">08</div>
+    <div class="mbody"><div class="mt">Tórax, coluna lombar e glúteo</div><div class="ms">Da dor torácica à lombalgia e à dor glútea do atleta</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-9-quadril-virilha-coxa.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">09</div>
+    <div class="mbody"><div class="mt">Quadril, virilha e coxa</div><div class="ms">Da dor inguinal do atleta à lesão de isquiotibiais</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-10-joelho.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">10</div>
+    <div class="mbody"><div class="mt">Joelho</div><div class="ms">Lesões agudas, dor anterior e dor lateral/medial/posterior</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-11-perna-aquiles.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">11</div>
+    <div class="mbody"><div class="mt">Perna e tendão de Aquiles</div><div class="ms">Da canelite à tendinopatia do Aquiles</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-12-tornozelo-pe.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">12</div>
+    <div class="mbody"><div class="mt">Tornozelo e pé</div><div class="ms">Da entorse à fascite plantar e às fraturas por estresse</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Performance &amp; populações</div>
+<div class="grid">
+  <a class="mod" href="BK-13-nutricao-suplementos-psicologia.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">13</div>
+    <div class="mbody"><div class="mt">Nutrição, suplementos e psicologia</div><div class="ms">Combustível, ajudas ergogênicas e a mente do atleta</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-14-populacoes-especiais.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">14</div>
+    <div class="mbody"><div class="mt">Populações especiais</div><div class="ms">Do jovem atleta ao idoso, mulheres e atletas com deficiência</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+<div class="pgrp">Medicina &amp; prática do esporte</div>
+<div class="grid">
+  <a class="mod" href="BK-15-emergencias-cardiorrespiratorio.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">15</div>
+    <div class="mbody"><div class="mt">Emergências e sintomas cardiorrespiratórios</div><div class="ms">Do atendimento no local aos sintomas de esforço</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-16-problemas-medicos-atleta.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">16</div>
+    <div class="mbody"><div class="mt">Problemas médicos do atleta</div><div class="ms">Diabetes, epilepsia, infecções, sintomas articulares e o atleta cansado</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-17-ambiente-prescricao.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">17</div>
+    <div class="mbody"><div class="mt">Ambiente e prescrição de exercício</div><div class="ms">Calor, frio, altitude e o exercício como remédio</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+  <a class="mod" href="BK-18-pratica-doping-etica.dc.html" target="_blank" rel="noopener">
+    <div class="mnum">18</div>
+    <div class="mbody"><div class="mt">Medicina esportiva na prática</div><div class="ms">Pré-participação, cobertura de equipe, doping e ética</div>
+    <div class="mmeta">Ler ilustrada ↗</div></div></a>
+</div>
+
+  <div class="sec-h">05 · Ortopedia (Brukner &amp; Khan) · baixar em PDF</div>
+  <p class="sec-lead">Letter retrato — 214 páginas.</p>
+  <div class="pgrp">Fundamentos · princípios da lesão</div>
+<div class="grid">
+  <a class="mod" href="BK-1-principios-lesoes.pdf" target="_blank" rel="noopener">
+    <div class="mnum">01</div>
+    <div class="mbody"><div class="mt">Princípios das lesões esportivas</div><div class="ms">Tipos de lesão, dor e condições que se disfarçam</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-2-biomecanica-prevencao-recuperacao.pdf" target="_blank" rel="noopener">
+    <div class="mnum">02</div>
+    <div class="mbody"><div class="mt">Biomecânica, prevenção e recuperação</div><div class="ms">Do gesto esportivo à carga de treino e ao descanso</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-3-diagnostico-imagem-tratamento.pdf" target="_blank" rel="noopener">
+    <div class="mnum">03</div>
+    <div class="mbody"><div class="mt">Diagnóstico, imagem e tratamento</div><div class="ms">Da avaliação clínica aos princípios de tratamento</div>
+    <div class="mmeta">PDF · 13 pág ↓</div></div></a>
+  <a class="mod" href="BK-4-core-reabilitacao.pdf" target="_blank" rel="noopener">
+    <div class="mnum">04</div>
+    <div class="mbody"><div class="mt">Core stability e reabilitação</div><div class="ms">Estabilidade central e o caminho de volta ao esporte</div>
+    <div class="mmeta">PDF · 13 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Regional · da cabeça aos pés</div>
+<div class="grid">
+  <a class="mod" href="BK-5-concussao-cabeca-face-pescoco.pdf" target="_blank" rel="noopener">
+    <div class="mnum">05</div>
+    <div class="mbody"><div class="mt">Concussão, cabeça, face e pescoço</div><div class="ms">Da concussão à cervicalgia do atleta</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-6-ombro-cotovelo.pdf" target="_blank" rel="noopener">
+    <div class="mnum">06</div>
+    <div class="mbody"><div class="mt">Ombro, cotovelo e braço</div><div class="ms">Do impacto subacromial às epicondilalgias</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-7-punho-mao-dedos.pdf" target="_blank" rel="noopener">
+    <div class="mnum">07</div>
+    <div class="mbody"><div class="mt">Punho, mão e dedos</div><div class="ms">Da fratura do escafoide às lesões dos dedos</div>
+    <div class="mmeta">PDF · 10 pág ↓</div></div></a>
+  <a class="mod" href="BK-8-torax-lombar-gluteo.pdf" target="_blank" rel="noopener">
+    <div class="mnum">08</div>
+    <div class="mbody"><div class="mt">Tórax, coluna lombar e glúteo</div><div class="ms">Da dor torácica à lombalgia e à dor glútea do atleta</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-9-quadril-virilha-coxa.pdf" target="_blank" rel="noopener">
+    <div class="mnum">09</div>
+    <div class="mbody"><div class="mt">Quadril, virilha e coxa</div><div class="ms">Da dor inguinal do atleta à lesão de isquiotibiais</div>
+    <div class="mmeta">PDF · 14 pág ↓</div></div></a>
+  <a class="mod" href="BK-10-joelho.pdf" target="_blank" rel="noopener">
+    <div class="mnum">10</div>
+    <div class="mbody"><div class="mt">Joelho</div><div class="ms">Lesões agudas, dor anterior e dor lateral/medial/posterior</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-11-perna-aquiles.pdf" target="_blank" rel="noopener">
+    <div class="mnum">11</div>
+    <div class="mbody"><div class="mt">Perna e tendão de Aquiles</div><div class="ms">Da canelite à tendinopatia do Aquiles</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="BK-12-tornozelo-pe.pdf" target="_blank" rel="noopener">
+    <div class="mnum">12</div>
+    <div class="mbody"><div class="mt">Tornozelo e pé</div><div class="ms">Da entorse à fascite plantar e às fraturas por estresse</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Performance &amp; populações</div>
+<div class="grid">
+  <a class="mod" href="BK-13-nutricao-suplementos-psicologia.pdf" target="_blank" rel="noopener">
+    <div class="mnum">13</div>
+    <div class="mbody"><div class="mt">Nutrição, suplementos e psicologia</div><div class="ms">Combustível, ajudas ergogênicas e a mente do atleta</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="BK-14-populacoes-especiais.pdf" target="_blank" rel="noopener">
+    <div class="mnum">14</div>
+    <div class="mbody"><div class="mt">Populações especiais</div><div class="ms">Do jovem atleta ao idoso, mulheres e atletas com deficiência</div>
+    <div class="mmeta">PDF · 13 pág ↓</div></div></a>
+</div>
+<div class="pgrp">Medicina &amp; prática do esporte</div>
+<div class="grid">
+  <a class="mod" href="BK-15-emergencias-cardiorrespiratorio.pdf" target="_blank" rel="noopener">
+    <div class="mnum">15</div>
+    <div class="mbody"><div class="mt">Emergências e sintomas cardiorrespiratórios</div><div class="ms">Do atendimento no local aos sintomas de esforço</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+  <a class="mod" href="BK-16-problemas-medicos-atleta.pdf" target="_blank" rel="noopener">
+    <div class="mnum">16</div>
+    <div class="mbody"><div class="mt">Problemas médicos do atleta</div><div class="ms">Diabetes, epilepsia, infecções, sintomas articulares e o atleta cansado</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="BK-17-ambiente-prescricao.pdf" target="_blank" rel="noopener">
+    <div class="mnum">17</div>
+    <div class="mbody"><div class="mt">Ambiente e prescrição de exercício</div><div class="ms">Calor, frio, altitude e o exercício como remédio</div>
+    <div class="mmeta">PDF · 11 pág ↓</div></div></a>
+  <a class="mod" href="BK-18-pratica-doping-etica.pdf" target="_blank" rel="noopener">
+    <div class="mnum">18</div>
+    <div class="mbody"><div class="mt">Medicina esportiva na prática</div><div class="ms">Pré-participação, cobertura de equipe, doping e ética</div>
+    <div class="mmeta">PDF · 12 pág ↓</div></div></a>
+</div>
+
+
+  <div class="temebanner">
+    <div class="k">Nova frente · revisão de véspera</div>
+    <h2>Preparatório TEME 2026 · curso Franz condensado</h2>
+    <p>As 9 aulas do curso preparatório do Prof. Franz (SBME), condensadas em revisões densas de 2–3 páginas — tabelas, mantras e "números que caem". Cada número foi verificado contra as nossas fontes; onde o Franz diverge, a correção está marcada. Use como camada de revisão rápida sobre o curso completo.</p>
+    <a class="btn" href="TEME-Aprender.html">Abrir preparatório TEME →</a>
+  </div>
+  <div class="sec-h">06 · Preparatório TEME · revisões em PDF</div>
+  <p class="sec-lead">As 9 aulas condensadas — 76 páginas. Etiqueta vermelha = há correção/ressalva ao material do Franz; verde = aula fiel.</p>
+  <div class="grid">
+  <a class="mod" href="TEME-Revisao-Aula01.pdf" target="_blank" rel="noopener">
+    <div class="mnum">01</div>
+    <div class="mbody"><div class="mt">Fundamentos clínicos e fisiológicos</div><div class="ms">Da homeostase à morte súbita</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">1 correção</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula02.pdf" target="_blank" rel="noopener">
+    <div class="mnum">02</div>
+    <div class="mbody"><div class="mt">Fisiologia do exercício &amp; RED-S</div><div class="ms">Vias energéticas, lactato, suplementação</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">2 correções</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula03.pdf" target="_blank" rel="noopener">
+    <div class="mnum">03</div>
+    <div class="mbody"><div class="mt">Avaliação física e motora</div><div class="ms">Sistemas energéticos, FMS, potência</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">2 correções</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula04.pdf" target="_blank" rel="noopener">
+    <div class="mnum">04</div>
+    <div class="mbody"><div class="mt">Avaliação pré-participação e risco CV</div><div class="ms">Contraindicações, DEA, limiar anaeróbio</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">1 correção</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula05.pdf" target="_blank" rel="noopener">
+    <div class="mnum">05</div>
+    <div class="mbody"><div class="mt">Ergoespirometria e adaptações CV</div><div class="ms">QR, débito cardíaco, V̇O₂máx, limiares</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula06.pdf" target="_blank" rel="noopener">
+    <div class="mnum">06</div>
+    <div class="mbody"><div class="mt">Doença arterial coronariana</div><div class="ms">Exercício × stent, limiar de isquemia</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula07.pdf" target="_blank" rel="noopener">
+    <div class="mnum">07</div>
+    <div class="mbody"><div class="mt">Morte súbita em atletas</div><div class="ms">Síndromes arritmogênicas, diagnóstico diferencial</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">1 ressalva</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula08.pdf" target="_blank" rel="noopener">
+    <div class="mnum">08</div>
+    <div class="mbody"><div class="mt">Emergências e urgências no esporte</div><div class="ms">Parada, calor, rabdomiólise, hiponatremia</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula10.pdf" target="_blank" rel="noopener">
+    <div class="mnum">10</div>
+    <div class="mbody"><div class="mt">Concussão no esporte</div><div class="ms">Amsterdam 2022/2023, SCAT6, retorno em 6 passos</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  <a class="mod" href="TEME-Revisao-UPS.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Under Performance Syndrome</div><div class="ms">Estresse × adaptação, RED-S, CK/lactato/VFC</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  <a class="mod" href="TEME-Revisao-Aula11.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Bioquímica aplicada e integração</div><div class="ms">CPK/troponina/ferritina no contexto</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">tópico novo</span></div></a>
+  <a class="mod" href="TEME-Revisao-CardioEsporte.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Cardiologia do esporte (Dr. Nabil)</div><div class="ms">Coração de atleta, zona cinzenta, síncope</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">1 nota</span></div></a>
+  <a class="mod" href="TEME-Revisao-Doping.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Doping no esporte (Dr. Solera)</div><div class="ms">Código WADA, classes, TUE</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">tópico novo</span></div></a>
+  <a class="mod" href="TEME-Revisao-Ergogenicos.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Ergogênicos e suplementação</div><div class="ms">Creatina, cafeína, hidratação, RED-S</div>
+    <div class="mmeta">PDF ↓</div><span class="tag corr">1 correção</span></div></a>
+  <a class="mod" href="TEME-Revisao-Semiologia.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Semiologia ortopédica (Dr. Daniel)</div><div class="ms">Testes de tornozelo, joelho, ombro, coluna</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">tópico novo</span></div></a>
+  <a class="mod" href="TEME-Revisao-Analise.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">O que mais cai na prova (2022–2024)</div><div class="ms">Frequência dos temas e prioridades 2025</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">estratégico</span></div></a>
+  <a class="mod" href="TEME-Revisao-Questoes.pdf" target="_blank" rel="noopener">
+    <div class="mnum">★</div>
+    <div class="mbody"><div class="mt">Banco de questões (70 simuladas)</div><div class="ms">Gabarito comentado, por tema — autoteste</div>
+    <div class="mmeta">PDF ↓</div><span class="tag fiel">prática</span></div></a>
+</div>
+
+
+  <footer>
+    Medicina do Esporte · Central de Estudo · 17 módulos + 18 capítulos de ortopedia · 411 páginas · Letter retrato<br>
+    Ferramenta de estudo — não substitui diretrizes, protocolos institucionais nem julgamento clínico. Resumo de Brukner &amp; Khan para fins de estudo.<br>
+    Sistema de design Paulo Guimarães · Playfair Display · Inter · JetBrains Mono
+  </footer>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch,.topnav");if(!nav)return;if(nav.querySelector(".sw-arrow"))return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body></html>

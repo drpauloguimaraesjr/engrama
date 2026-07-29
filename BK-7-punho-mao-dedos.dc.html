@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 7 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Punho, mão<br>e dedos</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da fratura do escafoide às lesões dos dedos</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Resumo do <strong style="font-weight:600">capítulo 19</strong> de Brukner &amp; Khan. O punho e a mão concentram lesões frequentes no esporte — e algumas armadilhas clássicas. A anatomia carpal é complexa e as fraturas sutis passam despercebidas no raio-X inicial. O raciocínio segue sempre a mesma espinha: <strong style="font-weight:600">mecanismo e localização da dor → exame e testes especiais → diferencial ranqueado (comum / menos comum / não pode passar) → tratamento e reabilitação.</strong></p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">8</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Ossos do carpo</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Duas fileiras ponteadas pelo escafoide — o osso que sustenta a integridade do punho.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Quadrantes da dor</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dorsal, volar, radial e ulnar — a localização abre o diagnóstico diferencial.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Armadilha maior</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">A fratura do escafoide — a mais comumente perdida, com risco de não-consolidação.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · série regional</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Percorremos o membro superior de proximal para distal: o cotovelo antecede (BK-6); aqui tratamos o <strong style="font-weight:600">punho, a mão e os dedos</strong>; o BK-8 desce ao tronco e à coluna torácica (cap. 20). Convenções: <strong style="font-weight:600">MCF</strong> = metacarpofalângica; <strong style="font-weight:600">IFP</strong> = interfalângica proximal; <strong style="font-weight:600">IFD</strong> = interfalângica distal; <strong style="font-weight:600">TFCC</strong> = complexo da fibrocartilagem triangular; <strong style="font-weight:600">FDP</strong> = flexor profundo dos dedos.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Anatomia do carpo e mapa da dor</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Avaliação do punho lesionado</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Fratura do escafoide</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Fraturas, luxações e instabilidade cárpica</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>TFCC e tendinopatias</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Fraturas de metacarpos e falanges</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Lesões dos dedos e do polegar</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Compressões nervosas e síntese</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Punho, mão e dedos</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Visão clínica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Anatomia do carpo e mapa da dor</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O carpo é formado por uma <strong style="font-weight:600">fileira proximal</strong> (semilunar, piramidal e pisiforme) e uma <strong style="font-weight:600">fileira distal</strong> (trapézio, trapezoide, capitato e hamato), ponteadas pelo <strong style="font-weight:600">escafoide</strong>. A fileira distal deve ser estável; a proximal permite o movimento intercarpal da flexo-extensão e dos desvios radial/ulnar. Uma lesão ligamentar aqui rompe a cinemática entre escafoide, semilunar e piramidal, gerando <strong style="font-weight:600">instabilidade cárpica</strong> com fraqueza e prejuízo funcional da mão.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Conhecer a anatomia de superfície é essencial: o <strong style="font-weight:600">tubérculo do escafoide</strong>, o <strong style="font-weight:600">gancho do hamato</strong>, o <strong style="font-weight:600">pisiforme</strong>, o <strong style="font-weight:600">tubérculo de Lister</strong> e a <strong style="font-weight:600">tabaqueira anatômica</strong>. O primeiro passo do diagnóstico é definir se a dor é essencialmente <strong style="font-weight:600">dorsal, volar, radial ou ulnar</strong> — as causas de dor dorsal diferem das de dor volar.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="anatomia dos ossos do carpo com destaque para o escafoide">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Ossos do carpo — o escafoide (dourado) ponteia as duas fileiras</text>
+        <!-- radius / ulna -->
+        <rect x="150" y="248" width="70" height="44" rx="6" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="185" y="275" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#1c1c1a">rádio</text>
+        <rect x="230" y="248" width="60" height="44" rx="6" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="260" y="275" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#1c1c1a">ulna</text>
+        <!-- proximal row -->
+        <ellipse cx="185" cy="205" rx="34" ry="20" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="185" y="209" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#3b5bdb">semilunar</text>
+        <ellipse cx="270" cy="205" rx="30" ry="18" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="270" y="203" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#3b5bdb">piramidal</text>
+        <text x="270" y="214" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#3b5bdb">pisiforme</text>
+        <text x="330" y="200" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">fileira proximal</text>
+        <!-- scaphoid bridge -->
+        <path d="M138,225 C120,205 122,168 150,150 C170,138 184,146 182,168 L176,205 C174,220 158,232 138,225 Z" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.4"/>
+        <text x="128" y="188" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="700" fill="#fff" transform="rotate(-30 128 188)">escafoide</text>
+        <!-- distal row -->
+        <ellipse cx="150" cy="128" rx="28" ry="17" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="150" y="131" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8.5" fill="#4e8a6b">trapézio</text>
+        <ellipse cx="210" cy="120" rx="28" ry="17" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="210" y="118" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#4e8a6b">trapezoide</text>
+        <text x="210" y="128" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#4e8a6b">capitato</text>
+        <ellipse cx="272" cy="128" rx="28" ry="17" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="272" y="131" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#4e8a6b">hamato</text>
+        <text x="330" y="123" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">fileira distal (estável)</text>
+        <!-- metacarpals -->
+        <line x1="150" y1="112" x2="150" y2="70" stroke="#6e6e68" stroke-width="4"/>
+        <line x1="185" y1="104" x2="185" y2="58" stroke="#6e6e68" stroke-width="4"/>
+        <line x1="220" y1="104" x2="220" y2="58" stroke="#6e6e68" stroke-width="4"/>
+        <line x1="255" y1="104" x2="255" y2="62" stroke="#6e6e68" stroke-width="4"/>
+        <line x1="288" y1="112" x2="288" y2="70" stroke="#6e6e68" stroke-width="4"/>
+        <text x="219" y="50" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">metacarpos (1º–5º)</text>
+        <!-- snuffbox marker -->
+        <circle cx="126" cy="150" r="6" fill="none" stroke="#c25646" stroke-width="1.8"/>
+        <line x1="126" y1="150" x2="440" y2="240" stroke="#c25646" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="450" y="243" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">tabaqueira anatômica</text>
+        <text x="450" y="257" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">dor aqui = escafoide até prova em contrário</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O escafoide faz a ponte entre as fileiras; sua irrigação chega pelo polo distal — daí o risco de necrose proximal.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Dor dorsal aguda</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Dor volar aguda</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura do escafoide · fratura-luxação do carpo</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b;font-weight:600">Fratura do gancho do hamato</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura do rádio distal · fratura do semilunar</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Instabilidade cárpica</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Lesão do ligamento escafolunar · doença de Kienböck</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Luxação carpometacarpal</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Lesão da articulação radioulnar distal · lesão do ligamento piramidal-semilunar</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Síndrome de impacção do escafoide</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#6e6e68;margin:-6px 0 0">Tabela 19.2 — distinção clínica entre dor dorsal e volar no punho agudo.</p>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Avaliação do punho lesionado</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Determinar o <strong style="font-weight:600">mecanismo</strong> é essencial. A <strong style="font-weight:600">queda sobre a mão estendida</strong> (FOOSH) pode fraturar o escafoide ou o rádio distal e lesar ligamentos intercarpais e o TFCC — comum em snowboard, patins e queda de bicicleta. O golpe do taco de golfe contra o solo fratura o gancho do hamato. Estresse rotacional e desvio ulnar forçado rompem o TFCC. Registre dominância, ocupação, fraturas prévias, <strong style="font-weight:600">estalidos/cliques</strong> (sugerem instabilidade) e edema recorrente.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exame combina observação, movimentos ativos e passivos, palpação óssea sistemática (antebraço distal, tabaqueira radial, base dos metacarpos, semilunar, cabeça da ulna) e <strong style="font-weight:600">testes especiais</strong>. A radiografia PA de rotina inclui incidências com desvio radial e ulnar; se houver suspeita de lesão ligamentar, some a PA com <strong style="font-weight:600">punho cerrado</strong>. Fraturas não desviadas do rádio e do escafoide costumam ser invisíveis no filme inicial.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="testes especiais do exame do punho e localização da tabaqueira">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Palpação da tabaqueira e testes especiais do punho</text>
+        <!-- snuffbox schematic -->
+        <g>
+          <path d="M40,120 L110,90 L112,130 L44,158 Z" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+          <text x="76" y="118" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#c25646">tabaqueira</text>
+          <text x="30" y="86" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">proximal:</text>
+          <text x="30" y="96" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">estiloide radial</text>
+          <text x="120" y="98" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">meio: escafoide</text>
+          <text x="120" y="138" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">distal: escafotrapezial</text>
+          <text x="76" y="184" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">delimitada por EPL, EPB e APL</text>
+        </g>
+        <line x1="200" y1="30" x2="200" y2="220" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- special tests list -->
+        <g font-family="'DM Sans',sans-serif">
+          <text x="220" y="52" font-size="11.5" font-weight="600" fill="#1c1c1a">Teste de Watson</text>
+          <text x="220" y="68" font-size="10.5" fill="#2e2e2b">polegar sobre a tuberosidade do escafoide;</text>
+          <text x="220" y="82" font-size="10.5" fill="#2e2e2b">desvio ulnar → radial. Dor/deslocamento dorsal</text>
+          <text x="220" y="96" font-size="10.5" fill="#2e2e2b">= dissociação escafolunar.</text>
+
+          <text x="220" y="124" font-size="11.5" font-weight="600" fill="#1c1c1a">Teste do TFCC</text>
+          <text x="220" y="140" font-size="10.5" fill="#2e2e2b">dorsiflexão + desvio ulnar + rotação com</text>
+          <text x="220" y="154" font-size="10.5" fill="#2e2e2b">sobrepressão → dor e clique.</text>
+
+          <text x="220" y="182" font-size="11.5" font-weight="600" fill="#1c1c1a">Press test (mãos sentadas)</text>
+          <text x="220" y="198" font-size="10.5" fill="#2e2e2b">erguer o peso da cadeira com o punho afetado</text>
+          <text x="220" y="212" font-size="10.5" fill="#2e2e2b">cria carga axial ulnar e reproduz a dor do TFCC.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A instabilidade escafolunar NÃO se exclui no raio-X inicial: pode levar meses até escafoide e semilunar se separarem.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A cintilografia óssea tem <strong style="font-weight:600">alta sensibilidade e baixa especificidade</strong> — serve para <em>excluir</em> fraturas sutis. A RM é igualmente sensível e mais específica. Tanto RM quanto cintilografia podem levar <strong style="font-weight:600">até 24 h</strong> para revelar a lesão. Sem essas modalidades, imobilize por 12 dias como se houvesse fratura e repita o raio-X.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Não pode passar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fratura do escafoide</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O escafoide é a <strong style="font-weight:600">fratura carpal mais comum</strong>, tipicamente por queda sobre a mão estendida. Como a dor pode ceder logo após a queda, o paciente adia a consulta. O achado-chave é <strong style="font-weight:600">dor à palpação na tabaqueira anatômica</strong> — sempre comparada com o outro punho, pois algum grau de sensibilidade é normal. Teste mais específico: dor à <strong style="font-weight:600">compressão axial do polegar</strong> contra o rádio ou pressão direta na tuberosidade do escafoide com desvio radial.</p>
+
+    <aside style="margin:12px 0 16px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · a fratura mais perdida</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">Se há suspeita clínica de fratura do escafoide mas o raio-X é normal, <strong style="font-weight:600">a fratura NÃO está excluída</strong>. É a fratura mais comumente perdida a levar a litígio. A irrigação chega pelo polo distal, então o polo proximal pode sofrer <strong style="font-weight:600">necrose avascular</strong> e a fratura carrega risco de <strong style="font-weight:600">consolidação tardia ou não-consolidação</strong>.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.5;color:#2e2e2b;margin:0"><strong style="font-weight:600">Conduta segura:</strong> imobilizar como fratura, RM (ideal para lesão aguda) ou cintilografia; se indisponíveis, gesso por 12 dias e novo raio-X. Se não houver dano ósseo, considere instabilidade escafolunar.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A fratura <strong style="font-weight:600">estável</strong> é imobilizada por <strong style="font-weight:600">8 semanas</strong> em gesso tipo escafoide, do antebraço proximal até (sem incluir) a interfalângica do polegar. A união clínica precede a radiológica; a alta definitiva exige união radiológica. Fraturas <strong style="font-weight:600">instáveis ou desviadas</strong> requerem fixação percutânea ou redução aberta e fixação interna. Se houver união incompleta ao retirar o gesso, imobilize por mais 4–6 semanas. A não-consolidação é tratada com parafuso de compressão (CT é a investigação de escolha para detectá-la).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo de decisao da fratura do escafoide">
+        <defs><marker id="me" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Dor na tabaqueira após queda — fluxo de decisão</text>
+        <rect x="10" y="34" width="150" height="46" rx="4" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="85" y="54" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Dor na tabaqueira</text>
+        <text x="85" y="70" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">+ raio-X inicial</text>
+        <line x1="160" y1="57" x2="196" y2="57" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me)"/>
+        <rect x="198" y="34" width="132" height="46" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="264" y="54" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Fratura visível</text>
+        <text x="264" y="70" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">→ tratar (ver abaixo)</text>
+        <line x1="264" y1="80" x2="264" y2="104" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me)"/>
+        <rect x="150" y="106" width="228" height="40" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="264" y="123" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Raio-X normal ≠ ausência de fratura</text>
+        <text x="264" y="138" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">imobilizar · RM/cintilografia · reavaliar</text>
+        <!-- treatment branch -->
+        <rect x="400" y="34" width="100" height="46" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="450" y="52" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Estável</text>
+        <text x="450" y="68" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">gesso 8 semanas</text>
+        <rect x="510" y="34" width="100" height="46" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="560" y="52" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Instável</text>
+        <text x="560" y="68" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">fixação cirúrgica</text>
+        <line x1="330" y1="57" x2="398" y2="57" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me)"/>
+        <text x="264" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">União clínica precede a radiológica — não liberar o esporte antes da união radiológica.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O ramo vermelho é a regra de segurança: suspeita clínica com raio-X normal manda tratar como fratura.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Diferencial ranqueado</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fraturas, luxações e instabilidade cárpica</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fratura do rádio distal</strong> é uma das fraturas periféricas mais comuns; em jovens, a alta energia pode combinar fratura intra-articular e lesão ligamentar. O tratamento inicial é redução anatômica e imobilização por até 6 semanas, com raio-X a cada 2 semanas; má redução, angulação articular ou encurtamento indicam <strong style="font-weight:600">placa volar de ângulo fixo</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fratura do gancho do hamato</strong> ocorre ao golpear o solo com taco de golfe, raquete ou bastão; a maioria dos casos esportivos são <strong style="font-weight:600">fraturas de estresse de apresentação tardia</strong>. Cursa com dor volar ulnar, redução da força de preensão e possível compressão do nervo ulnar. O raio-X de rotina não a mostra — CT e RM são os melhores exames. Falha à imobilização em 4 semanas → excisão do gancho fraturado.</p>
+
+    <aside style="margin:12px 0 16px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · luxações do carpo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">As luxações do carpo — em geral do <strong style="font-weight:600">semilunar</strong> — são o estágio final de disrupção ligamentar grave; <strong style="font-weight:600">não reconhecê-las gera consequências desastrosas</strong>. A luxação anterior do semilunar (dorsiflexão forçada na queda) pode comprimir o nervo mediano com parestesia nos três dedos e meio radiais e exige descompressão cirúrgica. A luxação perilunar, por vezes com fratura da cintura do escafoide, é caso de cirurgião de mão.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">dissociação escafolunar</strong> resulta de rotura do ligamento escafolunar e perda dos restritores secundários (ex.: queda sobre a mão dorsifletida). O exame revela dor 2 cm distal ao tubérculo de Lister; o <strong style="font-weight:600">teste de Watson</strong> é a manobra-chave. A PA com punho cerrado pode mostrar afastamento &gt; 3 mm entre escafoide e semilunar — mas pode ser sinal tardio, e a RM é indicada se os testes forem negativos. O tratamento é redução aberta, reparo ligamentar e fixação; toda cirurgia deixa alguma redução permanente da mobilidade, de modo que dissociações mínimas com movimento normal provavelmente não devem ser reparadas.</p>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor subaguda e crônica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">TFCC e tendinopatias</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na dor de início subagudo ou crônico, a localização — dorsal, volar, ulnar ou radial — é o primeiro passo do diferencial. O <strong style="font-weight:600">TFCC</strong> fica entre a ulna e o carpo e é o principal estabilizador da articulação radioulnar distal; é causa comum de <strong style="font-weight:600">dor ulnar</strong>. Cargas compressivas com desvio ulnar (ginástica, mergulho, golfe, raquete) rompem a porção central. Achados: dor e edema dorsoulnares, dor à dorsiflexão/desvio ulnar resistidos, clique e perda de força; o <strong style="font-weight:600">press test</strong> ajuda. A RM tem sensibilidade ~60% e especificidade ~90% — <strong style="font-weight:600">RM negativa não exclui</strong>. Variância ulnar positiva predispõe à rotura e pode exigir encurtamento da ulna.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 8px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Dorsal</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Volar</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Ulnar</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Radial</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Gânglio</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Necrose asséptica do escafoide</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Rotura do TFCC</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura do escafoide (perdida)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Síndrome da interseção</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tendinopatias estenosantes</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Impacção ulnar</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Não-consolidação do escafoide</td>
+        </tr>
+        <tr>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Doença de Kienböck</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Túnel do carpo</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Instabilidade radioulnar distal</td>
+          <td style="padding:6px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">de Quervain</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:6px 9px;vertical-align:top;color:#2e2e2b">Impacto lunar em ginastas</td>
+          <td style="padding:6px 9px;vertical-align:top;color:#2e2e2b">Dissociação escafolunar</td>
+          <td style="padding:6px 9px;vertical-align:top;color:#2e2e2b">Subluxação do extensor ulnar do carpo</td>
+          <td style="padding:6px 9px;vertical-align:top;color:#2e2e2b">Síndrome da interseção</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#6e6e68;margin:0 0 14px">Tabela 19.3 — causas de dor subaguda do punho por localização (as mais comuns primeiro).</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">tenossinovite de de Quervain</strong> — inflamação da bainha do abdutor longo e extensor curto do polegar no nível da estiloide radial — é a tendinopatia radial mais comum no atleta (raquete, boliche, remo, canoagem). Há dor e edema locais; o <strong style="font-weight:600">teste de Finkelstein</strong> é diagnóstico, mas não patognomônico. Numa análise agrupada, a cortisona isolada curou 83% dos casos, injeção + tala 61% e tala isolada 14% — repouso e AINE não reduziram sintomas. A <strong style="font-weight:600">síndrome da interseção</strong> ("punho do remador") é uma bursite onde o APL/EPB cruzam os extensores radiais do carpo. Os <strong style="font-weight:600">gânglios</strong> são cistos sinoviais benignos, tratados só quando sintomáticos.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">doença de Kienböck</strong> é necrose avascular do <strong style="font-weight:600">semilunar</strong>, mais comum na terceira década; dor localizada e perda de preensão. O raio-X pode mostrar semilunar menor e radiopaco, mas falsos-negativos ocorrem — a suspeita justifica cintilografia ou RM.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Mão · ossos</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fraturas de metacarpos e falanges</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Lesões de mão e dedos são comuníssimas no esporte; muitas são negligenciadas pelo atleta e chegam tarde. As articulações da região respondem mal à imobilização — <strong style="font-weight:600">minimize a imobilização total</strong>. Toda lesão traumática do dedo deve ser radiografada; luxações, idealmente, antes e depois da redução.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A fratura da base do <strong style="font-weight:600">1º metacarpo</strong> ocorre por soco ou queda sobre o polegar abduzido. A transversa extra-articular é tratada em gesso spica curto; a <strong style="font-weight:600">fratura-luxação de Bennett</strong> (intra-articular) é <strong style="font-weight:600">instável</strong> — o abdutor longo traciona o fragmento — e exige redução fechada com fio de Kirschner e encaminhamento ao cirurgião de mão. As fraturas do 4º/5º metacarpos ("fratura do boxeador") toleram angulação de até <strong style="font-weight:600">30°</strong>; no 2º/3º, apenas até <strong style="font-weight:600">10°</strong>. Imobilize com as MCF a 90° de flexão para preservar o comprimento dos colaterais.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 175" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="checagem de rotacao das falanges com os dedos fletidos">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Deformidade rotacional — cheque com os dedos fletidos, não no raio-X</text>
+        <!-- extended: looks fine -->
+        <g>
+          <text x="120" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Dedos estendidos</text>
+          <line x1="60" y1="60" x2="60" y2="150" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <line x1="95" y1="58" x2="95" y2="152" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <line x1="130" y1="58" x2="130" y2="152" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <line x1="165" y1="60" x2="165" y2="150" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <text x="120" y="168" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">rotação pode passar despercebida</text>
+        </g>
+        <line x1="300" y1="40" x2="300" y2="160" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- flexed: overlap -->
+        <g>
+          <text x="450" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Dedos fletidos (vista de topo)</text>
+          <path d="M360,150 Q365,90 400,80" fill="none" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <path d="M395,150 Q400,90 435,78" fill="none" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <path d="M430,150 Q450,100 500,110" fill="none" stroke="#c25646" stroke-width="7" stroke-linecap="round"/>
+          <path d="M465,150 Q472,92 508,82" fill="none" stroke="#6e6e68" stroke-width="7" stroke-linecap="round"/>
+          <text x="450" y="168" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">dedo malrodado cruza sobre o vizinho → cirurgia</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A rotação da falange só se revela na flexão (dedos "apontando" para o escafoide). Fraturas malrodadas exigem redução aberta.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Nas <strong style="font-weight:600">falanges</strong>, as fraturas estáveis são imobilizadas 3–4 semanas com MCF a 70° e IFP a 0°, com raio-X semanal; as <strong style="font-weight:600">instáveis ou malrodadas</strong> vão para redução aberta. A avulsão da placa volar na IFP (hiperextensão) é comum e frequentemente ignorada. As fraturas da <strong style="font-weight:600">falange distal</strong>, por esmagamento, costumam ser não desviadas; a dor deve-se muito ao <strong style="font-weight:600">hematoma subungueal</strong> — mas perfurar a unha para drená-lo é contraindicado quando há fratura, pois converte uma fratura fechada em exposta.</p>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dedos e polegar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lesões dos dedos e do polegar</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As <strong style="font-weight:600">luxações dorsais da IFP</strong> são as mais comuns da mão (hiperextensão + compressão axial nos esportes de bola); reduzidas, mantêm-se em tala que bloqueia os últimos 30° de extensão por 3 semanas. As deformidades clássicas dos dedos têm mecanismos distintos — reconhecê-las orienta o tratamento.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa das deformidades dos dedos mallet boutonniere e jersey finger">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Três deformidades clássicas — mecanismo, articulação e tratamento</text>
+        <!-- Mallet -->
+        <g>
+          <text x="103" y="44" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#c25646">Dedo em martelo</text>
+          <text x="103" y="58" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">mallet finger</text>
+          <!-- finger with dropped DIP -->
+          <line x1="30" y1="110" x2="90" y2="110" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <line x1="90" y1="110" x2="130" y2="110" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <line x1="130" y1="112" x2="160" y2="135" stroke="#c25646" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="130" cy="110" r="3" fill="#fff" stroke="#1c1c1a"/>
+          <text x="150" y="150" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">IFD caída</text>
+          <text x="30" y="180" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b" width="150"><tspan x="30" dy="0">Avulsão do extensor na IFD</tspan></text>
+          <text x="30" y="194" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b"><tspan x="30">(bola na ponta do dedo).</tspan></text>
+          <text x="30" y="212" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#4e8a6b">Tala em hiperextensão da</text>
+          <text x="30" y="226" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#4e8a6b">IFD por até 8 semanas.</text>
+        </g>
+        <line x1="205" y1="30" x2="205" y2="240" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- Boutonniere -->
+        <g>
+          <text x="310" y="44" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#3b5bdb">Boutonnière</text>
+          <text x="310" y="58" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">botoeira</text>
+          <!-- PIP flexed, DIP hyperext -->
+          <line x1="235" y1="110" x2="290" y2="110" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <line x1="290" y1="112" x2="320" y2="135" stroke="#3b5bdb" stroke-width="8" stroke-linecap="round"/>
+          <line x1="320" y1="133" x2="360" y2="118" stroke="#3b5bdb" stroke-width="8" stroke-linecap="round"/>
+          <text x="286" y="152" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">IFP fletida</text>
+          <text x="335" y="108" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">IFD hiperest.</text>
+          <text x="235" y="180" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Rotura do slip central do</text>
+          <text x="235" y="194" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">extensor na IFP. Sempre segue</text>
+          <text x="235" y="208" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">luxação volar da IFP.</text>
+          <text x="235" y="226" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#4e8a6b">Tala com IFP em extensão, 6 sem.</text>
+        </g>
+        <line x1="405" y1="30" x2="405" y2="240" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- Jersey -->
+        <g>
+          <text x="512" y="44" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#c0872e">Jersey finger</text>
+          <text x="512" y="58" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">avulsão do FDP</text>
+          <!-- extended finger among flexed -->
+          <path d="M440,150 Q445,110 475,102" fill="none" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <line x1="475" y1="130" x2="475" y2="90" stroke="#c0872e" stroke-width="8" stroke-linecap="round"/>
+          <path d="M505,150 Q512,110 540,102" fill="none" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <path d="M540,150 Q548,112 575,104" fill="none" stroke="#1c1c1a" stroke-width="8" stroke-linecap="round"/>
+          <text x="475" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c0872e">não fecha</text>
+          <text x="440" y="180" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Avulsão do flexor profundo</text>
+          <text x="440" y="194" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">(agarrar a roupa do adversário).</text>
+          <text x="440" y="208" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Não flete a IFD.</text>
+          <text x="440" y="226" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#c25646">Reparo cirúrgico &lt; 10 dias.</text>
+        </g>
+        <rect x="30" y="252" width="560" height="34" rx="4" fill="#fbefec" stroke="#f0d9d3" stroke-width="1"/>
+        <text x="310" y="273" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">Todo mallet deve ser radiografado (avulsão &gt; 1/3 da superfície ou subluxação da IFD → redução aberta e fixação).</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Martelo = IFD; boutonnière = IFP; jersey = FDP. A janela do jersey finger é curta — o tendão retrai e isquemia na palma.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 16px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · polegar do esquiador e jersey finger</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">A lesão do <strong style="font-weight:600">ligamento colateral ulnar da 1ª MCF</strong> ("polegar do esquiador", por abdução/hiperextensão forçada) é das mais comuns da mão. Radiografe <strong style="font-weight:600">antes</strong> de testar a estabilidade, para excluir avulsão. Desvio &gt; 10–20° do lado são e sem <em>end feel</em> claro = rotura completa. A <strong style="font-weight:600">lesão de Stener</strong> (aponeurose do adutor interposta) exige reparo cirúrgico; a rotura parcial vai para tala com MCF em leve flexão por 6 semanas.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.5;color:#2e2e2b;margin:0">A <strong style="font-weight:600">avulsão do FDP (jersey finger)</strong>, no anular, precisa de reparo cirúrgico em <strong style="font-weight:600">até 10 dias</strong> — depois disso, o tendão retrai para a palma e sofre isquemia.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Nervos · síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Compressões nervosas e síntese</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Dormência e parestesia apontam para causa neurológica. A <strong style="font-weight:600">síndrome do túnel do carpo</strong> comprime o mediano (dor volar em queimação, parestesia no polegar, indicador, médio e metade radial do anular; parestesia <strong style="font-weight:600">noturna</strong> característica; sinal de Tinel positivo). Excluir diabetes. Casos leves: AINE, tala, eventual infiltração; refratários: liberação cirúrgica (aberta ou endoscópica, sem diferença de alívio). A <strong style="font-weight:600">compressão do nervo ulnar</strong> no canal de Guyon é típica de <strong style="font-weight:600">ciclistas</strong> (peso prolongado no guidão) — dor e parestesia no mínimo e metade ulnar do anular; conduta conservadora com ajuste da pegada. Lacerações por dente (soco na boca) são sempre contaminadas: antibiótico e <strong style="font-weight:600">não fechar a ferida</strong>. O <strong style="font-weight:600">dedo em gatilho</strong> (tenossinovite impedida pela polia A1) é comum em escaladores.</p>
+
+    <div style="break-inside:avoid;margin:14px 0">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#6e6e68;margin-bottom:10px">Roteiro de síntese — do mecanismo à conduta</div>
+      <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Comece pelo <strong style="font-weight:600">mecanismo</strong> e pela <strong style="font-weight:600">localização</strong> (dorsal/volar/radial/ulnar) — é o que abre o diferencial.</li>
+        <li style="margin-bottom:6px">Dor na <strong style="font-weight:600">tabaqueira</strong> = escafoide até prova em contrário; <strong style="font-weight:600">raio-X normal não exclui</strong> — imobilize e reinvestigue.</li>
+        <li style="margin-bottom:6px">Cliques e edema recorrente sugerem <strong style="font-weight:600">instabilidade cárpica</strong> ou lesão do TFCC; a instabilidade escafolunar pode demorar meses para aparecer.</li>
+        <li style="margin-bottom:6px">Nos dedos: <strong style="font-weight:600">martelo</strong> (IFD, tala), <strong style="font-weight:600">boutonnière</strong> (IFP, tala em extensão), <strong style="font-weight:600">jersey</strong> (FDP, cirurgia &lt; 10 dias), <strong style="font-weight:600">polegar do esquiador</strong> (colateral ulnar, cuidado com Stener).</li>
+        <li style="margin-bottom:0">Cheque <strong style="font-weight:600">rotação na flexão</strong>, minimize a imobilização total e refira lesões complexas ao cirurgião/terapeuta de mão.</li>
+      </ol>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Concluído o membro superior, o <strong style="font-weight:600">BK-8</strong> deixa as extremidades e ataca o <strong style="font-weight:600">tronco</strong> — a dor torácica e da parede do peito (cap. 20), onde o desafio deixa de ser o osso palpável e passa a ser distinguir a origem musculoesquelética da dor <strong style="font-weight:600">referida</strong> e das causas que não podem passar (cardíaca, pleuropulmonar, visceral).</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;break-inside:avoid">
+    <div style="border-top:2px solid #1c1c1a;padding-top:14px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">Brukner P, Khan K. <em>Clinical Sports Medicine</em>. 3ª ed. Sydney: McGraw-Hill; cap. 19 — <em>Wrist, Hand and Fingers</em>.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.6;color:#57564e;margin:0">Resumo de nível intermediário, fiel ao texto do capítulo. Leituras recomendadas citadas na fonte incluem Rettig AC (<em>Am J Sports Med</em>, 2003–2004, partes I e II) e Forman TA et al. (<em>Am Fam Physician</em>, 2005). Figuras SVG originais elaboradas a partir do conteúdo descrito no capítulo.</p>
+    </div>
+  </section>
+
+  <!-- ============ RODAPÉ ============ -->
+  <div style="margin-top:26px;border-top:1px solid #e7e6e2;padding-top:12px">
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;color:#6e6e68;margin:0">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 7 — Punho, mão e dedos</p>
+  </div>
+
+</x-import></x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

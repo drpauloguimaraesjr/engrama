@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 12 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Tornozelo e pé</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da entorse à fascite plantar e às fraturas por estresse</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">A entorse em inversão do tornozelo é a lesão mais comum de todo o esporte — e, no entanto, é onde mais se perde diagnóstico: fraturas do maléolo, do talus e do 5º metatarso, lesão osteocondral do domo do talus. Este capítulo percorre a lógica clínica de Brukner &amp; Khan para o tornozelo agudo, o tornozelo doloroso crônico e a dor do pé, sempre no eixo <strong style="font-weight:600">avaliação → diferencial ranqueado → tratamento</strong>. Construído a partir dos capítulos 33 a 36 do livro (lesões agudas do tornozelo, dor no tornozelo, dor no pé e a abordagem do paciente com sintomas persistentes).</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Ligamento</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">O talofibular anterior (LTFA) — o primeiro a romper na inversão em flexão plantar.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Regras</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">As regras de Ottawa do tornozelo e do pé — quem precisa de raio-X.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Regiões</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Retropé, mediopé, antepé — cada dor local tem seu diferencial.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">O método do livro · diferencial ranqueado</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Para cada apresentação, Brukner &amp; Khan organizam as causas em três colunas: <strong style="font-weight:600">COMUM</strong>, <strong style="font-weight:600">MENOS COMUM</strong> e <strong style="font-weight:600">NÃO PODE PASSAR</strong> — o diagnóstico que, se perdido, custa caro (fratura, luxação, lesão neurovascular, Lisfranc). O objetivo da primeira avaliação de um tornozelo lesionado é sempre o mesmo: <strong style="font-weight:600">afastar a fratura</strong> e localizar o mais precisamente possível o sítio da lesão.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Anatomia e a entorse em inversão</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Graus, avaliação e regras de Ottawa</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Reabilitação e instabilidade crônica</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Sindesmótica e o que não pode passar</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Tornozelo doloroso crônico</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Retropé: fascite plantar</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Mediopé e antepé: fraturas e neuroma</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Tornozelo e pé</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tornozelo agudo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Anatomia e a entorse em inversão</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O ligamento lateral do tornozelo tem <strong style="font-weight:600">três feixes</strong>: o <strong style="font-weight:600">talofibular anterior (LTFA)</strong>, banda fina e achatada da ponta da fíbula ao colo lateral do talus; o <strong style="font-weight:600">calcaneofibular (LCF)</strong>, cordão dirigido para baixo e para trás; e o curto <strong style="font-weight:600">talofibular posterior (LTFP)</strong>. O ligamento medial (deltoide) é forte, em leque, composto por duas camadas — e por isso <strong style="font-weight:600">raramente é lesado</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As lesões em <strong style="font-weight:600">inversão</strong> são muito mais comuns que as em eversão, pela relativa instabilidade lateral e pela fraqueza dos ligamentos laterais frente ao medial. O tornozelo é menos estável em <strong style="font-weight:600">flexão plantar</strong> — daí o excesso de lesões com o pé nessa posição. O mecanismo típico é <strong style="font-weight:600">inversão + flexão plantar</strong>, que lesa o LTFA <em>antes</em> do LCF: o LTFA está tenso em flexão plantar (o LCF, frouxo) e tolera apenas metade da carga do LCF antes de romper.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ligamentos laterais do tornozelo e mecanismo de inversão em flexão plantar">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Ligamentos laterais e o mecanismo da entorse</text>
+        <!-- fibula/tibia -->
+        <rect x="120" y="40" width="34" height="150" rx="6" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="137" y="34" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">fíbula</text>
+        <!-- talus -->
+        <path d="M150,185 L250,185 L262,215 L150,222 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="205" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">talus</text>
+        <!-- calcaneus -->
+        <path d="M150,226 L262,220 L268,270 L150,275 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="205" y="255" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">calcâneo</text>
+        <!-- LTFA -->
+        <line x1="150" y1="180" x2="245" y2="188" stroke="#c25646" stroke-width="3"/>
+        <text x="198" y="172" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">LTFA (1º a romper)</text>
+        <!-- LCF -->
+        <line x1="145" y1="190" x2="200" y2="258" stroke="#4e8a6b" stroke-width="3"/>
+        <text x="120" y="240" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">LCF</text>
+        <!-- LTFP -->
+        <line x1="150" y1="200" x2="120" y2="222" stroke="#3b5bdb" stroke-width="3"/>
+        <text x="96" y="210" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">LTFP</text>
+        <!-- inversion arrow -->
+        <g transform="translate(400,60)">
+          <text x="90" y="6" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">inversão + flexão plantar</text>
+          <path d="M40,40 A70,70 0 0 0 150,80" fill="none" stroke="#c25646" stroke-width="2.2"/>
+          <path d="M150,80 l-12,-3 l6,10 Z" fill="#c25646"/>
+          <ellipse cx="95" cy="130" rx="60" ry="26" fill="#fff" stroke="#1c1c1a" stroke-width="1.3"/>
+          <text x="95" y="128" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">sola vira</text>
+          <text x="95" y="145" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">para dentro</text>
+          <text x="95" y="190" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">tensão máxima no LTFA</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Na inversão em flexão plantar, o LTFA está tenso e rompe primeiro; o LCF, frouxo, é poupado nos graus leves.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A entorse do <strong style="font-weight:600">LTFA</strong> é a lesão mais comum de todo o esporte. Estalido audível no tornozelo <strong style="font-weight:600">não</strong> tem significado diagnóstico (ao contrário do joelho). E: cerca de <strong style="font-weight:600">75%</strong> de quem sofre entorse ligamentar já tinha lesão prévia — muitas vezes mal reabilitada.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Graus, avaliação e regras de Ottawa</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">história</strong> orienta: inversão sugere lesão lateral, eversão sugere lesão medial; forças compressivas na mortalha alertam para lesão osteocondral. Poder <strong style="font-weight:600">apoiar o peso logo após</strong> a lesão, com piora progressiva, favorece entorse (ligamento) e não fratura. O <strong style="font-weight:600">exame</strong> avalia o grau de instabilidade, o déficit funcional (amplitude, força, propriocepção) e palpa sistematicamente todos os pontos de fratura potencial — em especial a <strong style="font-weight:600">base do 5º metatarso</strong>, cuja avulsão passa despercebida mas é facilmente detectável.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grau</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Frouxidão ao teste</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Ponto final</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Observação</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">I</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sem frouxidão anormal</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Firme</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Comparar sempre com o lado são — a frouxidão normal varia muito entre indivíduos.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">II</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Alguma frouxidão</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Presente (firme)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Todos os graus doem; o grau guia prognóstico e ritmo de reabilitação.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">III</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Frouxidão grosseira</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Ausente</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Pode ser o <em>menos</em> doloroso depois que o episódio inicial cede.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Testes especiais (sempre comparados com o outro lado): <strong style="font-weight:600">gaveta anterior</strong> (integridade do LTFA e LCF; o momento ótimo para testar é o <strong style="font-weight:600">5º dia</strong> pós-lesão, quando a dor não mascara), <strong style="font-weight:600">talar tilt</strong> (inclinação em inversão) e propriocepção (apoio unipodal de olhos fechados).</p>
+
+    <div style="margin:16px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:3px solid #c25646;padding:16px 18px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:10px">Quadro em destaque · Regras de Ottawa do tornozelo e do pé</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 10px">Guia útil para decidir <strong style="font-weight:600">quem precisa de radiografia</strong>, sobretudo para quem não tem confiança na palpação. Recomenda-se incluir a base do 5º metatarso nas incidências para excluir avulsão.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+        <div style="background:#fff;border:1px solid #f0d9d3;padding:12px 14px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Raio-X do tornozelo</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b;margin:0">Indicado se há dor na <strong style="font-weight:600">zona maleolar</strong> E qualquer um: dor óssea no <strong style="font-weight:600">A</strong> (6 cm posteriores/ponta do maléolo lateral); ou no <strong style="font-weight:600">B</strong> (6 cm posteriores/ponta do maléolo medial); ou incapacidade de apoiar peso (4 passos) logo após e na avaliação.</p>
+        </div>
+        <div style="background:#fff;border:1px solid #f0d9d3;padding:12px 14px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Raio-X do pé</div>
+          <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b;margin:0">Indicado se há dor na <strong style="font-weight:600">zona do mediopé</strong> E qualquer um: dor óssea no <strong style="font-weight:600">C</strong> (base do 5º metatarso); ou no <strong style="font-weight:600">D</strong> (navicular); ou incapacidade de apoiar peso (4 passos) logo após e na avaliação.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="pontos das regras de Ottawa do tornozelo e do pé">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Regras de Ottawa — pontos A, B, C, D</text>
+        <!-- lateral foot outline -->
+        <text x="150" y="40" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Vista lateral</text>
+        <path d="M60,120 L120,120 L120,70 L135,70 L150,120 L280,140 L300,155 L100,165 L60,155 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <!-- point A -->
+        <circle cx="127" cy="82" r="5" fill="#c25646"/>
+        <text x="127" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#c25646">A</text>
+        <text x="127" y="52" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">maléolo lat.</text>
+        <!-- point C -->
+        <circle cx="278" cy="146" r="5" fill="#3b5bdb"/>
+        <text x="290" y="135" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#3b5bdb">C</text>
+        <text x="285" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">base 5º MT</text>
+        <text x="70" y="200" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">zona maleolar / mediopé</text>
+        <!-- medial foot outline -->
+        <g transform="translate(320,0)">
+          <text x="150" y="40" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Vista medial</text>
+          <path d="M240,120 L180,120 L180,70 L165,70 L150,120 L20,140 L0,155 L200,165 L240,155 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+          <circle cx="173" cy="82" r="5" fill="#c25646"/>
+          <text x="173" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#c25646">B</text>
+          <text x="173" y="52" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">maléolo med.</text>
+          <circle cx="70" cy="146" r="5" fill="#3b5bdb"/>
+          <text x="58" y="135" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#3b5bdb">D</text>
+          <text x="66" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">navicular</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A/B na borda posterior ou ponta dos maléolos; C na base do 5º metatarso; D no navicular. Esquema didático.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A palpação distingue dor <strong style="font-weight:600">no osso</strong> (maléolo → fratura) de dor <strong style="font-weight:600">no ligamento</strong> (entorse).</li>
+        <li style="margin-bottom:6px">Uma <strong style="font-weight:600">lesão osteocondral do talus</strong> pode não aparecer no raio-X inicial; se dor/incapacidade persistem 4–6 semanas após uma "entorse de rotina", pedir RM (ou cintilografia/TC).</li>
+        <li style="margin-bottom:0">Suspeita de lesão da sindesmose → incidências de mortalha; da sindesmose com carga.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tratamento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Reabilitação e instabilidade crônica</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os três graus seguem os mesmos princípios: após minimizar a hemorragia inicial e a dor (<strong style="font-weight:600">RICE</strong>, evitando calor, álcool e apoio excessivo), os objetivos são restaurar <strong style="font-weight:600">amplitude, força e propriocepção</strong> e então prescrever um programa progressivo, específico ao esporte. O apoio de peso é aumentado gradualmente — ele próprio reduz o edema e melhora a mobilidade.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 150" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo da reabilitação da entorse lateral">
+        <defs><marker id="rmk" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cascata de reabilitação — restaurar antes de progredir</text>
+        <line x1="30" y1="80" x2="595" y2="80" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#rmk)"/>
+        <g font-family="'DM Sans',sans-serif">
+          <circle cx="70" cy="80" r="6" fill="#c25646"/>
+          <text x="70" y="108" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">RICE</text>
+          <text x="70" y="123" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">0–48 h</text>
+          <circle cx="200" cy="80" r="6" fill="#c0872e"/>
+          <text x="200" y="108" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Amplitude</text>
+          <text x="200" y="123" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">mobilização, carga parcial</text>
+          <circle cx="340" cy="80" r="6" fill="#4e8a6b"/>
+          <text x="340" y="108" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Força</text>
+          <text x="340" y="123" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">eversão em flexão plantar</text>
+          <circle cx="470" cy="80" r="6" fill="#3b5bdb"/>
+          <text x="470" y="108" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Propriocepção</text>
+          <text x="470" y="123" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">prancha, unipodal</text>
+          <circle cx="575" cy="80" r="6" fill="#1c1c1a"/>
+          <text x="575" y="60" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Retorno</text>
+          <text x="575" y="46" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">funcional s/ dor</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Fortalecer a eversão com o pé em flexão plantar (engaja os fibulares) é central na prevenção de recidiva.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">retorno ao esporte</strong> ocorre quando os exercícios funcionais são feitos sem dor; recomenda-se proteção com <strong style="font-weight:600">tape ou órtese por 6 a 12 meses</strong>. Nas lesões grau III, a revisão Cochrane de 2002 não encontrou evidência suficiente para preferir cirurgia à conduta conservadora: a recuperação funcional foi mais rápida com reabilitação, sem diferença na taxa de recidiva e com mais rigidez após cirurgia. Consenso clínico: <strong style="font-weight:600">todo grau III merece ao menos 6 semanas de tratamento conservador</strong>; a reconstrução anatômica fica reservada à <strong style="font-weight:600">instabilidade recorrente ou dor persistente</strong> apesar de reabilitação adequada.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">"tornozelo-problema"</strong> — dor, instabilidade recorrente ou edema 3 a 6 semanas depois — é apresentação comum. A causa mais frequente é a <strong style="font-weight:600">reabilitação inadequada</strong> (amplitude reduzida, sobretudo dorsiflexão; fibulares fracos; propriocepção prejudicada), reversível com mobilização, fortalecimento e treino proprioceptivo. Mas é obrigatório afastar fratura oculta, lesão osteocondral, sinovite crônica e síndrome do seio do tarso.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Diferencial agudo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sindesmótica e o que não pode passar</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">entorse sindesmótica ("high ankle")</strong> lesa o <strong style="font-weight:600">ligamento tibiofibular anteroinferior (LTAI)</strong>, componente da sindesmose. Causa mais incapacidade que a entorse lateral. A dor máxima é sobre o LTAI; a <strong style="font-weight:600">rotação externa do pé com dorsiflexão</strong> reproduz a dor e o <strong style="font-weight:600">squeeze test</strong> (compressão proximal → dor distal) é positivo nas lesões graves. Incidências com carga aumentam a sensibilidade; <strong style="font-weight:600">alargamento da mortalha</strong> é o achado diagnóstico e exige referência cirúrgica. A <strong style="font-weight:600">fratura de Maisonneuve</strong> — ruptura do deltoide, do LTAI e da membrana interóssea com fratura proximal da fíbula — pode não aparecer no raio-X sem carga e reduzir espontaneamente: encaminhamento urgente.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.3px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#4e8a6b;font-weight:500">Comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#c0872e;font-weight:500">Menos comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#c25646;font-weight:500">Não pode passar</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Entorse ligamentar lateral (LTFA, LCF, LTFP)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Lesão do ligamento medial (deltoide); lesão do LTAI (sindesmose)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Lesão osteocondral do talus</strong></td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">&nbsp;</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sindesmose entorsada; coalizão tarsal revelada pela entorse</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Fraturas:</strong> maléolo lateral/medial/posterior (Pott), pilão tibial, base do 5º metatarso, processo anterior do calcâneo, processos lateral e posterior do talus, os trigonum</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">&nbsp;</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Fratura em galho verde (crianças)</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Luxação do tornozelo</strong> (fratura-luxação); ruptura/luxação tendínea (tibial posterior, fibulares); SDRC tipo I</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div style="margin:16px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:3px solid #c25646;padding:15px 18px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · lesão osteocondral do domo do talus</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">Ocorre na inversão com <strong style="font-weight:600">componente compressivo</strong> (queda de salto): o domo do talus é comprimido contra o pilão tibial. Localização mais comum: canto <strong style="font-weight:600">súpero-medial</strong>. Costuma não aparecer no raio-X inicial — o paciente "vai bem" e depois desenvolve dor, edema, rigidez e travamento/estalido crescentes. Palpar o domo com o pé em flexão plantar de 45°. Imagem de escolha: <strong style="font-weight:600">RM</strong>. Graus I–II crônicos: conservador (movimento sem carga). Graus IIa, III, IV ou sintomas persistentes: artroscopia.</p>
+    </div>
+
+    <div style="margin:12px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:3px solid #c25646;padding:15px 18px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · fratura de Jones (5º metatarso)</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Distinguir <strong style="font-weight:600">duas fraturas da base do 5º</strong>: a <strong style="font-weight:600">avulsão da tuberosidade</strong> (pelo tendão fibular curto na inversão; envolve a superfície articular; consolida bem com imobilização curta) e a <strong style="font-weight:600">fratura de Jones</strong> — na <strong style="font-weight:600">diáfise proximal</strong>, sem envolver articulação, na maioria das vezes uma fratura por estresse de sobrecarga repetitiva. É de <strong style="font-weight:600">alto risco de não-consolidação</strong>: exige 6–8 semanas sem carga em gesso ou, quando se busca retorno rápido, fixação percutânea com parafuso — hoje muitas vezes preferida.</p>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor crônica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Tornozelo doloroso crônico</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A dor de tornozelo <strong style="font-weight:600">sem entorse aguda</strong> simplifica-se dividindo-a por localização: <strong style="font-weight:600">medial, lateral e anterior</strong> (a "posterior" é a região do Aquiles, cap. 32). O exame se apoia em palpação criteriosa e testes resistidos.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.3px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Localização</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Mais comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinal-chave</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Medial</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tendinopatia do <strong style="font-weight:600">tibial posterior</strong>; FHL (bailarinos); túnel do tarso</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor à inversão resistida; heel-raise sem inversão do retropé; arco medial achatado (na ruptura)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Lateral</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tendinopatia dos <strong style="font-weight:600">fibulares</strong>; síndrome do seio do tarso</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor à eversão resistida e crepitação; dor no seio do tarso pior de manhã</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Anterior</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Impacto anterior</strong> ("tornozelo do futebolista"); tibial anterior</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Teste de impacto no <em>lunge</em> reproduz a dor; dorsiflexão restrita/dolorosa</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">tendinopatia do tibial posterior</strong> — principal estabilizador dinâmico do retropé contra o valgo — costuma ser overuse (excesso de pronação aumenta a carga excêntrica no toe-off). Tratamento: carga tendínea concêntrica/excêntrica e órtese rígida para controlar a pronação; edema é raro e sugere lesão substancial. O <strong style="font-weight:600">impacto anterior</strong> resulta de exostoses na borda tibial anterior e no colo do talus (dança, chute); o <strong style="font-weight:600">impacto posterior</strong> envolve o <strong style="font-weight:600">os trigonum</strong> e associa-se à tendinopatia do FHL (bailarinos). A <strong style="font-weight:600">tendinopatia dos fibulares</strong> é a causa mais comum de dor lateral crônica: dor à eversão resistida, muitas vezes ligada a pronação excessiva ou corrida em superfícies inclinadas.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">arco medial achatado</strong> é sinal clássico de ruptura do tibial posterior — a cirurgia é indicada porque o tendão é essencial para manter o arco. Já a <strong style="font-weight:600">síndrome do seio do tarso</strong> (dor lateral, pior de manhã) é confirmada quando a injeção de anestésico no seio alivia a dor e permite saltar sem dor.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Retropé</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Retropé: fascite plantar</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O pé se organiza em três regiões — <strong style="font-weight:600">retropé</strong> (calcâneo, talus), <strong style="font-weight:600">mediopé</strong> (cuneiformes, navicular, cuboide) e <strong style="font-weight:600">antepé</strong> (metatarsos, falanges). A causa mais comum de dor no retropé/calcanhar inferior é a <strong style="font-weight:600">fascite (fasciopatia) plantar</strong>. A aponeurose plantar central nasce da tuberosidade póstero-medial do calcâneo e sustenta o arco longitudinal. Trata-se de <strong style="font-weight:600">desarranjo do colágeno sem células inflamatórias</strong> — patologia de tendinose; por isso o termo correto seria fasciose/fasciopatia, embora "fascite" persista no uso.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 240" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="arco plantar e pontos de dor por região do pé">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Arco plantar e mapa de dor — retropé · mediopé · antepé</text>
+        <!-- foot medial outline -->
+        <path d="M60,150 C60,120 90,110 130,112 L360,120 C440,122 520,128 560,150 L560,170 L60,170 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <!-- calcaneus -->
+        <path d="M60,150 C60,120 88,110 118,116 L120,168 L60,168 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1"/>
+        <!-- plantar fascia -->
+        <path d="M78,166 C160,182 300,180 470,162" fill="none" stroke="#c0872e" stroke-width="3"/>
+        <text x="270" y="200" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c0872e">fáscia plantar (arco longitudinal)</text>
+        <!-- pain point: heel -->
+        <circle cx="88" cy="164" r="6" fill="#c25646"/>
+        <text x="88" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">fascite plantar</text>
+        <text x="88" y="95" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">tuberosidade medial</text>
+        <!-- N spot navicular -->
+        <circle cx="300" cy="120" r="6" fill="#3b5bdb"/>
+        <text x="300" y="70" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">"N-spot"</text>
+        <text x="300" y="57" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">navicular (fx estresse)</text>
+        <line x1="300" y1="76" x2="300" y2="114" stroke="#3b5bdb" stroke-width="1" stroke-dasharray="3 2"/>
+        <!-- forefoot -->
+        <circle cx="500" cy="148" r="6" fill="#4e8a6b"/>
+        <text x="510" y="100" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">antepé</text>
+        <text x="510" y="87" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">metatarsos/sesamoides</text>
+        <line x1="500" y1="106" x2="500" y2="142" stroke="#4e8a6b" stroke-width="1" stroke-dasharray="3 2"/>
+        <!-- zone labels -->
+        <text x="90" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">RETROPÉ</text>
+        <text x="300" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">MEDIOPÉ</text>
+        <text x="510" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">ANTEPÉ</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cada região tem seu ponto de dor: calcâneo medial (fascite), "N-spot" no navicular, cabeças metatarsais.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Clínica típica: dor de início insidioso na face <strong style="font-weight:600">medial do calcanhar</strong>, pior <strong style="font-weight:600">de manhã</strong>, melhora com atividade inicial e piora após ficar em pé. Fatores de risco: pé plano ou cavo, <strong style="font-weight:600">dorsiflexão reduzida do tornozelo</strong> (o mais importante em estudo caso-controle), obesidade, e tensão em cadeia (panturrilha, isquiotibiais, glúteos). O <strong style="font-weight:600">esporão de calcâneo não é causa</strong> da dor: aparece em assintomáticos e pode aumentar mesmo após os sintomas resolverem. Tratamento: evitar atividade agravante, crioterapia, <strong style="font-weight:600">alongamento da fáscia</strong> e da panturrilha, fortalecimento intrínseco, órteses/tape, palmilha de gel, splints noturnos; corticoide injetável ajuda a curto prazo mas eleva o risco de ruptura e atrofia do coxim.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Diferencial do retropé: <strong style="font-weight:600">contusão do coxim gorduroso</strong> ("calcanhar machucado", dor mais lateral); <strong style="font-weight:600">fratura por estresse do calcâneo</strong> (2ª fratura por estresse tarsal mais comum; dor à compressão medial-lateral simultânea); e encarcheiramento do ramo do nervo plantar lateral.</p>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Mediopé e antepé</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Mediopé e antepé: fraturas e neuroma</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">mediopé</strong>, a causa mais comum é a entorse mediotársica pós-inversão, mas a <strong style="font-weight:600">mais importante</strong> é a <strong style="font-weight:600">fratura por estresse do navicular</strong>. Ela acomete o terço médio, <strong style="font-weight:600">avascular</strong>, e é propensa a retardo de consolidação. A dor é <strong style="font-weight:600">mal localizada</strong> (ao contrário das demais dores do mediopé); a chave é a dor no <strong style="font-weight:600">"N-spot"</strong> (dorso proximal do navicular). O raio-X tem baixa sensibilidade: pedir cintilografia (com TC se positiva) ou RM. Tratamento: gesso <strong style="font-weight:600">sem carga por 6–8 semanas</strong> — não confiar na imagem, que não acompanha a consolidação clínica.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="metatarsos com sítios de fratura de Jones e por estresse e neuroma de Morton">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Antepé — fratura de Jones, estresse metatarsal e neuroma de Morton</text>
+        <!-- metatarsals fanning -->
+        <g stroke="#1c1c1a" stroke-width="1.3" fill="#fafaf8">
+          <rect x="300" y="70" width="14" height="90" rx="6" transform="rotate(-18 307 115)"/>
+          <rect x="330" y="70" width="14" height="100" rx="6" transform="rotate(-8 337 120)"/>
+          <rect x="360" y="72" width="14" height="100" rx="6" transform="rotate(0 367 122)"/>
+          <rect x="390" y="72" width="14" height="96" rx="6" transform="rotate(8 397 120)"/>
+          <rect x="418" y="74" width="14" height="88" rx="6" transform="rotate(18 425 118)"/>
+        </g>
+        <!-- 5th MT base extended -->
+        <path d="M430,150 L470,175 L462,192 L424,168 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.3"/>
+        <!-- Jones site -->
+        <circle cx="452" cy="176" r="6" fill="#c25646"/>
+        <text x="510" y="172" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Jones</text>
+        <text x="512" y="186" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">diáfise proximal 5º</text>
+        <!-- avulsion site -->
+        <circle cx="466" cy="188" r="4" fill="#c0872e"/>
+        <text x="512" y="205" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c0872e">avulsão da tuberosidade</text>
+        <!-- 2nd MT stress -->
+        <circle cx="333" cy="78" r="6" fill="#3b5bdb"/>
+        <text x="285" y="55" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">estresse 2º MT</text>
+        <text x="285" y="42" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">pé de Morton, bailarinos</text>
+        <!-- Morton neuroma between 3-4 -->
+        <circle cx="405" cy="120" r="7" fill="none" stroke="#4e8a6b" stroke-width="2.2"/>
+        <text x="470" y="115" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">neuroma de Morton</text>
+        <text x="472" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">entre 3º e 4º MT</text>
+        <!-- sesamoids under 1st -->
+        <circle cx="298" cy="150" r="4" fill="#1c1c1a"/>
+        <circle cx="308" cy="150" r="4" fill="#1c1c1a"/>
+        <text x="250" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">sesamoides (1º)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Jones na diáfise proximal do 5º (alto risco); avulsão na tuberosidade (benigna); 2º metatarso e sesamoides sob o hálux.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fratura por estresse dos metatarsos</strong> é a 2ª mais comum (após a tíbia); o sítio típico é o <strong style="font-weight:600">colo do 2º metatarso</strong> (pé pronado, pé de Morton com 1º raio curto, bailarinos). A maioria trata-se com ~4 semanas de repouso de carga. Duas exigem cuidado especial: a base do 2º metatarso (bailarinos, imobilização) e as do 5º. No 5º, distinguir a <strong style="font-weight:600">avulsão da tuberosidade</strong> (benigna) da <strong style="font-weight:600">Jones</strong> (diáfise proximal, alto risco de não-união).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">antepé</strong>, o <strong style="font-weight:600">neuroma de Morton</strong> não é neuroma verdadeiro, mas espessamento de nervo e cicatriz por compressão do nervo interdigital, em geral entre o <strong style="font-weight:600">3º e o 4º metatarsos</strong>: dor irradiada aos dedos com parestesia/dormência, pior com calçado estreito, e clique palpável à compressão. Tratamento: palmilha metatarsal, correção da pronação, e infiltração; excisão se refratário. A <strong style="font-weight:600">dor nos sesamoides</strong> (fratura/estresse/inflamação, geralmente o medial) surge com carga no antepé; o <strong style="font-weight:600">hálux</strong> dá <strong style="font-weight:600">turf toe</strong> (hiperextensão da 1ª MTF), <strong style="font-weight:600">hallux limitus</strong> (dorsiflexão restrita por exostose/artrose) e <strong style="font-weight:600">hallux valgus</strong>.</p>
+
+    <div style="margin:12px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:3px solid #c25646;padding:15px 18px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · lesão de Lisfranc</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A articulação de Lisfranc (tarsometatarsal) é a 2ª lesão de pé mais comum no atleta. Deve ser <strong style="font-weight:600">considerada em toda "entorse de mediopé"</strong>: dor no mediopé que persiste <strong style="font-weight:600">além de 5 dias</strong> levanta a suspeita. Diástase &gt; 2 mm entre 1º e 2º metatarsos (raio-X com carga, comparativo) é diagnóstica; o exame <strong style="font-weight:600">neurovascular é obrigatório</strong> (artéria dorsal do pé). O diagnóstico tardio traz mau prognóstico — instabilidade graus 2–3 exige redução e fixação cirúrgica.</p>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Entorse do LTFA</strong> — lesão mais comum do esporte; inversão + flexão plantar rompe o LTFA antes do LCF.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Graus I–III</strong> pela frouxidão e ponto final; gaveta anterior testada no <strong style="font-weight:600">5º dia</strong>.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Ottawa:</strong> dor na zona + dor óssea (A/B maléolos, C base 5º MT, D navicular) ou incapacidade de 4 passos → raio-X.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Reabilitação:</strong> RICE → amplitude → força (eversão em flexão plantar) → propriocepção; grau III conservador ≥ 6 semanas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Não pode passar:</strong> lesão osteocondral do talus, fratura de Jones (5º), Maisonneuve, Lisfranc.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Dor crônica</strong> por local: medial (tibial posterior), lateral (fibulares/seio do tarso), anterior (impacto).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Pé:</strong> fascite plantar (fasciose, dor matinal medial), fratura do navicular ("N-spot", avascular), neuroma de Morton (3º–4º).</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Subindo a cadeia cinética, o <strong style="font-weight:600">BK-13</strong> aborda a <strong style="font-weight:600">perna e o tornozelo posterior</strong> — dor tibial do exercício, síndrome compartimental, fraturas por estresse da tíbia e o tendão de Aquiles — onde muitas causas de "dor referida ao tornozelo" têm origem.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 33 — Acute Ankle Injuries.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 34 — Ankle Pain.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 35 — Foot Pain.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 36 — The Patient with Longstanding Symptoms.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 12 — Tornozelo e pé</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

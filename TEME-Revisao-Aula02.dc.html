@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.6in" hint-size="100%,100%">
+
+  <section data-screen-label="Capa" style="padding:6px 0 4px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e">Revisão TEME · Curso Franz (SBME) enriquecido · Aula 2 de 10</div>
+    <div style="height:2px;background:#1a1a18;margin:14px 0 16px;width:100%"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-weight:600;font-size:38px;line-height:1.05;letter-spacing:-.02em;margin:0;color:#1a1a18">Fisiologia do exercício &amp; RED-S</h1>
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:#57564e;margin:8px 0 0;line-height:1.3">Vias energéticas, limiar de lactato, suplementação e déficit energético</p>
+    <p style="font-family:'Inter',sans-serif;font-size:12.5px;line-height:1.55;color:#57564e;margin:12px 0 0;max-width:52em">Condensado da Aula 2 do Franz, que já vinha enriquecida com McArdle e Wasserman. Mantidas as auto-correções onde a aula original era imprecisa (substrato do oxidativo, lactato). Cruza com o M1 e o M2 do curso completo.</p>
+    <div style="display:flex;gap:10px;margin:14px 0 0;flex-wrap:wrap">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#c75146;background:#f8f1f0;border:1px solid #ecdcd9;padding:4px 9px">2 imprecisões do Franz corrigidas</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#78776e;background:#f8f6f2;border:1px solid #e2ded4;padding:4px 9px">Ver M1–M2 do curso completo</div>
+    </div>
+  </section>
+
+  <!-- 1 · 3 vias -->
+  <section id="s1" style="margin-top:22px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">01 · As três vias — predomínio, não exclusividade</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Sistema</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Janela</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Substrato → subproduto</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Prova típica</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">ATP-CP (fosfagênio)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">0–30 s</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">PCr → creatina (aláctico; CK)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">100 m, saltos, powerlifting</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Glicolítico</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">30 s–3 min</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">glicose → lactato (ciclo de Cori)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">400–800 m, rounds de luta</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Oxidativo (aeróbio)</td><td style="padding:4px 8px">5 min+</td><td style="padding:4px 8px">CHO + gordura → CO₂/H₂O (Krebs)</td><td style="padding:4px 8px">maratona, triatlo</td></tr>
+      </tbody>
+    </table>
+    <div style="background:#f8f6f2;border-left:2.5px solid #b58a12;padding:7px 10px;font-family:'Inter',sans-serif;font-size:11.5px;color:#3a392f;margin:0 0 4px"><strong style="font-weight:600">Pontos de prova:</strong> ATP-CP é <strong style="font-weight:600">0–30 s, não 60 s</strong>. Aquecimento ≠ depleção (aquecer eleva temperatura e ativa SNC, não esvazia substrato). Fosfagênios totais 570–690 mmol (McArdle).</div>
+  </section>
+
+  <!-- 2 · lactato -->
+  <section id="s2" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">02 · Limiar de lactato e nomenclatura</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 8px">
+      <div style="background:#fdfcf9;border:1px solid #e2ded4;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b7553;margin-bottom:5px">Números (Wasserman/McArdle)</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.55;color:#3a392f">Limiar (OBLA): ~<strong style="font-weight:600">50–60%</strong> V̇O₂máx destreinado, <strong style="font-weight:600">60–70%</strong> treinado (faixa real 40 a &gt;80%). Treinar empurra à direita. Pós-aquecimento esperado +2–3 mmol/L; sair com 5–6 = depleção indevida. "Muito pesado": ≥10 mmol/L até a fadiga.</div>
+      </div>
+      <div style="background:#eef2f6;border:1px solid #d3ddea;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#2d4a6b;margin-bottom:5px">Pegadinha de nomenclatura</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.55;color:#3a392f"><strong style="font-weight:600">AT ≠ LT ≠ limiar de acidose láctica.</strong> São conceitos relacionados, não sinônimos exatos (Wasserman). O AT é o V̇O₂ em que o aporte de O₂ ao músculo fica crítico e a acidose começa. Confundi-los é clássico.</div>
+      </div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Mantra: lactato não é vilão — é combustível reutilizável; quem dói é a acidose (acúmulo de H⁺).</div>
+  </section>
+
+  <!-- 3 · suplementos -->
+  <section id="s3" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">03 · Suplementação ergogênica</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Suplemento</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Mecanismo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Dose</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Creatina</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Satura PCr intramuscular</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">20–30 g/dia × 2 sem → 3–5 g/dia (efeito central)</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Beta-alanina</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Tampão intramuscular (carnosina)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">3–5 g/dia</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Bicarbonato</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Tampão sistêmico do H⁺</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">0,3 g/kg, 60–90 min antes</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;font-weight:600">Cafeína</td><td style="padding:4px 8px">SNC (↓ percepção de fadiga)</td><td style="padding:4px 8px">3–5 mg/kg, 60 min antes</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4 · oxidativo com correção -->
+  <section id="s4" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">04 · Sistema oxidativo e glicogênio</div>
+    <div style="margin:0 0 8px;background:#fff8ec;border:1.5px solid #e8c468;border-left:4px solid #b58a12;padding:10px 12px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#8f6d0e;margin-bottom:6px">⚠ Correção (a própria aula já corrige o Franz)</div>
+      <p style="font-family:'Inter',sans-serif;font-size:11.5px;line-height:1.5;color:#3a392f;margin:0 0 5px">"No oxidativo a gordura é o substrato principal" é <strong style="font-weight:600">impreciso</strong>. No estado estável moderado, num indivíduo bem nutrido, ~<strong style="font-weight:600">5/6 da energia vem do carboidrato</strong> e ~1/6 da gordura (Wasserman). A gordura só ganha peso relativo quando o esforço se prolonga e o glicogênio cai.</p>
+      <p style="font-family:'Inter',sans-serif;font-size:11.5px;line-height:1.5;color:#3a392f;margin:0">Eficiência <strong style="font-weight:600">P:O₂ = 6,0 (CHO) vs 5,65 (gordura)</strong> — a gordura custa mais O₂, então para a mesma carga o V̇O₂ de estado estável é levemente maior queimando gordura.</p>
+    </div>
+    <div style="background:#f8f6f2;border-left:2.5px solid #b58a12;padding:7px 10px;font-family:'Inter',sans-serif;font-size:11.5px;color:#3a392f;margin:0 0 4px"><strong style="font-weight:600">Números:</strong> pessoa de 80 kg estoca ~<strong style="font-weight:600">500 g de glicogênio</strong> (~400 g músculo + 90–110 g fígado; ~4 kcal/g), que dura ~<strong style="font-weight:600">180 min</strong>. Maratona (2–4 h) ultrapassa → gliconeogênese (quebra proteica) → <strong style="font-weight:600">ureia sobe</strong>. Correlato: TG baixo + ureia alta = déficit de CHO (maratonista mal preparado ou RED-S).</div>
+  </section>
+
+  <!-- 5 · fibras -->
+  <section id="s5" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">05 · Fibras musculares — três tipos (I / IIa / IIx)</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Característica</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Tipo I (lenta)</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Tipo II (rápida)</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Pico de tensão</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">≈ 80 ms</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">≈ 30 ms</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Mioglobina / cor</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Alta → vermelha</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Baixa → branca</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Enzimas</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Oxidativas</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Glicolíticas</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Triglicerídeo intracelular</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">2–3× maior</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Menor</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Glicogênio</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8" colspan="2">Semelhante entre I e II (contraintuitivo — Wasserman)</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;font-weight:600">Fadiga</td><td style="padding:4px 8px">Resistente</td><td style="padding:4px 8px">Fadiga rápido</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Recrutamento (Henneman): <strong style="font-weight:600">I → IIa → IIx</strong> pela força exigida — tipo II acima de <strong style="font-weight:600">70–80%</strong>. Peso pesado devagar já recruta rápida (é a força, não a velocidade).</div>
+
+    <div style="margin-top:10px;background:#eef2f6;border-left:3px solid #2d4a6b;border-radius:0 6px 6px 0;padding:9px 12px;font-size:11px;line-height:1.5">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#2d4a6b;margin-bottom:5px">Fibra ↔ energia ↔ treino ↔ idade</div>
+      <div><strong style="font-weight:600">Fonte:</strong> I = oxidativa/aeróbia (vermelha) · IIa = mista · IIx = glicolítica+PCr/anaeróbia (branca).</div>
+      <div style="margin-top:3px"><strong style="font-weight:600">% adulto (McArdle, ref. externa):</strong> ~50% I · ~30–35% IIa · ~10–15% IIx.</div>
+      <div style="margin-top:3px"><strong style="font-weight:600">Treino:</strong> ↓IIx → ↑IIa e ↑ capacidade oxidativa da I. Converter II→I é mínimo no humano (swing completo só em animal — Pette &amp; Staron; humano muda pouco — Trappe). Destreino: IIa→IIx.</div>
+      <div style="margin-top:3px"><strong style="font-weight:600">Contínuo:</strong> I ↔ Ic ↔ IIc ↔ IIa ↔ IIax ↔ IIxa ↔ IIx (atividade→lenta · inatividade→rápida).</div>
+      <div style="margin-top:3px;color:#7a2b23"><strong style="font-weight:600">Idade:</strong> perde <u>tipo II</u> (rápida/branca) por desnervação → reinervação lenta → fica mais vermelho; perde potência antes da resistência → <strong style="font-weight:600">treino de força/potência</strong> (BK-14: “o idoso perde MAIS fibra tipo 2”).</div>
+    </div>
+  </section>
+
+  <!-- 6 · RED-S -->
+  <section id="s6" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">06 · RED-S — déficit energético relativo</div>
+    <p style="font-family:'Inter',sans-serif;font-size:11.5px;line-height:1.55;color:#26251f;margin:0 0 8px">Privação energética crônica → ↓ hormônios sexuais (matéria-prima = <strong style="font-weight:600">gordura</strong>) → hipogonadismo funcional (↓ testosterona / amenorreia) → ↓ estrógeno no osso → osteopenia. <strong style="font-weight:600">Não é só de mulheres</strong> nem só "anorexia" — ambos os sexos, qualquer modalidade com déficit.</p>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Sistema</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Efeito</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Marcador</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Ósseo</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Osteopenia (60% de renovação/60 dias → cai rápido)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">DXA</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Imunológico</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Leucopenia, infecções</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Leucócitos &lt; 4.500</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Hematológico</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Anemia microcítica hipocrômica</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Hb ♀ &lt; 12</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;font-weight:600">Hormonal</td><td style="padding:4px 8px">↓ testo, amenorreia</td><td style="padding:4px 8px">LH, FSH, estradiol</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Mantra: testosterona sem energia = fisiologia errada. Corrigir calorias + treino de força primeiro; repor hormônio sem corrigir energia é incoerente.</div>
+  </section>
+
+  <!-- 7 · recall -->
+  <section id="s7" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">07 · Recall relâmpago</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">
+      <div><strong style="font-weight:600">Duração do ATP-CP?</strong> 0–30 s</div>
+      <div><strong style="font-weight:600">Enzima que ressintetiza ATP?</strong> CK (ADP+PCr)</div>
+      <div><strong style="font-weight:600">Marcador de gliconeogênese?</strong> Ureia elevada</div>
+      <div><strong style="font-weight:600">Glicogênio total (80 kg)?</strong> ~500 g (~180 min)</div>
+      <div><strong style="font-weight:600">Substrato do oxidativo moderado?</strong> ~5/6 CHO + 1/6 gordura</div>
+      <div><strong style="font-weight:600">Fibra do treino de força?</strong> Tipo II (branca)</div>
+      <div><strong style="font-weight:600">Leucopenia (RED-S)?</strong> &lt; 4.500/mm³</div>
+      <div><strong style="font-weight:600">AT = LT = acidose láctica?</strong> Não — relacionados, não iguais</div>
+    </div>
+  </section>
+
+  <section data-screen-label="Referências" style="margin-top:22px;padding-top:12px;border-top:2px solid #1a1a18;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e;margin-bottom:8px">Referências</div>
+    <ol style="margin:0;padding-left:18px;font-family:'Inter',sans-serif;font-size:10.5px;line-height:1.5;color:#3a392f">
+      <li style="margin-bottom:4px">Aula 2 do Dr. Franz, curso SBME (já enriquecida com McArdle e Wasserman).</li>
+      <li style="margin-bottom:4px">McArdle, Katch &amp; Katch. <em>Essentials of Exercise Physiology.</em> 4ª ed. LWW, 2010.</li>
+      <li style="margin-bottom:4px">Wasserman K et al. <em>Principles of Exercise Testing and Interpretation.</em> 5ª ed. LWW, 2011.</li>
+      <li style="margin-bottom:4px">Mountjoy M et al. IOC consensus: Relative Energy Deficiency in Sport (RED-S). 2014.</li>
+    </ol>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#a5a299;margin:14px 0 0;letter-spacing:.04em">Revisão TEME · Aula 2 de 10 · Enriquecida com o curso Medicina do Esporte Ilustrado (M1–M2)</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

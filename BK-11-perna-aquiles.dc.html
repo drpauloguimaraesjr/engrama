@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 11 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Perna e tendão<br>de Aquiles</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da canelite à tendinopatia do Aquiles</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">A região entre o joelho e o calcanhar concentra algumas das dores mais frequentes — e mais mal rotuladas — do esporte de impacto. Este capítulo percorre a <strong>dor na canela</strong>, a <strong>dor na panturrilha</strong> e a <strong>dor no Aquiles</strong> pela lógica do livro: visão clínica, avaliação dirigida, diagnóstico diferencial ranqueado e tratamento. Resumo dos capítulos 30 (dor na perna), 31 (dor na panturrilha) e 32 (dor na região do Aquiles) de Brukner &amp; Khan.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">30</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Canela</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Periostite tibial medial, fratura de estresse e síndrome compartimental de esforço.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">31</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Panturrilha</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Estiramento do gastrocnêmio (<em>tennis leg</em>), do sóleo e a TVP a não perder.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">32</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Aquiles</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Tendinopatia média × insercional, o protocolo excêntrico e a ruptura completa.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">O princípio organizador do livro</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Para cada quadro regional: <strong>onde dói</strong> é a melhor pista física. Dor <strong>focal sobre o osso</strong> sugere fratura de estresse; dor <strong>focal sobre músculo–tendão</strong>, estiramento ou tendinopatia; dor <strong>difusa na borda posteromedial da tíbia</strong>, periostite. O diferencial é então ordenado em <strong>comum · menos comum · não pode passar</strong> — e os cartões vermelhos marcam o que não pode ser perdido.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Avaliar a perna: história e exame</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Periostite tibial medial (MTSS)</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Fratura de estresse da tíbia</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Síndrome compartimental de esforço</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Dor na panturrilha e <em>tennis leg</em></span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Tendinopatia do Aquiles</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Ruptura do Aquiles e o teste de Thompson</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Da canela ao calcanhar</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Visão &amp; avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Avaliar a perna: história e exame</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Historicamente, quase toda dor na canela era rotulada de "shin splints" — um termo vago, não um diagnóstico. O livro insiste que a <strong>localização anatômica da dor</strong> é a melhor pista física, e que a história responde a perguntas dirigidas: o início foi <strong>agudo</strong> (fratura, ruptura tendínea) ou insidioso? A dor é <strong>focal ou difusa</strong>? Piora com <strong>impacto</strong> (fratura de estresse) ou apenas com <strong>esforço</strong> prolongado (síndrome compartimental)? <strong>Melhora</strong> com aquecimento e alongamento (periostite, estiramento) ou <strong>não melhora</strong> (fratura de estresse, compartimental)?</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Sinais de alarme na anamnese: dor que <strong>piora progressivamente</strong> ou <strong>acorda o paciente à noite</strong> levanta suspeita de tumor; dor <strong>elétrica</strong>, dermatomal, com fraqueza ou dormência aponta para lesão neural — sempre examine a coluna lombar. No exame, o quadro compartimental costuma ser normal em repouso: o examinador astuto <strong>reproduz o sintoma com esforço</strong> (corrida na esteira, subir escadas, saltos, elevações do calcanhar) antes de palpar.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 330" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa da dor na perna por compartimento e estrutura">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Corte transversal da perna — onde dói localiza o diagnóstico</text>
+        <!-- leg cross-section: tibia + fibula in an oval -->
+        <ellipse cx="300" cy="185" rx="150" ry="118" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1.2"/>
+        <!-- tibia (triangular, anteromedial) -->
+        <path d="M300,92 L262,196 L340,196 Z" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="300" y="160" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">tíbia</text>
+        <!-- fibula (small circle lateral) -->
+        <circle cx="408" cy="196" r="15" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="408" y="200" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#1c1c1a">fíbula</text>
+        <!-- compartment labels with leaders -->
+        <!-- anterior -->
+        <circle cx="300" cy="240" r="3.2" fill="#c25646"/>
+        <line x1="300" y1="240" x2="300" y2="300" stroke="#c25646" stroke-width="1"/>
+        <text x="300" y="316" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Anterior</text>
+        <text x="300" y="328" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">dor anterolateral · +comum</text>
+        <!-- lateral (peroneal) -->
+        <circle cx="430" cy="196" r="3.2" fill="#3b5bdb"/>
+        <line x1="430" y1="196" x2="560" y2="150" stroke="#3b5bdb" stroke-width="1"/>
+        <text x="562" y="147" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb" text-anchor="end"><tspan x="562">Lateral</tspan></text>
+        <text x="562" y="159" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68" text-anchor="end">n. fibular superficial</text>
+        <!-- posteromedial tibia = periostite / deep posterior -->
+        <circle cx="262" cy="196" r="3.2" fill="#4e8a6b"/>
+        <line x1="262" y1="196" x2="70" y2="150" stroke="#4e8a6b" stroke-width="1"/>
+        <text x="66" y="147" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b" text-anchor="start"><tspan x="66">Borda posteromedial</tspan></text>
+        <text x="66" y="159" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">periostite (difusa) · fratura (focal)</text>
+        <!-- deep posterior -->
+        <circle cx="300" cy="255" r="0" fill="none"/>
+        <circle cx="330" cy="230" r="3.2" fill="#4e8a6b"/>
+        <line x1="330" y1="230" x2="70" y2="230" stroke="#4e8a6b" stroke-width="1"/>
+        <text x="66" y="227" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b" text-anchor="start"><tspan x="66">Posterior profundo</tspan></text>
+        <text x="66" y="239" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">dor na panturrilha/posteromedial</text>
+        <!-- superficial posterior -->
+        <circle cx="300" cy="290" r="3.2" fill="#6e6e68"/>
+        <line x1="300" y1="290" x2="470" y2="290" stroke="#6e6e68" stroke-width="1"/>
+        <text x="474" y="287" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#57564e">Posterior superficial</text>
+        <text x="474" y="299" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">gastrocnêmio + sóleo (raro)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Quatro compartimentos fasciais. A dor de esforço aponta o compartimento; a dor focal sobre osso aponta a fratura. Esquema didático (base Brukner &amp; Khan, cap. 30).</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Duas dores de esforço se confundem: a da <strong>síndrome compartimental</strong> depende do <em>volume</em> de exercício e persiste como incômodo por até ~30 min após parar; a do <strong>aprisionamento da artéria poplítea</strong> some quase imediatamente ao cessar o esforço. A poplítea pode ainda doer <strong>mais ao caminhar do que ao correr</strong> — pela contração mais prolongada do gastrocnêmio.</p>
+    </aside>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.3px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Região</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Menos comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#c25646;font-weight:500">Não pode passar</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Canela<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">cap. 30</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Periostite tibial medial, fratura de estresse, estiramentos</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Síndrome compartimental crônica, aprisionamento da poplítea, dor referida</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#a23c33"><strong>Fratura de córtex anterior; síndrome compartimental aguda; tumor</strong></td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Panturrilha<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">cap. 31</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estiramento do gastrocnêmio e do sóleo, contusão, cãibra, DOMS</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor referida, aprisionamento da poplítea, fratura de estresse da fíbula</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#a23c33"><strong>Trombose venosa profunda (TVP); insuficiência arterial</strong></td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Aquiles<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">cap. 32</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Tendinopatia média; tendinopatia insercional + bursite retrocalcânea</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Impacto posterior, bursite do Aquiles, sóleo acessório, dor referida</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#a23c33"><strong>Ruptura completa do Aquiles; artropatia inflamatória</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Canela · comum</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Periostite tibial medial (MTSS)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O termo mais descritivo para a "canelite" do corredor é <strong>periostite tibial medial por tração</strong> (também chamada de síndrome do estresse tibial medial, MTSS). O paciente refere <strong>dor difusa</strong> ao longo da borda medial da tíbia — na junção do terço inferior com os dois terços superiores — que <strong>diminui ao aquecer</strong>. Dor mais focal deve alertar para fratura de estresse. O atleta consegue completar o treino, mas a dor recorre depois e piora na manhã seguinte.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A biomecânica: durante o apoio médio, a <strong>pronação</strong> absorve choque; o sóleo se contrai excentricamente para resistir à pronação. A pronação excessiva (pé plano) somada ao impacto repetitivo gera <strong>tração crônica</strong> na inserção do sóleo (e do flexor longo dos dedos) sobre o periósteo posteromedial da tíbia. Radiografias são tipicamente negativas; a cintilografia mostra captação <strong>difusa e irregular</strong> ao longo da borda — em contraste com a captação <strong>focal</strong> da fratura de estresse.</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar · tratamento</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong>Base:</strong> repouso relativo, gelo, anti-inflamatório e <em>cross-training</em> indolor (natação, ciclismo).</li>
+        <li style="margin-bottom:6px"><strong>A faceta mais importante</strong> é corrigir o alinhamento do pé e a mecânica da marcha — calçado adequado e órteses com suporte do arco medial para o pé pronado.</li>
+        <li style="margin-bottom:0">Terapia de tecidos moles no complexo da panturrilha; casos resistentes podem exigir liberação cirúrgica (~70% de melhora em atletas de elite).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Canela · comum + risco</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fratura de estresse da tíbia</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">É causa frequente de dor na canela em esportes de impacto, corrida e saltos. O quadro clássico é <strong>início gradual</strong> de dor agravada pelo exercício, que pode ocorrer ao caminhar, em repouso ou à noite; ao exame há <strong>dor focal e pontual</strong> à palpação sobre a tíbia. A percussão ou um <strong>diapasão vibratório</strong> aplicado sobre a borda subcutânea provoca dor — teste barato e útil na sala de treino. Cerca de <strong>90%</strong> acometem o aspecto <strong>posteromedial</strong> da tíbia (terço médio e junção médio-distal) e respondem bem ao tratamento conservador.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A RM é o exame de escolha: o grau de edema e o envolvimento cortical (edema apenas → linha unicortical → bicortical) <strong>correlaciona-se diretamente</strong> com o tempo de retorno. Tratamento: repouso inicial (às vezes descarga com muletas) até a dor ceder; <strong>órtese pneumática</strong> até o joelho acelera muito o retorno; <em>cross-training</em> de baixo impacto; e, sempre, identificar o fator precipitante — erro de treino, calçado, biomecânica e, em mulheres, a <strong>tríade da atleta</strong> (rastrear toda primeira fratura de estresse feminina).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fratura de estresse da tíbia: posteromedial de baixo risco versus córtex anterior de alto risco">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Duas fraturas, dois prognósticos — o lado do osso importa</text>
+        <!-- left tibia: posteromedial (compression side, low risk) -->
+        <g>
+          <path d="M150,40 C132,110 132,150 148,215 L182,215 C168,150 168,110 178,40 Z" fill="#f4efe4" stroke="#1c1c1a" stroke-width="1.3"/>
+          <text x="164" y="34" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Posteromedial</text>
+          <!-- fracture mark on medial/compression side -->
+          <line x1="176" y1="120" x2="188" y2="120" stroke="#4e8a6b" stroke-width="3"/>
+          <circle cx="182" cy="120" r="12" fill="none" stroke="#4e8a6b" stroke-width="1.4" stroke-dasharray="3 2"/>
+          <text x="220" y="118" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">Lado de compressão</text>
+          <text x="220" y="132" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">~90% dos casos · consolida bem</text>
+          <text x="220" y="146" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">órtese pneumática, retorno rápido</text>
+        </g>
+        <!-- divider -->
+        <line x1="310" y1="30" x2="310" y2="225" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- right tibia: anterior cortex (tension side, high risk) -->
+        <g>
+          <path d="M450,40 C432,110 432,150 448,215 L482,215 C468,150 468,110 478,40 Z" fill="#fbefec" stroke="#1c1c1a" stroke-width="1.3"/>
+          <text x="464" y="34" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Córtex anterior</text>
+          <!-- 'dreaded black line' on anterior/tension side -->
+          <line x1="440" y1="118" x2="440" y2="150" stroke="#1c1c1a" stroke-width="4"/>
+          <text x="360" y="120" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Lado de tensão</text>
+          <text x="360" y="134" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">"dreaded black line"</text>
+          <text x="360" y="148" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">má vascularização + tração</text>
+        </g>
+        <text x="310" y="240" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">"Anterior is awful": propensão a retardo, não-união e fratura completa — retorno pode levar ~12 meses.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A fratura posteromedial (compressão) consolida; a do córtex anterior (tensão) é de alto risco. Esquema didático (base cap. 30).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · fratura de estresse de alto risco</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A fratura do <strong>córtex anterior do terço médio</strong> fica no <strong>lado de tensão</strong>, com irrigação pobre e sob o efeito do arqueamento anterior da tíbia.</li>
+        <li style="margin-bottom:6px">Radiograficamente aparece como a <strong>"linha negra temida"</strong> — reabsorção óssea indicativa de não-união. Prognóstico reservado.</li>
+        <li style="margin-bottom:0">Conduta: órtese pneumática imediata, suspender AINE e tabagismo, estimulação óssea; sem progresso em 4–6 meses, cirurgia (haste intramedular ± enxerto).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Canela · menos comum</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Compartimental de esforço &amp; poplítea</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong>síndrome compartimental crônica de esforço</strong> é aumento de pressão num espaço fibro-ósseo fechado, com dor isquêmica ao esforço. O quadro típico: <strong>sem dor em repouso</strong>, dor em aperto/tensão que cresce com o exercício (frequentemente 10–15 min de treino), cede em minutos ao parar (mas o incômodo pode durar até 30 min), muitas vezes <strong>bilateral</strong>. O compartimento <strong>anterior</strong> é o mais comum (dor anterolateral); o <strong>lateral</strong> pode dar parestesia do fibular superficial; o <strong>posterior profundo</strong>, dor posteromedial. O padrão-ouro diagnóstico é a <strong>medida de pressão intracompartimental</strong> pré e pós-esforço.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong>aprisionamento da artéria poplítea</strong> é frequentemente confundido com síndrome compartimental — ambos dão dor claudicante ao esforço. A diferença: a dor da poplítea alivia <strong>rápido</strong> ao parar, é ligada à <strong>intensidade</strong> (não ao volume) e independe do exercício do dia anterior. Ocorre em jovens saudáveis com gastrocnêmio hipertrofiado. Ao exame pós-esforço, os <strong>pulsos ficam fracos ou ausentes</strong> e pode surgir sopro poplíteo com a plantiflexão ativa; a angiografia com manobras provocativas confirma.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Característica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Compartimental de esforço</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Aprisionamento da poplítea</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Alívio ao parar</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Lento — incômodo por ~30 min</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Rápido, quase imediato</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Relação com o esforço</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Volume; pior no 2º dia consecutivo</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Intensidade; independe do dia anterior</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Pulsos pós-esforço</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Normais</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Fracos/ausentes; possível sopro</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Diagnóstico</td><td style="padding:7px 10px;color:#2e2e2b">Pressão intracompartimental</td><td style="padding:7px 10px;color:#2e2e2b">Angiografia com plantiflexão ativa</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · síndrome compartimental aguda</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A síndrome compartimental <strong>aguda</strong> em geral segue trauma: as pressões estão muito elevadas e <strong>não cedem com repouso</strong>. É <strong>emergência cirúrgica</strong> — a liberação (fasciotomia) é essencial para evitar lesão isquêmica do membro. Atenção: uma síndrome de esforço pode <strong>converter-se em aguda</strong> quando a dor não se resolve no tempo esperado.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Panturrilha · cap. 31</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Panturrilha, <em>tennis leg</em> e TVP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O dado mais importante da história é o <strong>modo de início</strong>. Um início súbito com <strong>sensação de rasgo</strong> na panturrilha é diagnóstico de <strong>estiramento muscular</strong>. O <strong>estiramento do gastrocnêmio</strong> é comum em atletas de meia-idade, sobretudo em esportes de raquete: ocorre ao acelerar de parado com o tornozelo em dorsiflexão, ao avançar em <em>lunge</em>, ou em sobrecarga excêntrica súbita. A dor é aguda na porção medial do ventre muscular ou na junção musculotendínea; o alongamento e a plantiflexão resistida (joelho estendido) reproduzem a dor. Em grau III há <strong>defeito palpável</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O termo <strong>"tennis leg"</strong> designa a ruptura aguda no atleta mais velho, com dor súbita e intensa, incapacidade e <strong>hematoma extenso</strong> — que <strong>pode ser confundido com TVP</strong>. O sítio mais comum é a cabeça medial do gastrocnêmio (às vezes o plantar). O <strong>estiramento do sóleo</strong> tende a um quadro mais insidioso, com semanas de aperto na panturrilha; caminhar/trotar dói mais que velejar em <em>sprint</em>, e a dor é profunda ao gastrocnêmio. Tratamento dos estiramentos: gelo, calcanheira bilateral, alongamento suave precoce, e progressão de força — <strong>concêntrica → excêntrica</strong> (descida do calcanhar no degrau, ao estilo do protocolo de Alfredson).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="graus do estiramento de panturrilha e retorno ao esporte">
+        <defs><marker id="ar5" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Graduação do estiramento de panturrilha (cap. 31)</text>
+        <!-- three graded boxes -->
+        <rect x="14" y="40" width="184" height="150" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+        <text x="26" y="62" font-family="'Satoshi','DM Sans',sans-serif" font-size="22" font-weight="600" fill="#4e8a6b">I</text>
+        <text x="60" y="60" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Leve</text>
+        <text x="26" y="88" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Dor pontual; pode</text>
+        <text x="26" y="103" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">continuar. Dor à</text>
+        <text x="26" y="118" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">elevação unilateral</text>
+        <text x="26" y="133" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">do calcanhar / hop.</text>
+        <text x="26" y="170" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#4e8a6b">retorno ~10–12 dias</text>
+
+        <rect x="218" y="40" width="184" height="150" fill="#faf6ee" stroke="#e7dcc4" stroke-width="1.2"/>
+        <text x="230" y="62" font-family="'Satoshi','DM Sans',sans-serif" font-size="22" font-weight="600" fill="#c0872e">II</text>
+        <text x="264" y="60" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Moderado</text>
+        <text x="230" y="88" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Incapaz de continuar.</text>
+        <text x="230" y="103" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Dor à plantiflexão</text>
+        <text x="230" y="118" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">ativa; perda de</text>
+        <text x="230" y="133" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">dorsiflexão.</text>
+        <text x="230" y="170" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c0872e">retorno ~16–21 dias</text>
+
+        <rect x="422" y="40" width="184" height="150" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="434" y="62" font-family="'Satoshi','DM Sans',sans-serif" font-size="22" font-weight="600" fill="#c25646">III</text>
+        <text x="470" y="60" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Grave</text>
+        <text x="434" y="88" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Dor severa imediata na</text>
+        <text x="434" y="103" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">junção musculotendínea.</text>
+        <text x="434" y="118" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Defeito palpável;</text>
+        <text x="434" y="133" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Thompson positivo.</text>
+        <text x="434" y="170" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c25646">meses (pós-cirurgia)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Graus I–III e tempo médio de retorno. Um Thompson positivo no grau III sinaliza envolvimento tendíneo — investigue ruptura. Base cap. 31.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · trombose venosa profunda (TVP)</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A TVP ocorre em associação a lesões de panturrilha: imobilidade, desuso da bomba muscular e edema levam a estase e menor fluxo venoso.</li>
+        <li style="margin-bottom:6px">Suspeite com <strong>dor constante</strong>, hipersensibilidade, <strong>calor e edema</strong>; sinal de <strong>Homan</strong> (dorsiflexão passiva dolorosa) positivo. Confirme com <strong>Doppler</strong> ± venografia.</li>
+        <li style="margin-bottom:0">Cuidado extra: o <em>tennis leg</em> mimetiza TVP, e o paciente deve <strong>evitar voos longos</strong> nos dias após a lesão. TVP/TEP já foram fatais mesmo após artroscopia não complicada.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Aquiles · cap. 32</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Tendinopatia do Aquiles</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O Aquiles é o tendão mais espesso e forte do corpo — tendão comum do gastrocnêmio e do sóleo — sem bainha sinovial, envolto pelo <strong>paratendão</strong>. É crucial distinguir a <strong>porção média</strong> (2–3 cm acima da inserção) da <strong>inserção</strong>: a tendinopatia <strong>média responde muito melhor</strong> ao tratamento que a insercional. O termo correto é <strong>tendinopatia</strong>, não "tendinite": a patologia é <strong>tendinose</strong> — desarranjo das fibras de colágeno, hipervascularização e <strong>ausência de células inflamatórias</strong>. O que se vê é uma "inflamação neurogênica" (substância P, CGRP), não prostaglandínica.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A história é de dor e <strong>rigidez matinal</strong> de início gradual, que diminui ao caminhar/aquecer e recorre horas depois. O exame busca dor à <strong>carga do tendão</strong> (elevação unipodal do calcanhar, saltos), avalia fatores predisponentes (pronação excessiva, panturrilha rígida, dorsiflexão restrita) e o monitoramento pode usar o questionário <strong>VISA-A</strong>. Imagem (US/RM) confirma tendinose, mas <strong>não deve dominar</strong> a decisão — história e exame são as chaves, e o desfecho clínico independe da imagem.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="anatomia do tendão de Aquiles: porção média versus inserção">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Anatomia do Aquiles — porção média × inserção</text>
+        <!-- calf muscle bellies -->
+        <path d="M150,36 C110,60 108,120 132,175 L200,175 C210,120 200,60 200,36 Z" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="163" y="90" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#57564e">gastrocnêmio</text>
+        <text x="163" y="105" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#57564e">+ sóleo</text>
+        <!-- musculotendinous junction -->
+        <line x1="132" y1="175" x2="200" y2="175" stroke="#6e6e68" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="212" y="178" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">junção musculotendínea</text>
+        <!-- tendon -->
+        <path d="M150,175 L145,262 L188,262 L200,175 Z" fill="#f6f2e8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <!-- midportion zone -->
+        <rect x="150" y="200" width="42" height="34" fill="#c0872e" opacity="0.22"/>
+        <line x1="192" y1="217" x2="300" y2="210" stroke="#4e8a6b" stroke-width="1"/>
+        <circle cx="300" cy="210" r="3" fill="#4e8a6b"/>
+        <text x="308" y="206" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#4e8a6b">Porção média (2–3 cm)</text>
+        <text x="308" y="221" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">tendinose · melhor prognóstico</text>
+        <text x="308" y="234" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">responde ao excêntrico de Alfredson</text>
+        <!-- calcaneus -->
+        <path d="M140,262 C130,290 190,296 205,272 L205,262 Z" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="172" y="285" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">calcâneo</text>
+        <!-- insertion zone -->
+        <rect x="150" y="252" width="42" height="12" fill="#c25646" opacity="0.30"/>
+        <line x1="192" y1="258" x2="300" y2="265" stroke="#c25646" stroke-width="1"/>
+        <circle cx="300" cy="265" r="3" fill="#c25646"/>
+        <text x="308" y="261" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">Inserção (enthesis)</text>
+        <text x="308" y="276" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">bursa retrocalcânea + Haglund</text>
+        <text x="308" y="289" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">mais difícil · trate o "órgão enthesis"</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A inserção forma um "órgão enthesis" com a bursa retrocalcânea e o calcâneo. Esquema didático (base cap. 32).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar · terapias da porção média</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong>Excêntrico de Alfredson:</strong> descidas do calcanhar (<em>heel-drops</em>) — joelho estendido (gastrocnêmio) e fletido a 45° (sóleo), 3×15, 2×/dia, 7 dias/semana, 12 semanas (180/dia). A dor faz parte do processo; adiciona-se carga até doer. Curou ~90% dos casos de porção média.</li>
+        <li style="margin-bottom:6px"><strong>Heel-drops &gt; heel-raises:</strong> num estudo, 82% × 36% de retorno ao nível prévio.</li>
+        <li style="margin-bottom:0"><strong>Novas terapias</strong> (nível 2): adesivo doador de óxido nítrico (GTN), injeções esclerosantes de neovasos (polidocanol) e microcorrente. Corticoide peritendíneo alivia a curto prazo, mas pode ser deletério a longo prazo.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A tendinopatia <strong>insercional</strong> é tratada como um "órgão enthesis" (tendão + bursa retrocalcânea + calcâneo). O protocolo excêntrico é <strong>pouco eficaz</strong> aqui — bom em só ~30% dos casos. Uma calcanheira que descarrega a região ajuda; e a enthesopatia deve levantar suspeita de <strong>artrite reumatoide ou espondiloartropatia</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Aquiles · não pode passar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Ruptura do Aquiles &amp; teste de Thompson</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A ruptura completa ocorre classicamente em homens na casa dos 30–40 anos (proporção masculino:feminino ~10:1). O paciente descreve a sensação de "<strong>ter sido chutado ou atingido</strong>" na parte de trás da perna, seguida de perda súbita e marcante de função; pode haver um estalo audível. Cuidado com a armadilha: o paciente <strong>ainda consegue plantiflexionar</strong> usando o plantar e os flexores longos dos dedos — a ausência de plantiflexão não pode ser o único critério.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quatro achados simplificam o diagnóstico: (1) em <strong>decúbito ventral</strong> com os tornozelos relaxados, o pé do lado roto <strong>pende reto</strong>, enquanto o normal mantém leve plantiflexão; (2) <strong>gap palpável</strong> ~3–6 cm proximal à inserção; (3) <strong>força de plantiflexão muito reduzida</strong>; e (4) <strong>teste de Thompson</strong> (aperto da panturrilha, também dito de Simmonds) <strong>positivo</strong>. O tratamento pode ser cirúrgico (menor risco de re-ruptura) ou conservador (indicado em pacientes mais velhos/menos ativos), sempre com mobilização precoce.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="teste de Thompson: aperto da panturrilha com tendão íntegro versus roto">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Teste de Thompson (Simmonds) — aperto da panturrilha, paciente em pronação</text>
+        <!-- LEFT: intact -->
+        <text x="155" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#4e8a6b">Tendão íntegro — normal</text>
+        <!-- lower leg horizontal -->
+        <rect x="40" y="90" width="150" height="30" rx="14" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.2"/>
+        <!-- squeezing hand -->
+        <ellipse cx="115" cy="105" rx="26" ry="20" fill="#4e8a6b" opacity="0.20" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="115" y="140" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">aperta a panturrilha</text>
+        <!-- foot plantarflexes (rotates down) -->
+        <path d="M190,90 L232,84 L236,100 L194,120 Z" fill="#f6f2e8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <path d="M220,70 A34 34 0 0 1 236,100" fill="none" stroke="#4e8a6b" stroke-width="1.8" marker-end="url(#thA)"/>
+        <defs>
+          <marker id="thA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.5"/></marker>
+          <marker id="thB" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="248" y="96" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">pé plantiflexiona</text>
+        <text x="248" y="110" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">tendão transmite a força</text>
+        <!-- divider -->
+        <line x1="310" y1="30" x2="310" y2="230" stroke="#e7e6e2" stroke-width="1"/>
+        <!-- RIGHT: ruptured -->
+        <text x="465" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Tendão roto — Thompson +</text>
+        <rect x="350" y="90" width="150" height="30" rx="14" fill="#efe9dc" stroke="#1c1c1a" stroke-width="1.2"/>
+        <ellipse cx="425" cy="105" rx="26" ry="20" fill="#c25646" opacity="0.20" stroke="#c25646" stroke-width="1.2"/>
+        <text x="425" y="140" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">aperta a panturrilha</text>
+        <!-- gap in tendon -->
+        <line x1="500" y1="105" x2="512" y2="105" stroke="#c25646" stroke-width="2.4"/>
+        <text x="506" y="86" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">gap</text>
+        <!-- foot stays neutral -->
+        <path d="M512,90 L556,90 L556,108 L512,120 Z" fill="#f6f2e8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <line x1="534" y1="70" x2="534" y2="86" stroke="#c25646" stroke-width="1.8" marker-end="url(#thB)"/>
+        <text x="534" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">sem resposta</text>
+        <text x="425" y="176" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">pé NÃO plantiflexiona → positivo</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Ao apertar a panturrilha, o tendão íntegro plantiflexiona o pé; na ruptura completa, o pé não se move. Esquema didático (base caps. 31–32).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · ruptura completa do Aquiles</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Não confie apenas na plantiflexão ativa — ela pode estar preservada. Confirme com o conjunto: pé <strong>pendente</strong> em pronação, <strong>gap palpável</strong>, força reduzida e <strong>Thompson positivo</strong>. A cirurgia reduz o risco de re-ruptura em ~27% frente ao tratamento não cirúrgico, mas tem ~11% de complicações (infecção, aderências); mobilização precoce em ambas as vias melhora o resultado.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong>Onde dói orienta:</strong> focal sobre osso → fratura de estresse; focal sobre músculo–tendão → estiramento/tendinopatia; difuso posteromedial → periostite.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong>MTSS</strong> melhora ao aquecer; tratar a pronação (órtese/arco medial) é a chave. Cintilografia difusa, não focal.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong>"Anterior is awful":</strong> a fratura do córtex anterior (lado de tensão) é de alto risco — "dreaded black line", não-união. Rastrear tríade da atleta.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong>Compartimental de esforço × poplítea:</strong> alívio lento (~30 min, ligado ao volume) × alívio rápido com pulsos ausentes. Aguda = emergência cirúrgica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong>Panturrilha:</strong> "rasgo" súbito = estiramento; <em>tennis leg</em> com hematoma mimetiza <strong>TVP</strong> (Homan, Doppler) — não pode passar.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong>Aquiles:</strong> é tendinose (não tendinite). Média responde ao <strong>excêntrico de Alfredson</strong> (~90%); insercional é enthesopatia difícil (~30%).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong>Ruptura:</strong> plantiflexão pode enganar; confirme com pé pendente + gap + força reduzida + <strong>Thompson positivo</strong>.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descendo além do calcanhar, o <strong>BK-12 — Tornozelo e pé</strong> aborda as lesões agudas do tornozelo (entorse lateral, fratura de Pott, o "tornozelo-problema") e a dor crônica do retropé e mediopé, retomando muitos dos diferenciais biomecânicos aqui introduzidos.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 30 (Dor na perna).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 31 (Dor na panturrilha).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 32 (Dor na região do Aquiles — com H. Alfredson, J. Cook e J. Karlsson).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 11 — Perna e tendão de Aquiles</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

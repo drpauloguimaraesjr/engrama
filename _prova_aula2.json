@@ -1,0 +1,156 @@
+[
+ {"n":1,"area":"Aula 2 · Bioenergética · Q82","gab":"E","inferido":false,
+  "stem":"O fornecimento energético para a movimentação muscular é feito pela molécula de ATP (adenosina trifosfato). A respeito desta sua ação, podemos afirmar:",
+  "opts":{"A":"A produção de ATP pela via glicolítica aeróbia é muito maior que a obtida pela glicólise anaeróbia, para uma mesma quantidade de carboidrato envolvido.","B":"A produção de ATP pela via lipolítica aeróbia é muito maior que a obtida pela glicólise aeróbia, para uma mesma quantidade de substrato envolvido.","C":"Os sistemas energéticos da fosfocreatina (PC), glicólise anaeróbia e oxidativo não fornecem energia direta para a ação muscular, tendo como função a recomposição do ATP consumido no exercício, cuja capacidade de armazenamento é muito baixa no organismo.","D":"Nos segundos iniciais de qualquer atividade, o fornecimento energético é feito pelo sistema acoplado ATP-PC.","E":"Todas as alternativas anteriores."},
+  "com":"Gabarito E (todas corretas). Grave o gráfico: 1ª via ATP-CP = 1 ATP (alta potência, baixa capacidade); 2ª glicólise lática = 2–3 ATP; 3ª oxidativa = 36–129 ATP (gordura gera mais ATP que carboidrato)."},
+
+ {"n":2,"area":"Aula 2 · Fibras · Q84","gab":"D","inferido":false,
+  "stem":"A respeito das fibras musculares, considerando-se os tipos I, IIa e IIx, assinale a alternativa INCORRETA:",
+  "opts":{"A":"As fibras do tipo IIx são anaeróbias e têm a propriedade de serem as mais rápidas, sendo importantes em ações chamadas de explosão muscular, como saltar ou dar piques curtos e intensos.","B":"As fibras do tipo I têm a maior capacidade de produção energética, produzindo grande quantidade de ATP, mas com a menor potência de produção entre elas.","C":"As fibras do tipo I são dependentes do sistema aeróbio para sua produção de energia e ressíntese de ATP.","D":"As fibras do tipo II possuem mitocôndrias maiores e em maior número que as do tipo I.","E":"As fibras do tipo IIa têm maior participação do metabolismo aeróbio quando comparadas às do tipo IIx."},
+  "com":"Gabarito D (incorreta). Alta densidade mitocondrial é da tipo I (vermelha, oxidativa) — não da tipo II. (No áudio o Franz teve um 'bug' e reconfirmou: tipo I = vermelha/oxidativa/maior densidade mitocondrial.)"},
+
+ {"n":3,"area":"Aula 2 · Treino de força · Q93","gab":"B","inferido":false,
+  "stem":"No treinamento resistido, quanto ao processo progressivo de ganho da força muscular, podemos afirmar:",
+  "opts":{"A":"O incremento inicial se dá predominantemente pelo aumento da massa muscular, com hipertrofia.","B":"O incremento inicial se dá predominantemente pela adaptação neural.","C":"O incremento inicial se dá tanto pela hipertrofia quanto pela adaptação neural.","D":"O incremento inicial se dá predominantemente por hiperplasia muscular.","E":"O incremento inicial se dá tanto por hiperplasia quanto por hipertrofia muscular."},
+  "com":"Gabarito B. O ganho INICIAL é neural (recrutamento de placa neuromotora); a hipertrofia vem depois e a hiperplasia bem mais tarde (gráfico clássico de Sale, 1988)."},
+
+ {"n":4,"area":"Aula 2 · Contração muscular · Q94","gab":"E","inferido":false,
+  "stem":"Em relação às contrações musculares, assinale a alternativa INCORRETA:",
+  "opts":{"A":"A contração concêntrica ocorre quando o músculo se encurta e observa-se movimento articular à medida que a tensão aumenta.","B":"A contração excêntrica ocorre quando a força muscular é menor do que a resistência externa, e o músculo se alonga à medida que a tensão aumenta.","C":"Contrações excêntricas favorecem a ocorrência de lesões musculares durante sua execução.","D":"Contrações excêntricas favorecem o processo de hipertrofia muscular.","E":"Todas as alternativas acima estão erradas."},
+  "com":"Gabarito E. As alternativas A–D são conceitualmente corretas (excêntrica = alonga sob tensão, favorece lesão e hipertrofia); logo, 'todas erradas' é a INCORRETA. Questão criticada pelo Franz (mal construída)."},
+
+ {"n":5,"area":"Aula 2 · Bioenergética · Q2","gab":"D","inferido":false,
+  "stem":"Qual das afirmativas é CORRETA?",
+  "opts":{"A":"A reação {ADP + PC → ATP + C} é catalisada pela enzima fosfofrutoquinase.","B":"Na glicólise, o processo depende sempre da mitocôndria.","C":"A via anaeróbica alática, em suas reações químicas, inicia sempre com um 'investimento' (gasto) de ATP.","D":"O saldo energético na via oxidativa é o maior de todas as vias de ressíntese de ATP, com os metabólitos finais sendo CO₂ e H₂O.","E":"Entre os substratos da via oxidativa, os carboidratos proporcionam as maiores taxas de produção energética."},
+  "com":"Gabarito D. A reação da PCr é catalisada pela creatinaquinase (CK), não fosfofrutoquinase (A errada); glicólise alática independe de mitocôndria/O₂ (B errada); na via oxidativa quem dá o maior saldo é a GORDURA, não o carboidrato (E errada)."},
+
+ {"n":6,"area":"Aula 2 · Treino de força · Q3","gab":"C","inferido":false,
+  "stem":"Maria Antonia, 60 anos, sem tratamento hormonal, quer treinar musculação, mas estagna após ~3 meses e desiste (faz isso há anos). De acordo com o gráfico de Sale 1988, a alternativa que MELHOR explica essa evolução é:",
+  "opts":{"A":"Por estar na menopausa, a falta de reposição hormonal com esteroides anabólicos androgênicos é o que interfere na melhora do desempenho.","B":"Pela idade, a estagnação é esperada pelos baixos níveis de estrogênio, o que não ocorreria com terapia de reposição.","C":"Houve melhora rápida de força no período inicial devido à adaptação neural (que predomina nessa fase) e, após, desaceleração natural, pois ela passa a depender da hipertrofia muscular, que limita a evolução.","D":"Houve parada na adaptação neural que desacelerou o desenvolvimento da hipertrofia.","E":"Faltaram exercícios neuromotores no treino da paciente."},
+  "com":"Gabarito C. Resposta inicial de força = adaptação neural; a desaceleração ocorre quando passa a depender da hipertrofia. Nada de reposição hormonal (é prova de título)."},
+
+ {"n":7,"area":"Aula 2 · Destreinamento · Q19","gab":"D","inferido":false,
+  "stem":"Sobre o risco de DESTREINAMENTO de atletas na pandemia, assinale a alternativa que MELHOR descreve o quadro:",
+  "opts":{"A":"O destreinamento ocorre quando o atleta cessa completamente o treinamento, com redução parcial ou total das adaptações adquiridas.","B":"O destreinamento ocorre quando há redução ou perda de adaptações após, no mínimo, 8 semanas de interrupção total de treinos.","C":"O destreinamento ocorre quando existe perda total das adaptações após diminuição ou interrupção total de treinos.","D":"No destreinamento, o metabolismo muscular aeróbico sofre redução mais rápida e significativa das adaptações que o metabolismo anaeróbico.","E":"Todas as alternativas acima estão incorretas."},
+  "com":"Gabarito D (indicado pelo Franz). A capacidade oxidativa/aeróbia (densidade mitocondrial, fibra tipo I) cai primeiro e mais rápido; há transição fibra tipo I → tipo II. Liga com a queda do VO₂ (cai o volume sistólico + a diferença arteriovenosa)."},
+
+ {"n":8,"area":"Aula 2 · Ferro / anemia · Q33","gab":"C","inferido":false,
+  "stem":"Deficiência de ferro é comum em atletas e causa impacto negativo no desempenho. Com relação à prevalência, mecanismos e tratamento, podemos afirmar que:",
+  "opts":{"A":"Existe maior prevalência em adultos do sexo masculino.","B":"A fosforilação oxidativa (membrana interna da mitocôndria) é o principal sistema de geração de ATP e não depende de ferro.","C":"Um dos seus principais mecanismos etiopatogênicos é a perda de ferro causada por micro-isquemias intestinais durante treinamento excessivo.","D":"Há estágios progressivos (↓ferritina → ↓VCM/HCM → anemia ferropriva) e somente na anemia ferropriva ocorre impacto no desempenho.","E":"O ferro é facilmente disponibilizado, com taxas de absorção pelos enterócitos acima de 90%."},
+  "com":"Gabarito C. Avaliar pela FERRITINA (não só o ferro sérico). Estratégia: ferro + vitamina C (pH ácido); não tomar com leite (cálcio compete). O impacto no desempenho começa ANTES da anemia franca (D errada)."},
+
+ {"n":9,"area":"Aula 2 · Ergogênicos (COI) · Q36","gab":"B","inferido":false,
+  "stem":"Conforme as últimas diretrizes do Comitê Olímpico Internacional sobre agentes ergogênicos, podemos afirmar:",
+  "opts":{"A":"A cafeína é ergogênica no endurance e a dose deve ser de 5–10 mg/kg, 60 min antes da atividade.","B":"A suplementação de creatina ajuda na ressíntese do sistema creatina-fosfato e otimiza exercícios de alta intensidade/curta duração; o consumo associado a proteína e carboidrato pode facilitar sua captação pelo músculo.","C":"A beta-alanina otimiza o tamponamento e apresenta maior benefício em esportes do sistema anaeróbio ALÁTICO.","D":"A coenzima Q-10 é de fundamental importância para corredores de longa distância.","E":"A reposição de ômega-3 está claramente associada à redução de infecções de via aérea superior em atletas."},
+  "com":"Gabarito B. Cafeína ergogênica é 3–7 mg/kg (não 5–10) → A errada; beta-alanina beneficia o sistema LÁTICO (não alático) → C errada; Q-10 e ômega-3 não são consensuais no COI. Creatina + proteína/carbo otimiza a captação (pico de insulina)."},
+
+ {"n":10,"area":"Aula 2 · Ergogênicos / beta-alanina · Q47","gab":"C","inferido":false,
+  "stem":"A beta-alanina é um ergogênico que reduz a fadiga muscular. Avalie: (I) forma no músculo a carnosina, tamponante, reduzindo a acidose do esforço, sendo responsável pela melhora da resistência; (II) atletas de modalidades com desequilíbrio ácido-base (↑H⁺ intramuscular) se beneficiam; (III) origina L-histidina e carnosina, com a primeira melhorando o metabolismo glicolítico e a outra como tamponante.",
+  "opts":{"A":"Todas as frases são corretas.","B":"Todas as frases são erradas.","C":"Apenas as frases I e II são corretas.","D":"Apenas as frases II e III são corretas.","E":"Apenas as frases I e III são corretas."},
+  "com":"Gabarito C (I e II). O item III está INVERTIDO: a beta-alanina + L-histidina formam a carnosina (tamponante) — não é a L-histidina que melhora o glicolítico."},
+
+ {"n":11,"area":"Aula 2 · Fibras / prova · Q1","gab":"C","inferido":false,
+  "stem":"Um treinador planeja o treino de um corredor de 100 metros rasos. Em qual tipo de fibra focar para maximizar o desempenho nessa prova?",
+  "opts":{"A":"Fibras de contração lenta, Tipo I.","B":"Fibras de contração rápida, Tipo IIa.","C":"Fibras de contração rápida, Tipo IIb (também conhecidas como Tipo IIx).","D":"Uma combinação igual de fibras Tipo I e Tipo IIx.","E":"Fibras Tipo IIa."},
+  "com":"Gabarito C. 100 m = alta intensidade/curta duração (~10–15 s) → via ATP-CP + fibra branca, a mais extrema (IIb/IIx)."},
+
+ {"n":12,"area":"Aula 2 · Bioenergética · Q2 (ressíntese)","gab":"A","inferido":false,
+  "stem":"Com relação aos sistemas de ressíntese de ATP, podemos afirmar que:",
+  "opts":{"A":"O Sistema Anaeróbio Alático é o que possui a MAIOR potência e a MENOR capacidade de produção de ATP.","B":"O Sistema Anaeróbio Lático é o que possui a menor potência e a maior capacidade.","C":"O Sistema Aeróbio é o que possui a maior potência e a maior capacidade.","D":"O Sistema Anaeróbio Lático é o causador da acidose.","E":"Todas as alternativas acima estão incorretas."},
+  "com":"Gabarito A. Fosfagênio (alático) = maior potência, menor capacidade (1 ATP). O aeróbio tem maior capacidade mas NÃO a maior potência (C errada). A D 'poderia' (o lático contribui p/ acidose), mas a resposta pela banca é A."},
+
+ {"n":13,"area":"Aula 2 · Substratos · Q3 (aeróbio)","gab":"C","inferido":true,
+  "stem":"Com relação ao Sistema Aeróbio (Oxidativo), espera-se que nessa via energética:",
+  "opts":{"A":"A utilização de carboidrato reduza com maior intensidade.","B":"A utilização percentual de gordura aumente com o aumento da intensidade.","C":"Em carga constante e prolongada, a utilização percentual de gordura aumente.","D":"No repouso, gordura é percentualmente maior.","E":"No repouso, gordura e carboidrato tendem a se equivaler."},
+  "com":"Gabarito C (a banca não circulou; o Franz apontou que C e D estão certas). Conceito-chave: para a MESMA intensidade, ↑duração ↑gordura; ao ↑intensidade, ↑carboidrato. No repouso predomina gordura (~70%) → D também é verdadeira. Questão com duas certas."},
+
+ {"n":14,"area":"Aula 2 · RED-S · Q17","gab":"C","inferido":false,
+  "stem":"Como a disponibilidade energética é definida no contexto da RED-S?",
+  "opts":{"A":"Energia consumida na dieta menos energia total gasta (kcal/dia), dividido pelo peso corporal (kg).","B":"Ingestão dietética de proteína (kcal/dia) dividida pela massa livre de gordura (kg).","C":"Ingestão dietética de energia menos o gasto energético com EXERCÍCIOS (kcal/dia), dividido pela massa livre de gordura (kg).","D":"Carboidratos consumidos menos gasto com exercícios (kcal/dia), dividido pelo peso corporal (kg).","E":"Gasto energético com exercícios (kcal/dia) dividido pela massa livre de gordura (kg)."},
+  "com":"Gabarito C. EA = (ingestão − gasto do exercício) ÷ massa livre de gordura. Valor 'mágico': < 30 kcal/kg MLG/dia → risco de RED-S."},
+
+ {"n":15,"area":"Aula 2 · Overtraining · Q18","gab":"A","inferido":false,
+  "stem":"Um fisiologista dosou CPK transversalmente e, achando uma corredora com CPK bem mais alta que as demais, indicou tratar 'síndrome de overtraining' (SOT). Qual alternativa melhor descreve a situação?",
+  "opts":{"A":"A dosagem alterada de CPK, transversal, NÃO permite diagnóstico precoce de SOT; é preciso acompanhamento longitudinal da atleta.","B":"A dosagem de lactato seria a mais indicada para diagnosticar SOT.","C":"A dosagem de cortisol seria a mais indicada.","D":"A conduta foi correta pela CPK alta e destoante.","E":"A conduta foi correta pois qualquer dosagem alta e destoante indicaria SOT."},
+  "com":"Gabarito A. SOT é SÍNDROME (o termômetro é a queda de RENDIMENTO + humor/POMS); compara-se o atleta com ELE MESMO, longitudinalmente. Regra: catabólico ↑ → descanso; anabólico ↓ → treino; ambos → viagem."},
+
+ {"n":16,"area":"Aula 2 · Substratos · Q35","gab":"B","inferido":false,
+  "stem":"Qual é a principal fonte de energia para a contração muscular durante exercícios de BAIXA intensidade e LONGA duração?",
+  "opts":{"A":"Glicose sanguínea.","B":"Ácidos graxos livres.","C":"Glicogênio hepático.","D":"Fosfocreatina.","E":"Glicogênio muscular."},
+  "com":"Gabarito B. Baixa intensidade/longa duração = sistema oxidativo às custas de gordura (ácido graxo). Ao ↑intensidade, ↑carboidrato."},
+
+ {"n":17,"area":"Aula 2 · Ciclo de Krebs · Q36","gab":"A","inferido":false,
+  "stem":"Na mitocôndria, ___ é o principal intermediário metabólico que inicia o ciclo de Krebs, reagindo com ___ e formando ___. Completam corretamente as lacunas, respectivamente:",
+  "opts":{"A":"Acetil-CoA; Oxaloacetato; Citrato.","B":"Piruvato; Oxaloacetato; Lactato.","C":"Lactato; Oxaloacetato; Citrato.","D":"Piruvato; Lactato; Acetil-CoA.","E":"Adenosina difosfato; Acetil-CoA; Adenosina trifosfato."},
+  "com":"Gabarito A. Acetil-CoA (2 carbonos) entra reagindo com oxaloacetato → citrato. (O piruvato tem 3 carbonos; entra via acetil-CoA ou pela transição do oxaloacetato.) Conhecimento pontual que às vezes cai."},
+
+ {"n":18,"area":"Aula 2 · Vias por modalidade · Q10","gab":"A","inferido":false,
+  "stem":"Vias de ressíntese do ATP (AA = anaeróbia alática; AL = anaeróbia lática; AE = aeróbia). Marque a correlação da via PREDOMINANTE (nível olímpico): a) 10.000 m; b) salto em distância; c) natação 200 m costas; d) 800 m; e) ciclismo 1 km contrarrelógio; f) arremesso de martelo; g) maratona aquática 10 km; h) canoagem C1 200 m; i) remo double skiff; j) natação 100 m borboleta.",
+  "opts":{"A":"a=AE · b=AA · c=AL · d=AL · e=AL · f=AA · g=AE · h=AL · i=AE · j=AL","B":"a=AA · b=AE · c=AE · d=AA · e=AA · f=AE · g=AA · h=AE · i=AA · j=AE","C":"todas AE","D":"todas AL","E":"todas AA"},
+  "com":"Gabarito A. Regra do gráfico: ~15–20 s = AA (salto, martelo); intermediário (~30 s–2 min) = AL (200 m, 800 m, 1 km, canoa 200 m, 100 m borboleta); minutos = AE (10.000 m, maratona aquática, remo). Objetividade: você sabe ou não sabe."},
+
+ {"n":19,"area":"Aula 2 · Lipídios / Krebs · Q7 (2025)","gab":"E","inferido":false,
+  "stem":"(TEME 2025) Sobre o metabolismo de lipídeos: (I) a oxidação significativa de ácidos graxos no ciclo de Krebs depende da glicólise, pois é necessária a formação de oxaloacetato dessa via para manter o processo aeróbico; (II) o oxaloacetato derivado da glicose é formado a partir do piruvato; (III) pode haver produção de oxaloacetato via piruvato, sendo este proveniente do metabolismo de alguns aminoácidos, para manter a oxidação de ácidos graxos.",
+  "opts":{"A":"Apenas I está correta.","B":"Apenas I e II estão corretas.","C":"Apenas I e III estão corretas.","D":"Apenas II e III estão corretas.","E":"Todas estão corretas."},
+  "com":"Gabarito E (todas). 'A gordura queima na fogueira do carboidrato': a oxidação de ácido graxo depende de oxaloacetato (que vem da glicose/piruvato, e o piruvato pode vir de aminoácidos na gliconeogênese)."},
+
+ {"n":20,"area":"Aula 2 · Bioenergética · Q14 (2025)","gab":"B","inferido":false,
+  "stem":"(TEME 2025) Um gráfico compara os três sistemas energéticos quanto à potência e capacidade de ressíntese de ATP. Qual alternativa melhor descreve as características?",
+  "opts":{"A":"Sistema aeróbico – alta potência, alta capacidade.","B":"Sistema de fosfagênio – alta potência, baixa capacidade.","C":"Sistema glicolítico láctico – baixa potência, alta capacidade.","D":"Sistema aeróbico – alta potência, baixa capacidade.","E":"Sistema de fosfagênio – baixa potência, alta capacidade."},
+  "com":"Gabarito B. Fosfagênio (ATP-CP) = ALTA potência, BAIXA capacidade (1 ATP). Aeróbio = alta capacidade, baixa potência. Glicolítico = alta potência, capacidade intermediária."},
+
+ {"n":21,"area":"Aula 2 · Morte súbita · Q87 (2025)","gab":"D","inferido":false,
+  "stem":"(TEME 2025) Em atletas jovens, necropsias mostraram elevada ocorrência SEM alteração estrutural identificada. Isso sugere quais etiologias?",
+  "opts":{"A":"Canalopatias.","B":"Síndrome de Marfan.","C":"Síndrome de Brugada.","D":"a) e c) estão corretas.","E":"a) e b) estão corretas."},
+  "com":"Gabarito D. Coração estruturalmente normal → CANALOPATIAS (a Brugada é uma canalopatia; QT longo é outra). Marfan tem alteração estrutural (aorta) → não entra. Pensar também em causas comportamentais (cocaína, anfetamina)."},
+
+ {"n":22,"area":"Aula 2 · Nutrição (só áudio)","gab":"A","inferido":true,
+  "stem":"Qual a melhor opção de suplementação de carboidratos DURANTE a prova em eventos esportivos de longa duração? (2025)",
+  "opts":{"A":"Maltodextrina","B":"Glicose","C":"Frutose","D":"Lactose","E":"—"},
+  "com":"Sem print. Tendência = maltodextrina (carboidrato de média complexidade, o mais usado). Lembrar dos isotônicos glicose+frutose (vias de absorção distintas). Conferir alternativas."},
+
+ {"n":23,"area":"Aula 2 · Nutrição (só áudio) · Q89","gab":"B","inferido":true,
+  "stem":"Como recomendação de consumo de carboidratos AO LONGO DO DIA (ACSM/ISSN), para esportistas de alta intensidade:",
+  "opts":{"A":"2 a 5 g/kg/dia","B":"6 a 10 g/kg/dia","C":"10 a 15 g/kg/dia","D":"16 a 20 g/kg/dia","E":"Não há recomendação"},
+  "com":"Sem print. 6–10 g/kg/dia (ao longo do dia). Durante a atividade = 30–60 (até 60–100) g/hora — não confundir."},
+
+ {"n":24,"area":"Aula 2 · Metabolismo (só áudio) · Q90","gab":"A","inferido":true,
+  "stem":"O consumo adequado de carboidratos tem importante efeito poupador de proteína no organismo porque:",
+  "opts":{"A":"Inibe a gliconeogênese","B":"Estimula a glicogênese","C":"Inibe a lipólise","D":"Inibe a glicólise","E":"Estimula a proteólise"},
+  "com":"Sem print. O carboidrato poupa a necessidade de usar aminoácidos para gerar energia (gliconeogênese). Conferir a letra."},
+
+ {"n":25,"area":"Aula 2 · Idoso / quedas (só áudio) · Q20","gab":"E","inferido":true,
+  "stem":"Com relação à população de IDOSOS (não atletas) e quedas: (1) a sarcopenia é predominante nas fibras rápidas (tipo 2); (2) o déficit neuromotor não influencia o risco de queda; (3) a diminuição da potência muscular é fator de risco importante.",
+  "opts":{"A":"Apenas 1","B":"Apenas 2","C":"Apenas 3","D":"Apenas 1 e 2","E":"Apenas 1 e 3"},
+  "com":"Sem print. 1 e 3 corretas. A sarcopenia acomete mais a fibra tipo 2 (rápida) — o idoso 'perde a branca'; o déficit neuromotor TEM influência (item 2 falso). Conferir a letra."},
+
+ {"n":26,"area":"Aula 2 · Proteína (só áudio)","gab":"D","inferido":true,
+  "stem":"Com base na velocidade de absorção, a caseína, o whey isolado e o whey hidrolisado têm absorção respectivamente:",
+  "opts":{"A":"Rápida, lenta, intermediária","B":"Rápida, intermediária, lenta","C":"Intermediária, lenta, rápida","D":"Lenta, intermediária/rápida, mais rápida","E":"—"},
+  "com":"Sem print. Caseína = lenta (uso noturno, baixo valor biológico); isolado = mais rápido que a caseína; hidrolisado = o mais rápido. Conferir as alternativas."},
+
+ {"n":27,"area":"Aula 2 · RED-S (só áudio) · Q16","gab":"B","inferido":true,
+  "stem":"Qual foi o principal objetivo da introdução do conceito de RED-S (Deficiência Energética Relativa no Esporte) em 2014?",
+  "opts":{"A":"Enfatizar a nutrição na recuperação, em ambos os sexos.","B":"Expandir o diagnóstico e consequências do que era a tríade da mulher atleta, incluindo AMBOS os sexos.","C":"Melhorar a estratégia de treinamento de alta performance.","D":"Novos protocolos para prevenção de osteoporose.","E":"Conceituar síndrome de déficit energético em atletas masculinos."},
+  "com":"Sem print. O RED-S ampliou a tríade da atleta feminina (déficit energético → alteração hormonal → osteoporose) para ambos os sexos. Conferir a letra."},
+
+ {"n":28,"area":"Aula 2 · RED-S (só áudio) · Q32","gab":"E","inferido":true,
+  "stem":"Corredora de maratona, 23 anos, queda de desempenho há 6 meses, disponibilidade energética calculada em 10 kcal/kg MLG. Intervenção mais adequada:",
+  "opts":{"A":"Estradiol transdérmico + progesterona cíclica e suspender treinos por 6 semanas.","B":"Contraceptivo oral combinado + suplementação de cálcio.","C":"Agonista de GnRH para regular o eixo.","D":"Elevar proteína a 3 g/kg/dia + reposição hormonal com estrogênio oral.","E":"Elevar a disponibilidade energética para > 30 kcal/kg MLG + suplementação de cálcio e vitamina D."},
+  "com":"Sem print. Gabarito E. Trata-se o fator causal (déficit energético): ↑disponibilidade > 30 kcal/kg MLG + cálcio/vit D. Não é reposição hormonal. Conferir alternativas."},
+
+ {"n":29,"area":"Aula 2 · Treino concorrente (só áudio) · Q35","gab":"D","inferido":true,
+  "stem":"Treino concorrente (força + aeróbico na mesma sessão): (1) o 1º treino deve ser o que melhor atinge o objetivo principal, pois o prévio interfere no subsequente; (2) o treino de força prévio deplecta glicogênio muscular, reduzindo disponibilidade para o aeróbico; (3) o treino de força após o aeróbico gera menor ganho de força crônico; (4) o aeróbico após a força gera menor ganho.",
+  "opts":{"A":"Apenas 1","B":"Apenas 1 e 2","C":"Apenas 2 e 3","D":"Apenas 1 e 3","E":"Todas"},
+  "com":"Sem print. Itens 1 e 3 corretos. Item 2 FALSO: o treino de força não deplecta glicogênio de forma relevante (via ATP-CP/glicolítica curta) — quem deplecta é o aeróbico intenso/prolongado. Conferir a letra."},
+
+ {"n":30,"area":"Aula 2 · Overtraining + RED-S (só áudio)","gab":"E","inferido":true,
+  "stem":"Sobre overtraining e RED-S (consenso do COI 2023): (1) ambas envolvem o eixo hipotálamo-hipófise-adrenal; (2) ambas não possuem um único biomarcador diagnóstico validado; (3) ambas têm sobreposição complexa de sintomas, dependendo de critérios.",
+  "opts":{"A":"Apenas 1","B":"Apenas 2","C":"Apenas 1 e 2","D":"Apenas 2 e 3","E":"Todas estão corretas"},
+  "com":"Sem print. Todas corretas. Há overlap entre RED-S, overtraining e overreaching não-funcional (eixo hormonal, sem biomarcador único). Conferir a letra."},
+
+ {"n":31,"area":"Aula 2 · Cardiologia / ECG (só áudio)","gab":"B","inferido":true,
+  "stem":"Triatleta, 34 anos, treina para Ironman. Pré-participação: ECG com onda T negativa de V4 a V6 e ECO com septo de 13 mm. Melhor conduta?",
+  "opts":{"A":"Liberar sem restrições.","B":"Aprofundar a investigação (ressonância cardíaca / teste genético) e decisão compartilhada.","C":"Apenas destreinar por 8–12 semanas e reavaliar.","D":"Iniciar agonista de GnRH.","E":"—"},
+  "com":"Sem print. Onda T negativa = SEMPRE investigar (patológico). Septo ≥13 mm na 'grey zone' (Maron) → hoje: ressonância (↑sensibilidade) + teste genético + estratificação + DECISÃO COMPARTILHADA. Antigamente: destreinar 8–12 sem (regride=adaptação; não regride=patológico). Conferir alternativas."}
+]

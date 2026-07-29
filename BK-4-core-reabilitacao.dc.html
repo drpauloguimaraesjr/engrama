@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 4 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Core stability e<br>reabilitação</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Estabilidade central e o caminho de volta ao esporte</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Dois pilares dos princípios fundamentais da Medicina do Esporte: o <strong style="font-weight:600">core</strong> como cilindro de estabilidade lombopélvica — sistemas local e global, transverso do abdome, multífidos, diafragma e assoalho pélvico — e a <strong style="font-weight:600">reabilitação</strong> como arte individualizada que devolve o atleta à função prévia. Resumo fiel dos <strong style="font-weight:600">capítulos 11 e 12</strong> de Brukner &amp; Khan (3ª ed.).</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Sistemas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Músculos <em>locais</em> (estabilidade) × <em>globais</em> (torque) — ambos precisam funcionar.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Etapas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Treino motor → progressão funcional → treino específico do esporte.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Fases</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Inicial · intermediária · avançada · retorno ao esporte — critérios de função.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · princípios fundamentais</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">BK-3</strong> tratou de diagnóstico e tratamento inicial da lesão; aqui vem o passo seguinte — restaurar a <strong style="font-weight:600">estabilidade central</strong> e conduzir a <strong style="font-weight:600">reabilitação</strong> completa. Conceitos-chave: <em>local × global</em>, <em>SAID</em>, <em>overload</em>, cadeia cinética aberta × fechada, propriocepção e critérios de retorno ao esporte. Estes fundamentos reaparecem em cada capítulo regional (ombro, coluna, virilha, joelho).</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>O que é core stability</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Anatomia do cilindro central</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Avaliação e exercício do core</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Evidência e controvérsias</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Princípios da reabilitação</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Recuperar força, ADM, propriocepção</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>As quatro fases da reabilitação</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Retorno ao esporte e prevenção</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte A · Princípios fundamentais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Core stability e reabilitação</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Conceito</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O que é core stability</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A estabilidade central é a capacidade de controlar a posição e o movimento do tronco sobre a pelve, permitindo transferência e controle ótimos de força na <strong style="font-weight:600">cadeia cinética</strong> — dos membros inferiores para a coluna e os membros superiores. A estabilidade lombar depende da coordenação de <strong style="font-weight:600">todos</strong> os músculos que circundam a coluna lombar, não de um punhado deles.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Distinguem-se dois sistemas. O <strong style="font-weight:600">sistema global</strong> reúne os grandes músculos produtores de torque (reto do abdome, oblíquo externo, eretores da espinha torácicos), que movem o tronco. O <strong style="font-weight:600">sistema local</strong> reúne músculos profundos que dão estabilidade segmentar e controlam os segmentos lombares durante o movimento — multífidos lombares, transverso do abdome, diafragma, assoalho pélvico, psoas maior, quadrado lombar e fibras posteriores do oblíquo interno.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cilindro do core com músculos locais e globais">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">O cilindro do core — teto, paredes e assoalho</text>
+        <!-- cylinder -->
+        <ellipse cx="200" cy="52" rx="120" ry="26" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.6"/>
+        <path d="M80,52 L80,238 A120,26 0 0 0 320,238 L320,52" fill="#fbfaf6" stroke="#1c1c1a" stroke-width="1.4"/>
+        <ellipse cx="200" cy="238" rx="120" ry="26" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.6"/>
+        <!-- roof label -->
+        <text x="200" y="50" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#3f5537">Diafragma</text>
+        <text x="200" y="64" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">"teto do core"</text>
+        <!-- walls -->
+        <text x="200" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1c1c1a">Transverso do abdome</text>
+        <text x="200" y="136" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">tensões em cinta ("hoop")</text>
+        <text x="200" y="168" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Multífidos · quadrado lombar</text>
+        <text x="200" y="184" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">estabilizadores segmentares (parede posterior)</text>
+        <!-- floor -->
+        <text x="200" y="238" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#274162">Assoalho pélvico</text>
+        <text x="200" y="252" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">"assoalho" — coativa com o transverso</text>
+        <!-- right column: two systems -->
+        <line x1="360" y1="44" x2="360" y2="250" stroke="#e7e6e2" stroke-width="1"/>
+        <rect x="378" y="52" width="228" height="86" fill="#fafaf8" stroke="#d8e6dc" stroke-width="1.2"/>
+        <text x="390" y="72" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#4e8a6b">SISTEMA LOCAL</text>
+        <text x="390" y="90" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Estabilidade segmentar, controle fino.</text>
+        <text x="390" y="106" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Transverso, multífidos, diafragma,</text>
+        <text x="390" y="122" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">assoalho pélvico. Atrofiam na dor lombar.</text>
+        <rect x="378" y="150" width="228" height="86" fill="#fafaf8" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="390" y="170" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#c25646">SISTEMA GLOBAL</text>
+        <text x="390" y="188" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Grandes músculos de torque.</text>
+        <text x="390" y="204" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Reto do abdome, oblíquo externo,</text>
+        <text x="390" y="220" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">eretores da espinha. Movem o tronco.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O core é uma caixa: diafragma no teto, assoalho pélvico na base, transverso e multífidos nas paredes. Esquema original (base Brukner &amp; Khan, cap. 11).</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">Força não é a qualidade mais importante</strong> do músculo do core. A <strong style="font-weight:600">ativação</strong> e a <strong style="font-weight:600">endurance</strong> muscular são provavelmente mais importantes do que a força — e todo programa de reabilitação deve refletir isso. O erro clássico é fortalecer só o sistema global (ex.: abdominais/sit-ups) e ignorar o local.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Anatomia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Anatomia do cilindro central</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A estabilidade lombar tem componente <strong style="font-weight:600">passivo</strong> (osso e ligamento) e <strong style="font-weight:600">ativo</strong> (músculo). A rigidez passiva vem das estruturas osteoligamentares; sobrecarga excessiva falha tipicamente na <strong style="font-weight:600">pars interarticularis</strong>. Os ligamentos dão pouca estabilidade na zona neutra — seu papel maior talvez seja fornecer <strong style="font-weight:600">propriocepção aferente</strong> dos segmentos.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">fáscia toracolombar (FTL)</strong> funciona como a "cinta lombar da natureza": com a contração muscular, comporta-se como proprioceptor ativado. A camada posterior é a mais importante, e o transverso do abdome tem grandes inserções nela. A co-contração via FTL estabiliza a coluna como os cabos que sustentam uma tenda.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Músculo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sistema</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Papel na estabilidade</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Transverso do abdome</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b">Local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fibras horizontais geram tensão "em cinta"; ativa-se <strong style="font-weight:600">antes</strong> do movimento do membro. Ativação retardada na dor lombar.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Multífidos lombares</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b">Local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estabilizadores segmentares (2–3 níveis); braço curto. <strong style="font-weight:600">Atrofiam</strong> em quem tem dor lombar e não recuperam automaticamente.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Diafragma</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b">Local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">"Teto" do core; sua contração aumenta a pressão intra-abdominal. Recrutamento prejudicado na dor sacroilíaca.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Assoalho pélvico</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b">Local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">"Assoalho" do core; <strong style="font-weight:600">coativado</strong> com a contração do transverso do abdome.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Quadrado lombar</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b">Local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Para McGill, grande estabilizador da coluna, trabalhando tipicamente de forma isométrica.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Musculatura do quadril</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#c25646">Elo da cadeia</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Glúteo máximo (extensor) e médio (abdutor) transferem força dos MMII à pelve/coluna. Fraqueza/assimetria associada a dor lombar.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Reto do abdome / oblíquos</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#c25646">Global</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Movem/flexionam o tronco. Oblíquos + transverso elevam a pressão intra-abdominal. Programas de <em>fitness</em> os supervalorizam.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O <strong style="font-weight:600">transverso do abdome</strong> e os <strong style="font-weight:600">multífidos</strong> recebem atenção especial, mas <em>todos</em> os músculos do core são necessários para estabilização e desempenho ótimos.</li>
+        <li style="margin-bottom:6px">O <strong style="font-weight:600">psoas</strong> provavelmente contribui pouco para a estabilidade (exceto em flexão lombar aumentada); um psoas tenso eleva as cargas compressivas no disco.</li>
+        <li style="margin-bottom:0">O quadril é <strong style="font-weight:600">um elo da cadeia cinética</strong> — sua fraqueza reverbera na coluna.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação · exercício</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Avaliação e exercício do core</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Não há uma medida única de estabilidade central, mas <strong style="font-weight:600">quatro testes simples</strong> indicam a endurance de grupos-chave: as <strong style="font-weight:600">pontes prona e lateral</strong> e os <strong style="font-weight:600">testes de endurance dos flexores e extensores do tronco</strong>. McGill publicou valores normativos e mostrou que a relação de endurance entre a musculatura anterior, lateral e posterior é <strong style="font-weight:600">alterada</strong> quando começam os problemas de coluna — e permanece assim muito depois de os sintomas resolverem (tipicamente a razão flexão/extensão &gt; 1,0). O <strong style="font-weight:600">agachamento unipodal</strong> avalia a estabilidade lombopélvico-quadril, e a <strong style="font-weight:600">ultrassonografia em tempo real</strong> mede tamanho e ativação do transverso e dos multífidos.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Teste de endurance (McGill)</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Homens (s)</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Mulheres (s)</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Extensão</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">161</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">185</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Flexão</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">136</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">134</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ponte lateral direita</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">95</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">75</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ponte lateral esquerda</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">99</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">78</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Razão flexão / extensão</td><td style="padding:7px 10px;color:#2e2e2b">0,84</td><td style="padding:7px 10px;color:#2e2e2b">0,72</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:-6px 0 14px;text-align:center">Valores médios em jovens saudáveis (idade média 21 anos), segundo McGill — Brukner &amp; Khan, Tabela 11.2.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Exercitar o core é <strong style="font-weight:600">mais do que fortalecer o tronco</strong>. Nos pacientes com dor lombar, o <strong style="font-weight:600">reaprendizado motor</strong> de músculos inibidos pode importar mais do que o fortalecimento. Atenção: o princípio de <em>overload</em>, útil em geral, pode ser <strong style="font-weight:600">nocivo</strong> na coluna — exercícios de cadeira romana, sit-ups tradicionais e báscula pélvica aumentam a carga compressiva lombar e são não funcionais. Começa-se pela <strong style="font-weight:600">coluna neutra</strong> (posição de força e equilíbrio, sem confundir com dorso reto) e progride-se para posições não neutras funcionais.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada de progressão do exercício do core">
+        <defs><marker id="mp3" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.5"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Escada de progressão — do isolado ao específico do esporte</text>
+        <!-- steps ascending -->
+        <rect x="40" y="196" width="150" height="34" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="115" y="212" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">1 · Aprendizado motor</text>
+        <text x="115" y="225" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">"drawing-in" · 4 apoios · biofeedback</text>
+        <rect x="130" y="150" width="150" height="34" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="205" y="166" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">2 · Estabilização dinâmica</text>
+        <text x="205" y="179" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">"big three" de McGill</text>
+        <rect x="220" y="104" width="150" height="34" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="295" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">3 · Superfície lábil</text>
+        <text x="295" y="133" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">multiplanar · equilíbrio · propriocepção</text>
+        <rect x="310" y="58" width="150" height="34" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="385" y="74" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">4 · Potência</text>
+        <text x="385" y="87" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">pliometria · bola suíça</text>
+        <rect x="400" y="30" width="180" height="26" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+        <text x="490" y="47" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fff">5 · Específico do esporte</text>
+        <!-- rising arrow -->
+        <line x1="30" y1="230" x2="30" y2="34" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#mp3)"/>
+        <text transform="translate(20,140) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">complexidade · instabilidade crescentes</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Progressão do treino isolado ao integrado: solo estável → superfície lábil → multiplanar → potência → gesto esportivo. Esquema original (base cap. 11).</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação desses músculos ocorre em três estágios: <strong style="font-weight:600">(1) treino formal de habilidade motora, (2) progressão funcional e (3) treino específico do esporte</strong>. O primeiro é a educação motora — ensinar a ativar os estabilizadores profundos. A habilidade central é o <strong style="font-weight:600">"drawing-in"</strong> (retração da parede abdominal com contração isométrica dos multífidos), ensinado na posição de <strong style="font-weight:600">quatro apoios</strong> e testado em prono com unidade de biofeedback de pressão (inflada a 70 mmHg; queda de <strong style="font-weight:600">6–10 mmHg</strong> = sucesso). McGill, alternativamente, defende o <strong style="font-weight:600">"bracing"</strong> (contração de toda a parede abdominal e extensores) e a incorporação precoce dos <strong style="font-weight:600">"big three"</strong>: <em>curl-ups</em>, <em>side bridges</em> e <em>bird dog</em>.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A progressão funcional segue princípios definidos: exercícios <strong style="font-weight:600">dinâmicos, multiplanares</strong> (o plano transverso/rotacional é o mais negligenciado), com <strong style="font-weight:600">equilíbrio, propriocepção, pliometria, especificidade esportiva</strong> e programação motora. Parte-se de superfície estável para lábil, com input externo crescente.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Evidência</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Evidência e controvérsias</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os programas de fortalecimento do core <strong style="font-weight:600">não foram bem pesquisados</strong> quanto a desfechos clínicos. Os estudos são prejudicados pela falta de consenso sobre o que constitui um programa de core — alguns descrevem retreinamento neuromuscular, outros treino específico do esporte, outros educação funcional. <strong style="font-weight:600">Nenhum ensaio randomizado controlado</strong> foi conduzido sobre a eficácia; a maioria são séries de casos prospectivas e não controladas.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O primeiro estudo foi um ensaio prospectivo não controlado de <strong style="font-weight:600">"estabilização lombar dinâmica"</strong> em pacientes com hérnia discal e radiculopatia, com desfecho favorável aparente em <strong style="font-weight:600">50 de 52 (96%)</strong> indivíduos — embora outras intervenções concomitantes dificultem isolar o efeito do exercício. Em lesões esportivas, os únicos estudos com benefício positivo demonstrado foram o de <strong style="font-weight:600">Sherry &amp; Best</strong> (estiramento de isquiotibiais: agilidade progressiva + estabilização do tronco foi mais eficaz que alongamento/fortalecimento isolado do isquiotibial para o retorno ao esporte e a prevenção de recidiva) e o de <strong style="font-weight:600">Holmich et al.</strong> na dor crônica da virilha.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar · cautelas</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Exercícios <strong style="font-weight:600">inseguros</strong> na coluna: cadeira romana / máquinas de extensor lombar, sit-ups tradicionais, báscula pélvica e alongamentos em flexão lombar de fim de amplitude.</li>
+        <li style="margin-bottom:6px">O estudo de Nadler (sit-ups, básculas, cadeira romana) reduziu a dor lombar em homens (47%, não significativo) e <strong style="font-weight:600">não</strong> ajudou mulheres — atribuído a exercícios inseguros e à ausência do plano transverso.</li>
+        <li style="margin-bottom:0">Conclusão do livro: base <strong style="font-weight:600">teórica</strong> sólida, mas fora da dor lombar a pesquisa é gravemente deficiente. O treino de core está "na iminência" de nova pesquisa.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Reabilitação · princípios</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Princípios da reabilitação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Reabilitar é "restaurar a uma capacidade anterior". O tratamento inicial pode deixar o atleta sem dor e apto às atividades diárias, mas a reabilitação é necessária para devolvê-lo ao <strong style="font-weight:600">nível de função prévio</strong>. Reabilitação inadequada deixa o atleta propenso a <strong style="font-weight:600">reincidir</strong>, incapaz de render no padrão pré-lesão e predisposto a lesionar outra parte do corpo. Cada atleta é um indivíduo — a reabilitação é uma <strong style="font-weight:600">arte</strong>, não uma receita: o programa deve ser customizado, monitorado e modificado ao longo do curso, com base em achados subjetivos e objetivos.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Chaves de um bom programa: <strong style="font-weight:600">explicar</strong> o plano com prazos aproximados (não promessas) e metas de curto e longo prazo; <strong style="font-weight:600">prescrição precisa</strong> com técnica correta e atenção individual; e <strong style="font-weight:600">começar cedo</strong>, controlando dor, inflamação, edema e derrame, que inibem a função. Os componentes: condicionamento muscular, flexibilidade, controle neuromuscular (equilíbrio, propriocepção), exercícios funcionais, habilidades esportivas, correção biomecânica, manutenção da aptidão cardiovascular e psicologia.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ciclo de resposta do tecido mole à lesão">
+        <defs><marker id="mp5" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Resposta do tecido mole à lesão — três fases sobrepostas</text>
+        <!-- phase 1 -->
+        <rect x="20" y="60" width="170" height="70" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="105" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">1 · Inflamatória</text>
+        <text x="105" y="98" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">0–72 horas</text>
+        <text x="105" y="115" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">fagocitose · fibroblastos</text>
+        <!-- phase 2 -->
+        <rect x="225" y="60" width="170" height="70" fill="#fafaf8" stroke="#c0872e" stroke-width="1.3"/>
+        <text x="310" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#8a5a1e">2 · Proliferação/reparo</text>
+        <text x="310" y="98" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">2 dias – 6 semanas</text>
+        <text x="310" y="115" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">colágeno cicatricial · cross-links</text>
+        <!-- phase 3 -->
+        <rect x="430" y="60" width="170" height="70" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="515" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#3f5537">3 · Remodelação</text>
+        <text x="515" y="98" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">4 semanas – 12 meses</text>
+        <text x="515" y="115" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">tecido assume estrutura prévia</text>
+        <!-- arrows -->
+        <line x1="190" y1="95" x2="223" y2="95" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mp5)"/>
+        <line x1="395" y1="95" x2="428" y2="95" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mp5)"/>
+        <text x="310" y="165" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">A carga aplicada ao tecido em cicatrização reduz os cross-links e aumenta a resistência tênsil.</text>
+        <text x="310" y="188" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">carga controlada → adaptação → tecido mais forte</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A progressão da reabilitação deve respeitar os tempos de cicatrização de cada fase. Esquema original (base cap. 12, Fig. 12.2).</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Dois princípios regem o condicionamento muscular: <strong style="font-weight:600">SAID</strong> (adaptação específica à demanda imposta — o programa deve ser específico à lesão e ao esporte) e <strong style="font-weight:600">overload</strong> (o músculo precisa ser sobrecarregado para ganhar força, potência ou endurance). O erro mais comum é "demais, cedo demais": inicia-se com <strong style="font-weight:600">alta repetição / baixa resistência</strong> e progride-se para baixa repetição / maior resistência.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O condicionamento muscular tem quatro componentes, em ordem: <strong style="font-weight:600">(1) ativação/reeducação motora, (2) força, (3) potência, (4) endurance</strong>. A ativação vem primeiro — após reconstrução de LCA, por exemplo, ensina-se o quadríceps inibido a produzir uma contração isométrica sólida <em>antes</em> de qualquer outra forma de condicionamento.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Componentes</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Força, amplitude, propriocepção, potência</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Após a lesão há <strong style="font-weight:600">atrofia rápida</strong> por resposta celular à dor, inflamação e imobilidade; a força cai após períodos curtos de imobilização e a fadigabilidade aumenta. Não há relação direta entre intensidade da dor e inibição muscular, e mesmo pequeno derrame articular causa inibição reflexa. Cuidado: reduzida massa muscular não equivale automaticamente a reduzida força — busque sinais sutis de disfunção (tônus, endurance, controle fino, <em>timing</em>).</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os três tipos de exercício são <strong style="font-weight:600">isométrico</strong> (frequentemente o primeiro após a lesão, previne atrofia, feito em múltiplos ângulos — ganho específico ao ângulo com ~15° de transbordamento), <strong style="font-weight:600">isotônico</strong> (concêntrico e excêntrico) e <strong style="font-weight:600">isocinético</strong> (velocidade fixa, resistência acomodativa). O excêntrico gera mais tensão por unidade motora e ajuda a prevenir recidiva de lesões musculotendíneas, mas pode causar dor muscular tardia — deve começar em nível muito baixo. A distinção <strong style="font-weight:600">cadeia aberta × fechada</strong> é central:</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cadeia</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Vantagens</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Desvantagens</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Aberta<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">membro livre</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Menor compressão articular; exercita sem carga; maior ADM; <strong style="font-weight:600">isola músculos</strong> individuais.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Maior translação articular; menor funcionalidade.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Fechada<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">membro fixo / apoio</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Menor força nas articulações secundárias; menor translação; <strong style="font-weight:600">maior funcionalidade</strong>; coativa agonistas e antagonistas.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Maior compressão articular; não exercita ADM aumentada; não isola músculos.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">flexibilidade</strong> (mobilização articular para ADM; alongamento estático/balístico/FNP para o musculotendíneo — sempre indolor, sob o princípio de overload) e o <strong style="font-weight:600">controle neuromuscular</strong> (propriocepção e equilíbrio) são componentes essenciais. Exercícios proprioceptivos devem começar <strong style="font-weight:600">o mais cedo possível</strong> assim que houver descarga de peso — do apoio unipodal a superfícies móveis (rocker board, dura disk, bola suíça, minitrampolim), progredindo em dificuldade. A <strong style="font-weight:600">potência</strong> (taxa de realizar trabalho) é enfatizada nas fases tardias, com isotônico/isocinético rápido e pliometria específica ao esporte. A aptidão cardiovascular é mantida por meios alternativos (bicicleta, natação, corrida em piscina funda).</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Padrões de fraqueza reconhecíveis: VMO e glúteo médio na dor patelofemoral; estabilizadores da escápula na síndrome do impacto do ombro.</li>
+        <li style="margin-bottom:6px">A endurance muscular responde <strong style="font-weight:600">só nos músculos usados</strong> — não há efeito de transferência (<em>cross-over</em>).</li>
+        <li style="margin-bottom:0">Reeducação motora é crucial no ombro, virilha/pelve e lombar — quebre o movimento em componentes e reaprenda um a um.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fases · progressão</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">As quatro fases da reabilitação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação divide-se em quatro fases <strong style="font-weight:600">segundo o nível de função</strong> do atleta — não apenas segundo o tempo. Cinco parâmetros podem ser manipulados para progredir: <strong style="font-weight:600">tipo, duração, frequência (repouso), intensidade e complexidade</strong> da atividade. Regra de ouro: aumentar <strong style="font-weight:600">apenas um parâmetro de cada vez</strong>, respeitando os tempos de cicatrização e a resposta de sinais e sintomas.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Fase</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Função / esporte</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Inicial<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9.5px">função ruim · sem esporte</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Da lesão até ADM quase completa e indolor. Corresponde ao controle da inflamação.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">RICE, eletroterapia, ADM/alongamento, <strong style="font-weight:600">isométricos</strong>, programa de estabilidade; atividades substitutas (natação, bike).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Intermediária<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9.5px">função boa · habilidades isoladas</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">AVDs normais; ADM boa e força razoável. Parte da fase de proliferação/reparo.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Força por overload, exercícios neuromusculares e de agilidade, isotônicos (concêntrico/excêntrico) em toda a velocidade; funcionais introduzidos.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Avançada<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9.5px">função boa · agilidade específica</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Força/endurance boas, ADM completa, AVDs sem sintomas. Fase de remodelação; 70–90% da carga de treino.</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Retorno gradual, <strong style="font-weight:600">potência</strong> (pliometria), habilidades e <em>game drills</em>; atenção à biomecânica e à confiança do atleta.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;vertical-align:top;color:#1c1c1a;font-weight:600">Retorno ao esporte<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9.5px">função boa · esporte pleno</span></td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Participação plena em treino e competição.</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Manter força/potência e flexibilidade. Reabilitação <strong style="font-weight:600">não para</strong> no retorno.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:-6px 0 14px;text-align:center">Progressão da reabilitação por nível de função — Brukner &amp; Khan, Tabela 12.3.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ao longo das fases, as <strong style="font-weight:600">habilidades esportivas</strong> são reincorporadas cedo, de forma que não comprometa a cicatrização (ex.: arremessos sentado, cobranças sem salto), com atenção obsessiva à <strong style="font-weight:600">forma e técnica</strong> e vigilância contra padrões de substituição. O programa deve monitorar continuamente dor, sensibilidade, ADM, edema, calor, rubor e capacidade de executar as atividades — reduzindo ou mantendo o nível se surgirem efeitos adversos. A <strong style="font-weight:600">psicologia</strong> permeia tudo: metas escalonadas e apoio reduzem o medo de recidiva.</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Retorno · prevenção</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Retorno ao esporte e prevenção de recidiva</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O retorno ao esporte é decidido por <strong style="font-weight:600">critérios de função</strong>, não só pelo relógio. O livro lista uma verdadeira "escada" de requisitos que precisam estar preenchidos — de tempos de cicatrização respeitados até prontidão psicológica e satisfação do treinador.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 340" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="critérios de retorno ao esporte em degraus">
+        <defs><marker id="mp8" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c0872e" stroke-width="1.5"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Critérios de retorno ao esporte — cada degrau é obrigatório</text>
+        <!-- steps -->
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">
+          <rect x="20" y="300" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="30" y="317">Tempos de cicatrização do tecido respeitados</text>
+          <rect x="55" y="270" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="65" y="287">ADM completa e indolor · sem edema persistente</text>
+          <rect x="90" y="240" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="100" y="257">Força e endurance adequadas · boa flexibilidade</text>
+          <rect x="125" y="210" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="135" y="227">Boa propriocepção e equilíbrio</text>
+          <rect x="160" y="180" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="170" y="197">Aptidão cardiovascular adequada</text>
+          <rect x="195" y="150" width="300" height="26" fill="#fafaf8" stroke="#e7e6e2"/><text x="205" y="167">Habilidades recuperadas · sem falha biomecânica</text>
+          <rect x="230" y="120" width="300" height="26" fill="#eef4ef" stroke="#d8e6dc"/><text x="240" y="137">Atleta psicologicamente pronto</text>
+          <rect x="265" y="90" width="300" height="26" fill="#c0872e" stroke="#8a5a1e"/><text x="275" y="107" fill="#fff" font-weight="600">Treinador satisfeito com a forma de treino</text>
+        </g>
+        <line x1="12" y1="326" x2="12" y2="88" stroke="#c0872e" stroke-width="1.6" marker-end="url(#mp8)"/>
+        <text transform="translate(560,210) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">força ≥ 90% do lado contralateral</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Retorno pleno exige TODOS os critérios. Força recomendada ≥ 90% do membro contralateral (80% aceitável em lesão ligamentar de longa data sem déficit funcional). Esquema original (base cap. 12).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Contraindicações relativas ao retorno</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Edema recorrente persistente</strong> — indica que a articulação não está pronta (grau mínimo pode ser tolerado).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Instabilidade articular</strong> — pode ser controlada por brace/tape e bom controle muscular.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Perda de ADM</strong> (alguma pode ser aceitável em certos esportes) e <strong style="font-weight:600">força &lt; 90%</strong> do contralateral.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">prevenção de recidiva</strong> é parte do desfecho: corrigir o fator predisponente (biomecânica, flexibilidade, controle muscular) é vital — o atleta <strong style="font-weight:600">não deve voltar</strong> à mesma atividade que gerou a lesão de sobrecarga sem que a causa tenha sido removida. A maturação e remodelação do colágeno seguem por <strong style="font-weight:600">até 12 meses</strong>, e o atleta só se considera plenamente reabilitado após completar <strong style="font-weight:600">uma temporada inteira</strong> com sucesso. O excêntrico é destacado para prevenir recidiva de lesões musculotendíneas.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Reabilitação <strong style="font-weight:600">não termina no retorno ao esporte</strong>. O atleta segue trabalhando força, potência e flexibilidade, e só está "completamente reabilitado" ao concluir uma temporada plena após a lesão — com todo fator predisponente corrigido.</p>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Local × global:</strong> ambos precisam funcionar. Ativação e endurance importam mais que força pura no core.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Cilindro:</strong> diafragma (teto), assoalho pélvico (base), transverso e multífidos (paredes). Multífidos atrofiam na dor lombar e não recuperam sozinhos.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Avaliação:</strong> 4 testes de endurance de McGill + agachamento unipodal + ultrassom. Evitar cadeira romana, sit-ups, báscula.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">3 estágios do core:</strong> aprendizado motor ("drawing-in"/bracing, "big three") → progressão funcional (multiplanar, superfície lábil) → específico do esporte.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Evidência:</strong> base teórica boa, sem ECR; benefício claro em lombar, isquiotibiais (Sherry &amp; Best) e virilha (Holmich).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Princípios:</strong> individualizar; SAID + overload; começar cedo; 4 componentes (ativação → força → potência → endurance). Cadeia aberta isola; fechada é funcional.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">4 fases por função</strong> (inicial · intermediária · avançada · retorno), respeitando cicatrização e alterando 1 parâmetro por vez.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">08</span><span><strong style="font-weight:600">Retorno por critérios:</strong> força ≥ 90% do lado são, prontidão psicológica; corrigir a causa; remodelação até 12 meses; reabilitação não para no retorno.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Com os princípios de estabilidade e reabilitação estabelecidos, o <strong style="font-weight:600">BK-5</strong> abre a Parte B (problemas regionais) aplicando a lógica clínica do livro — <em>visão → avaliação → diagnóstico diferencial ranqueado → tratamento</em> — a um quadro específico, começando pela cabeça e pescoço.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 11 (Core stability).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 12 (Principles of Rehabilitation).</li>
+      <li style="margin-bottom:8px">McGill S. <em>Low Back Disorders: Evidence-Based Prevention and Rehabilitation.</em> Champaign, IL: Human Kinetics, 2002. (Testes de endurance; "big three"; bracing.)</li>
+      <li style="margin-bottom:8px">Richardson C, Jull G, Hodges P, et al. <em>Therapeutic Exercise for Spinal Segmental Stabilization in Low Back Pain.</em> Edinburgh: Churchill Livingstone. (Co-contração transverso/multífidos.)</li>
+      <li style="margin-bottom:8px">Sherry MA, Best TM. A comparison of 2 rehabilitation programs in the treatment of hamstring strains. <em>J Orthop Sports Phys Ther</em> 2004;34:116–25.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 4 — Core stability e reabilitação</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

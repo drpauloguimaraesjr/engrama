@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 10 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Joelho</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Lesões agudas, dor anterior e dor lateral/medial/posterior</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Resumo, em nível intermediário, dos capítulos 27–29 do Brukner &amp; Khan, <em>Clinical Sports Medicine</em> (3ª ed.). O joelho reúne as lesões que mais afastam o atleta do esporte — sobretudo a ruptura do LCA — e as síndromes dolorosas de sobrecarga. O fio condutor do livro é a <strong style="font-weight:600">lógica clínica</strong>: em cada quadro, ir da história e do exame ao diagnóstico diferencial ranqueado (comum / menos comum / não pode passar) e ao tratamento baseado em exercício.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">27</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Agudo</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">LCA, meniscos, LCM/LCP/LCL — o joelho traumático e o derrame precoce.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">28</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Anterior</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dor patelofemoral e tendinopatia patelar — sobrecarga e controle do quadril/VMO.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">29</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Peri</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dor lateral (banda IT), medial e posterior (cisto de Baker) por localização.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Como usar este capítulo · raciocínio por localização</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">O grande diferencial de Brukner &amp; Khan é organizar cada região pelo fluxo <strong style="font-weight:600">visão clínica → avaliação → diagnóstico diferencial ranqueado → tratamento</strong>. Duas perguntas guiam o joelho agudo: <em>a lesão é significativa?</em> e <em>quais estruturas foram lesadas e em que grau?</em> Nas dores de sobrecarga, a localização (anterior, lateral, medial, posterior) já estreita o diferencial antes de qualquer imagem. Abreviaturas: LCA cruzado anterior · LCP cruzado posterior · LCM/LCL colaterais medial/lateral · PFJ articulação patelofemoral · VMO vasto medial oblíquo · BIT banda iliotibial.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Panorama e avaliação do joelho</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Lesão aguda do LCA</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Meniscos e outros ligamentos</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Dor anterior do joelho</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Dor lateral, medial e posterior</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>"Não pode passar" no joelho</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Reabilitação e prevenção do LCA</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O joelho do atleta</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Panorama e avaliação do joelho</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quatro ligamentos estabilizam o joelho: o <strong style="font-weight:600">LCA</strong> impede a translação anterior e controla a rotação da tíbia; o <strong style="font-weight:600">LCP</strong> impede que o fêmur deslize à frente da tíbia; os colaterais <strong style="font-weight:600">LCM</strong> e <strong style="font-weight:600">LCL</strong> resistem, respectivamente, ao estresse em valgo e em varo. Os dois <strong style="font-weight:600">meniscos</strong> são amortecedores intra-articulares que aprofundam a concavidade tibial e devem ser preservados ao máximo. O menisco medial, fixo à cápsula e ao LCM, é menos móvel e por isso mais lesado.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na maioria dos casos, o joelho agudo se diagnostica com <strong style="font-weight:600">história e exame</strong>. Os melhores pistas da história são o <strong style="font-weight:600">mecanismo</strong>, a dor/incapacidade no momento, e — decisivo — a <strong style="font-weight:600">presença e o tempo de início do derrame</strong>. Um "pop" audível deve ser considerado lesão do LCA até prova em contrário.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="anatomia do joelho com ligamentos cruzados, colaterais e meniscos, vista anterior">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Anatomia estabilizadora do joelho — vista anterior (joelho fletido)</text>
+        <!-- femur -->
+        <path d="M215,34 L405,34 L405,80 C405,120 380,132 340,134 L280,134 C240,132 215,120 215,80 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="310" y="58" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1c1c1a">Fêmur</text>
+        <!-- notch gap -->
+        <path d="M300,134 L300,100 Q310,88 320,100 L320,134 Z" fill="#f2efe8"/>
+        <!-- tibia -->
+        <path d="M225,196 L395,196 L390,290 L230,290 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="310" y="272" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1c1c1a">Tíbia</text>
+        <!-- fibula -->
+        <path d="M398,206 L418,206 L414,288 L396,288 Z" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="424" y="250" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">fíbula</text>
+        <!-- menisci -->
+        <ellipse cx="262" cy="184" rx="34" ry="9" fill="#e4d9bd" stroke="#a98f4d" stroke-width="1"/>
+        <ellipse cx="358" cy="184" rx="34" ry="9" fill="#e4d9bd" stroke="#a98f4d" stroke-width="1"/>
+        <text x="262" y="187" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5a3a12">menisco</text>
+        <text x="358" y="187" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5a3a12">menisco</text>
+        <!-- ACL -->
+        <path d="M330,100 L280,182" stroke="#c25646" stroke-width="4" stroke-linecap="round"/>
+        <text x="250" y="128" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">LCA</text>
+        <!-- PCL -->
+        <path d="M300,100 L350,182" stroke="#3b5bdb" stroke-width="4" stroke-linecap="round"/>
+        <text x="366" y="128" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">LCP</text>
+        <!-- MCL -->
+        <path d="M232,120 L246,196" stroke="#4e8a6b" stroke-width="4" stroke-linecap="round"/>
+        <text x="196" y="164" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">LCM</text>
+        <!-- LCL -->
+        <path d="M388,120 L406,206" stroke="#c0872e" stroke-width="4" stroke-linecap="round"/>
+        <text x="446" y="164" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c0872e">LCL</text>
+        <!-- legend -->
+        <text x="10" y="286" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Cruzados (centro) controlam translação ântero-posterior e rotação; colaterais (bordas) resistem a valgo/varo.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O menisco medial é fixo ao LCM e à cápsula — daí sua maior vulnerabilidade que o lateral.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px">O exame é sistemático: observação (em pé, marcha, deitado), movimentos ativos e passivos, palpação de cada estrutura e <strong style="font-weight:600">testes especiais</strong>. Cada estrutura potencialmente lesada precisa ser testada individualmente. A tabela reúne os testes essenciais e o que cada um avalia.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Teste</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Como se faz</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que avalia</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Lachman</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Joelho a 15° de flexão, tração anterior da tíbia; avalia frouxidão e qualidade do <em>end feel</em>.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">LCA</strong> — teste mais útil. <em>End feel</em> firme = íntegro; mole/gradual = rompido.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Gaveta anterior</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Joelho a 90°, pé estável, tração anterior da tíbia.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">LCA — costuma ser positivo, porém o <strong style="font-weight:600">menos específico</strong>. Comparar com o lado são.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Pivot shift</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tíbia em rotação interna + valgo; flexão procura o "clunk" de redução.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Diagnóstico</strong> de deficiência do LCA; difícil no agudo (paciente não relaxa).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Gaveta posterior / posterior sag</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Joelho a 90°; empurra a tíbia posteriormente / observa o recuo da tíbia.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">LCP</strong>.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Estresse valgo/varo (30°)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Força em valgo (LCM) ou varo (LCL) a 30° e em extensão.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">LCM / LCL.</strong> "Gap" em extensão total sugere lesão cruzada associada.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">McMurray (flexão/rotação)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Flexão com rotação interna/externa da tíbia buscando dor + "clunk".</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Menisco.</strong> Não é preciso ter clunk; dor à hiperflexão já sugere lesão.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Apreensão patelar</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Joelho a 20–30°, empurra a patela lateralmente.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Instabilidade patelar</strong> — positivo se há sensação de luxação iminente.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">tempo do derrame</strong> é diagnóstico: hemartrose (0–2 h, considerável) = LCA/LCP, luxação patelar, fratura osteocondral ou tear periférico do menisco. Derrame tardio (6–24 h) = lesão meniscal ou condral. Pouco ou nenhum derrame = lesão de colateral.</p>
+    </aside>
+
+    <div style="break-inside:avoid;margin:16px 0">
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px;margin:0">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:8px">Regra de Ottawa para o joelho — quando pedir radiografia</div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">Radiografia após trauma indicada se <strong style="font-weight:600">pelo menos um</strong>:
+        <ul style="margin:8px 0 0;padding-left:17px">
+          <li style="margin-bottom:4px">idade &gt; 55 ou &lt; 18 anos;</li>
+          <li style="margin-bottom:4px">dor à palpação da cabeça da fíbula;</li>
+          <li style="margin-bottom:4px">dor à palpação da patela;</li>
+          <li style="margin-bottom:4px">incapacidade de fletir o joelho a 90°;</li>
+          <li style="margin-bottom:0">incapacidade de dar 4 passos com carga (no momento e no exame).</li>
+        </ul>
+        <div style="margin-top:8px;color:#57564e">Alto índice de suspeita adicional: lesões de alta velocidade; crianças/adolescentes (podem avulsionar fragmento ósseo em vez de romper cruzado); suspeita de corpo livre. Mais de 90% das radiografias por lesão de joelho são normais.</div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lesão aguda</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lesão aguda do LCA</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A ruptura do LCA é a lesão aguda de maior preocupação: é a principal causa de afastamento prolongado do esporte e ocorre em modalidades com pivô (futebol, basquete, handebol, esqui). A <strong style="font-weight:600">maioria é sem contato</strong>, no salto, no pivô ou na desaceleração súbita. A incidência é <strong style="font-weight:600">2,4 a 9,7×</strong> maior em mulheres em atividades comparáveis.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">História típica: "<strong style="font-weight:600">pop</strong>", "crack" ou sensação de "algo sair e voltar"; dor intensa nos primeiros minutos; incapacidade de continuar; e <strong style="font-weight:600">hemartrose tensa precoce</strong>. O melhor momento para examinar é na 1ª hora, antes do derrame. Achados: perda de extensão, dor lateral (estiramento capsular na subluxação) e <strong style="font-weight:600">Lachman positivo</strong> (teste mais útil).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mecanismo de lesão do LCA sem contato, valgo dinâmico e posição de nao retorno">
+        <defs><marker id="ma" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mecanismo sem contato — do "valgo dinâmico" à ruptura</text>
+        <!-- Position of safety -->
+        <g>
+          <text x="150" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#4e8a6b">Posição de segurança</text>
+          <!-- hip -->
+          <circle cx="150" cy="70" r="9" fill="#4e8a6b"/>
+          <!-- thigh -->
+          <line x1="150" y1="79" x2="150" y2="140" stroke="#4e8a6b" stroke-width="5"/>
+          <!-- knee -->
+          <circle cx="150" cy="140" r="6" fill="#fff" stroke="#4e8a6b" stroke-width="2"/>
+          <!-- shank -->
+          <line x1="150" y1="146" x2="150" y2="210" stroke="#4e8a6b" stroke-width="5"/>
+          <!-- foot -->
+          <line x1="138" y1="210" x2="168" y2="210" stroke="#4e8a6b" stroke-width="4"/>
+          <text x="150" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">joelho alinhado · flexão · pé controlado</text>
+        </g>
+        <!-- Point of no return -->
+        <g>
+          <text x="440" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">Ponto de "não retorno"</text>
+          <circle cx="410" cy="70" r="9" fill="#c25646"/>
+          <!-- thigh adducted -->
+          <line x1="410" y1="79" x2="452" y2="138" stroke="#c25646" stroke-width="5"/>
+          <circle cx="452" cy="140" r="6" fill="#fff" stroke="#c25646" stroke-width="2"/>
+          <!-- shank valgus (knee medial to hip and foot) -->
+          <line x1="452" y1="146" x2="430" y2="210" stroke="#c25646" stroke-width="5"/>
+          <line x1="418" y1="210" x2="448" y2="210" stroke="#c25646" stroke-width="4"/>
+          <!-- valgus arrow -->
+          <path d="M486,150 C466,150 460,150 456,150" fill="none" stroke="#c25646" stroke-width="1.6" marker-end="url(#ma)"/>
+          <text x="492" y="153" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">valgo</text>
+          <text x="440" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">joelho medial ao quadril e pé · extensão · rotação interna</text>
+        </g>
+        <!-- divider -->
+        <line x1="300" y1="55" x2="300" y2="215" stroke="#e7e6e2" stroke-width="1" stroke-dasharray="4 3"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O joelho lesa-se em rotação externa e 10–30° de flexão, colapsando em valgo ("valgo dinâmico") ao sair do pé plantado.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px">A radiografia pode revelar a <strong style="font-weight:600">fratura de Segond</strong> (avulsão capsular ântero-lateral), patognomônica de ruptura do LCA. A RM confirma quando a clínica é duvidosa e mostra o <strong style="font-weight:600">bone bruise</strong> — presente em &gt;80% dos casos, tipicamente no côndilo femoral lateral, indicando impacto na cartilagem articular.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Conservador × cirúrgico.</strong> A decisão depende de idade, grau de instabilidade, lesões associadas (LCM, menisco), prática de esportes com pivô, ocupação e fatores sociais. Recomenda-se cirurgia a quem quer voltar a esportes de mudança de direção; a reconstrução é indicada quando o joelho "falha" nas atividades diárias apesar de força adequada. Como as rupturas são intrassubstanciais, o tratamento cirúrgico é a <strong style="font-weight:600">reconstrução</strong> (não o reparo primário), com autoenxerto — <strong style="font-weight:600">osso-tendão patelar-osso (BTB)</strong> ou <strong style="font-weight:600">isquiotibiais</strong> (semitendíneo ± grácil). O momento da cirurgia importa menos que a <strong style="font-weight:600">condição do joelho</strong>: pouco/nenhum derrame, ADM quase completa e marcha normal — daí o valor da "pré-habilitação" para reduzir a artrofibrose.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O LCA <strong style="font-weight:600">raramente</strong> se lesa isolado: bone bruise em &gt;80% e lesão meniscal em ~75% dos casos.</li>
+        <li style="margin-bottom:6px">Reconstrução <strong style="font-weight:600">não previne a osteoartrose</strong> a longo prazo — quase todos desenvolvem sinais radiológicos em 15–20 anos; o preditor é o dano a meniscos e cartilagem no momento do trauma.</li>
+        <li style="margin-bottom:0">BTB → dor anterior/ao ajoelhar em ~50%; isquiotibiais → perda de força de flexão em amplitude final. A reabilitação difere conforme o enxerto.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Agudo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Meniscos e outros ligamentos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Menisco.</strong> Mecanismo mais comum: torção com o pé fixo, muitas vezes em velocidade lenta. Sinais: <strong style="font-weight:600">dor na interlinha</strong> (palpada a 45–90°), derrame frequente, dor ao agachar (sobretudo tears do corno posterior) e restrição da ADM. O tear em "alça de balde" pode <strong style="font-weight:600">travar</strong> o joelho (perda da extensão). A RM é o exame de escolha. O objetivo do tratamento é <strong style="font-weight:600">preservar</strong> ao máximo o menisco — só o terço externo (vascularizado) tem chance de cicatrizar; o melhor candidato a sutura é um tear longitudinal agudo periférico em paciente jovem com reconstrução concomitante do LCA. Uma "alça de balde" travando o joelho exige artroscopia imediata; a maioria fica entre os extremos, decidida pela gravidade e demanda do atleta.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">LCM.</strong> Mecanismo em valgo do joelho parcialmente fletido (esqui, ou impacto látero-medial). Classificado em graus I–III pela frouxidão ao valgo a 30°. O tratamento é <strong style="font-weight:600">conservador</strong> — grau III conservador retorna ao esporte tão bem quanto o operado — com <em>brace</em> articulado. Grau III associa-se frequentemente a ruptura do LCA, mas raramente a lesão do menisco medial.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">LCP e LCL.</strong> A lesão do LCP se avalia por <em>posterior sag</em> e gaveta posterior; a do LCL, por estresse em varo. Ambas menos comuns que LCA/menisco/LCM.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grau LCM</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Estresse valgo 30°</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Integridade / achados</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">I (leve)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor, <strong style="font-weight:600">sem frouxidão</strong>.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ligamento íntegro. Dor local, geralmente sem inchaço.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">II (moderado)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor + frouxidão &lt;5 mm, com <strong style="font-weight:600">end point definido</strong>.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Comprometido mas contínuo. Pode haver inchaço localizado.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">III (completo)</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Frouxidão grosseira, <strong style="font-weight:600">sem end point</strong>.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Ruptura completa; dor às vezes menor (nociceptores rompidos). "Gap" em extensão → suspeitar de lesão cruzada associada.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Fatores que apontam <strong style="font-weight:600">cirurgia</strong> no menisco: torção grave com incapacidade de jogar, joelho travado/ADM muito restrita, McMurray positivo (clunk palpável), dor à mínima flexão, LCA associado, ou pouca melhora após 3 semanas de conservador. O sucesso do retorno ao esporte mede-se pelo tempo para a <strong style="font-weight:600">segunda</strong> partida, não a primeira.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Dor anterior</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor anterior do joelho</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A localização da dor orienta o diagnóstico: <strong style="font-weight:600">retro/peripatelar</strong> → PFJ; <strong style="font-weight:600">polo inferior da patela</strong> → tendão patelar ou coxim gorduroso. As três causas mais comuns (dor patelofemoral, tendinopatia patelar, impacto do coxim) <strong style="font-weight:600">coexistem</strong> — reproduzir a dor do paciente no exame (agachamento uni/bipodal, em declínio) é essencial.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Dor patelofemoral (DPF).</strong> Termo guarda-chuva para dor peri/retropatelar sem outra patologia; a cartilagem em si não dói, mas a sinovite peripatelar, o retináculo lateral e o coxim gorduroso (muito inervado) são fontes potentes. Origem: <strong style="font-weight:600">aumento da carga na PFJ</strong> (extrínseca: volume, velocidade, ladeiras, superfícies) somado a fatores intrínsecos que alteram o <em>tracking</em> da patela. A PFJ suporta de 0,5× o peso corporal na caminhada até 7–8× ao subir escadas.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fatores remotos e locais que alteram o tracking da patela na dor patelofemoral">
+        <defs><marker id="m4" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cadeia da dor patelofemoral — do quadril ao pé</text>
+        <!-- remote box -->
+        <rect x="12" y="40" width="150" height="176" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="87" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">Fatores "remotos"</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="24" y="86">· ↑ rotação interna do fêmur</text>
+          <text x="24" y="108">· ↑ valgo do joelho</text>
+          <text x="24" y="130">· ↑ rotação da tíbia</text>
+          <text x="24" y="152">· ↑ pronação subtalar</text>
+          <text x="24" y="174">· flexibilidade inadequada</text>
+          <text x="24" y="200" font-style="italic" fill="#57564e">fraqueza glúteo médio</text>
+        </g>
+        <!-- local box -->
+        <rect x="230" y="40" width="150" height="176" fill="#fafaf8" stroke="#c0872e" stroke-width="1.2"/>
+        <text x="305" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#8a5a1e">Fatores "locais"</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="242" y="86">· posição da patela</text>
+          <text x="242" y="108">· tensão de partes moles</text>
+          <text x="242" y="130">· retináculo lateral tenso</text>
+          <text x="242" y="152">· controle dos vastos</text>
+          <text x="242" y="174" font-style="italic" fill="#57564e">timing/força do VMO</text>
+        </g>
+        <!-- outcome box -->
+        <rect x="452" y="88" width="156" height="80" fill="#c25646" stroke="#9c3d34" stroke-width="1.2"/>
+        <text x="530" y="118" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">↑ carga / mau</text>
+        <text x="530" y="136" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">tracking</text>
+        <text x="530" y="156" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#f3d9d6">→ DOR PATELOFEMORAL</text>
+        <!-- arrows -->
+        <line x1="162" y1="128" x2="228" y2="128" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m4)"/>
+        <line x1="380" y1="128" x2="450" y2="128" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m4)"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A patela drifta lateralmente porque as estruturas laterais são mais fortes que as mediais — controlar quadril e VMO reequilibra as forças.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px"><strong style="font-weight:600">Tratamento da DPF — baseado em exercício.</strong> Prioridade inicial: reduzir dor (repouso relativo, gelo, curso curto de AINE, eletroterapia, mobilização; a <strong style="font-weight:600">bandagem</strong> tem efeito analgésico imediato). Depois, corrigir fatores extrínsecos e intrínsecos: <strong style="font-weight:600">retreino dos abdutores/rotadores externos do quadril</strong> (estabilizar a pelve, controlar a rotação interna), <strong style="font-weight:600">retreino dos vastos/VMO</strong> em posições funcionais e com carga, melhora da complacência das estruturas laterais e órteses quando indicado. A <strong style="font-weight:600">cirurgia deve ser evitada</strong> — revisões sistemáticas favorecem as terapias físicas e há relato de piora pós-operatória.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Tendinopatia patelar ("jumper's knee").</strong> Comum em esportes de salto (basquete, vôlei, saltos). A patologia é <strong style="font-weight:600">tendinose</strong> degenerativa (não "tendinite" inflamatória) — daí o termo tendinopatia. Dor no <strong style="font-weight:600">polo inferior da patela</strong>, pior ao saltar e no agachamento em declínio; dor que aparece no início, some com o aquecimento e volta depois sugere tendão (vs. DPF, que piora ao longo da corrida). US e RM confirmam, mas não têm sensibilidade/especificidade de 100%; o VISA monitora a evolução. Tratamento exige paciência: <strong style="font-weight:600">redução relativa da carga</strong>, exercício alvo (fortalecimento, com ênfase excêntrico), correção biomecânica e terapia de partes moles; cirurgia só após programa conservador longo e bem conduzido.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinal</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Dor patelofemoral</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Tendinopatia patelar</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Impacto do coxim gorduroso</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Início</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Corrida (declive), escadas, agachar com carga</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Saltos, mudança de direção</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Muitas vezes súbito, lesão em hiperextensão</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Dor / local</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Vaga; medial, lateral ou infrapatelar; carga na PFJ</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Polo inferior da patela; salto e agachamento inicial</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Coxim; extensão prolongada em pé, escadas</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Bandagem PFJ</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Deve reduzir a dor</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Menos efeito</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reduz se o polo inferior estiver inclinado para cima</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Teste que agrava</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Agachamento, escadas</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Agachamento em declínio</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Sobrepressão passiva em extensão</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Peripatelar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor lateral, medial e posterior</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Fora do compartimento anterior, o diagnóstico segue a <strong style="font-weight:600">localização</strong>. O mapa abaixo resume as causas mais comuns por região.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa de dor do joelho por localizacao anterior lateral medial e posterior">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa de dor do joelho por localização (joelho direito, vista anterior)</text>
+        <!-- knee silhouette -->
+        <path d="M310,50 C356,50 372,88 372,140 C372,210 352,250 310,258 C268,250 248,210 248,140 C248,88 264,50 310,50 Z" fill="#f6f3ec" stroke="#c9c6bd" stroke-width="1.2"/>
+        <!-- patella -->
+        <ellipse cx="310" cy="120" rx="26" ry="34" fill="#fff" stroke="#6e6e68" stroke-width="1.2"/>
+        <text x="310" y="124" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">patela</text>
+        <!-- ANTERIOR label (center) -->
+        <line x1="310" y1="160" x2="310" y2="196" stroke="#c0872e" stroke-width="1.2"/>
+        <circle cx="310" cy="120" r="3" fill="#c0872e"/>
+        <text x="310" y="284" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c0872e">ANTERIOR</text>
+        <text x="310" y="298" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">DPF · tendinopatia patelar · coxim</text>
+        <!-- LATERAL callout (left of image = lateral for right knee anterior view) -->
+        <circle cx="256" cy="138" r="4" fill="#c25646"/>
+        <line x1="256" y1="138" x2="150" y2="120" stroke="#c25646" stroke-width="1"/>
+        <rect x="12" y="86" width="140" height="70" fill="#fbefec" stroke="#f0d9d3" stroke-width="1"/>
+        <text x="20" y="104" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">LATERAL</text>
+        <text x="20" y="122" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">síndrome da banda IT</text>
+        <text x="20" y="136" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">menisco lateral · OA lateral</text>
+        <text x="20" y="150" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">bíceps femoral · TFP superior</text>
+        <!-- MEDIAL callout (right of image) -->
+        <circle cx="364" cy="138" r="4" fill="#4e8a6b"/>
+        <line x1="364" y1="138" x2="470" y2="120" stroke="#4e8a6b" stroke-width="1"/>
+        <rect x="470" y="86" width="140" height="70" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+        <text x="478" y="104" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">MEDIAL</text>
+        <text x="478" y="122" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">DPF (anteromedial)</text>
+        <text x="478" y="136" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">menisco medial · OA medial</text>
+        <text x="478" y="150" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">pes anserino · LCM grau I</text>
+        <!-- POSTERIOR callout (top) -->
+        <circle cx="310" cy="66" r="4" fill="#3b5bdb"/>
+        <line x1="310" y1="66" x2="310" y2="42" stroke="#3b5bdb" stroke-width="1"/>
+        <rect x="200" y="200" width="220" height="56" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1"/>
+        <text x="210" y="218" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">POSTERIOR</text>
+        <text x="210" y="234" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">derrame · cisto de Baker · dor referida</text>
+        <text x="210" y="248" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b">poplíteo · bíceps femoral · gastrocnêmio</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A localização é o primeiro filtro; a coluna lombar refere dor para lateral, medial e posterior — sempre considerá-la.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px"><strong style="font-weight:600">Dor lateral — síndrome da banda iliotibial (SBIT).</strong> Atrito entre a BIT e o epicôndilo femoral lateral perto do apoio do pé, a ~30° de flexão. A corrida em declive predispõe (menor ângulo de flexão no toque). Estudos com RM sugerem que o problema é <strong style="font-weight:600">fluido em bursa adventícia</strong>, com o tendão íntegro — não uma tendinopatia. Corredores com SBIT têm <strong style="font-weight:600">fraqueza dos abdutores do quadril</strong>. Dor à palpação 2–3 cm acima da interlinha lateral; Ober pode revelar BIT tensa. Tratamento: modificar atividade (evitar declive), alívio sintomático (a corticoterapia na bursa ajuda casos agudos), terapia de partes moles (liberação miofascial, dry needling — a fricção transversa profunda não funciona), alongamento, <strong style="font-weight:600">fortalecimento dos abdutores</strong> e correção biomecânica.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Dor medial.</strong> Em geral é anteromedial e devida à PFJ. Outras causas: menisco medial (jovem: tear pequeno com reação sinovial; &gt;35 anos: degeneração), OA do compartimento medial (X-ray com carga; considerar <em>brace</em> em valgo, viscossuplementação), pes anserino (tendinopatia/bursite — corticoide na bursa é muito eficaz), síndrome de Pellegrini-Stieda (calcificação da origem femoral do LCM, causa de rigidez) e "joelho do nadador de peito" (LCM grau I).</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Dor posterior.</strong> Frequentemente referida (lombar, PFJ) ou por <strong style="font-weight:600">derrame</strong>. O <strong style="font-weight:600">cisto de Baker</strong> é um derrame crônico que hernia entre as cabeças do gastrocnêmio — quase sempre <strong style="font-weight:600">secundário</strong> a patologia degenerativa/meniscal; tratar a causa. Também: tendinopatia do poplíteo e do bíceps femoral (aceleração/desaceleração, corrida em declive) e do gastrocnêmio. O teste de <em>slump</em> ajuda a distinguir dor referida.</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Dor lateral que <strong style="font-weight:600">não</strong> alivia com atividade e surge em distância fixa → SBIT. Dor à torção com travamento → menisco lateral degenerativo (dor 2–3 cm abaixo, na interlinha).</li>
+        <li style="margin-bottom:6px">Um cisto de Baker roto pode <strong style="font-weight:600">simular trombose venosa</strong> (edema na panturrilha, "sinal do crescente" nos maléolos).</li>
+        <li style="margin-bottom:0">Todo cisto de Baker exige <strong style="font-weight:600">avaliação completa</strong> do joelho para achar a causa intra-articular.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c25646;margin-bottom:3px">Bandeiras vermelhas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">"Não pode passar" no joelho</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 14px">Em cada tabela de diferencial, Brukner &amp; Khan reserva uma coluna para os diagnósticos que <strong style="font-weight:600">não podem ser perdidos</strong>. Reunidos, orientam quando escalar da consulta ambulatorial para imagem urgente ou encaminhamento.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;break-inside:avoid">
+      <aside style="background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 15px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:7px">Não pode passar · Trauma</div>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:5px">Fratura do platô tibial (lesão de alta velocidade).</li>
+          <li style="margin-bottom:5px">Avulsão da espinha tibial (crianças/adolescentes, em vez de romper o cruzado).</li>
+          <li style="margin-bottom:5px">Fratura osteocondral (após luxação patelar) e corpo livre.</li>
+          <li style="margin-bottom:0">Ruptura do tendão patelar/quadricipital; luxação com risco de lesão vascular.</li>
+        </ul>
+      </aside>
+      <aside style="background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 15px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:7px">Não pode passar · Não traumático</div>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:5px">Osteocondrite dissecante (adolescentes).</li>
+          <li style="margin-bottom:5px">Tumor — especialmente no jovem.</li>
+          <li style="margin-bottom:5px">Trombose venosa profunda (dor posterior/panturrilha).</li>
+          <li style="margin-bottom:0">Epifisiólise femoral proximal / doença de Perthes — <strong style="font-weight:600">dor referida do quadril</strong>.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <aside style="margin:14px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Não pode passar · A regra da criança</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Em <strong style="font-weight:600">criança ou adolescente</strong> com dor no joelho, examine <strong style="font-weight:600">sempre o quadril</strong>: epifisiólise femoral proximal e Perthes referem dor ao joelho (anterior, medial ou lateral). O esqueleto imaturo tende a <strong style="font-weight:600">avulsionar osso</strong> em vez de romper o cruzado — daí a radiografia com limiar mais baixo. Tumor no jovem é raro, mas é o diagnóstico que não se pode perder.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Reabilitação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Reabilitação e prevenção do LCA</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação do LCA passou de imobilização prolongada para <strong style="font-weight:600">mobilização protegida acelerada</strong> — melhor fixação do enxerto e preservação do mecanismo extensor reduziram rigidez, e o retorno ao esporte caiu de ~12 para <strong style="font-weight:600">6–9 meses</strong>, sem diferença de frouxidão ou desfecho aos 2 anos. Princípio-chave: a reabilitação começa no <strong style="font-weight:600">momento da lesão</strong> (pré-habilitação), não na cirurgia.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma do joelho agudo com derrame ate o tratamento">
+        <defs><marker id="m7" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Algoritmo — joelho agudo com derrame</text>
+        <!-- start -->
+        <rect x="10" y="40" width="130" height="46" fill="#1c1c1a"/>
+        <text x="75" y="60" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fafaf8">Trauma agudo</text>
+        <text x="75" y="76" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">"pop" + derrame</text>
+        <!-- timing decision -->
+        <rect x="170" y="34" width="128" height="58" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="234" y="56" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Tempo do derrame?</text>
+        <text x="234" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">0–2 h vs 6–24 h</text>
+        <!-- hemarthrosis branch -->
+        <rect x="330" y="24" width="128" height="42" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="394" y="41" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#c25646">Hemartrose 0–2 h</text>
+        <text x="394" y="56" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#9c3d34">LCA/LCP · luxação · osteocondral</text>
+        <!-- effusion branch -->
+        <rect x="330" y="76" width="128" height="42" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="394" y="93" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#3b5bdb">Derrame 6–24 h</text>
+        <text x="394" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#1e3550">menisco · condral</text>
+        <!-- Lachman + Ottawa -->
+        <rect x="486" y="24" width="124" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="548" y="41" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#1c1c1a">Lachman + Ottawa</text>
+        <text x="548" y="56" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">RM se dúvida</text>
+        <rect x="486" y="76" width="124" height="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="548" y="93" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#1c1c1a">McMurray · RM</text>
+        <text x="548" y="108" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">interlinha</text>
+        <!-- bottom: prehab lane -->
+        <rect x="10" y="150" width="600" height="70" fill="#fafaf8" stroke="#c0872e" stroke-width="1.2"/>
+        <text x="24" y="172" font-family="'IBM Plex Mono',monospace" font-size="9" letter-spacing=".08em" fill="#8a5a1e">SEMPRE — PRÉ-HABILITAÇÃO ANTES DE QUALQUER CIRURGIA</text>
+        <text x="24" y="192" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Reduzir derrame e dor · restaurar ADM (sobretudo extensão) · marcha normal · força &gt;4/5</text>
+        <text x="24" y="210" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">→ só então operar (LCA) ou seguir conservador — reduz artrofibrose pós-operatória</text>
+        <!-- arrows -->
+        <line x1="140" y1="63" x2="168" y2="63" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="298" y1="52" x2="328" y2="45" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="298" y1="74" x2="328" y2="90" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="458" y1="45" x2="484" y2="45" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="458" y1="97" x2="484" y2="97" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="234" y1="92" x2="234" y2="150" stroke="#c0872e" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m7)"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O tempo do derrame estreita o diferencial; a pré-habilitação corre em paralelo desde o dia zero.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px"><strong style="font-weight:600">Fases da reabilitação pós-reconstrução</strong> (guia, individualizar): pré-habilitação → Fase 1 (0–2 sem: eliminar derrame, ADM 0–100°, extensão a 0°) → Fase 2 (2–12 sem: hiperextensão total, flexão &gt;130°, agachamento completo, propriocepção) → Fase 3 (3–6 meses: força/potência, retorno a corrida e agilidade) → Fase 4 (6–12 meses: retorno ao esporte). Grande mudança recente: <strong style="font-weight:600">estabilidade de core</strong>, equilíbrio e propriocepção. Critérios de retorno: quadríceps ≥90% e isquiotibiais ≥100% do lado são, além de testes funcionais (salto vertical, "Heiden hop").</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova · prevenção</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Como 60–80% das lesões do LCA são sem contato, os <strong style="font-weight:600">programas neuromusculares</strong> reduzem a incidência. Componentes: equilíbrio, <strong style="font-weight:600">aterrissar com mais flexão de joelho e quadril</strong>, controle na desaceleração/pivô e feedback. Para funcionar: incluir <strong style="font-weight:600">pliometria</strong>, equilíbrio e força; treinar &gt; 1×/semana por ≥ 6 semanas. Mulheres rompem o LCA ~3× mais — em parte por serem "quadríceps-dominantes" e aterrissarem com menos flexão ("ligament dominance").</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Tempo do derrame</strong> classifica o joelho agudo: 0–2 h (hemartrose) = LCA/LCP, luxação, osteocondral; 6–24 h = menisco/condral; sem derrame = colateral.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">LCA:</strong> sem contato + "pop" + hemartrose precoce; <strong style="font-weight:600">Lachman</strong> é o melhor teste; Segond = patognomônico; bone bruise em &gt;80%.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Preservar o menisco;</strong> LCM (mesmo grau III) trata-se conservador. Reconstrução do LCA não previne OA.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Dor anterior:</strong> DPF e tendinopatia patelar tratam-se com <strong style="font-weight:600">exercício</strong> (quadril + VMO); cirurgia a evitar. Tendinose ≠ tendinite.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Por localização:</strong> lateral = SBIT (abdutores fracos); posterior = derrame/Baker; sempre pensar em dor referida da lombar.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Não pode passar:</strong> fratura/luxação com risco vascular, tumor, osteocondrite dissecante e — na criança — dor referida do quadril.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descendo a cadeia cinética, o <strong style="font-weight:600">Capítulo 11 — Perna, tornozelo e pé</strong> trata da dor na tíbia (abandonando o termo "canelite"), das entorses do tornozelo e das lesões do pé, com o mesmo raciocínio por localização e diferencial ranqueado.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill, 2007. Cap. 27 — Acute knee injuries.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill, 2007. Cap. 28 — Anterior knee pain.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. Sydney: McGraw-Hill, 2007. Cap. 29 — Lateral, medial and posterior knee pain.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 10 — Joelho</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+[
+ {
+  "n": 1,
+  "area": "Ergoespirometria · prognóstico",
+  "aberta": true,
+  "stem": "Paciente ESS, 43 anos, feminina, funcionária pública. Há um ano vem sentindo intolerância progressiva aos esforços e procurou seu médico que solicitou um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 9,8 ml/kg/min (previsto de 23,2) FC máxima: 102 bpm (prevista de 154) VE/VCO2 slope: 43,5 R (razão de troca respiratória) no pico de esforço: 1,11 VO2 no LVI: 9,1 ml/kg/min Reserva respiratória: 50% Pergunta-se: a) Este teste pode ser considerado máximo? Justifique. b) A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique. c) Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)?",
+  "stemHtml": "<p>Paciente ESS, 43 anos, feminina, funcionária pública. Há um ano vem sentindo intolerância progressiva aos esforços e procurou seu médico que solicitou um Teste Cardiopulmonar de Exercício.</p><p>Dados obtidos: VO2 máximo: 9,8 ml/kg/min (previsto de 23,2) FC máxima: 102 bpm (prevista de 154) VE/VCO2 slope: 43,5 R (razão de troca respiratória) no pico de esforço: 1,11 VO2 no LVI: 9,1 ml/kg/min Reserva respiratória: 50% Pergunta-se:<br>a) Este teste pode ser considerado máximo? Justifique.<br>b) A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique.<br>c) Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)?</p>",
+  "resposta": "<p><b>a)</b> Sim teste máximo, pois o R (razão de troca respiratória) foi de 1,11 no pico do esforço (superior a 1,09).</p><p><b>b)</b> VO2 no pico de esforço de apenas 42% do previsto, indicando limitação ao esforço. Limitação de natureza circulatória, já que a reserva respiratória é de 50% e está normal (normal acima de 20%) e o VO2 no LV1 é inferior a 40% do VO2 máximo previsto (39%).</p><p><b>c)</b> Parâmetros de mau prognóstico: a) VO2 de pico de apenas 42% do VO2 máximo previsto e inferior a 14 ml/kg/min, b) curva de pulso de O2 achatada ao longo de todo o teste, c) VE/VCO2 slope de 43,5 (classe ventilatória III de Arena).</p>",
+  "introHtml": "<p>Paciente ESS, 43 anos, feminina, funcionária pública. Há um ano vem sentindo intolerância progressiva aos esforços e procurou seu médico que solicitou um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 9,8 ml/kg/min (previsto de 23,2) FC máxima: 102 bpm (prevista de 154) VE/VCO2 slope: 43,5 R (razão de troca respiratória) no pico de esforço: 1,11 VO2 no LVI: 9,1 ml/kg/min Reserva respiratória: 50% Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Este teste pode ser considerado máximo? Justifique.",
+    "r": "<p>Sim teste máximo, pois o R (razão de troca respiratória) foi de 1,11 no pico do esforço (superior a 1,09).</p>"
+   },
+   {
+    "l": "b",
+    "t": "A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique.",
+    "r": "<p>VO2 no pico de esforço de apenas 42% do previsto, indicando limitação ao esforço. Limitação de natureza circulatória, já que a reserva respiratória é de 50% e está normal (normal acima de 20%) e o VO2 no LV1 é inferior a 40% do VO2 máximo previsto (39%).</p>"
+   },
+   {
+    "l": "c",
+    "t": "Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)?",
+    "r": "<p>Parâmetros de mau prognóstico: a) VO2 de pico de apenas 42% do VO2 máximo previsto e inferior a 14 ml/kg/min, b) curva de pulso de O2 achatada ao longo de todo o teste, c) VE/VCO2 slope de 43,5 (classe ventilatória III de Arena).</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-7-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.7</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> pulso de O₂ achatado (mau prognóstico)<br><b>Legenda original do livro:</b> <i>Values of V̇O2, heart rate, and O2 pulse for five individuals during incremental cycle ergometer tests. For clarity, the resting, unloaded pedaling, and recovery data are not shown. A: Isopleths for O2 pulse at 5, 10, 15, and 20 mL per beat. The three large solid circles are maximal exercise target values (each of which depends on each patient’s age, gender, size, activity level, and exercise mode) and are labeled A for patients 1 and 5, B for patients 2 and 3, and C for patient 4. The responses for patients 1 and 2 are normal.</i>"
+   },
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> VE–VCO₂ slope elevado (39% acima do normal)<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   },
+   {
+    "src": "img/wass-7-17.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.17</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> VE/VCO₂ slope normal por peso — referência<br><b>Legenda original do livro:</b> <i>Slope of the V̇E -V̇CO 2 relationship as a function of body weight in 128 normal subjects ranging in age from 6 to 18 yr. Boys are represented by open circles; girls by closed circles. There was a small but significant negative correlation between the slope and body weight. (From Cooper DM, Kaplan MR, Baumgarten L, et al. Coupling of ventilation and CO2 production during exercise in children. Pediatr Res.</i>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Ergoespirometria · inclinação das curvas",
+  "aberta": true,
+  "stem": "Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria) nos limiares ventilatórios I e II: a) Pulso de oxigênio (VO2/FC) b) Equivalente ventilatório de O2 (VE/VO2) c) Ventilação pulmonar (VE) d) Pressão expiratória final de O2 (PETO2) e) Pressão expiratória final de CO2 (PETCO2) f) Consumo de O2 (VO2) g) Produção de CO2 (VCO2)",
+  "stemHtml": "<p>Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria) nos limiares ventilatórios I e II:</p><p>a) Pulso de oxigênio (VO2/FC)<br>b) Equivalente ventilatório de O2 (VE/VO2)<br>c) Ventilação pulmonar (VE)<br>d) Pressão expiratória final de O2 (PETO2)<br>e) Pressão expiratória final de CO2 (PETCO2)<br>f) Consumo de O2 (VO2)<br>g) Produção de CO2 (VCO2)</p>",
+  "resposta": "<p><b>a)</b> Não se altera e não se altera</p><p><b>b)</b> Aumenta e aumenta</p><p><b>c)</b> Aumenta e aumenta</p><p><b>d)</b> Aumenta e aumenta</p><p><b>e)</b> Não se altera e diminui</p><p><b>f)</b> Não se altera e não se altera</p><p><b>g)</b> Aumenta e não se altera</p>",
+  "introHtml": "<p>Descreva o padrão de mudança na inclinação (se a inclinação aumenta, não se altera ou diminui) das curvas de um Teste de Esforço Cardiopulmonar (Ergoespirometria) nos limiares ventilatórios I e II:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Pulso de oxigênio (VO2/FC)",
+    "r": "<p>Não se altera e não se altera</p>"
+   },
+   {
+    "l": "b",
+    "t": "Equivalente ventilatório de O2 (VE/VO2)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "c",
+    "t": "Ventilação pulmonar (VE)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "d",
+    "t": "Pressão expiratória final de O2 (PETO2)",
+    "r": "<p>Aumenta e aumenta</p>"
+   },
+   {
+    "l": "e",
+    "t": "Pressão expiratória final de CO2 (PETCO2)",
+    "r": "<p>Não se altera e diminui</p>"
+   },
+   {
+    "l": "f",
+    "t": "Consumo de O2 (VO2)",
+    "r": "<p>Não se altera e não se altera</p>"
+   },
+   {
+    "l": "g",
+    "t": "Produção de CO2 (VCO2)",
+    "r": "<p>Aumenta e não se altera</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> inclinação de VE–VCO₂ e VE/VCO₂ nos limiares<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   },
+   {
+    "src": "img/wass-4-19.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.19</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> PetCO₂ nos limiares<br><b>Legenda original do livro:</b> <i>Pattern of change in arterial and end-tidal (ET) PCO2 and arterial–end-tidal P CO 2 difference in normal subjects (A) and in patients with obstructive (B) and restrictive (C) lung diseases for increasing work rate exercise. All have normal resting PaCO2 values.</i>"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "ECG do atleta · 5 traçados",
+  "aberta": true,
+  "stem": "Em anexo você encontrará cinco traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, comente se é necessário ou não solicitar investigação adicional. a) Ciclista masculino, caucasiano, de 32 anos. b) Maratonista feminina, afrodescendente, de 29 anos. c) Jogador de Basquete, masculino, afrodescendente, de 22 anos. d) Jogador de Futsal, masculino, caucasiano, de 19 anos. e) Jogadora de futebol, afrodescendente, de 30 anos.",
+  "stemHtml": "<p>Em anexo você encontrará cinco traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, comente se é necessário ou não solicitar investigação adicional.</p><p>a) Ciclista masculino, caucasiano, de 32 anos.<br>b) Maratonista feminina, afrodescendente, de 29 anos.<br>c) Jogador de Basquete, masculino, afrodescendente, de 22 anos.<br>d) Jogador de Futsal, masculino, caucasiano, de 19 anos.<br>e) Jogadora de futebol, afrodescendente, de 30 anos.</p>",
+  "resposta": "<p><b>a)</b> BAV de segundo grau Mobitz I (Wenchebach), não precisa investigar</p><p><b>b)</b> BAV de primeiro grau e bradicardia sinusal, não precisa investigar</p><p><b>c)</b> Arritmia sinusal, sobrecarga ventricular esquerda, PR curto, precisa investigar</p><p><b>d)</b> Padrão de síndrome de Brugada, precisa investigar</p><p><b>e)</b> Ondas T invertidas em DII, DIII, aVF e de V3 a V6, precisa investigar</p>",
+  "introHtml": "<p>Em anexo você encontrará cinco traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, comente se é necessário ou não solicitar investigação adicional.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Ciclista masculino, caucasiano, de 32 anos.",
+    "r": "<p>BAV de segundo grau Mobitz I (Wenchebach), não precisa investigar</p>"
+   },
+   {
+    "l": "b",
+    "t": "Maratonista feminina, afrodescendente, de 29 anos.",
+    "r": "<p>BAV de primeiro grau e bradicardia sinusal, não precisa investigar</p>"
+   },
+   {
+    "l": "c",
+    "t": "Jogador de Basquete, masculino, afrodescendente, de 22 anos.",
+    "r": "<p>Arritmia sinusal, sobrecarga ventricular esquerda, PR curto, precisa investigar</p>"
+   },
+   {
+    "l": "d",
+    "t": "Jogador de Futsal, masculino, caucasiano, de 19 anos.",
+    "r": "<p>Padrão de síndrome de Brugada, precisa investigar</p>"
+   },
+   {
+    "l": "e",
+    "t": "Jogadora de futebol, afrodescendente, de 30 anos.",
+    "r": "<p>Ondas T invertidas em DII, DIII, aVF e de V3 a V6, precisa investigar</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/ecgreal-criterios-tabela.jpg",
+    "cap": "📋 Critérios Internacionais de ECG no atleta · <i>tabela de referência (Drezner, Sharma et al., BJSM 2017)</i>",
+    "capFull": ""
+   },
+   "ecg_mobitz1",
+   "ecg_bav1",
+   "ecg_sve",
+   {
+    "src": "img/ecg-brugada.jpg",
+    "cap": "📈 ECG real de 12 derivações · <i>Arq Bras Cardiol 2023;120(3)</i>",
+    "capFull": "<b>Achado:</b> <b>Brugada tipo I</b> — supra de ST ≥ 2 mm com padrão <i>coved</i> (em cúpula) descendente seguido de T invertida em V1–V2. <b>Sempre investigar.</b>"
+   },
+   {
+    "src": "img/ecgreal-twi-normal-anormal.jpg",
+    "cap": "📈 ECG · <i>Drezner, Sharma et al., Br J Sports Med 2017</i>",
+    "capFull": "<b>A</b> = T invertida em V1–V4 precedida de elevação do ponto J = variante NORMAL do atleta negro · <b>B</b> = T invertida estendendo-se até V5–V6 = <b>ANORMAL</b>, investigar · <i>Critérios Internacionais 2017</i>"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "area": "Emergências · afogamento (grau 3)",
+  "aberta": true,
+  "stem": "Você é o médico da maior prova de Triathlon do seu Estado e foi designado para cuidar da parte aquática da prova. De repente, você começa ver uma movimentação dos guarda-vidas em alto mar. Eles resgatam um atleta e o trazem para você até a área seca. a) Na avaliação inicial: o atleta responde, tem grande quantidade de espuma na boca e nariz, e presença de pulso radial. Qual é a hipótese diagnóstica mais provável do grau de afogamento desse atleta? b) Qual é a posição de segurança que devemos colocar esse atleta? c) Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão, o que se deve esperar da situação da pressão arterial desse afogado? d) Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão e a Saturação de O2 sendo > 90%, qual a conduta a ser adotada para essa circunstância? e) Em um afogado, de forma geral, quanto à fisiopatologia pulmonar, cite 4 alterações que podemos encontrar no sistema respiratório:",
+  "stemHtml": "<p>Você é o médico da maior prova de Triathlon do seu Estado e foi designado para cuidar da parte aquática da prova. De repente, você começa ver uma movimentação dos guarda-vidas em alto mar. Eles resgatam um atleta e o trazem para você até a área seca.<br>a) Na avaliação inicial: o atleta responde, tem grande quantidade de espuma na boca e nariz, e presença de pulso radial. Qual é a hipótese diagnóstica mais provável do grau de afogamento desse atleta?<br>b) Qual é a posição de segurança que devemos colocar esse atleta?<br>c) Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão, o que se deve esperar da situação da pressão arterial desse afogado?<br>d) Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão e a Saturação de O2 sendo &gt; 90%, qual a conduta a ser adotada para essa circunstância?<br>e) Em um afogado, de forma geral, quanto à fisiopatologia pulmonar, cite 4 alterações que podemos encontrar no sistema respiratório:</p>",
+  "resposta": "<p><b>a)</b> Grau 3 / 3 / Afogamento Grau 3 / Afogado Grau 3 / Classificação Grau 3,</p><p><b>b)</b> Deitado na Posição lateral, sobre o Lado Direito do corpo (decúbito lateral direito),</p><p><b>c)</b> Paciente sem Hipotensão.</p><p><b>d)</b> Ministrar Máscara de O2 de Alto Fluxo / também chamada de Máscara de O2 não reinalante/ ou de Máscara facial de O2; ou simplesmente Máscara de O2; 15 L/min.</p><p><b>e)</b> Redução da permeabilidade; Redução da troca gasosa; Redução da complacência; Colabamento alveolar; Aumento da área de shunt arteriovenoso; Atelectasias; Broncoespasmo (4 das 7).</p>",
+  "introHtml": "<p>Você é o médico da maior prova de Triathlon do seu Estado e foi designado para cuidar da parte aquática da prova. De repente, você começa ver uma movimentação dos guarda-vidas em alto mar. Eles resgatam um atleta e o trazem para você até a área seca.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Na avaliação inicial: o atleta responde, tem grande quantidade de espuma na boca e nariz, e presença de pulso radial. Qual é a hipótese diagnóstica mais provável do grau de afogamento desse atleta?",
+    "r": "<p>Grau 3 / 3 / Afogamento Grau 3 / Afogado Grau 3 / Classificação Grau 3,</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual é a posição de segurança que devemos colocar esse atleta?",
+    "r": "<p>Deitado na Posição lateral, sobre o Lado Direito do corpo (decúbito lateral direito),</p>"
+   },
+   {
+    "l": "c",
+    "t": "Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão, o que se deve esperar da situação da pressão arterial desse afogado?",
+    "r": "<p>Paciente sem Hipotensão.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Levando-se em conta que a classificação de afogamento desse caso, feita por você, está correta, com o atleta apresentando Edema agudo de pulmão e a Saturação de O2 sendo &gt; 90%, qual a conduta a ser adotada para essa circunstância?",
+    "r": "<p>Ministrar Máscara de O2 de Alto Fluxo / também chamada de Máscara de O2 não reinalante/ ou de Máscara facial de O2; ou simplesmente Máscara de O2; 15 L/min.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Em um afogado, de forma geral, quanto à fisiopatologia pulmonar, cite 4 alterações que podemos encontrar no sistema respiratório:",
+    "r": "<p>Redução da permeabilidade; Redução da troca gasosa; Redução da complacência; Colabamento alveolar; Aumento da área de shunt arteriovenoso; Atelectasias; Broncoespasmo (4 das 7).</p>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Emergências · concussão/cervical",
+  "aberta": true,
+  "stem": "Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Você, como médico da partida, ao chegar até o atleta observa que o mesmo está meio confuso e com dor na calota craniana posterior e coluna cervical alta, mas se recupera dos sintomas em um ou dois minutos após, exceto a dor cervical. Você suspeita de uma lesão cervical associada. a) Quais são as primeiras providências a serem tomadas? b) Qual o instrumento que é mais utilizado para avaliação cognitiva de um atleta com concussão? c) Faça o exame físico de uma lesão a nível de C5-C6? d) Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê? e) Em caso afirmativo, como você colocaria o colar?",
+  "stemHtml": "<p>Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Você, como médico da partida, ao chegar até o atleta observa que o mesmo está meio confuso e com dor na calota craniana posterior e coluna cervical alta, mas se recupera dos sintomas em um ou dois minutos após, exceto a dor cervical. Você suspeita de uma lesão cervical associada.<br>a) Quais são as primeiras providências a serem tomadas?<br>b) Qual o instrumento que é mais utilizado para avaliação cognitiva de um atleta com concussão?<br>c) Faça o exame físico de uma lesão a nível de C5-C6?<br>d) Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê?<br>e) Em caso afirmativo, como você colocaria o colar?</p>",
+  "resposta": "<p><b>a)</b> O candidato deve relatar que o atendimento segue os protocolos de concussão, mesmo o atleta estando orientado, pois, aparentemente, esse foi o mecanismo. Imobilização cervical. Perguntas para determinar o estado de orientação do atleta. Retirar o atleta da quadra e realizar testes cognitivos no vestiário e preferencialmente uma TC de crânio, mais vigilância por 24 horas.</p><p><b>b)</b> SCAT-5.</p><p><b>c)</b> Nervo musculocutâneo. Palpar os processos espinhosos da coluna cervidal e anotar pontos de dor (neste caso, nos processos espinhosos de C5 e C6). Pesquisar principalmente a raiz de C5 (C5-C6), que é a função do músculo bíceps braquial (flexão do cotovelo e reflexo bicipital), pesquisando ainda perda sensitiva na face lateral do antebraço (Nervo cutâneo lateral do antebraço – ramo do nervo musculocutâneo).</p><p><b>d)</b> Sim, porque nas concussões há uma incidência relativamente alta de lesões da coluna cervical, como fraturas, ainda mais com a queixa do atleta, que refere dor na região cervical.</p><p><b>e)</b> Um dos atendentes imobiliza a cabeça, que vai colocar o colar, abre o colar ao máximo possível e passa por baixo do pescoço, fechando em seguida.</p>",
+  "introHtml": "<p>Um atleta, em uma competição de basquete, sofre uma queda, com impacto na cabeça. Você, como médico da partida, ao chegar até o atleta observa que o mesmo está meio confuso e com dor na calota craniana posterior e coluna cervical alta, mas se recupera dos sintomas em um ou dois minutos após, exceto a dor cervical. Você suspeita de uma lesão cervical associada.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são as primeiras providências a serem tomadas?",
+    "r": "<p>O candidato deve relatar que o atendimento segue os protocolos de concussão, mesmo o atleta estando orientado, pois, aparentemente, esse foi o mecanismo. Imobilização cervical. Perguntas para determinar o estado de orientação do atleta. Retirar o atleta da quadra e realizar testes cognitivos no vestiário e preferencialmente uma TC de crânio, mais vigilância por 24 horas.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual o instrumento que é mais utilizado para avaliação cognitiva de um atleta com concussão?",
+    "r": "<p>SCAT-5.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Faça o exame físico de uma lesão a nível de C5-C6?",
+    "r": "<p>Nervo musculocutâneo. Palpar os processos espinhosos da coluna cervidal e anotar pontos de dor (neste caso, nos processos espinhosos de C5 e C6). Pesquisar principalmente a raiz de C5 (C5-C6), que é a função do músculo bíceps braquial (flexão do cotovelo e reflexo bicipital), pesquisando ainda perda sensitiva na face lateral do antebraço (Nervo cutâneo lateral do antebraço – ramo do nervo musculocutâneo).</p>"
+   },
+   {
+    "l": "d",
+    "t": "Há a necessidade de colocar um colar cervical se o atleta está acordado e lúcido? Por quê?",
+    "r": "<p>Sim, porque nas concussões há uma incidência relativamente alta de lesões da coluna cervical, como fraturas, ainda mais com a queixa do atleta, que refere dor na região cervical.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Em caso afirmativo, como você colocaria o colar?",
+    "r": "<p>Um dos atendentes imobiliza a cabeça, que vai colocar o colar, abre o colar ao máximo possível e passa por baixo do pescoço, fechando em seguida.</p>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Emergências · trauma raquimedular",
+  "aberta": true,
+  "stem": "Em uma competição de Motocross, um dos competidores cai sobre a região lombar, em alta velocidade. Na abordagem inicial, o atleta relata dor intensa na região. a) Como você pode confirmar sua suspeita no momento do primeiro atendimento? a) Suspeitando de um trauma raquimedular, você quais providências você deve tomar?",
+  "stemHtml": "<p>Em uma competição de Motocross, um dos competidores cai sobre a região lombar, em alta velocidade. Na abordagem inicial, o atleta relata dor intensa na região.<br>a) Como você pode confirmar sua suspeita no momento do primeiro atendimento?<br>a) Suspeitando de um trauma raquimedular, você quais providências você deve tomar?</p>",
+  "resposta": "<p><b>a)</b> Aplicação das técnicas avançadas de suporte à vida (ATLS). Investigação de dor cervical e caso positivo colocar colar cervical. Usar teste sensorial e motor nas regiões distais ao trauma. Estes testes podem mostrar lesão raquimedular incompleta ou completa.</p><p><b>b)</b> Imobilização em maca rígida, colocar o piloto com a técnica de levantamento em bloco e colocação da prancha embaixo dele ou por rolamento. Se não estiver com obstrução ventilatória não retirar o capacete. Nas lesões completas, embora controverso, o uso de corticóide em alta dose até as primeiras 8 horas se mostra benéfico.</p>",
+  "introHtml": "<p>Em uma competição de Motocross, um dos competidores cai sobre a região lombar, em alta velocidade. Na abordagem inicial, o atleta relata dor intensa na região.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você pode confirmar sua suspeita no momento do primeiro atendimento?",
+    "r": "<p>Aplicação das técnicas avançadas de suporte à vida (ATLS). Investigação de dor cervical e caso positivo colocar colar cervical. Usar teste sensorial e motor nas regiões distais ao trauma. Estes testes podem mostrar lesão raquimedular incompleta ou completa.</p>"
+   },
+   {
+    "l": "a",
+    "t": "Suspeitando de um trauma raquimedular, você quais providências você deve tomar?",
+    "r": "<p>Aplicação das técnicas avançadas de suporte à vida (ATLS). Investigação de dor cervical e caso positivo colocar colar cervical. Usar teste sensorial e motor nas regiões distais ao trauma. Estes testes podem mostrar lesão raquimedular incompleta ou completa.</p>"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "area": "Ortopedia · síndrome compartimental",
+  "aberta": true,
+  "stem": "Um atleta de artes marciais sofre uma queda sobre o punho direito com dor aguda e deformidade do rádio. Você é o médico deste atleta e sabe que o mesmo usa suplementos comprados na internet. Ao examinar o atleta na competição em que sofreu o trauma, ele relata parestesia nos dedos da mão no lado afetado e um edema no antebraço desproporcional à lesão sofrida. a) Qual é o seu diagnóstico? Que outros sinais/sintomas você esperaria encontrar? b) Qual dos sinais é o mais preditivo para se levar à suspeita deste diagnóstico? c) Qual seria sua conduta?",
+  "stemHtml": "<p>Um atleta de artes marciais sofre uma queda sobre o punho direito com dor aguda e deformidade do rádio. Você é o médico deste atleta e sabe que o mesmo usa suplementos comprados na internet. Ao examinar o atleta na competição em que sofreu o trauma, ele relata parestesia nos dedos da mão no lado afetado e um edema no antebraço desproporcional à lesão sofrida.<br>a) Qual é o seu diagnóstico? Que outros sinais/sintomas você esperaria encontrar?<br>b) Qual dos sinais é o mais preditivo para se levar à suspeita deste diagnóstico?<br>c) Qual seria sua conduta?</p>",
+  "resposta": "<p><b>a)</b> Síndrome compartimental aguda. Na ordem de ocorrência deste tipo de lesão, o antebraço está em.... (segundo lugar) Descrever os 5 sintomas da SCA (dor, palidez, ausência de pulso, parestesia, paralisia)</p><p><b>b)</b> Dor desproporcional à lesão sofrida seguido de palidez distal e que nem sempre está presenta imediatamente na beira da quadra. Pode aumentar nas horas subsequentes.</p><p><b>c)</b> Retirar todas as bandagens que podem comprimir ainda mais o local. Levar imediatamente ao hospital. O tempo ideal para a descompressão cirúrgica é de até 8 horas</p>",
+  "introHtml": "<p>Um atleta de artes marciais sofre uma queda sobre o punho direito com dor aguda e deformidade do rádio. Você é o médico deste atleta e sabe que o mesmo usa suplementos comprados na internet. Ao examinar o atleta na competição em que sofreu o trauma, ele relata parestesia nos dedos da mão no lado afetado e um edema no antebraço desproporcional à lesão sofrida.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual é o seu diagnóstico? Que outros sinais/sintomas você esperaria encontrar?",
+    "r": "<p>Síndrome compartimental aguda. Na ordem de ocorrência deste tipo de lesão, o antebraço está em.... (segundo lugar) Descrever os 5 sintomas da SCA (dor, palidez, ausência de pulso, parestesia, paralisia)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual dos sinais é o mais preditivo para se levar à suspeita deste diagnóstico?",
+    "r": "<p>Dor desproporcional à lesão sofrida seguido de palidez distal e que nem sempre está presenta imediatamente na beira da quadra. Pode aumentar nas horas subsequentes.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Qual seria sua conduta?",
+    "r": "<p>Retirar todas as bandagens que podem comprimir ainda mais o local. Levar imediatamente ao hospital. O tempo ideal para a descompressão cirúrgica é de até 8 horas</p>"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "area": "Reabilitação cardíaca & zona isquêmica",
+  "aberta": true,
+  "stem": "IFP, masculino, 69 anos. Coronariopata e Hipertenso. Cirurgia de revascularização miocárdica há 12 anos. Cineangiocoronariografia há 6 meses mostrou DAC grave e difusa, sem possibilidade de tratamento intervencionista. Uso regular de: Olmesartana 40mg 1x; Bisoprolol 10mg 1x; Trimetazidina 35mg 12/12h; AAS 100mg 1x; Rosuvastatina + Ezetimiba 20/10mg 1x. Cintilografia de esforço recente mostrou CF de 9,0 METs, com dor precordial típica ao esforço a partir de 7,0 METs (FC de 115bpm). Sem arritmias. Defeito reversível de perfusão na parede anterosseptal. Pergunta-se: a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica? b) Associaria ou não exercícios de fortalecimento muscular? Justifique. c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?",
+  "stemHtml": "<p>IFP, masculino, 69 anos. Coronariopata e Hipertenso. Cirurgia de revascularização miocárdica há 12 anos. Cineangiocoronariografia há 6 meses mostrou DAC grave e difusa, sem possibilidade de tratamento intervencionista. Uso regular de: Olmesartana 40mg 1x; Bisoprolol 10mg 1x; Trimetazidina 35mg 12/12h; AAS 100mg 1x; Rosuvastatina + Ezetimiba 20/10mg 1x. Cintilografia de esforço recente mostrou CF de 9,0 METs, com dor precordial típica ao esforço a partir de 7,0 METs (FC de 115bpm). Sem arritmias. Defeito reversível de perfusão na parede anterosseptal. Pergunta-se:<br>a) Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica?<br>b) Associaria ou não exercícios de fortalecimento muscular? Justifique.<br>c) Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?</p>",
+  "resposta": "<p><b>a)</b> Trabalhar 15% abaixo de 115 bpm – uma opção. Trabalhar em zona isquêmica com dor fraca – outra opção isolada ou associada a 1ª. Sim, treinaria em zona isquêmica. Trabalharia em zona isquêmica em ambiente supervisionado com a presença de um médico. Dor fraca. Monitorizado – não devendo apresentar infradesnivelamento de ST maior que 2,0 mm.</p><p><b>b)</b> Sim. O treinamento de força é mandatório, e os duplos produtos alcançados, com as cargas habituais para esse grupo são bem menores que nas atividades aeróbicas, implicando em muito baixo risco de isquemia durante esse treinamento.</p><p><b>c)</b> As atividades extra-muros podem ser orientadas com frequência cardíaca 15% abaixo de 115bpm, com as orientações que no caso de aparecimento de dor torácica dentro dessa faixa de treinamento ou cansaço desproporcional o mesmo deve interromper os exercícios e procurar seu médico para orientações. O treinamento com dor precordial não deve ser realizado sem supervisão médica.</p>",
+  "introHtml": "<p>IFP, masculino, 69 anos. Coronariopata e Hipertenso. Cirurgia de revascularização miocárdica há 12 anos. Cineangiocoronariografia há 6 meses mostrou DAC grave e difusa, sem possibilidade de tratamento intervencionista. Uso regular de: Olmesartana 40mg 1x; Bisoprolol 10mg 1x; Trimetazidina 35mg 12/12h; AAS 100mg 1x; Rosuvastatina + Ezetimiba 20/10mg 1x. Cintilografia de esforço recente mostrou CF de 9,0 METs, com dor precordial típica ao esforço a partir de 7,0 METs (FC de 115bpm). Sem arritmias. Defeito reversível de perfusão na parede anterosseptal. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Como você planejaria a sessão de exercícios aeróbicos, quanto à intensidade? Treinaria em zona isquêmica?",
+    "r": "<p>Trabalhar 15% abaixo de 115 bpm – uma opção. Trabalhar em zona isquêmica com dor fraca – outra opção isolada ou associada a 1ª. Sim, treinaria em zona isquêmica. Trabalharia em zona isquêmica em ambiente supervisionado com a presença de um médico. Dor fraca. Monitorizado – não devendo apresentar infradesnivelamento de ST maior que 2,0 mm.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Associaria ou não exercícios de fortalecimento muscular? Justifique.",
+    "r": "<p>Sim. O treinamento de força é mandatório, e os duplos produtos alcançados, com as cargas habituais para esse grupo são bem menores que nas atividades aeróbicas, implicando em muito baixo risco de isquemia durante esse treinamento.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Estimularia e/ou prescreveria atividade física extra-muros ou somente sob supervisão médica?",
+    "r": "<p>As atividades extra-muros podem ser orientadas com frequência cardíaca 15% abaixo de 115bpm, com as orientações que no caso de aparecimento de dor torácica dentro dessa faixa de treinamento ou cansaço desproporcional o mesmo deve interromper os exercícios e procurar seu médico para orientações. O treinamento com dor precordial não deve ser realizado sem supervisão médica.</p>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Doping & AUT",
+  "aberta": true,
+  "stem": "Você assume como médico de uma equipe esportiva e chega ao seu conhecimento que uma das atletas faz uso terapêutico de alguma(s) substância(s) que consta(m) da Lista de Substâncias Proibidas da Agência Mundial Antidopagem. Seguem os dados da atleta: Fulana Beltrana de Tal, DN: 22/02/2002 Modalidade: Natação Nível: regional/nacional Supostas condições clínicas: Diabetes Mellitus tipo I, Asma Brônquica, Hipotireoidismo (D. Hashimoto). As prescrições do endocrinologista e do pneumologista assistentes trazem: • Insulina glargina 18 UI SC pela manhã; • Insulina glulisina SC 4x/dia (conforme glicemia); • Levotiroxina 75mcg VO pela manhã, em jejum; • Relvar® 100/25mcg (Fluticasona + Vilanterol) por via inalatória, uma vez ao dia. Pergunta-se: a) A qual entidade você deverá submeter a solicitação de AUT? b) Para quais substâncias é necessário solicitar uma AUT? c) De acordo com o Padrão Internacional da WADA, elabore uma justificativa para a sua solicitação; d) Qual documentação você deverá anexar à sua solicitação?",
+  "stemHtml": "<p>Você assume como médico de uma equipe esportiva e chega ao seu conhecimento que uma das atletas faz uso terapêutico de alguma(s) substância(s) que consta(m) da Lista de Substâncias Proibidas da Agência Mundial Antidopagem. Seguem os dados da atleta: Fulana Beltrana de Tal, DN: 22/02/2002 Modalidade: Natação Nível: regional/nacional Supostas condições clínicas: Diabetes Mellitus tipo I, Asma Brônquica, Hipotireoidismo (D. Hashimoto). As prescrições do endocrinologista e do pneumologista assistentes trazem:<br>• Insulina glargina 18 UI SC pela manhã;<br>• Insulina glulisina SC 4x/dia (conforme glicemia);<br>• Levotiroxina 75mcg VO pela manhã, em jejum;<br>• Relvar® 100/25mcg (Fluticasona + Vilanterol) por via inalatória, uma vez ao dia. Pergunta-se:<br>a) A qual entidade você deverá submeter a solicitação de AUT?<br>b) Para quais substâncias é necessário solicitar uma AUT?<br>c) De acordo com o Padrão Internacional da WADA, elabore uma justificativa para a sua solicitação;<br>d) Qual documentação você deverá anexar à sua solicitação?</p>",
+  "resposta": "<p><b>a)</b> A AUT deverá ser solicitada à Comissão de AUT (CAUT) da Autoridade Brasileira de Controle de Dopagem (ABCD)</p><p><b>b)</b> É necessária AUT para as Insulinas, somente. As demais substâncias, nas vias de administração especificadas não demandam AUT.</p><p><b>c)</b> O Diabetes Mellitus tipo I necessita de Insulina para o seu tratamento, não havendo outra substância permitida que a substitua. As demais substâncias, nas vias de administração prescritas, não demandam uma AUT.</p><p><b>d)</b> Documentos que comprovem o diagnóstico, como exames laboratoriais realizados à época do diagnóstico e do início do tratamento, bem como declaração do médico assistente e receita médica.</p>",
+  "introHtml": "<p>Você assume como médico de uma equipe esportiva e chega ao seu conhecimento que uma das atletas faz uso terapêutico de alguma(s) substância(s) que consta(m) da Lista de Substâncias Proibidas da Agência Mundial Antidopagem. Seguem os dados da atleta: Fulana Beltrana de Tal, DN: 22/02/2002 Modalidade: Natação Nível: regional/nacional Supostas condições clínicas: Diabetes Mellitus tipo I, Asma Brônquica, Hipotireoidismo (D. Hashimoto). As prescrições do endocrinologista e do pneumologista assistentes trazem: • Insulina glargina 18 UI SC pela manhã; • Insulina glulisina SC 4x/dia (conforme glicemia); • Levotiroxina 75mcg VO pela manhã, em jejum; • Relvar® 100/25mcg (Fluticasona + Vilanterol) por via inalatória, uma vez ao dia. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "A qual entidade você deverá submeter a solicitação de AUT?",
+    "r": "<p>A AUT deverá ser solicitada à Comissão de AUT (CAUT) da Autoridade Brasileira de Controle de Dopagem (ABCD)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Para quais substâncias é necessário solicitar uma AUT?",
+    "r": "<p>É necessária AUT para as Insulinas, somente. As demais substâncias, nas vias de administração especificadas não demandam AUT.</p>"
+   },
+   {
+    "l": "c",
+    "t": "De acordo com o Padrão Internacional da WADA, elabore uma justificativa para a sua solicitação;",
+    "r": "<p>O Diabetes Mellitus tipo I necessita de Insulina para o seu tratamento, não havendo outra substância permitida que a substitua. As demais substâncias, nas vias de administração prescritas, não demandam uma AUT.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Qual documentação você deverá anexar à sua solicitação?",
+    "r": "<p>Documentos que comprovem o diagnóstico, como exames laboratoriais realizados à época do diagnóstico e do início do tratamento, bem como declaração do médico assistente e receita médica.</p>"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Bioenergética · vias do ATP",
+  "aberta": true,
+  "stem": "Quanto às vias de ressíntese do ATP (sendo AA = Anaeróbia alática; AL = Anaeróbia lática; AE = Aeróbia), marque a correlação CORRETA de qual é a PREDOMINANTE, nas seguintes provas esportivas (em nível olímpico): a) Corrida de 10.000 metros b) Atletismo – Salto em distância c) Natação – 200 metros costas d) Atletismo – 800 metros e) Ciclismo – quilômetro contra-relógio f) Atletismo – arremesso de martelo g) Natação – Maratona aquática 10km h) Canoagem – C1 200 metros i) Remo – double skiff j) Natação – 100 metros borboleta",
+  "stemHtml": "<p>Quanto às vias de ressíntese do ATP (sendo AA = Anaeróbia alática; AL = Anaeróbia lática; AE = Aeróbia), marque a correlação CORRETA de qual é a PREDOMINANTE, nas seguintes provas esportivas (em nível olímpico):<br>a) Corrida de 10.000 metros<br>b) Atletismo – Salto em distância<br>c) Natação – 200 metros costas<br>d) Atletismo – 800 metros<br>e) Ciclismo – quilômetro contra-relógio<br>f) Atletismo – arremesso de martelo<br>g) Natação – Maratona aquática 10km<br>h) Canoagem – C1 200 metros<br>i) Remo – double skiff<br>j) Natação – 100 metros borboleta</p>",
+  "resposta": "<p><b>a)</b> AE</p><p><b>b)</b> AA</p><p><b>c)</b> AL</p><p><b>d)</b> AL</p><p><b>e)</b> AL</p><p><b>f)</b> AA</p><p><b>g)</b> AE</p><p><b>h)</b> AL</p><p><b>i)</b> AE</p><p><b>j)</b> AL</p>",
+  "introHtml": "<p>Quanto às vias de ressíntese do ATP (sendo AA = Anaeróbia alática; AL = Anaeróbia lática; AE = Aeróbia), marque a correlação CORRETA de qual é a PREDOMINANTE, nas seguintes provas esportivas (em nível olímpico):</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Corrida de 10.000 metros",
+    "r": "<p>AE</p>"
+   },
+   {
+    "l": "b",
+    "t": "Atletismo – Salto em distância",
+    "r": "<p>AA</p>"
+   },
+   {
+    "l": "c",
+    "t": "Natação – 200 metros costas",
+    "r": "<p>AL</p>"
+   },
+   {
+    "l": "d",
+    "t": "Atletismo – 800 metros",
+    "r": "<p>AL</p>"
+   },
+   {
+    "l": "e",
+    "t": "Ciclismo – quilômetro contra-relógio",
+    "r": "<p>AL</p>"
+   },
+   {
+    "l": "f",
+    "t": "Atletismo – arremesso de martelo",
+    "r": "<p>AA</p>"
+   },
+   {
+    "l": "g",
+    "t": "Natação – Maratona aquática 10km",
+    "r": "<p>AE</p>"
+   },
+   {
+    "l": "h",
+    "t": "Canoagem – C1 200 metros",
+    "r": "<p>AL</p>"
+   },
+   {
+    "l": "i",
+    "t": "Remo – double skiff",
+    "r": "<p>AE</p>"
+   },
+   {
+    "l": "j",
+    "t": "Natação – 100 metros borboleta",
+    "r": "<p>AL</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-5-8.png",
+    "cap": "📖 McArdle · <b>Fig. 5.8</b> (p. 162)",
+    "capFull": "<b>O que a figura mostra:</b> ATP + fosfocreatina (anaeróbio alático)<br><b>Legenda original do livro:</b> <i>Adenosine triphosphate (ATP) and phosphocreatine (PCr) are anaerobic sources of phosphate-bond energy. The energy liberated from the hydrolysis (splitting) of PCr powers the union of ADP and P i to reform ATP (the creatine kinase reaction). Oxidation reactions (donating electrons) and reduction reactions (accepting electrons) remain coupled because every oxidation coincides with a reduction. In essence, cellular oxidation–reduction constitutes the mechanism for energy metabolism. The stored carbohydrate, fat, and protein molecules continually provide hydrogen atoms for this process.</i>"
+   },
+   {
+    "src": "img/mca-5-13.png",
+    "cap": "📖 McArdle · <b>Fig. 5.13</b> (p. 170)",
+    "capFull": "<b>O que a figura mostra:</b> glicólise (anaeróbio lático)<br><b>Legenda original do livro:</b> <i>Glycolysis. Ten enzymatically controlled chemical reactions involve the anaerobic breakdown of glucose to two molecules of pyruvate. Lactate forms when NADH oxidation does not keep pace with its formation in glycolysis. skeletal muscle remains impermeable to NADH formed in the cytoplasm during glycolysis. Consequently, the electrons from extramitochondrial NADH shuttle indirectly into the mitochondria. In skeletal muscle, this route ends with electrons passing to FAD to form FADH2 at a point below the first ATP formatio (see Fig. 5.10A).</i>"
+   },
+   {
+    "src": "img/metab-integracao.png",
+    "after": true,
+    "cap": "🔎 <b>Integração metabólica</b> — glicose / lipídio / proteína → acetil-CoA → Krebs → ATP · <i>diagrama do material (base McArdle)</i>"
+   }
+  ]
+ }
+]

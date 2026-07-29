@@ -1,0 +1,299 @@
+TRANSCRIÇÃO — AULA PRESENCIAL 2026 (Prof. Franz) — parte de QUESTÕES (a partir de ~01:04:00). O professor lê e comenta questões de provas de título de vários anos (2020, 2021, 2022, 2023, 2024, 2025).
+
+[2020 · Q6] Quais das seguintes afirmativas é correta em relação aos efeitos da atividade física regular na prevenção de doenças e da mortalidade?
+a) O aumento do consumo máximo de oxigênio (VO2máx) está relacionado à redução da mortalidade geral e cardiovascular, mesmo em indivíduos com fatores de risco.
+b) Exercício físico melhora exclusivamente os componentes metabólicos e não tem impacto na função endotelial.
+c) O gasto energético semanal recomendado para benefícios cardiovasculares é inferior a 500 calorias.
+d) A prática de exercícios físicos reduz a variabilidade da frequência cardíaca.
+e) O VO2 não tem associação com risco cardiovascular em indivíduos saudáveis.
+FRANZ → gabarito A. Comentário: VO2máx maior = menor mortalidade geral e CV, mesmo com fatores de risco. B errada (o exercício MELHORA a função endotelial). C: qualquer atividade traz benefício, mas o "500 calorias" é arbitrário. D errada: o exercício AUMENTA a variabilidade da FC (depende do balanço simpático/parassimpático; estresse/predomínio simpático DIMINUI a variabilidade). E errada.
+
+[2021 · Q11] Modificações de estilo de vida podem impactar positivamente o tratamento de doenças crônicas. Em relação ao diabetes tipo 2, qual das afirmativas é verdadeira?
+a) O exercício físico regular tem eficácia semelhante à metformina na melhora da resistência à insulina.
+b) A atividade física tem efeito modesto na prevenção de complicações microvasculares.
+c) A prática de exercício pode ser mais eficaz do que o uso de metformina na melhora da resistência à insulina.
+d) Segundo o Diabetes Prevention Program (Finnish), não há evidência robusta de que o exercício tenha impacto na morbidade.
+e) O treinamento de força não tem papel relevante.
+FRANZ → gabarito C (comenta que "exercício é mais eficaz até que a metformina na resistência insulínica"; referência ao Diabetes Prevention Program). Dentro da Sociedade Brasileira de Medicina do Esporte, a visão é pró-exercício. [gabarito inferido do comentário]
+
+[2021 · Q9] Ana, 58 anos, diagnosticada com diabetes tipo 2 há 6 meses, comprometida em controlar a condição por meio de mudança de estilo de vida, incluindo exercícios. Baseando-se em diretrizes internacionais (ACSM), qual programa seria mais apropriado para ela iniciar?
+a) Focar em exercícios de flexibilidade e técnicas de relaxamento (yoga/pilates) para reduzir estresse e controlar a glicemia.
+b) Iniciar com exercícios aeróbicos de intensidade moderada, no mínimo 150 minutos semanais, combinados com treinamento de força para os principais grupos musculares pelo menos 2x/semana.
+c) Treinamento de força de alta intensidade para aumentar massa muscular e melhorar a sensibilidade à insulina, evitando o exercício aeróbico.
+d) Atividade de alta intensidade e curta duração (HIIT), como corridas curtas, para maximizar a "queima de açúcar".
+e) Limitar a atividade a caminhadas leves e ocasionais para minimizar o risco de hipoglicemia.
+FRANZ → gabarito B. É o posicionamento do ACSM para adultos: aeróbico moderado ≥150 min/sem + força ≥2x/sem. A mulher é sedentária, não começa em alta intensidade; "queima de açúcar" não é linguagem de prova.
+
+[2022 · Aptidão cardiorrespiratória] "A aptidão cardiorrespiratória tem se demonstrado como importante marcador de risco cardiovascular. Assinale a opção INCORRETA."
+a) A aptidão cardiorrespiratória está inversamente associada à mortalidade geral e cardiovascular.
+b) Está inversamente associada ao risco de infarto agudo do miocárdio.
+c) Está inversamente associada ao risco de AVC isquêmico.
+d) Guarda associação inversa com o risco de diabetes mellitus tipo 2.
+e) NÃO guarda relação com o risco de desenvolvimento de insuficiência cardíaca.
+FRANZ → gabarito E (a INCORRETA). A aptidão cardiorrespiratória é fator protetor também para insuficiência cardíaca (todas as associações são inversas/protetoras). ATENÇÃO à leitura: "correta" x "incorreta", "principal" x "principais" — grifar sempre.
+
+[2022 · Diabetes — assinale a INCORRETA] Sobre diabetes e exercício, assinale a incorreta.
+a) Modificações de estilo de vida (exercício + dieta) reduzem a progressão da resistência à insulina e do diabetes mais que o uso isolado de metformina.
+b) O exercício físico regular pode reduzir glicemia, insulinemia e estado pró-trombótico, reduzindo a incidência de complicações micro e macrovasculares.
+c) Exercício aeróbico moderado e de longa duração é o mais indicado no diabético em uso de insulina para evitar hipoglicemia pós-exercício.
+d) Esportes de contato são contraindicados de forma absoluta em pacientes com retinopatia proliferativa.
+e) Tanto exercício aeróbico quanto anaeróbico podem causar hipoglicemia tardia na recuperação.
+FRANZ → gabarito C (a INCORRETA — "esquisito"). A e B corretas (exercício ≥ metformina). D: retinopatia proliferativa é estágio avançado que modula bastante a liberação. E: correto (músculo capta mais glicose). DM1 pode fazer alta intensidade (exemplo do tenista DM1).
+
+[2022 · Morte súbita >35 anos] Qual a causa mais frequente de morte súbita relacionada à prática de esporte em indivíduos ACIMA de 35 anos?
+a) Miocardite pós-Covid.
+b) Doença arterial coronariana obstrutiva.
+c) Displasia arritmogênica do ventrículo direito.
+d) Cardiomiopatia hipertrófica.
+e) [combinação]
+FRANZ → gabarito B (doença arterial coronariana obstrutiva). Abaixo de 35 anos = cardiomiopatia hipertrófica (e canalopatias, displasia arritmogênica do VD — Vêneto/Itália).
+
+[2021 · Q61] Entre os benefícios esperados da prática regular de exercício predominantemente aeróbico, podemos citar os fatores abaixo, EXCETO:
+a) Aumenta o consumo máximo de oxigênio.
+b) Aumenta a atividade simpática (em repouso).
+c) Melhora da função endotelial.
+d) Elevação do tônus vagal cardíaco.
+e) Redução dos marcadores inflamatórios sistêmicos.
+FRANZ → gabarito B (a EXCETO). Em repouso o exercício crônico ATENUA o simpático e ELEVA o tônus vagal (por isso a FC de repouso cai). Durante o exercício, sim, há predomínio simpático — mas a pergunta é sobre a adaptação.
+
+[Síncope · evitar modalidades EXCETO] Atletas com risco de síncope devem ser orientados a evitar as seguintes modalidades, EXCETO:
+a) Esqui aquático.
+b) Ciclismo.
+c) Boliche.
+d) Nado sincronizado.
+e) Automobilismo.
+FRANZ → gabarito C (boliche é o liberado/EXCETO — baixo risco se sincopar). As demais têm risco alto se houver síncope (queda em água, tráfego etc.). [gabarito inferido; Franz discute que é pergunta "um pouco infeliz"]
+
+[Reabilitação cardiopulmonar · indicação] Assinale a indicação correta de reabilitação cardiovascular.
+a) Cardiopata com CDI (cardiodesfibrilador implantável).
+b) Transplante cardíaco.
+c) Intolerância ao esforço pós-Covid.
+d) Valvopatia.
+e) [associada a] fibrilação atrial.
+FRANZ → gabarito: TODAS são indicação de reabilitação (marcar a alternativa "todas"). [gabarito inferido — "todas"]
+
+[Fratura por estresse · local] A fratura por estresse ocorre mais frequentemente em:
+a) Tíbia, fíbula, metatarso e calcâneo. (e variantes)
+FRANZ → gabarito: TÍBIA (MMII). Principais locais: tíbia, fíbula, metatarso, calcâneo (e pelve/fêmur). Fator de risco principal: erro de treino e recuperação inadequada.
+
+[Atividade física e câncer · correto] Sobre a relação entre atividade física/exercício e efeito protetor para patologias, é correto afirmar:
+a) Relação direta entre maior nível de atividade física e MAIOR incidência de câncer. (errado — é inverso)
+b) Não existe evidência de papel preventivo do exercício em cânceres. (errado)
+c) Obesos, por hiperinsulinemia, têm MENOR incidência de câncer. (errado — é oposto)
+d) O exercício, de forma geral, NÃO impede totalmente a perda de densidade mineral óssea que ocorre logo após a menopausa pela deficiência estrogênica. (correto)
+e) [outra]
+FRANZ → gabarito D. O exercício ameniza a osteoporose, mas não neutraliza a perda por deficiência de estrogênio como o hormônio faz. Para o metabolismo ósseo, o mais indicado é o de FORÇA/contra-resistência (efeito piezoelétrico → estimula osteoblasto). Câncer com evidência: mama e cólon.
+
+[2023 · Diretrizes diabetes tipo 2] As diretrizes recomendam exercício no tratamento do DM2 e pré-diabetes. Quais os efeitos da atividade física regular nessa população?
+a) Redução do risco cardiovascular, melhora da sensibilidade à insulina e controle da glicemia.
+b) Exclusivamente aumento de força e melhora da composição corporal.
+c) Aumento do LDL colesterol.
+d) Controle glicêmico apenas em longo prazo.
+e) Redução do HDL colesterol / aumento de produção de insulina / nenhuma.
+FRANZ → gabarito A. Melhora a homeostase glicêmica muitas vezes SEM alteração considerável da composição corporal; o exercício não aumenta o LDL nem reduz o HDL.
+
+[2023 · Q40 · Síndrome metabólica] Sobre os efeitos do exercício físico na síndrome metabólica (critérios NCEP-ATP III: circunferência abdominal ↑, HDL <40 homens/<50 mulheres, triglicerídeos ≥150, PA ≥130/85; ≥3 = síndrome), assinale a correta.
+a) O exercício reduz unicamente a pressão arterial.
+b) Apenas o treinamento aeróbico reduz os fatores.
+c) O exercício melhora a sensibilidade insulínica, reduz a gordura visceral e melhora os marcadores inflamatórios.
+d) O exercício agrava o controle glicêmico.
+e) [outra]
+FRANZ → gabarito C. O melhor exercício é o que é feito; melhora sensibilidade insulínica, reduz gordura visceral, melhora marcadores inflamatórios, melhora perfil lipídico (sobretudo baixa triglicerídeos).
+
+[Neoplasia maligna · EXCETO] Sobre prática regular de atividade física e neoplasias malignas, é verdadeiro, EXCETO:
+a) Sedentarismo é fator de risco para incidência de diversos cânceres (principalmente mama e cólon).
+b) A prescrição para pessoa em tratamento de câncer segue os mesmos princípios da prescrição em pessoa saudável, levando em conta condição física/clínica atual.
+c) Há evidências muito sólidas do efeito do exercício na prevenção das neoplasias malignas HEMATOLÓGICAS.
+d) A obesidade é fator de PROTEÇÃO para neoplasias. (errado)
+e) Em pacientes em quimioterapia, a atividade física pode melhorar escores de qualidade de vida.
+FRANZ → gabarito C (a EXCETO/errada). Não há evidência sólida na prevenção de hematológicas. (Evidência sólida = mama e cólon.) [a alternativa "d" sobre obesidade proteção também é falsa; o gabarito indicado por Franz é a C]
+
+[2024 · Q7] Maria, 70 anos, sem comorbidades, recém-aposentada, decidiu melhorar a saúde por exercício. Com base no ACSM, qual programa seria mais recomendável?
+a) Focar exclusivamente em aeróbico de alta intensidade.
+b) Treinamento de força intensivo todos os dias.
+c) Combinação de atividades aeróbicas (150 min/semana) + treinamento de força (2x/semana) + flexibilidade e equilíbrio.
+d) Somente yoga e pilates, sem aeróbico ou força.
+e) Caminhada e alongamento sem plano estruturado.
+FRANZ → gabarito C. Idosa: multicomponente (aeróbico + força + flexibilidade + EQUILÍBRIO). "Bem completo."
+
+[2024 · Q51] Analise as frases sobre os diferentes papéis do exercício e assinale a correta.
+1) Visando emagrecimento, exercícios de baixa intensidade são mais eficientes que os de alta intensidade. (errado — alta intensidade gasta mais)
+2) Na menopausa, o exercício é eficaz para ANULAR a perda óssea por deficiência de estrogênio. (errado — não neutraliza)
+3) A hidroginástica é um dos principais tipos usados na prevenção/tratamento [da osteoporose]. (errado — falta efeito gravitacional)
+a) 1 e 2 · b) 2 e 3 · c) 1 e 2 · d) 1 e 3 · e) nenhuma delas está correta.
+FRANZ → gabarito E (nenhuma). Emagrecimento: alta intensidade gasta mais caloria; menopausa: não neutraliza; hidroginástica não tem carga gravitacional. Cuidado: a IA erra essa (responde "1 e 2 corretas").
+
+[Morte súbita jovens · EXCETO] Entre as causas mais comuns de morte súbita em atletas jovens, EXCETO:
+a) Displasia arritmogênica do ventrículo direito (Vêneto/Itália).
+b) Dupla via nodal.
+c) Cardiomiopatia hipertrófica.
+d) Síndrome do QT longo / canalopatias.
+e) Miocardite aguda.
+FRANZ → gabarito B (a EXCETO). Dupla via nodal não tem contexto de morte súbita.
+
+[Reabilitação DAC] Sobre o treinamento de pacientes com doença arterial coronariana em programa de reabilitação, assinale a correta.
+a) Os exercícios aeróbicos podem contribuir para a redução da placa aterosclerótica.
+b) O treinamento no limiar isquêmico nunca deve ser executado nesse grupo. (errado — pode, sob supervisão, induz neovascularização; ou 10–15% abaixo do limiar)
+c) Coronariopatas com disfunção sistólica grave, mesmo compensados, devem evitar exercício. (errado — devem reabilitar)
+d) Exercícios de alta intensidade contribuem para deterioração da função sistólica do VE.
+e) Os efeitos agudos nos vasos têm relação com a diminuição da apoptose.
+FRANZ → gabarito A. Aeróbico pode reduzir placa (estudo do grupo inglês): gasto >2.200 kcal/semana = regressão da placa; ~1.500 = manutenção; ~1.000 = meta de guideline (mortalidade geral, NÃO redução de placa).
+
+[Regressão de placa · marca a INCORRETA] (variação da anterior) Sobre gasto calórico e placa aterosclerótica, marque a incorreta.
+FRANZ: Regressão de placa = >2.200 kcal/sem; 1.500 = manutenção. "1.500 kcal para regressão de placa" é INCORRETO. 1.000 kcal/semana NÃO é consenso (consenso = 150 min/sem ou 75 de alta intensidade + força 2x).
+
+[Envelhecimento · assinale a INCORRETA]
+a) O envelhecimento bem-sucedido é chamado senescência e respeita as quedas naturais/fisiológicas esperadas com os anos.
+b) Idoso tem perda de fibras tipo 2 MENOS expressiva que do tipo 1. (INCORRETA)
+c) Senilidade é a perda de capacidade decorrente de envelhecimento patológico.
+d) O treino de propriocepção e equilíbrio é importante para evitar quedas em idosos.
+e) O teste "timed up and go" (TUG) é importante para avaliar agilidade e equilíbrio dinâmico.
+FRANZ → gabarito B (a INCORRETA). O idoso perde MAIS as fibras tipo 2 (glicolíticas/rápidas). Senescência = fisiológico (lembra "adolescência"); senilidade = patológico.
+
+[Dor lombar no atleta] Um atleta adulto com dor lombar. (lombalgia é a principal causa de consulta; ~84% dos adultos têm em algum momento; geralmente autolimitada). Afirmações: paciente com câncer/fator de risco e déficit neurológico deve ser submetido imediatamente a exame de imagem, etc.
+FRANZ → gabarito: TODAS corretas. Câncer + déficit neurológico = red flag → imagem imediata (risco de metástase óssea na coluna).
+
+[Ruptura do tendão de Aquiles] Sobre ruptura do tendão de Aquiles em esportistas, é correto afirmar:
+a) A maioria ocorre em homens entre 60 e 80 anos. (Franz duvida — costuma ser mais jovem)
+b) Cerca de 2% dos casos são negligenciados no primeiro atendimento. (Franz: é muito mais, ~20%; confundem com entorse)
+c) O tratamento nunca pode ser conservador.
+d) Fatores predisponentes podem contribuir para maior incidência, como INFILTRAÇÕES (corticoide) [e fluoroquinolonas].
+e) [outra]
+FRANZ → gabarito D. Fatores predisponentes = infiltrações (corticoide). Ruptura TOTAL em atleta → cirúrgico. Espessamento do tendão favorece ruptura.
+
+[Miocardite pós-Covid · retorno] Atleta de triatlo teve Covid; após 15 dias apresentou quadro de miocardite confirmado (troponina elevada, RM com fibrose). Qual a recomendação de retorno ao esporte?
+a) Impedido definitivamente de retornar à competição.
+b) Afastado do esporte competitivo por 3 a 6 MESES e liberado se assintomático, com teste de esforço, marcadores de miocárdio e função ventricular normais.
+c) Deve evitar exercício de classe 1A da classificação de Bethesda.
+d) Afastado por 3 a 6 SEMANAS e liberado se assintomático/exames normais.
+e) [outra]
+FRANZ → gabarito B. Miocardite: projeta-se ~6 MESES de afastamento (indivíduo-dependente), não semanas. Bethesda classifica esporte por componente estático/dinâmico.
+
+[Mecanismo de morte súbita na miocardite] O mecanismo de morte súbita na vigência de miocardite aguda envolve:
+a) Arritmia VENTRICULAR por mecanismo de reentrada.
+b) Arritmia supraventricular (atrial) com condução aberrante.
+c) Bloqueio atrioventricular total.
+d) Tamponamento cardíaco.
+e) Assistolia.
+FRANZ → gabarito A. Estímulo inflamatório → substrato de reentrada ventricular (QRS largo) → TV/FV.
+
+[Anticoagulante oral · evitar modalidade] Recomendação para atleta em uso contínuo de anticoagulante oral: afastar da seguinte modalidade:
+a) Hóquei no gelo.
+b) Natação.
+c) Tênis.
+d) Curling.
+e) Levantamento de peso.
+FRANZ → gabarito A (hóquei no gelo). Pelo trauma direto/pancada (risco de sangramento).
+
+[Benefícios do aeróbio · EXCETO — repetida] Entre os benefícios da prática regular de exercício predominantemente aeróbico, EXCETO:
+a) Aumenta o consumo de oxigênio.
+b) Aumenta a atividade simpática. (a EXCETO)
+c/d/e) [demais]
+FRANZ → gabarito B. Há atenuação do simpático e elevação do tônus vagal.
+
+[Esporte paralímpico · amputado · assinale a INCORRETA]
+a) Laceração de coto pela prótese é situação comum.
+b) Podem ter dor no membro amputado (dor fantasma / dor em membro fantasma).
+c) NÃO há tratamento para a dor em membro fantasma. (INCORRETA)
+d) Atletas com prótese podem ter lesões pelo próprio esporte / biomecânica inadequada.
+e) A avaliação da composição corporal por métodos duplamente indiretos tem limitações nessa população.
+FRANZ → gabarito C (a INCORRETA). Há tratamento para dor fantasma — tratamos pessoas (exemplo didático).
+
+[Prescrição adulto <65 · aeróbico · ACSM]
+a) Aeróbico de intensidade moderada, 150 (a 300) minutos por semana.
+b) [outras variações erradas]
+FRANZ → gabarito: 150 minutos de moderada por semana (ou 75 de alta intensidade), + força 2x/semana. Na precisão, 150.
+
+[Prescrição adulto <65 · resistido e flexibilidade · ACSM]
+Treino de força: 8 a 10 exercícios envolvendo os principais grupos musculares; 8 a 12 repetições; frequência 2x/semana. Flexibilidade: 2 a 4 repetições de cada exercício, 2x/semana.
+FRANZ → gabarito: a alternativa com força 8–12 repetições, 2x/semana (não "5 a 8 repetições").
+
+[2025 · Q2] Segundo a OMS, a combinação de exercícios resistidos e aeróbicos é indicada para o idoso. Analise as frases:
+1) Exercícios de EQUILÍBRIO também devem ser realizados nos idosos COM risco de queda.
+2) Exercícios aeróbicos de intensidade moderada são, em geral, mais seguros para idosos que os de intensidade vigorosa.
+3) Exercício resistido NÃO progressivo é mais eficiente que exercícios de potência para melhorar o desempenho funcional.
+FRANZ → gabarito: apenas a 2 está correta. A 1 está "errada" na lógica da banca: o idoso COM risco de queda precisa primeiro FORTALECER, não treinar equilíbrio direto (segurança). A 3 errada (potência = força × velocidade, é importante no idoso). [ponto polêmico discutido em aula]
+
+[2025 · Q26] Adulta saudável de 35 anos, iniciante em musculação. Segundo o ACSM, qual a recomendação básica mais adequada para condicionamento de cada grupo muscular?
+a) 15–20 repetições, 50–60% de 1RM, ≥2 dias/semana.
+b) 8–12 repetições, 60–70% de 1RM, ≥2 dias/semana.
+c) 4–8 repetições, 80–90% de 1RM, ≥1 dia/semana.
+d) Séries até a falha, 30% de 1RM, ≥3x/semana.
+e) 6–8 repetições, 50–60%.
+FRANZ → gabarito B. 8–12 repetições, 60–70% de 1RM, 2x/semana (estímulo adequado para iniciante). 15–20 rep = resistência muscular; 4–8/80–90% = força/hipertrofia máxima.
+
+[2025 · Q28] Mulher pós-menopausa com osteoporose, sem fratura. Qual o exercício MAIS EFICAZ para o quadro ósseo?
+a) Exercício contra resistência (força).
+b) Hidroginástica.
+c) Bicicleta ergométrica.
+d) Caminhada leve.
+e) Pilates.
+FRANZ → gabarito A (treino de FORÇA). Precisa de carga/weight-bearing e efeito piezoelétrico. Hidroginástica/bike = sem impacto gravitacional.
+
+[Mecanismo de lesão muscular] O principal mecanismo associado à maioria das lesões musculares INDIRETAS no esporte é:
+FRANZ → gabarito: contração EXCÊNTRICA em alta velocidade (ex.: downhill running / sprint; isquiotibiais).
+
+[2025 · Q76] São causas PRINCIPAIS de morte súbita em atletas com menos de 35 anos:
+a) Doença arterial coronariana aterosclerótica. (não — é >35)
+b) Cardiomiopatia hipertrófica.
+c) Origem anômala de coronárias.
+d) As alternativas a e b estão corretas.
+e) As alternativas b e c estão corretas.
+FRANZ → gabarito E (b e c). PLURAL "principais" → abre o leque: hipertrófica + origem anômala de coronária. Se fosse "a PRINCIPAL" (singular) = só cardiomiopatia hipertrófica. PEGADINHA singular × plural.
+
+[Maratona · hiponatremia] Atleta termina maratona em 5h30, temperatura ambiente 18°C, umidade não elevada. Pesou-se antes (78 kg) e depois (80,5 kg — ganhou peso). Ao chegar, passa mal: confuso, temperatura central retal 38,5°C. Qual a primeira hipótese diagnóstica?
+FRANZ → gabarito: HIPONATREMIA (dilucional). O ganho de peso na maratona indica hiper-hidratação → hiponatremia dilucional → edema cerebral/confusão. WBGT baixo e temperatura retal 38,5 excluem heat stroke. Temperatura no atleta = RETAL. Conduta na hiponatremia grave: salina hipertônica com cautela (correção lenta — risco de mielinólise pontina); é terapia intensiva.
+
+[Contraindicação absoluta ao esporte competitivo] Em qual condição a prática de esporte COMPETITIVO é SEMPRE contraindicada?
+a) Miocardiopatia hipertrófica. (não é absoluta — individualizar)
+b) Fibrilação atrial. (não)
+c) Ponte miocárdica. (não necessariamente)
+d) Cardiomiopatia ARRITMOGÊNICA. (SIM)
+e) [outra]
+FRANZ → gabarito D. Contraindicação absoluta = patologia que favorece ARRITMIA maligna (cardiomiopatia arritmogênica). É esporte competitivo, não wellness.
+
+[Passos diários e mortalidade] Sobre número de passos diários e mortalidade cardiovascular:
+a) O mínimo necessário para reduzir o risco CV é 10.000 passos/dia. (não)
+b) Há clara relação dose-resposta (quanto mais, melhor). (correta)
+c) É necessário que a intensidade seja vigorosa. (não)
+d) Passos no período matinal são mais eficientes. (não)
+e) As alternativas B e C estão corretas.
+FRANZ → gabarito B. Sedentário que começa a andar já reduz risco; 10.000 é meta ideal, não o mínimo; não precisa ser vigoroso nem matinal.
+
+[2025 · Morte súbita · necrópsia normal] Levantamentos de necrópsias de atletas jovens mostram elevada ocorrência de coração ESTRUTURALMENTE NORMAL. Quais etiologias possivelmente relacionadas?
+a) Canalopatias.
+b) Síndrome de Marfan. (não — altera camada média de vasos, aneurisma)
+c) Síndrome de Brugada.
+d) a e c estão corretas.
+e) a e b estão corretas.
+FRANZ → gabarito D (a e c: canalopatias + Brugada). Coração normal → pensar canalopatias (QT longo, Brugada). Marfan altera estrutura vascular (não é "coração normal").
+
+[Neoplasia · estágio em que o exercício é benéfico] Em que estágio de uma neoplasia o exercício pode ser benéfico?
+a) Na prevenção primária (antes de instalar — mama e cólon).
+b) Durante o tratamento (ameniza efeitos colaterais da quimio).
+c) Na reabilitação pós-tratamento.
+d) Todas as alternativas corretas.
+e) [outra]
+FRANZ → gabarito D (todas).
+
+[2025 · OMS crianças/adolescentes] Segundo a OMS, qual o mínimo de atividade física recomendado para crianças e adolescentes?
+a) 150 a 300 minutos semanais. (adulto)
+b) 70 minutos de musculação.
+c) 10 minutos.
+d) Uma hora diária de atividade física.
+e) Nenhuma das anteriores.
+FRANZ → gabarito D. Criança/adolescente = 60 minutos por dia; atividade vigorosa ≥3x/semana; musculação como parte dos 60 min, ≥3x/semana.
+
+[Modalidade proibida para criança/adolescente]
+a) Musculação. (pode/deve)
+b) Natação.
+c) Futebol.
+d) Curling.
+e) Nenhuma das anteriores.
+FRANZ → gabarito E (nenhuma). Musculação faz parte da recomendação para crianças (3x/semana, dentro dos 60 min).
+
+[Ortopedia · highlight FADIR/FABER — cai em prova] FADIR = Flexão + ADução + Rotação Interna do quadril → incomoda púbis/sínfise e avalia impacto femoroacetabular (fêmur × acetábulo). FABER (oposto) = Flexão + ABdução + Rotação Externa → avalia a articulação SACROILÍACA.
+
+[Recado clínico · caso da parada (Morumbi/Libertadores)] Jogador com quadro de "5 Ps" durante o esforço = morte súbita abortada até prova em contrário. Conduta esperada: reconhecer, chamar (ideia), e DEA precoce. Caso real mal conduzido (acharam crise convulsiva; decúbito lateral; DEA não usado) foi à Câmara Técnica do CREMESP como negligência/imperícia/imprudência. Síncope durante a prática desportiva, até prova em contrário, é morte súbita abortada. Em parada num evento esportivo, a conduta é BLS (não ACLS) + DEA precoce.
+
+[Pegadinhas percebidas na prova 2025] (1) "principal" × "principais" causa(s) de morte súbita (singular → hipertrófica; plural → inclui Brugada/canalopatia/origem anômala). (2) A questão de pré-carga × pós-carga (Franz critica o enunciado: no esforço intenso com FC altíssima "não dá tempo de encher o ventrículo" NÃO é o critério — o critério discutido é a pré-carga; questão mal elaborada). A prova 2025 teve muitos enunciados mal elaborados; a sociedade só se posicionou anulando as questões 25 e 37; até agora sem gabarito oficial.

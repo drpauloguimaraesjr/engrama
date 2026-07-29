@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 17 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Ambiente e prescrição<br>de exercício</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Calor, frio, altitude e o exercício como remédio</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O ambiente extremo transforma o esforço em risco médico — e o exercício, bem prescrito, transforma-se em terapia. Este resumo cobre o colapso no calor (com Tim Noakes), as lesões pelo frio e a doença da altitude (com Michael Koehle) e a prescrição de exercício para a saúde (com Pekka Kannus e Teresa Liu-Ambrose). Fio condutor: <strong style="font-weight:600">medir antes de tratar</strong>, resfriar antes de transportar e prescrever dose antes de proibir. Construído a partir de Brukner &amp; Khan, <em>Clinical Sports Medicine</em> (3ª ed.), capítulos 53 a 55.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">41°</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Calor</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Retal &gt; 41 °C = intermação. Medir a temperatura retal é o primeiro passo do atleta em colapso.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">35°</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Frio · altitude</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Hipotermia &lt; 35 °C; a doença da altitude aparece acima de 3000 m e é prevenível.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">FITT</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Prescrição</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Frequência, intensidade, tempo e tipo — a "dose" do exercício como remédio para doenças crônicas.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Escopo · o que este capítulo cobre</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Três frentes independentes, unidas pela ideia de que o <strong style="font-weight:600">ambiente</strong> e a <strong style="font-weight:600">dose</strong> definem se o exercício ajuda ou fere. No calor (cap. 53): termorregulação, o espectro cãibra → colapso → intermação, hidratação e a hiponatremia por excesso de líquido. No frio e na altitude (cap. 54): hipotermia, congelamento, mal agudo das montanhas, EPAA e ECAA, aclimatação. Na prescrição (cap. 55): avaliação pré-exercício, dose FITT, benefícios nas doenças crônicas e adesão.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Termorregulação no exercício</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>O atleta em colapso no calor</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Hidratação e hiponatremia</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Aclimatação ao calor</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Frio: hipotermia e congelamento</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Altitude: hipóxia e aclimatação</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Exercício como remédio: dose FITT</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Prescrição segura e adesão</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte E · Problemas médicos</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Ambiente extremo e o exercício como terapia</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Exercício no calor</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Termorregulação no exercício</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O corpo perde calor por <strong style="font-weight:600">condução, convecção, radiação e evaporação</strong>. Em repouso, com a temperatura ambiente abaixo da corporal, o equilíbrio térmico se mantém por convecção e radiação para o ambiente. Ao iniciar o exercício e produzir mais calor, a <strong style="font-weight:600">sudorese</strong> passa a fazer a perda compensatória por evaporação. Quando o ambiente iguala ou excede a temperatura corporal, a evaporação do suor torna-se o mecanismo <em>predominante</em> — e praticamente o único disponível.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A eficácia do suor depende da <strong style="font-weight:600">umidade</strong>: em ar seco o suor evapora e resfria; em ambiente úmido a evaporação é limitada. A combinação de <strong style="font-weight:600">calor + alta umidade</strong> é particularmente perigosa, e atletas devem evitá-la. Atletas mais pesados produzem mais calor e o dissipam com mais dificuldade — atletas menores levam vantagem em provas prolongadas no calor. O índice <strong style="font-weight:600">WBGT</strong> (temperatura de bulbo úmido) integra umidade, radiação solar e do solo, temperatura do ar e vento; recomenda-se não realizar provas de resistência de alta intensidade quando o WBGT excede <strong style="font-weight:600">28 °C (82 °F)</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 220" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quatro mecanismos de troca de calor entre o corpo e o ambiente">
+        <defs>
+          <marker id="mh1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">As quatro vias de troca de calor — e por que a umidade importa</text>
+        <ellipse cx="112" cy="120" rx="52" ry="62" fill="#fbefec" stroke="#c25646" stroke-width="1.6"/>
+        <text x="112" y="116" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#c25646">37 °C</text>
+        <text x="112" y="134" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">núcleo</text>
+        <g font-family="'DM Sans',sans-serif">
+          <line x1="168" y1="70" x2="250" y2="52" stroke="#c25646" stroke-width="1.6" marker-end="url(#mh1)"/>
+          <text x="258" y="50" font-size="12" font-weight="600" fill="#1c1c1a">Radiação</text>
+          <text x="258" y="64" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">pele → objetos próximos</text>
+          <line x1="170" y1="98" x2="250" y2="94" stroke="#c25646" stroke-width="1.6" marker-end="url(#mh1)"/>
+          <text x="258" y="92" font-size="12" font-weight="600" fill="#1c1c1a">Convecção</text>
+          <text x="258" y="106" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">ar em movimento (vento)</text>
+          <line x1="170" y1="128" x2="250" y2="136" stroke="#c25646" stroke-width="1.6" marker-end="url(#mh1)"/>
+          <text x="258" y="134" font-size="12" font-weight="600" fill="#1c1c1a">Condução</text>
+          <text x="258" y="148" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">contato direto (água = 23×)</text>
+          <line x1="168" y1="160" x2="250" y2="178" stroke="#3b5bdb" stroke-width="2.2" marker-end="url(#mh1)"/>
+          <text x="258" y="176" font-size="12" font-weight="600" fill="#3b5bdb">Evaporação</text>
+          <text x="258" y="190" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">suor — única via acima de 37 °C</text>
+        </g>
+        <rect x="470" y="150" width="140" height="52" fill="#edf0fc" stroke="#d3dcf7"/>
+        <text x="540" y="170" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#3b5bdb">Umidade alta bloqueia</text>
+        <text x="540" y="185" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#3b5bdb">a evaporação →</text>
+        <text x="540" y="198" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">calor retido</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Acima da temperatura corporal, só a evaporação resfria — e a umidade a anula. Por isso o WBGT combina temperatura e umidade.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Na prática, WBGT de <strong style="font-weight:600">28 °C</strong> corresponde a um bulbo seco de 28 °C com <strong style="font-weight:600">100% de umidade</strong>. A maior temperatura retal é vista nos corredores <em>mais rápidos</em> (a taxa metabólica é função da velocidade e da massa), não nos mais desidratados.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Doenças do calor</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O atleta em colapso no calor</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A pedra angular do manejo é a <strong style="font-weight:600">avaliação clínica antes do tratamento</strong>. No passado, presumia-se que todo atleta em colapso estava desidratado e precisava de soro imediato — o que <em>não</em> é baseado em evidência. O tratamento de emergência da intermação e da hiponatremia pode ser adiado com segurança por <strong style="font-weight:600">1–2 minutos</strong> enquanto se mede a <strong style="font-weight:600">temperatura retal</strong> e se estabelece um diagnóstico de trabalho (a única exceção é a parada cardíaca). O sinal mais importante que guia o diferencial é se o atleta está <strong style="font-weight:600">consciente ou inconsciente</strong>, e onde na prova ele colapsou: colapso <em>antes</em> da linha de chegada sugere causa grave; <em>depois</em> de completar e parar voluntariamente sugere o colapso associado ao exercício, benigno.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="termômetro do espectro das doenças do calor por temperatura retal">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Termômetro do espectro — a temperatura retal decide o diagnóstico</text>
+        <!-- thermometer stem -->
+        <rect x="70" y="34" width="26" height="212" rx="13" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.4"/>
+        <circle cx="83" cy="262" r="22" fill="#c25646" stroke="#1c1c1a" stroke-width="1.4"/>
+        <rect x="76" y="150" width="14" height="96" fill="#c25646"/>
+        <rect x="76" y="150" width="14" height="6" fill="#c25646"/>
+        <!-- gradient fill upper -->
+        <rect x="76" y="44" width="14" height="106" fill="#e6b8b2"/>
+        <!-- tick marks + labels -->
+        <line x1="96" y1="60" x2="118" y2="60" stroke="#c25646" stroke-width="1.4"/>
+        <text x="124" y="57" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#c25646">&gt; 41 °C</text>
+        <line x1="96" y1="120" x2="118" y2="120" stroke="#6e6e68" stroke-width="1"/>
+        <text x="124" y="117" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#6e6e68">40 °C</text>
+        <line x1="96" y1="196" x2="118" y2="196" stroke="#6e6e68" stroke-width="1"/>
+        <text x="124" y="193" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#6e6e68">38–39 °C</text>
+        <!-- three severity cards to the right -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="250" y="42" width="356" height="60" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+          <text x="262" y="60" font-size="12.5" font-weight="700" fill="#c25646">Intermação (heatstroke) · &gt; 41 °C</text>
+          <text x="262" y="78" font-size="11" fill="#2e2e2b">Alteração da consciência, confusão, hipotensão, taquicardia.</text>
+          <text x="262" y="93" font-size="11" font-weight="600" fill="#c25646">Resfriar JÁ até 38 °C — emergência com risco de morte.</text>
+
+          <rect x="250" y="114" width="356" height="60" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1.2"/>
+          <text x="262" y="132" font-size="12.5" font-weight="700" fill="#c0872e">Colapso associado ao exercício · &lt; 40 °C</text>
+          <text x="262" y="150" font-size="11" fill="#2e2e2b">Hipotensão postural ao parar; consciente. Benigno.</text>
+          <text x="262" y="165" font-size="11" font-weight="600" fill="#4e8a6b">Deitar com pelve e pernas elevadas (Trendelenburg).</text>
+
+          <rect x="250" y="186" width="356" height="56" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1.2"/>
+          <text x="262" y="204" font-size="12.5" font-weight="700" fill="#3b5bdb">Inconsciente com retal &lt; 40 °C</text>
+          <text x="262" y="222" font-size="11" fill="#2e2e2b">Suspeitar hiponatremia (edema cerebral) até dosar o sódio.</text>
+          <text x="262" y="236" font-size="11" font-weight="600" fill="#3b5bdb">"Desidratação" não causa perda de consciência.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O mesmo colapso, três diagnósticos: a temperatura retal (e a consciência) separa intermação, colapso benigno e hiponatremia.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As <strong style="font-weight:600">cãibras</strong> abrem o espectro. A crença de que resultam de desidratação e grande perda de cloreto de sódio <em>não tem base científica</em>: ocorrem em qualquer condição ambiental e não são específicas do calor. A hipótese moderna atribui-as a alterações no reflexo neural espinhal ativadas pela fadiga; o termo "cãibra do calor" deve ser abandonado. O tratamento efetivo é o <strong style="font-weight:600">alongamento do músculo</strong>, com gelo e fisioterapia como auxiliares.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Critério</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Não grave</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grave</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Consciência</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Consciente, alerta</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Inconsciente ou confuso, desorientado, agressivo</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Temperatura retal</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&lt; 40 °C (104 °F)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&gt; 40 °C (104 °F)</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">PA sistólica</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&gt; 100 mmHg</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&lt; 100 mmHg</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Frequência cardíaca</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&lt; 100 bpm</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&gt; 100 bpm</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Sódio sérico</td>
+          <td style="padding:7px 10px;color:#2e2e2b">135–148 mmol/L</td>
+          <td style="padding:7px 10px;color:#2e2e2b">&lt; 135 ou &gt; 148 mmol/L</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:-6px 0 14px;text-align:left">Critérios de gravidade do atleta em colapso (Brukner &amp; Khan, Tabela 53.1).</figcaption>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · Intermação (heatstroke)</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0 0 8px"><strong style="font-weight:600">Retal &gt; 41 °C (106 °F) + alteração do estado mental = intermação confirmada.</strong> É o atraso em iniciar o resfriamento que a torna potencialmente fatal. <strong style="font-weight:600">Resfriar PRIMEIRO, transportar depois.</strong></p>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px">Imersão em <strong style="font-weight:600">água gelada por 5–10 min</strong>; alvo: retal a 38 °C. Quanto mais rápido, melhor o prognóstico.</li>
+        <li style="margin-bottom:5px">Cuidado com hipotermia (a retal atrasa em relação ao núcleo) — calafrios indicam ≤ 37 °C.</li>
+        <li style="margin-bottom:5px">A mortalidade deve ser <strong style="font-weight:600">zero</strong> em atletas saudáveis resfriados prontamente; recuperação típica em 30–60 min.</li>
+        <li style="margin-bottom:0">Retal que <em>sobe</em> após resfriamento, ou falha em recobrar consciência em 30 min, sugere hipertermia maligna / rabdomiólise — internar.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Hidratação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Hidratação e hiponatremia</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">hiponatremia</strong> é talvez o diagnóstico diferencial mais importante no atleta que procura atendimento em prova no calor, sobretudo em ultramaratona. Qualquer atleta que fique inconsciente durante ou após corrida/triatlo de ultradistância <em>sem</em> temperatura retal elevada deve ser considerado portador de hiponatremia sintomática (encefalopatia hiponatrêmica) até que a dosagem do sódio refute o diagnóstico. A causa é o <strong style="font-weight:600">excesso de líquido</strong> (overhydration), não a perda de sódio: atletas com sódio &lt; 129 mmol/L estão hiper-hidratados em 2 a 6 L.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O estudo seminal de 1985 e a série de 1991 mostraram que os atletas com hiponatremia bebiam <strong style="font-weight:600">0,8–1,3 L/h</strong> (contra ≤ 0,6 L/h nos normonatrêmicos), com perdas de sódio <em>não maiores</em> que as dos demais. Para desenvolver a condição, o atleta precisa (1) <strong style="font-weight:600">beber em excesso</strong>, tipicamente &gt; 750 mL/h por ≥ 4 h; (2) <strong style="font-weight:600">não suprimir</strong> adequadamente a secreção de vasopressina (ADH); e (3) falhar em mobilizar o sódio osmoticamente inativo. A conclusão é direta: <strong style="font-weight:600">evitar beber demais é o único fator necessário para prevenir</strong> — e bebidas esportivas, por serem hipotônicas, não previnem.</p>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Beber "à vontade" (<em>ad libitum</em>), guiado pela sede — em geral 200–800 mL/h — produz o resultado ótimo.</li>
+        <li style="margin-bottom:6px">Sinal clínico útil: anéis, pulseira de identificação e relógio ficam <strong style="font-weight:600">notavelmente mais apertados</strong>.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Nunca</strong> dê fluidos hipo/isotônicos a atleta hiponatrêmico inconsciente. Tratar com restrição hídrica, diuréticos e salina hipertônica (3–5%) lenta.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A terapia intravenosa só deve ser considerada <strong style="font-weight:600">após</strong> confirmar sódio sérico &gt; 135 mmol/L. Em eventos &gt; 4 h com alteração de consciência, é indefensável não dosar o sódio. Regra de Noakes: a desidratação nas faixas medidas em maratona <strong style="font-weight:600">não causa perda de consciência</strong> — a menos que acompanhada de insuficiência renal com uremia ou hepática.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Aclimatação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Aclimatação ao calor</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O corpo se ajusta ao calor aumentando o <strong style="font-weight:600">volume sanguíneo</strong> e o tônus venoso e, sobretudo, adaptando o mecanismo do suor. As mudanças-chave produzem maior perda de calor e menor elevação da temperatura corporal para as mesmas condições ambientais. Estima-se um mínimo de <strong style="font-weight:600">duas semanas</strong> ao mudar de clima frio para quente/úmido — e é preciso aclimatar tanto ao calor quanto à umidade (treinar em ambiente quente e seco só aclimata parcialmente para o quente e úmido).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:14px 14px 10px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="as três adaptações da sudorese na aclimatação ao calor">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Como o suor se adapta — as três mudanças da aclimatação</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="18" y="40" width="182" height="120" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1.2"/>
+          <text x="109" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#3b5bdb">Início mais precoce</text>
+          <text x="109" y="92" text-anchor="middle" font-size="11" fill="#2e2e2b">o suor começa em</text>
+          <text x="109" y="108" text-anchor="middle" font-size="11" fill="#2e2e2b">temperatura corporal</text>
+          <text x="109" y="124" text-anchor="middle" font-size="11" fill="#2e2e2b">mais baixa</text>
+
+          <rect x="219" y="40" width="182" height="120" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1.2"/>
+          <text x="310" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#3b5bdb">Maior volume</text>
+          <text x="310" y="92" text-anchor="middle" font-size="11" fill="#2e2e2b">produz-se mais suor</text>
+          <text x="310" y="108" text-anchor="middle" font-size="11" fill="#2e2e2b">→ maior evaporação</text>
+          <text x="310" y="124" text-anchor="middle" font-size="11" fill="#2e2e2b">e resfriamento</text>
+
+          <rect x="420" y="40" width="182" height="120" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1.2"/>
+          <text x="511" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#3b5bdb">Suor mais diluído</text>
+          <text x="511" y="92" text-anchor="middle" font-size="11" fill="#2e2e2b">menor concentração</text>
+          <text x="511" y="108" text-anchor="middle" font-size="11" fill="#2e2e2b">de sódio →</text>
+          <text x="511" y="124" text-anchor="middle" font-size="11" fill="#2e2e2b">conserva eletrólitos</text>
+        </g>
+        <text x="310" y="184" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-style="italic" fill="#4e8a6b">Resultado: maior perda de calor e menor elevação da temperatura para as mesmas condições.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">As três adaptações da sudorese (cap. 53). Exposição ideal: 24 h/dia por ≥ 2 semanas, com treino intenso e ar-condicionado só à noite.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Prevenção da doença do calor · pontos práticos</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Condicionamento adequado e aclimatação prévia; evitar as condições mais adversas e os horários mais quentes.</li>
+        <li style="margin-bottom:6px">Roupa leve, clara, folgada e de trama aberta; hidratar bem nas 24 h anteriores (urina clara e volumosa).</li>
+        <li style="margin-bottom:0">Educar atletas e oficiais sobre o perigo da <strong style="font-weight:600">intoxicação por água</strong> e prover equipe médica bem treinada.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Frio</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Frio: hipotermia e congelamento</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">hipotermia</strong> — temperatura central ≤ 35 °C (95 °F) — ocorre quando o corpo perde mais calor do que gera. Abaixo de 28 °C ambiente, o corpo produz calor extra por atividade física e <strong style="font-weight:600">calafrio (shivering)</strong>, que consome glicogênio rapidamente e cessa quando as reservas se esgotam. O <strong style="font-weight:600">vento (wind chill)</strong> aumenta a perda proporcionalmente à sua velocidade — ciclistas e esquiadores geram esse fator mesmo em dia calmo. Num mesmo evento de resistência podem coexistir hipertermia (corredores rápidos) e hipotermia (os lentos, que passaram a caminhar).</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 6px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grau</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Quadro clínico</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Leve<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">33–35 °C</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Extremidades frias, calafrio, taquicardia, taquipneia, incoordenação leve</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Retirar do frio, isolar, bebida morna e adocicada (sem álcool); reaquece com ou sem calor externo ao tronco</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Moderada<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">31–32 °C</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Apatia, juízo pobre, calafrio reduzido, fala arrastada, desidratação</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Não reaquecer ativamente no campo até retal subir acima de 34 °C; monitorar; reaquecer no hospital</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Grave<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">&lt; 31 °C</span></td>
+          <td style="padding:7px 10px;color:#2e2e2b">Comportamento inadequado, perda total do calafrio, arritmias, edema pulmonar, hipotensão, bradicardia</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Manuseio mínimo e gentil (risco de FV); transporte a UTI; reaquecimento ativo interno</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:0 0 14px;text-align:left">Graus de hipotermia (Brukner &amp; Khan, Tabela 54.1). Reaquecimento passivo é o mais seguro na hipotermia moderada/grave fora da UTI.</figcaption>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:8px">Não pode passar · Frio</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Nunca considere morto o hipotérmico grave até que esteja "quente e morto"</strong> — a FC pode cair a 6 bpm; não confundir com assistolia (RCP pode precipitar fibrilação ventricular).</li>
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Congelamento (frostbite):</strong> cristalização de fluidos na pele abaixo de −0,6 °C; afeta dedos, nariz, orelhas e face. Reaquecer o profundo em banho a 39–41 °C; <em>não</em> reaquecer se houver risco de recongelar (recongelamento é muito pior).</li>
+        <li style="margin-bottom:0">Não esfregar a área congelada (risco de esfacelo); bolhas hemorrágicas indicam lesão subdérmica.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Altitude</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Altitude: hipóxia e aclimatação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A doença da altitude ocorre acima de <strong style="font-weight:600">3000 m (10 000 pés)</strong>. As manifestações que ameaçam a vida — <strong style="font-weight:600">edema cerebral de alta altitude (ECAA)</strong> e <strong style="font-weight:600">edema pulmonar de alta altitude (EPAA)</strong> — atingem 0,1–4,0% dos visitantes; uma proporção maior tem o <strong style="font-weight:600">mal agudo das montanhas (MAM)</strong>, mais leve porém incapacitante. O maior determinante de risco é o <strong style="font-weight:600">itinerário</strong>: a velocidade de subida prediz o MAM (razão de chances 3,0 para subida rápida). Monitora-se sobretudo a <em>altitude de dormida</em>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cascata da aclimatação à altitude com regras de subida gradual">
+        <defs><marker id="ma1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cascata da aclimatação — subir devagar para prevenir MAM / ECAA / EPAA</text>
+        <!-- ascending steps -->
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="30" y="230" width="150" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="105" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Base &lt; 3000 m</text>
+          <text x="105" y="262" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">1 noite a 1500–2500 m</text>
+
+          <rect x="160" y="176" width="150" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+          <text x="235" y="194" text-anchor="middle" font-size="11" font-weight="600" fill="#3b5bdb">Subir ≤ 400 m/noite</text>
+          <text x="235" y="208" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">na altitude de dormida</text>
+
+          <rect x="290" y="122" width="150" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.1"/>
+          <text x="365" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#3b5bdb">Dia de descanso</text>
+          <text x="365" y="154" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">a cada ~1000 m</text>
+
+          <rect x="420" y="68" width="170" height="40" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.1"/>
+          <text x="505" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">Subir alto,</text>
+          <text x="505" y="100" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">dormir baixo</text>
+          <!-- connecting arrows -->
+          <line x1="180" y1="240" x2="160" y2="212" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#ma1)"/>
+          <line x1="310" y1="186" x2="290" y2="158" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#ma1)"/>
+          <line x1="440" y1="132" x2="420" y2="104" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#ma1)"/>
+        </g>
+        <text x="30" y="292" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Profilaxia (alto risco / itinerário agressivo): acetazolamida 125–250 mg 2×/dia; dexametasona se intolerância. EPAA: nifedipino, tadalafila, dexametasona, salmeterol.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Subida gradual é a prevenção central. "Subir alto, dormir baixo" acelera a aclimatação expondo intermitentemente a mais hipóxia.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Medidas gerais: o <strong style="font-weight:600">esforço</strong> é fator de risco independente para MAM, então recomenda-se ritmo constante e evitar sobre-esforço; manter <strong style="font-weight:600">hidratação</strong> (3–4 L/dia; ar seco e respiração bucal aumentam perdas insensíveis); dieta rica em carboidrato (eleva o quociente respiratório → ventilação → saturação); e proteção contra a radiação ultravioleta, que cresce ~4% a cada 300 m (risco de cegueira da neve). Para atletas competindo em altitude moderada, um período curto de aclimatação prévia (≥ 48 h) beneficia o desempenho.</p>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar · "live high, train low"</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 6px">A <strong style="font-weight:600">exposição hipóxica intermitente</strong> (ex.: dormir em tenda hipóxica) é comum entre atletas de resistência de elite. Repetir exposições à altitude simulada aumenta a resposta ventilatória à hipóxia e pode "pré-aclimatar" o atleta antes da chegada — a lógica do <em>viver alto / treinar baixo</em>: obter o estímulo hipóxico no repouso sem perder a qualidade do treino em baixa altitude.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Exercício como remédio</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Exercício como remédio: dose FITT</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Apesar dos benefícios amplamente conhecidos, a maioria do mundo desenvolvido é sedentária — e cerca de <strong style="font-weight:600">30% das mortes anuais</strong> seriam evitáveis com prevenção primária pela atividade física. O clínico do esporte está idealmente posicionado para "declarar guerra" à inatividade. Prescreve-se exercício como se prescreve um medicamento: com <strong style="font-weight:600">história e exame prévios</strong>, uma <strong style="font-weight:600">dose</strong> (o esquema <strong style="font-weight:600">FITT</strong> — frequência, intensidade, tempo, tipo) e acompanhamento.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="roda FITT da prescrição de exercício: frequência, intensidade, tempo e tipo">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A roda FITT — a "dose" do exercício</text>
+        <!-- center -->
+        <circle cx="185" cy="165" r="46" fill="#1c1c1a"/>
+        <text x="185" y="160" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="22" font-weight="600" fill="#f6f6f4">FITT</text>
+        <text x="185" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">a dose</text>
+        <!-- 4 quadrant petals -->
+        <g font-family="'DM Sans',sans-serif">
+          <path d="M185,119 A46,46 0 0,1 231,165 L300,165 A115,115 0 0,0 185,50 Z" fill="#eef4ef" stroke="#d8e6dc"/>
+          <path d="M231,165 A46,46 0 0,1 185,211 L185,280 A115,115 0 0,0 300,165 Z" fill="#edf0fc" stroke="#d3dcf7"/>
+          <path d="M185,211 A46,46 0 0,1 139,165 L70,165 A115,115 0 0,0 185,280 Z" fill="#fafaf8" stroke="#e7e6e2"/>
+          <path d="M139,165 A46,46 0 0,1 185,119 L185,50 A115,115 0 0,0 70,165 Z" fill="#faf3e6" stroke="#ece0c4"/>
+        </g>
+        <text x="250" y="108" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="700" fill="#4e8a6b">F · Frequência</text>
+        <text x="250" y="228" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="700" fill="#3b5bdb">I · Intensidade</text>
+        <text x="90" y="228" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="700" fill="#1c1c1a">T · Tempo</text>
+        <text x="90" y="108" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="700" fill="#c0872e">T · Tipo</text>
+        <!-- right column notes -->
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <text x="330" y="70" font-weight="600" fill="#4e8a6b">Frequência</text>
+          <text x="330" y="86">30 min de atividade moderada</text>
+          <text x="330" y="101">na maioria dos dias da semana.</text>
+          <text x="330" y="128" font-weight="600" fill="#3b5bdb">Intensidade</text>
+          <text x="330" y="144">Aeróbio: 70–85% da FC máx</text>
+          <text x="330" y="159">(220 − idade) ou escala de Borg.</text>
+          <text x="330" y="186" font-weight="600" fill="#1c1c1a">Tempo</text>
+          <text x="330" y="202">Åstrand: 60 min/dia na</text>
+          <text x="330" y="217">sociedade sedentária de hoje.</text>
+          <text x="330" y="244" font-weight="600" fill="#c0872e">Tipo</text>
+          <text x="330" y="260">Aeróbio + resistido: 1 série,</text>
+          <text x="330" y="275">≤ 15 reps, ≥ 2 dias/semana.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A dose FITT (cap. 55). Houve mudança de "exercício vigoroso poucas vezes" para "atividade moderada diária".</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">treino resistido</strong> deixou de ser opcional: previne diabetes, reduz risco cardiovascular e melhora função cerebral, sendo promovido por ACSM, AHA e Surgeon-General. Para pessoas saudáveis de qualquer idade e muitos pacientes crônicos, recomenda-se um programa de <strong style="font-weight:600">série única de até 15 repetições, ≥ 2 dias/semana</strong>, com 8–10 exercícios cobrindo os grandes grupos musculares — tão eficaz quanto múltiplas séries e melhor para a adesão.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 6px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Condição</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Ajuste da prescrição</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Hipertensão</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Intensidade 65–70% da FC máx; condicionamento inicial 12–16 sem. Se PA &gt; 180/105, iniciar fármaco antes.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Doença cardiovascular</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≥ 30 min de intensidade moderada na maioria dos dias; resistido leve supervisionado; monitorar Borg (RPE 11–15).</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Osteoartrite (joelho/quadril)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Aeróbio + resistido reduzem dor e incapacidade; caminhada a 50–70% da reserva de FC; baixo impacto.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Osteoporose</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Carga com pesos leves; foco em postura, equilíbrio e estabilização do tronco; evitar Valsalva.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin:0 0 14px;text-align:left">Prescrição ajustada por afecção crônica (cap. 55). "Start low, go slow" — aumentar o volume ≤ 5%/semana no idoso sedentário.</figcaption>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Intensidade aeróbia = <strong style="font-weight:600">70–85% da FC máxima</strong> (medida em teste ou estimada por <strong style="font-weight:600">220 − idade</strong>), ou a escala de Borg. No cardiopata em uso de betabloqueador, prefira a <strong style="font-weight:600">RPE de Borg (11–15)</strong>, pois o fármaco altera a resposta hemodinâmica e torna a FC pouco confiável.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Adesão</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Prescrição segura e adesão</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A avaliação pré-exercício busca <strong style="font-weight:600">contraindicações</strong> nos sistemas cardiovascular, pulmonar, musculoesquelético, metabólico e endócrino. Questionários como o <strong style="font-weight:600">PAR-Q</strong> ajudam o especialista sem qualificação médica. O programa deve ser <strong style="font-weight:600">personalizado aos interesses</strong> do paciente — casar metas, preferências e capacidades — pois nada mata a adesão mais rápido que repetir sempre o mesmo programa. A necessidade (ou não) de teste ergométrico com ECG antes do início permanece controversa.</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar · barreiras e adesão</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Identificar <strong style="font-weight:600">barreiras pessoais</strong> (tempo, custo, acesso, autoeficácia, imagem corporal) e ter plano de contingência.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sistema de parceria (buddy)</strong> e programas em grupo melhoram a adesão; envolver família e amigos.</li>
+        <li style="margin-bottom:0">Acompanhar como se acompanha um medicamento: documentar progresso, <strong style="font-weight:600">elogiar liberalmente</strong> e reajustar metas periodicamente.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px">O benefício é maior justamente em quem era <strong style="font-weight:600">menos ativo</strong> antes de começar — e pode ser obtido mesmo com níveis relativamente baixos de atividade. O caso de "Mrs S", que voltou a tomar seus banhos de banheira após seis meses de treino resistido e permaneceu sem quedas por três anos, ilustra como a prescrição bem conduzida devolve <strong style="font-weight:600">função, confiança e qualidade de vida</strong>.</p>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Calor:</strong> acima de 37 °C só o suor resfria; a umidade o anula. Não realizar provas se WBGT &gt; 28 °C.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Colapso:</strong> medir a temperatura retal primeiro. Espectro cãibra → colapso benigno → intermação.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Intermação (&gt; 41 °C):</strong> resfriar JÁ em água gelada até 38 °C — resfriar antes de transportar.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Hiponatremia</strong> = excesso de líquido, não perda de sódio. Beber <em>ad libitum</em>; dosar Na antes de IV.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Hipotermia (&lt; 35 °C):</strong> manuseio gentil; "quente e morto"; congelamento não recongelar nem esfregar.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Altitude (&gt; 3000 m):</strong> MAM/EPAA/ECAA. Subir ≤ 400 m/noite; acetazolamida na profilaxia.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Prescrição:</strong> dose FITT; série única resistida ≥ 2×/sem; personalizar para adesão; maior benefício em quem era menos ativo.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Dominados o ambiente e a dose, o <strong style="font-weight:600">Capítulo 18</strong> fecha a série com a <strong style="font-weight:600">avaliação pré-participação (PPE)</strong> — como triar, antes de o atleta entrar em campo, as condições que ameaçam a vida (com atenção à morte súbita cardíaca) e liberar com segurança para a competição.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 53 — Exercise in the Heat (com T. Noakes).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 54 — Exercise at the Extremes of Cold and Altitude (com M. Koehle).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 55 — Exercise Prescription for Health (com P. Kannus e T. Liu-Ambrose).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 17 — Ambiente e prescrição de exercício</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

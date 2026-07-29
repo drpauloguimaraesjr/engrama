@@ -1,0 +1,16 @@
+{
+  "name": "acervo-medicina-do-esporte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Acervo de estudo de Medicina do Esporte — servidor local (Mac, Windows, Linux)",
+  "bin": {
+    "acervo": "bin/servir.js"
+  },
+  "scripts": {
+    "start": "node bin/servir.js",
+    "servir": "node bin/servir.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

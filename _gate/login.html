@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicina do Esporte · Acesso</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600&display=swap');
+:root{--paper:#fdfcf9;--cream:#f8f6f2;--ink:#1a1a18;--soft:#57564e;--mono:#78776e;--hair:#e2ded4;--gold:#b58a12;--red:#c75146}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+.card{width:100%;max-width:380px;background:#fff;border:1px solid var(--hair);border-top:3px solid var(--gold);padding:38px 32px 34px;text-align:center}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono)}
+h1{font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:10px 0 4px;line-height:1.05}
+.sub{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--soft);margin:0 0 24px}
+label{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mono);text-align:left;margin-bottom:7px}
+input{width:100%;font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:.3em;text-align:center;padding:13px 12px;border:1px solid var(--hair);background:var(--cream);color:var(--ink);outline:none}
+input:focus{border-color:var(--gold)}
+button{width:100%;margin-top:16px;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;padding:14px;background:var(--ink);color:var(--paper);border:none;cursor:pointer;transition:.15s}
+button:hover{background:var(--gold);color:#fff}
+.err{margin-top:14px;font-size:13px;color:var(--red);min-height:18px}
+.foot{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.04em;color:#a5a299;margin-top:22px}
+</style></head><body>
+  <form class="card" method="POST" action="/api/auth">
+    <div class="eyebrow">Central de Estudo · Acesso restrito</div>
+    <h1>Medicina do Esporte</h1>
+    <p class="sub">Digite seu PIN para entrar</p>
+    <label for="pin">PIN</label>
+    <input id="pin" name="pin" type="password" autocomplete="off" autofocus required>
+    <button type="submit">Entrar</button>
+    <div class="err" id="err"></div>
+    <div class="foot">Material de estudo pessoal · Paulo Guimarães</div>
+  </form>
+  <script>
+    if(new URLSearchParams(location.search).get('e')){document.getElementById('err').textContent='PIN incorreto. Tente novamente.';document.getElementById('pin').focus();}
+  </script>
+</body></html>

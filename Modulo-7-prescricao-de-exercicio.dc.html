@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 7 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Prescrição<br>de exercício</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">FITT-VP, limiares e zonas de treino</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Da fisiologia à dose. Este módulo transforma o que foi <em>medido</em> na avaliação — V̇O₂máx, limiares ventilatórios, FC de repouso e máxima — em uma prescrição operacional: quanto, quão forte, por quanto tempo e de que tipo. O eixo é o princípio <strong style="font-weight:600">FITT-VP</strong> e as âncoras de intensidade, ancoradas nos domínios fisiológicos e nas recomendações do ACSM e da OMS. Construído a partir de ACSM Guidelines, OMS 2020, McArdle (cap. 13) e do Curso Intensivo de Cardiologia do Esporte.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">6</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">FITT-VP</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Frequência, Intensidade, Tempo, Tipo, Volume e Progressão.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Domínios</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Moderado, pesado e severo — ancorados em LV1 e LV2.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">150</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Min/sem</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Meta mínima de aeróbio moderado (OMS/ACSM).</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A prescrição é o ponto de encontro do curso: aplica os <strong style="font-weight:600">limiares medidos</strong> na ergometria e no TECP (M5–M6) e a <strong style="font-weight:600">fisiologia</strong> das vias energéticas e da entrega de O₂ (M1–M2), convertendo-os em <strong style="font-weight:600">zonas de treino</strong>. É a ponte direta para o <strong style="font-weight:600">M8</strong> (performance), onde a dose vira periodização e ganho de desempenho. Símbolos: FCmáx = FC máxima; FCR = FC de reserva; V̇O₂R = V̇O₂ de reserva; LV1/LV2 = limiares ventilatórios; PCR = ponto de compensação respiratória; RPE = percepção subjetiva de esforço.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>O princípio FITT-VP</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Âncoras de intensidade</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Domínios de intensidade</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Zonas de treino pelo TECP</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Recomendações gerais (ACSM/OMS)</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Sessão e treino resistido</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Individualização e dose-resposta</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Da fisiologia à dose de treino</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fundamento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O princípio FITT-VP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Toda prescrição de exercício se organiza em torno de uma matriz de variáveis manipuláveis, sintetizada pela sigla <strong style="font-weight:600">FITT-VP</strong>. As quatro primeiras letras — o clássico FITT — respondem <em>como</em> treinar; as duas últimas — <strong style="font-weight:600">Volume</strong> e <strong style="font-weight:600">Progressão</strong> — respondem <em>quanto</em> ao longo do tempo. Ajustar qualquer uma delas altera a dose total e, portanto, a resposta fisiológica.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">Intensidade</strong> é a variável central e a mais difícil de acertar — é ela que define em qual domínio metabólico o esforço acontece e, por isso, ocupa as próximas seções. As demais são mais diretas, mas nenhuma é dispensável: a dose eficaz nasce da combinação, não de uma variável isolada.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 196" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="as seis variáveis do princípio FITT-VP: quatro de sessão e duas derivadas">
+        <text x="12" y="14" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">As seis variáveis da dose — FITT-VP</text>
+        <text x="12" y="32" font-family="'IBM Plex Mono',monospace" font-size="8.5" letter-spacing=".08em" fill="#6e6e68">F I T T · O QUE DEFINE CADA SESSÃO</text>
+        <rect x="12" y="42" width="138" height="66" rx="4" fill="#fff" stroke="#e7e6e2" stroke-width="1.1"/>
+        <rect x="12" y="42" width="138" height="3" fill="#1c1c1a"/>
+        <rect x="24" y="56" width="24" height="24" rx="5" fill="#1c1c1a"/>
+        <text x="36" y="73" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">F</text>
+        <text x="56" y="72" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#1c1c1a">Frequência</text>
+        <text x="24" y="98" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">dias / semana</text>
+        <rect x="160" y="42" width="138" height="66" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <rect x="160" y="42" width="138" height="3" fill="#c25646"/>
+        <rect x="172" y="56" width="24" height="24" rx="5" fill="#c25646"/>
+        <text x="184" y="73" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">I</text>
+        <text x="204" y="72" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#c25646">Intensidade</text>
+        <text x="172" y="98" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#a5453c">%FCR · %V̇O₂R · RPE</text>
+        <rect x="308" y="42" width="138" height="66" rx="4" fill="#fff" stroke="#e7e6e2" stroke-width="1.1"/>
+        <rect x="308" y="42" width="138" height="3" fill="#1c1c1a"/>
+        <rect x="320" y="56" width="24" height="24" rx="5" fill="#1c1c1a"/>
+        <text x="332" y="73" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">T</text>
+        <text x="352" y="72" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#1c1c1a">Tempo</text>
+        <text x="320" y="98" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">min por sessão</text>
+        <rect x="456" y="42" width="138" height="66" rx="4" fill="#fff" stroke="#e7e6e2" stroke-width="1.1"/>
+        <rect x="456" y="42" width="138" height="3" fill="#1c1c1a"/>
+        <rect x="468" y="56" width="24" height="24" rx="5" fill="#1c1c1a"/>
+        <text x="480" y="73" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">T</text>
+        <text x="500" y="72" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#1c1c1a">Tipo</text>
+        <text x="468" y="98" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">modalidade · grupos</text>
+        <text x="303" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">↓  combinam-se em duas medidas derivadas</text>
+        <rect x="12" y="136" width="285" height="54" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="26" y="153" font-family="'IBM Plex Mono',monospace" font-size="9" letter-spacing=".1em" fill="#4e8a6b">VOLUME</text>
+        <text x="26" y="174" font-family="'DM Sans',sans-serif" font-size="16" font-weight="600" fill="#4e8a6b">F × I × T</text>
+        <text x="26" y="186" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4a6244">carga total da semana · MET-min</text>
+        <text x="303" y="166" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="14" fill="#9a9a93">→</text>
+        <rect x="309" y="136" width="285" height="54" rx="4" fill="#fbf3e6" stroke="#c0872e" stroke-width="1.3"/>
+        <text x="323" y="153" font-family="'IBM Plex Mono',monospace" font-size="9" letter-spacing=".1em" fill="#8a5a1e">PROGRESSÃO</text>
+        <text x="323" y="174" font-family="'DM Sans',sans-serif" font-size="14" font-weight="600" fill="#8a5a1e">↗ aumento gradual</text>
+        <text x="323" y="186" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#8a5a1e">como o Volume sobe a cada semana</text>
+        </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">As quatro letras do FITT definem a sessão; Volume (F × I × T) e Progressão são medidas derivadas que governam a dose ao longo do tempo. A Intensidade é a variável-chave.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar o diagrama</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">As quatro variáveis diretas — <strong style="font-weight:600">Frequência, Intensidade, Tempo e Tipo</strong> — descrevem <em>uma sessão</em>: respondem quantas vezes, quão forte, por quanto tempo e de que jeito.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Volume</strong> e <strong style="font-weight:600">Progressão</strong> não são variáveis independentes: o Volume é literalmente o <strong style="font-weight:600">produto das três primeiras</strong> (F × I × T) e a Progressão é a regra de como esse volume sobe ao longo das semanas. Por isso aparecem numa <strong style="font-weight:600">segunda camada</strong> no diagrama — mais distantes do núcleo — em vez de lado a lado com as demais.</li>
+        <li style="margin-bottom:0">A <strong style="font-weight:600">Intensidade</strong> vem destacada em vermelho porque é a variável mais difícil de calibrar e a que define o domínio metabólico do esforço — por isso ocupa sozinha as próximas seções do módulo.</li>
+      </ul>
+    </aside>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Letra</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Variável</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Como se define</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">F</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;font-weight:600">Frequência</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Quantas sessões por semana.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">I</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;font-weight:600">Intensidade</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">O quão forte — âncora fisiológica ou percentual (seção 02).</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">T</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;font-weight:600">Tempo (duração)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Minutos por sessão.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">T</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;font-weight:600">Tipo</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Modalidade — aeróbio, resistido, flexibilidade, neuromotor.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">V</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;font-weight:600">Volume</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Dose total = Frequência × Intensidade × Tempo (ex.: MET-min/sem).</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">P</td><td style="padding:7px 10px;color:#2e2e2b;font-weight:600">Progressão</td><td style="padding:7px 10px;color:#2e2e2b">Avanço gradual da dose conforme adaptação.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">Volume</strong> é produto, não variável independente: <strong style="font-weight:600">V = F × I × T</strong>. Pode-se aumentar a dose por qualquer via — mais dias, mais forte ou mais tempo — mas a <strong style="font-weight:600">Intensidade</strong> é a única que muda o <em>domínio metabólico</em> do esforço.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Intensidade</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Âncoras de intensidade</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Prescrever intensidade exige uma <strong style="font-weight:600">âncora</strong> — uma referência mensurável à qual atrelar um percentual. As mais usadas são a <strong style="font-weight:600">%FCmáx</strong>, a <strong style="font-weight:600">%FC de reserva (FCR)</strong> pelo método de Karvonen, a <strong style="font-weight:600">%V̇O₂máx</strong>, a <strong style="font-weight:600">%V̇O₂ de reserva (V̇O₂R)</strong>, os <strong style="font-weight:600">METs</strong>, a <strong style="font-weight:600">RPE</strong> (escala de Borg) e o <strong style="font-weight:600">teste da fala</strong>. A escolha depende do que foi medido e do quanto de precisão se exige.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O método de <strong style="font-weight:600">Karvonen</strong> parte da FC de reserva — a distância entre a FC de repouso e a FCmáx — e devolve uma FC-alvo que já incorpora a FC basal do indivíduo, sendo mais fiel que a %FCmáx pura:</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 230" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fórmula de Karvonen para a frequência cardíaca de reserva e a FC alvo">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Método de Karvonen — FC-alvo pela FC de reserva</text>
+        <!-- FCR bar -->
+        <text x="52" y="52" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#6e6e68">FCrepouso</text>
+        <text x="512" y="52" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#6e6e68">FCmáx</text>
+        <rect x="52" y="60" width="460" height="26" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <!-- FCR span with target fill -->
+        <rect x="52" y="60" width="276" height="26" fill="#c25646" opacity="0.18"/>
+        <line x1="328" y1="52" x2="328" y2="98" stroke="#c25646" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <text x="328" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">FC-alvo</text>
+        <!-- FCR brace -->
+        <path d="M52,96 L52,104 L512,104 L512,96" fill="none" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="282" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#4e8a6b">FCR = FCmáx − FCrepouso (a "reserva")</text>
+        <!-- formulas -->
+        <rect x="52" y="140" width="516" height="34" fill="#fafaf8" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="310" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="13.5" fill="#1c1c1a">FC-alvo = (FCR × %intensidade) + FCrepouso</text>
+        <text x="52" y="200" font-family="'DM Sans',sans-serif" font-size="11.5" font-style="italic" fill="#57564e">Ex.: FCmáx 190, repouso 60 → FCR = 130. A 70%: (130 × 0,70) + 60 = 151 bpm.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A FCR (verde) é a amplitude útil; a FC-alvo (vermelho) é o percentual dessa reserva somado à FC de repouso.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Âncora</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que é</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Observação</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">%FCmáx</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Percentual da FC máxima.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Simples, mas ignora a FC de repouso.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">%FCR (Karvonen)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">% da FC de reserva + FCrepouso.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Individualizada; melhor que %FCmáx.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">%V̇O₂máx</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">% do consumo máximo de O₂.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Exige medida direta ou estimativa.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">%V̇O₂R</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">% do V̇O₂ de reserva (V̇O₂máx − V̇O₂repouso).</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">≈ %FCR</strong> — mais preciso que %V̇O₂máx.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">METs</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Múltiplos do metabolismo de repouso (1 MET = 3,5 mL·kg⁻¹·min⁻¹).</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Útil para dose em MET-min.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">RPE / Borg</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Percepção de esforço — Borg 6–20 ou 0–10.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Não exige equipamento; robusta com β-bloqueador.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Teste da fala</td><td style="padding:7px 10px;color:#2e2e2b">Capacidade de falar durante o esforço.</td><td style="padding:7px 10px;color:#2e2e2b">Falar confortável ≈ abaixo do LV1; ofegante ≈ acima.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A relação-chave: <strong style="font-weight:600">%V̇O₂R ≈ %FCR</strong>. Como o V̇O₂ e a FC de reserva variam de forma quase linear e proporcional, um percentual da reserva de O₂ corresponde ao mesmo percentual da reserva de FC — o que torna a %V̇O₂R <strong style="font-weight:600">mais precisa que a %V̇O₂máx</strong> para prescrever.</p>
+    </aside>
+
+    <h4 style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;color:#1c1c1a;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.04em">2.1 · A escala de Borg (percepção subjetiva de esforço)</h4>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 10px">A <strong style="font-weight:600">escala de Borg</strong> traduz o esforço percebido em um número. Existem duas versões: a <strong style="font-weight:600">clássica de 6–20</strong> (RPE), pensada para que o valor <strong style="font-weight:600">× 10 ≈ FC esperada</strong> de um jovem (Borg 13 ≈ 130 bpm), e a <strong style="font-weight:600">CR10 de 0–10</strong> (categoria-razão), melhor para quantificar dispneia e esforços intensos. É barata, dispensa equipamento e permanece válida sob <strong style="font-weight:600">β-bloqueador</strong> (quando a FC deixa de ser confiável).</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Borg 6–20</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Percepção</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">CR10</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Domínio / âncora</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">6–8</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Repouso a extremamente leve</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">0–1</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Aquecimento / recuperação ativa</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">9–10</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Muito leve</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">2</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Leve — bem abaixo do LV1</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">11–12</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Leve</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">3</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><span style="color:#4e8a6b;font-weight:600">Moderado</span> (abaixo do LV1)</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">13–14</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Um pouco intenso</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">4–5</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Em torno do <span style="color:#4e8a6b;font-weight:600">LV1</span> — limiar da fala</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">15–16</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Intenso (pesado)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">6–7</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><span style="color:#c25646;font-weight:600">Pesado</span> — entre LV1 e LV2</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">17–18</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Muito intenso</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">8–9</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><span style="color:#c25646;font-weight:600">Severo</span> — acima do LV2 / PCR</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">19–20</td><td style="padding:7px 10px;color:#2e2e2b">Extremo a máximo</td><td style="padding:7px 10px;color:#2e2e2b">10</td><td style="padding:7px 10px;color:#2e2e2b">Esforço máximo / pico</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como usar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Atividade moderada recomendada ≈ <strong style="font-weight:600">Borg 12–13</strong>; vigorosa ≈ <strong style="font-weight:600">14–17</strong>.</li>
+        <li style="margin-bottom:6px">Regra do <strong style="font-weight:600">×10</strong>: Borg (6–20) × 10 ≈ FC esperada em jovem saudável (aproximação, não vale para idosos/β-bloqueados).</li>
+        <li style="margin-bottom:0">Insubstituível quando a FC não é confiável: <strong style="font-weight:600">β-bloqueador</strong>, marcapasso, fibrilação atrial.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fisiologia da dose</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Domínios de intensidade</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Percentuais fixos (ex.: "70% da FCmáx") ignoram que dois indivíduos com o mesmo percentual podem estar em estados metabólicos opostos. A abordagem mais fisiológica ancora a intensidade nos <strong style="font-weight:600">limiares medidos</strong> (M6), definindo três <strong style="font-weight:600">domínios</strong>: <strong style="font-weight:600">moderado</strong> (abaixo do LV1 / limiar anaeróbio), <strong style="font-weight:600">pesado</strong> (entre LV1 e LV2 / PCR) e <strong style="font-weight:600">severo</strong> (acima do LV2). O que os separa não é um número arbitrário, mas o comportamento do lactato e da ventilação.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="barra horizontal dos domínios de intensidade moderado pesado e severo ancorados em LV1 e LV2">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os três domínios — ancorados em LV1 e LV2</text>
+        <!-- bar -->
+        <rect x="40" y="46" width="200" height="46" fill="#4e8a6b" opacity="0.85"/>
+        <rect x="240" y="46" width="200" height="46" fill="#c9a227" opacity="0.55"/>
+        <rect x="440" y="46" width="140" height="46" fill="#c25646" opacity="0.85"/>
+        <!-- domain labels -->
+        <text x="140" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#fff">MODERADO</text>
+        <text x="140" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#eef2ea">&lt; LV1 · fala confortável</text>
+        <text x="340" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#5c4a10">PESADO</text>
+        <text x="340" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6b5713">LV1–LV2 · estado estável difícil</text>
+        <text x="510" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#fff">SEVERO</text>
+        <text x="510" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f6e2df">&gt; LV2</text>
+        <!-- threshold markers -->
+        <line x1="240" y1="36" x2="240" y2="110" stroke="#1c1c1a" stroke-width="1.6"/>
+        <line x1="440" y1="36" x2="440" y2="110" stroke="#1c1c1a" stroke-width="1.6"/>
+        <text x="240" y="30" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" font-weight="600" fill="#4e8a6b">LV1</text>
+        <text x="240" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">limiar anaeróbio</text>
+        <text x="440" y="30" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" font-weight="600" fill="#c25646">LV2 / PCR</text>
+        <text x="440" y="126" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">compensação respiratória</text>
+        <!-- lactate baseline arrow -->
+        <line x1="40" y1="150" x2="580" y2="150" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="40" y="146" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">lactato / esforço →</text>
+        <path d="M40,168 C240,168 340,164 440,150 C500,142 540,130 578,120" fill="none" stroke="#c25646" stroke-width="2"/>
+        <text x="150" y="184" font-family="'DM Sans',sans-serif" font-size="10" fill="#4e8a6b">lactato estável</text>
+        <text x="470" y="184" font-family="'DM Sans',sans-serif" font-size="10" fill="#c25646">lactato em ascensão</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Verde = tolerável e sustentável; vermelho = insustentável. As fronteiras são LV1 e LV2, não percentuais fixos.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Moderado (verde):</strong> abaixo do LV1, lactato estável, esforço sustentável por horas — base do volume aeróbio.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Pesado (âmbar):</strong> entre LV1 e LV2, lactato elevado mas ainda estabilizável — trabalho de limiar.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Severo (vermelho):</strong> acima do LV2, lactato e V̇O₂ em ascensão contínua até a exaustão — intervalos curtos.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Ancorar a intensidade em <strong style="font-weight:600">domínios (LV1/LV2)</strong> é mais fisiológico que percentuais fixos porque dois atletas a "75% da FCmáx" podem estar em domínios diferentes. Os limiares individualizam a dose ao <strong style="font-weight:600">metabolismo real</strong>, não à média populacional.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Zonas</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Zonas de treino pelo TECP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O Curso Intensivo de Cardiologia do Esporte deriva zonas de treino a partir do <strong style="font-weight:600">TECP</strong>, ancoradas na <strong style="font-weight:600">FC do primeiro limiar</strong> (o 1º limiar ventilatório). Em vez de percentuais da FCmáx, cada zona é um percentual da FC medida no LV1 — a referência que melhor reflete a transição metabólica individual. São cinco zonas, da recuperação ativa à capacidade anaeróbia.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 280" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada das cinco zonas de treino por percentual da FC do primeiro limiar">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">As cinco zonas — % da FC do 1º limiar (TECP)</text>
+        <!-- steps, ascending -->
+        <!-- zone 1 -->
+        <rect x="40" y="210" width="108" height="44" fill="#4e8a6b" opacity="0.30" stroke="#4e8a6b" stroke-width="1"/>
+        <text x="94" y="230" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3f5539">Recuperação</text>
+        <text x="94" y="244" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4a6244">&lt; 68%</text>
+        <!-- zone 2 -->
+        <rect x="148" y="176" width="108" height="78" fill="#4e8a6b" opacity="0.45" stroke="#4e8a6b" stroke-width="1"/>
+        <text x="202" y="196" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#33482e">Endurance</text>
+        <text x="202" y="210" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3f5539">69–83%</text>
+        <!-- zone 3 -->
+        <rect x="256" y="140" width="108" height="114" fill="#c9a227" opacity="0.42" stroke="#c0872e" stroke-width="1"/>
+        <text x="310" y="160" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#5c4a10">Tempo /</text>
+        <text x="310" y="174" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#5c4a10">aeróbica</text>
+        <text x="310" y="188" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6b5713">84–94%</text>
+        <!-- zone 4 -->
+        <rect x="364" y="98" width="108" height="156" fill="#c25646" opacity="0.35" stroke="#c25646" stroke-width="1"/>
+        <text x="418" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#8f342c">Limiar</text>
+        <text x="418" y="134" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#a5453c">95–105%</text>
+        <!-- zone 5 -->
+        <rect x="472" y="52" width="108" height="202" fill="#c25646" opacity="0.62" stroke="#a5453c" stroke-width="1"/>
+        <text x="526" y="74" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fff">V̇O₂máx /</text>
+        <text x="526" y="88" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#fff">anaeróbia</text>
+        <text x="526" y="102" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f6e2df">&gt; 106%</text>
+        <!-- baseline -->
+        <line x1="40" y1="254" x2="580" y2="254" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="40" y="272" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">↑ intensidade (% da FC do 1º limiar) →</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cada degrau é uma zona; o percentual é relativo à FC do 1º limiar medida no TECP (não à FCmáx).</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Zona</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">% da FC do 1º limiar</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Objetivo</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Recuperação ativa</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&lt; 68%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Regeneração entre sessões.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Endurance</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">69–83%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Base aeróbia; volume.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tempo / capacidade aeróbica</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">84–94%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Eficiência aeróbia.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Limiar</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">95–105%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Elevar o limiar.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">V̇O₂máx / capacidade anaeróbica</td><td style="padding:7px 10px;color:#2e2e2b">&gt; 106%</td><td style="padding:7px 10px;color:#2e2e2b">Potência aeróbia máxima e capacidade anaeróbia.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Zonas <strong style="font-weight:600">precisas exigem teste</strong> (TECP): só ele fornece a FC real do 1º limiar.</li>
+        <li style="margin-bottom:6px">Fórmulas de FCmáx estimada (ex.: 220 − idade) e percentuais fixos são <strong style="font-weight:600">estimativas</strong> — úteis para triagem, imprecisas para atletas.</li>
+        <li style="margin-bottom:0">Quanto maior a exigência de desempenho, mais se justifica ancorar as zonas em dados medidos, não estimados.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Diretrizes</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Recomendações gerais (ACSM/OMS)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Para a saúde da população adulta, o ACSM e a OMS (2020) convergem em metas mínimas de dose. O piso aeróbio é de <strong style="font-weight:600">≥ 150 min/semana de atividade moderada</strong> <em>ou</em> <strong style="font-weight:600">≥ 75 min/semana vigorosa</strong> (ou combinação equivalente), somados a treino <strong style="font-weight:600">resistido 2×/semana</strong>, trabalho de <strong style="font-weight:600">flexibilidade e neuromotor</strong>, e à redução do <strong style="font-weight:600">tempo sedentário</strong>. Fazer mais que o mínimo traz benefício adicional.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componente</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Recomendação (adulto saudável)</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Aeróbio</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≥ 150 min/sem moderado <strong style="font-weight:600">OU</strong> ≥ 75 min/sem vigoroso (ou equivalente combinado).</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Resistido</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≥ 2×/sem; grandes grupos musculares; 8–12 repetições; 2–4 séries.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Flexibilidade</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Alongamento dos principais grupos, na maioria dos dias.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Neuromotor</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Equilíbrio, agilidade e coordenação — sobretudo em idosos.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Sedentarismo</td><td style="padding:7px 10px;color:#2e2e2b">Reduzir e fracionar o tempo sentado; qualquer atividade &gt; nenhuma.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">O "OU" é uma <strong style="font-weight:600">equivalência de dose</strong>: 1 min vigoroso ≈ 2 min moderados. 75 min vigoroso equivalem a 150 moderados.</li>
+        <li style="margin-bottom:6px">São <strong style="font-weight:600">mínimos de saúde pública</strong>, não metas de performance — o atleta trabalha muito acima disso.</li>
+        <li style="margin-bottom:0">A mensagem central da OMS 2020: <strong style="font-weight:600">mover-se um pouco já é melhor do que nada</strong>; o sedentarismo é fator de risco por si.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Estrutura</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sessão e treino resistido</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Toda sessão bem construída tem três fases: <strong style="font-weight:600">aquecimento</strong> (eleva gradualmente FC e temperatura muscular, prepara a cinética do V̇O₂), <strong style="font-weight:600">parte principal</strong> (o estímulo-alvo, aeróbio ou resistido) e <strong style="font-weight:600">volta à calma</strong> (retorno controlado da FC e clearance do lactato). Pular o aquecimento ou a volta à calma aumenta risco cardiovascular e prejudica a recuperação.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">treino resistido</strong>, as variáveis — <strong style="font-weight:600">%1RM, séries, repetições e intervalo</strong> — são manipuladas conforme o objetivo. O mesmo exercício vira força, hipertrofia, resistência ou potência dependendo apenas de como essas variáveis se combinam.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Objetivo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">%1RM</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Repetições</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Séries</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Intervalo</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Força</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≥ 85%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≤ 6</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">2–6</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">longo (2–5 min)</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Hipertrofia</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">67–85%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">6–12</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">3–6</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">moderado (60–90 s)</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Resistência</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">&lt; 67%</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">≥ 12–15</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">2–3</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">curto (&lt; 30–60 s)</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Potência</td><td style="padding:7px 10px;color:#2e2e2b">30–60% (rápido)</td><td style="padding:7px 10px;color:#2e2e2b">1–6</td><td style="padding:7px 10px;color:#2e2e2b">3–6</td><td style="padding:7px 10px;color:#2e2e2b">longo (completo)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A relação é inversa: <strong style="font-weight:600">quanto maior a carga (%1RM), menos repetições</strong> são possíveis. Força usa carga alta / poucas reps / intervalo longo; resistência usa carga baixa / muitas reps / intervalo curto. A <strong style="font-weight:600">potência</strong> é o caso especial — carga submáxima movida em <em>alta velocidade</em>.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Princípios</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Individualização e dose-resposta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A prescrição eficaz respeita a <strong style="font-weight:600">dose-resposta</strong>: o estímulo deve exceder o habitual (sobrecarga), mas progredir de forma <strong style="font-weight:600">gradual</strong> para não gerar lesão ou sobretreinamento. Interrompido o treino, os ganhos regridem — é a <strong style="font-weight:600">reversibilidade</strong> ("use ou perca"). E toda dose deve ser individualizada por idade, aptidão inicial, comorbidades e objetivos.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Populações especiais</strong> — cardiopatas, diabéticos, gestantes, idosos, crianças — exigem ajustes específicos de intensidade, monitorização e segurança, tema aprofundado nos <strong style="font-weight:600">M9–M10</strong>. A regra transversal: começar conservador, monitorar sintomas e resposta (FC, PA, RPE) e progredir só quando a adaptação estiver consolidada.</p>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sobrecarga progressiva:</strong> a dose sobe pouco a pouco; saltos bruscos elevam risco de lesão.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Reversibilidade:</strong> semanas sem treino já reduzem V̇O₂máx e força — a prescrição precisa ser contínua.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Segurança:</strong> monitorar FC, PA e sintomas; individualizar por população (link M9–M10).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">FITT-VP</strong> — Frequência, Intensidade, Tempo, Tipo, Volume, Progressão. Volume = F × I × T.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Karvonen:</strong> FC-alvo = (FCR × %) + FCrepouso, com FCR = FCmáx − FCrepouso. <strong style="font-weight:600">%V̇O₂R ≈ %FCR</strong> (mais preciso que %V̇O₂máx).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Domínios:</strong> moderado (&lt; LV1), pesado (LV1–LV2), severo (&gt; LV2) — mais fisiológico que percentuais fixos.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Zonas (TECP):</strong> recuperação &lt;68%, endurance 69–83%, tempo 84–94%, limiar 95–105%, V̇O₂máx &gt;106% da FC do 1º limiar.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">ACSM/OMS:</strong> ≥150 min/sem moderado ou 75 vigoroso + resistido 2×/sem (8–12 rep, 2–4 séries) + flexibilidade/neuromotor.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Resistido:</strong> %1RM ↑ ⇒ reps ↓. Força, hipertrofia, resistência e potência por diferentes combinações. Individualizar e progredir gradual.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Definida a <strong style="font-weight:600">dose</strong> — FITT-VP, âncoras, domínios e zonas — o <strong style="font-weight:600">M8</strong> a organiza no tempo: <strong style="font-weight:600">periodização</strong> e treino orientado à <strong style="font-weight:600">performance</strong>, onde a prescrição vira ganho de desempenho.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">American College of Sports Medicine. <em>ACSM's Guidelines for Exercise Testing and Prescription.</em> 11ª ed. Wolters Kluwer, 2021. (Cap. sobre princípios FITT-VP e prescrição aeróbia/resistida.)</li>
+      <li style="margin-bottom:8px">World Health Organization. <em>WHO Guidelines on Physical Activity and Sedentary Behaviour.</em> Genebra: OMS, 2020.</li>
+      <li style="margin-bottom:8px">McArdle WD, Katch FI, Katch VL. <em>Exercise Physiology: Nutrition, Energy, and Human Performance.</em> 8ª ed. Lippincott Williams &amp; Wilkins. (Cap. 13: treinamento e prescrição.)</li>
+      <li style="margin-bottom:8px">Curso Intensivo de Cardiologia do Esporte. <em>Zonas de treino a partir do TECP</em> (FC ancorada no 1º limiar ventilatório).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 7 — Prescrição de exercício</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

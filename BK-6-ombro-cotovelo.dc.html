@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 6 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Ombro, cotovelo<br>e braço</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Do impacto subacromial às epicondilalgias</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Resumo dos capítulos <strong style="font-weight:600">17 (Ombro)</strong> e <strong style="font-weight:600">18 (Cotovelo e braço)</strong> de Brukner &amp; Khan. O membro superior do atlético é dominado por lesões de sobrecarga e trauma agudo. O livro organiza o raciocínio em torno de uma pergunta prática — em qual <em>categoria</em> a dor se encaixa? — e de um diferencial ranqueado em comum, menos comum e "não pode passar". Este capítulo segue essa lógica: <strong style="font-weight:600">visão clínica → avaliação e testes especiais → diagnóstico diferencial → tratamento</strong>.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">5</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Categorias do ombro</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Manguito, instabilidade, rigidez, articulação AC e dor referida.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Faces do cotovelo</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Epicondilalgia lateral (ECRB) × medial (flexor/pronador + LCM do arremessador).</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Cadeia cinética</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Escápula e tronco: qualquer falha distal sobrecarrega o manguito.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · série Ortopedia no Esporte</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Parte B do livro — problemas regionais. O <strong style="font-weight:600">impingement é um sinal clínico, não um diagnóstico</strong>: a tarefa é identificar qual das causas (esporão, disfunção do manguito, instabilidade, discinesia escapular) o produz. O mesmo princípio se repete no cotovelo, onde a tendinopatia é uma <strong style="font-weight:600">tendinose degenerativa</strong> (não inflamação) e a dor referida cervical acompanha a maioria dos casos crônicos.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Anatomia funcional e ritmo escapuloumeral</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Avaliação do ombro e testes especiais</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Impacto e patologia do manguito</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Instabilidade, luxação e lesões labrais/SLAP</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Articulação AC e o ombro do arremessador/nadador</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Cotovelo lateral: epicondilalgia extensora</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Cotovelo medial, posterior e o LCM do arremessador</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Não pode passar · síntese · roteiro</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O membro superior do atleta</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Visão clínica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Anatomia funcional e ritmo escapuloumeral</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O ombro é uma articulação de mobilidade extrema à custa de estabilidade — descrito no livro como uma bola sobre o nariz de uma foca, não como uma bola no <em>tee</em> de golfe. A estabilidade depende de estabilizadores estáticos (lábio, cápsula, ligamentos glenoumerais) e <strong style="font-weight:600">dinâmicos</strong> (manguito rotador e estabilizadores escapulares). O manguito atua como uma <strong style="font-weight:600">"compressor cuff"</strong>, deprimindo e centralizando a cabeça umeral na glenoide.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">escápula</strong> é a base sobre a qual todo o ombro repousa. O <strong style="font-weight:600">ritmo escapuloumeral</strong> — a coordenação suave e simétrica entre glenoumeral e escapulotorácica — posiciona a glenoide sob a cabeça umeral acima de 90° de abdução. Trapézio (três porções), serrátil anterior, romboides, levantador da escápula e peitoral menor operam em <strong style="font-weight:600">force couples</strong> (pares de força) para a rotação superior da glenoide.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="anatomia do manguito rotador e estabilizadores da escápula">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Manguito rotador e o par de força escapular</text>
+        <!-- scapula body -->
+        <path d="M170,60 L120,120 L150,235 L235,215 L250,90 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="188" y="150" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#57564e">escápula</text>
+        <!-- acromion + glenoid -->
+        <path d="M250,90 L300,80 L305,100 L255,112 Z" fill="#eeede9" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="278" y="70" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">acrômio</text>
+        <ellipse cx="300" cy="130" rx="14" ry="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="300" y="185" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">glenoide + lábio</text>
+        <!-- humeral head -->
+        <circle cx="345" cy="130" r="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="345" y="134" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">cabeça</text>
+        <text x="345" y="146" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">umeral</text>
+        <!-- cuff muscles labels -->
+        <text x="470" y="70" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">Manguito rotador (4)</text>
+        <text x="470" y="90" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Supraespinal — abdução inicial</text>
+        <text x="470" y="108" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Infraespinal · redondo menor — RE</text>
+        <text x="470" y="126" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">Subescapular — RI (lift-off)</text>
+        <line x1="466" y1="132" x2="466" y2="60" stroke="#3b5bdb" stroke-width="1.4"/>
+        <line x1="380" y1="120" x2="462" y2="90" stroke="#3b5bdb" stroke-width="1" stroke-dasharray="3 3"/>
+        <!-- force couple arrows -->
+        <text x="470" y="160" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#4e8a6b">Par de força escapular</text>
+        <path d="M175,240 C210,265 260,268 300,250" fill="none" stroke="#4e8a6b" stroke-width="2" marker-end="url(#mc1)"/>
+        <text x="240" y="285" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#4e8a6b">trap. superior + inferior / serrátil → rotação superior</text>
+        <defs><marker id="mc1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.5"/></marker></defs>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Os quatro músculos do manguito comprimem a cabeça na glenoide; a escápula rotaciona para posicionar o acrômio. Esquema original baseado em Brukner &amp; Khan, cap. 17.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O ritmo escapuloumeral anormal aparece como movimento <strong style="font-weight:600">irregular e assimétrico</strong> da escápula. A causa mais comum é fraqueza dos estabilizadores escapulares (com ou sem fraqueza do manguito), encurtamento dos músculos escapuloumerais ou adaptação involuntária para evitar o arco doloroso. Pense sempre em toda a <strong style="font-weight:600">cadeia cinética</strong>: um segmento rígido distal (ex.: coluna lombar) sobrecarrega o manguito.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Avaliação do ombro e testes especiais</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Diante de dor no ombro, o livro sugere encaixá-la em <strong style="font-weight:600">cinco categorias</strong>: (1) manguito rotador, (2) instabilidade, (3) rigidez, (4) articulação AC, (5) dor referida. A dor da AC e a bicipital são bem localizadas; a maioria das outras é <strong style="font-weight:600">mal localizada</strong>. Na história, a posição do braço no momento da lesão orienta: braço forçado para trás em posição vulnerável sugere luxação/subluxação anterior; queda sobre a ponta do ombro sugere lesão AC.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exame percorre observação (de frente, de trás — procurando <strong style="font-weight:600">discinesia escapular</strong> pela proeminência da borda medial), movimentos ativos/passivos/resistidos, palpação e testes especiais. A proeminência da borda medial da escápula na elevação indica <strong style="font-weight:600">perda de controle escapular</strong> (discinesia).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="testes especiais do ombro esquematizados">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Testes especiais do ombro — posição do braço</text>
+        <!-- Neer -->
+        <g>
+          <circle cx="80" cy="70" r="12" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <line x1="80" y1="82" x2="80" y2="130" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="80" y1="95" x2="130" y2="55" stroke="#c25646" stroke-width="2.2" marker-end="url(#mc2)"/>
+          <text x="88" y="150" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Neer</text>
+          <text x="88" y="165" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">flexão passiva</text>
+          <text x="88" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">→ impacto</text>
+        </g>
+        <!-- Hawkins -->
+        <g>
+          <circle cx="215" cy="70" r="12" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <line x1="215" y1="82" x2="215" y2="110" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="215" y1="95" x2="258" y2="95" stroke="#1c1c1a" stroke-width="1.4"/>
+          <path d="M258,95 q4,18 -8,24" fill="none" stroke="#c25646" stroke-width="2.2" marker-end="url(#mc2)"/>
+          <text x="222" y="150" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Hawkins-Kennedy</text>
+          <text x="222" y="165" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">90° flexão + RI forçada</text>
+        </g>
+        <!-- Apprehension -->
+        <g>
+          <circle cx="370" cy="70" r="12" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <line x1="370" y1="82" x2="370" y2="110" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="345" y1="95" x2="415" y2="95" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="415" y1="95" x2="430" y2="60" stroke="#c25646" stroke-width="2.2" marker-end="url(#mc2)"/>
+          <text x="380" y="150" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">Apreensão / recolocação</text>
+          <text x="380" y="165" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">ABD + RE (supino)</text>
+        </g>
+        <!-- OBrien -->
+        <g>
+          <circle cx="530" cy="70" r="12" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <line x1="530" y1="82" x2="530" y2="110" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="530" y1="90" x2="575" y2="105" stroke="#1c1c1a" stroke-width="1.4"/>
+          <line x1="575" y1="105" x2="575" y2="135" stroke="#3b5bdb" stroke-width="2.2" marker-end="url(#mc3)"/>
+          <text x="540" y="150" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#1c1c1a">O'Brien</text>
+          <text x="540" y="165" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">90° flexão, 10° add, RI máx</text>
+          <text x="540" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">→ SLAP</text>
+        </g>
+        <defs>
+          <marker id="mc2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker>
+          <marker id="mc3" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="220" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Vermelho = manobra que provoca impacto/apreensão · Azul = carga que estressa o lábio superior (biceps).</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Cada teste posiciona o braço para estressar uma estrutura específica. Esquema original baseado no cap. 17.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Teste</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Como se faz</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">O que avalia</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Neer</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Elevar passivamente movendo a grande tuberosidade sob o acrômio.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Impacto subacromial (sinal, não diagnóstico).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Hawkins-Kennedy</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">90° de flexão anterior, depois rotação interna forçada.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Impacto subacromial.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Apreensão / augmentação / recolocação</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Supino, braço em ABD + RE; empurrar cabeça para frente (augmentar) e para trás (recolocar).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Instabilidade anterior — maior confiabilidade entre os testes; <strong style="font-weight:600">apreensão</strong> é mais específica que dor.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Carga e deslocamento (load &amp; shift)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reduzir e aplicar cisalhamento AP; graduar 0–3.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Translação/instabilidade anterior e posterior.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Sinal do sulco</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tração inferior no braço; sulco visível abaixo do acrômio.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Instabilidade inferior / frouxidão ligamentar generalizada.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">O'Brien / deslize anterior / crank</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">O'Brien: 90° flexão, 10° adução, RI máx, resistir adução.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Lesão labral superior (SLAP) — mais confiáveis em combinação.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Speed / Yergason</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Speed: flexão anterior resistida, cotovelo estendido, supinado.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dor no sulco bicipital = tendinopatia do bíceps (não validados).</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Paxinos / lift-off (Gerber)</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Paxinos: compressão da AC. Lift-off: afastar a mão da coluna contra resistência.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Dor AC / função do subescapular (RI).</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No teste da "lata vazia" (empty can), <strong style="font-weight:600">repita com a escápula retraída</strong>: se a força melhora, o manguito não está lesado — está fraco por causa da discinesia escapular. A radiografia simples (AP em RI/RE + axilar) é obrigatória no trauma; em suspeita de luxação, obtenha um <strong style="font-weight:600">perfil verdadeiro</strong>, pois a luxação posterior passa despercebida no AP.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Comum · manguito</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Impacto e patologia do manguito</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ponto central do capítulo: <strong style="font-weight:600">impacto (impingement) é um sinal clínico, não um diagnóstico</strong>. Ocorre quando os tendões do manguito são comprimidos ao passar pelo espaço subacromial (formado por acrômio, arco coracoacromial e AC acima; glenoumeral abaixo). Ao menos nove diagnósticos podem produzi-lo — de esporões e artrose AC a instabilidade, GIRD, tendinopatia bicipital, discinesia escapular e radiculopatia cervical.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mecanismo do impacto subacromial externo e interno">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mecanismo do impacto — externo (subacromial) × interno (glenoide)</text>
+        <!-- external -->
+        <text x="140" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">Externo (subacromial)</text>
+        <path d="M60,70 L230,70 L230,84 L60,84 Z" fill="#eeede9" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="145" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">acrômio / arco coracoacromial</text>
+        <rect x="70" y="92" width="150" height="16" rx="8" fill="#c25646" opacity="0.35" stroke="#c25646" stroke-width="1"/>
+        <text x="145" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#8a2f27">tendão do manguito comprimido</text>
+        <circle cx="150" cy="150" r="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="150" y="154" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">cabeça umeral</text>
+        <line x1="150" y1="126" x2="150" y2="100" stroke="#c25646" stroke-width="2.4" marker-end="url(#mc4)"/>
+        <text x="150" y="215" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">migração superior estreita</text>
+        <text x="150" y="228" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">o espaço subacromial</text>
+        <!-- internal -->
+        <text x="450" y="42" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">Interno (glenoide)</text>
+        <ellipse cx="400" cy="150" rx="16" ry="46" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="380" y="150" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">glenoide</text>
+        <circle cx="455" cy="150" r="42" fill="#fff" stroke="#1c1c1a" stroke-width="1.4"/>
+        <rect x="408" y="108" width="40" height="14" rx="7" fill="#3b5bdb" opacity="0.35" stroke="#3b5bdb" stroke-width="1"/>
+        <text x="455" y="215" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">tendões x lábio póstero-superior</text>
+        <text x="455" y="228" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">na fase de armação (ABD+RE)</text>
+        <defs><marker id="mc4" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="270" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Externo primário: esporão/beak acromial (idade &gt;35). Externo secundário: instabilidade/discinesia (&lt;35).</text>
+        <text x="10" y="286" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Interno: arremessador na armação tardia — micro-trauma repetitivo + lesão do lábio superior.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Esquema original do mecanismo do impacto, baseado nas Fig. 17.3–17.7 de Brukner &amp; Khan.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Em <strong style="font-weight:600">todo</strong> atleta com impacto, procure <strong style="font-weight:600">instabilidade</strong> — se não reconhecida e tratada, os sintomas persistem.</li>
+        <li style="margin-bottom:6px">Externo secundário (jovem): serrátil fraco + peitoral menor tenso → escápula protraída → acrômio invade o espaço.</li>
+        <li style="margin-bottom:0">Diagnosticar "impacto" não basta: identifique <strong style="font-weight:600">qual fator</strong> o causa e corrija-o.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:12px 0 12px"><strong style="font-weight:600">Tendinopatia do manguito.</strong> Tendões edemaciados, hipercelulares, com matriz de colágeno desorganizada e mais fracos — o principal determinante é o <strong style="font-weight:600">volume</strong> de trabalho (distância nadada, tempo correndo). Dor com atividade acima da cabeça; arco doloroso na abdução entre ~70° e 120°; RI comumente reduzida. RM é o exame de escolha. Tratamento em <strong style="font-weight:600">duas partes</strong>: tratar a tendinopatia (evitar atividade agravante, gelo; há evidência nível 2 para adesivos de trinitrato de glicerila 1,25 mg/dia e para injeção única de corticosteroide subacromial) e <strong style="font-weight:600">corrigir as anormalidades associadas</strong> (instabilidade, fraqueza/desequilíbrio dos rotadores, encurtamento capsular posterior, ritmo escapuloumeral, erros de treino).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Rupturas do manguito.</strong> Estiramentos menores respondem a repouso e terapia de tecidos moles. Rupturas completas/parciais são comuns em atletas <strong style="font-weight:600">mais velhos</strong>, com dor à atividade e incapacidade de dormir sobre o ombro; sinais de impacto positivos e às vezes fraqueza no teste do supraespinal. Confirma-se por US ou RM. Ruptura pequena e parcial pode ser conservadora; <strong style="font-weight:600">ruptura de espessura total em jovem exige reparo cirúrgico</strong>. A tendinopatia calcificada (mais no supraespinal) pode ser aspirada sob US quando fluida, ou tratada por ondas de choque.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Instabilidade · lábio</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Instabilidade, luxação e lesões labrais/SLAP</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Luxação glenoumeral aguda</strong> é uma das lesões traumáticas mais comuns; quase sempre <strong style="font-weight:600">anterior</strong>, por abdução e rotação externa excessivas. A maioria danifica a inserção do lábio na margem glenoide anterior (<strong style="font-weight:600">lesão de Bankart</strong>); pode haver Bankart ósseo ou uma fratura por compressão da cabeça posterior (<strong style="font-weight:600">Hill-Sachs</strong>). O ombro luxado tem cabeça umeral proeminente e concavidade abaixo do acrômio. <strong style="font-weight:600">Avaliar o nervo axilar</strong> (sensibilidade lateral do ombro) em toda luxação aguda.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Reduzir o quanto antes; injeção intra-articular de xilocaína ajuda. <strong style="font-weight:600">Não usar tipoia</strong>: a rotação interna piora o Bankart — a imobilização em rotação externa por três semanas reduz recidiva. Luxações no jovem têm alta taxa de recorrência; considerar artroscopia. A <strong style="font-weight:600">luxação posterior</strong> é bem mais rara (queda com braço em RI/adução, ou crise convulsiva/choque), passa despercebida no AP e cursa com limitação da RE.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Instabilidade</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Perfil</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Anterior</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Pós-traumática (episódio de ABD+RE; "braço morto") ou atraumática (frouxidão).</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Reparar Bankart (aberto/artroscópico) no atleta; reabilitar rotadores.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Posterior</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Em geral atraumática, parte de multidirecional; gaveta posterior marcada.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fortalecer estabilizadores posteriores; cirurgia se falhar.</td></tr>
+        <tr><td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Multidirecional</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Frouxidão generalizada (avaliar punhos, polegares, cotovelos, joelhos); sinal do sulco.</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Fortalecer estabilizadores; <strong style="font-weight:600">evitar alongamento</strong>; cirurgia com resultados inferiores.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Lesões labrais / SLAP.</strong> O lábio expande e aprofunda a glenoide e ancora a cápsula, os ligamentos glenoumerais e a cabeça longa do bíceps. As lesões <strong style="font-weight:600">SLAP</strong> (superior, de anterior a posterior ao bíceps) são classificadas em quatro tipos (Snyder). Mecanismos comuns: arremesso repetitivo acima da cabeça (tração de "peel-back" do bíceps na armação) e tração inferior excessiva. Dor mal localizada, agravada por movimentos acima da cabeça e atrás do corpo; estalidos/travamento. Testes: deslize anterior, O'Brien, crank — <strong style="font-weight:600">nenhum 100% sensível/específico, mais confiáveis em combinação</strong>. SLAP instáveis (tipos 2 e 4) → reparo artroscópico; estáveis (1 e 3) → desbridamento.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Instabilidade frequentemente se manifesta como <strong style="font-weight:600">impacto ou dor</strong>, não como luxação óbvia. Uma "subluxação silenciosa" recorrente enfraquece o manguito, que deixa de deprimir a cabeça — gerando tendinopatia. Por isso, a instabilidade é <strong style="font-weight:600">causa comum de tendinopatia do manguito</strong> e deve ser buscada em todo quadro típico de manguito.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">AC · arremessador · nadador</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Articulação AC e o ombro do arremessador/nadador</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Articulação acromioclavicular.</strong> Local comum de lesão em quem cai sobre a ponta do ombro. A estabilidade vem, em importância crescente, da cápsula, dos ligamentos AC e do ligamento coracoclavicular (conoide + trapezoide). A classificação de Rockwood reconhece seis tipos: tipo I = entorse capsular (dor localizada, dor à flexão horizontal); tipo II = ruptura dos ligamentos AC com deformidade em degrau palpável; tipos III e V = ruptura completa dos coracoclaviculares com degrau marcado. A dor AC é <strong style="font-weight:600">bem localizada</strong> e reproduzida pela compressão (Paxinos) ou adução cruzada.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Tipo AC</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Lesão</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">I–II</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Entorse capsular (I); ruptura AC com degrau (II).</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Conservador: gelo, tipoia p/ conforto, isométricos ao ceder a dor.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">III</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Ruptura coracoclavicular; degrau marcado. Controverso.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Conservador geralmente tão bom quanto cirurgia.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">IV–V–VI</td><td style="padding:7px 10px;color:#2e2e2b">Deslocamento posterior/superior/inferior; ruptura de todos os complexos.</td><td style="padding:7px 10px;color:#2e2e2b">Cirúrgico.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Ombro do arremessador/nadador.</strong> A biomecânica de arremesso ocorre entre ~85° e 110° de abdução, exigindo grande arco de rotação e uma escápula estável. O livro estrutura a reabilitação em princípios: diagnóstico completo e preciso (déficits locais, biomecânicos, regionais e <strong style="font-weight:600">distantes</strong> na cadeia cinética), redução precoce da dor, integração da cadeia cinética, <strong style="font-weight:600">estabilização escapular</strong>, obtenção precoce de 90° de abdução, reabilitação em <strong style="font-weight:600">cadeia fechada</strong>, exercícios pliométricos e fortalecimento integrado do manguito (como unidade, não músculos isolados).</p>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Nadadores e arremessadores desenvolvem impacto por <strong style="font-weight:600">volume</strong> de carga + controle escapular deficiente.</li>
+        <li style="margin-bottom:6px">Se os exercícios de manguito <strong style="font-weight:600">pioram</strong> os sintomas, a origem costuma estar na cadeia cinética — geralmente os estabilizadores escapulares.</li>
+        <li style="margin-bottom:0">Quatro exercícios ativam seletivamente a escápula: scapular clock, low row, lawn mower e inferior glide.</li>
+      </ul>
+    </aside>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px"><strong style="font-weight:600">Causas menos comuns</strong> a lembrar: tendinopatia/ruptura da cabeça longa do bíceps (mais velhos, deformidade "Popeye", força preservada), rupturas do peitoral maior (supino) e do subescapular, síndrome do levantador da escápula e <strong style="font-weight:600">encarceramentos nervosos</strong> (supraescapular — fraqueza de supra/infraespinal; torácico longo — escápula alada; axilar/espaço quadrilátero).</p>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cotovelo lateral</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cotovelo lateral: epicondilalgia extensora</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">tendinopatia extensora</strong> ("cotovelo de tenista") é a principal causa de dor lateral no cotovelo. A patologia é uma <strong style="font-weight:600">tendinose</strong> — não inflamação — nos primeiros 1–2 cm distais à inserção do <strong style="font-weight:600">ECRB</strong> (extensor radial curto do carpo) no epicôndilo lateral, com excesso de fibroblastos, neovasos (angiogênese) e fibras nociceptivas que explicam a dor. Pico entre 40–50 anos. Duas apresentações: início insidioso 24–72 h após atividade desacostumada de extensão do punho; ou início súbito por esforço único (ex.: backhand mal executado).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No exame, a dor máxima fica ~1–2 cm distal ao epicôndilo lateral. Reproduz-se por <strong style="font-weight:600">extensão resistida do punho</strong>, especialmente pronado e em desvio radial (<strong style="font-weight:600">teste de Mills</strong>), e por extensão resistida do dedo médio. O teste de tensão neural (variação do radial) e o exame cervical (C5–6) frequentemente contribuem.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 260" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa do cotovelo medial versus lateral com sítios de dor">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa do cotovelo — dor lateral × medial × posterior</text>
+        <!-- humerus -->
+        <rect x="290" y="40" width="40" height="90" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="35" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">úmero</text>
+        <!-- condyles -->
+        <circle cx="288" cy="135" r="16" fill="#eeede9" stroke="#1c1c1a" stroke-width="1.2"/>
+        <circle cx="332" cy="135" r="16" fill="#eeede9" stroke="#1c1c1a" stroke-width="1.2"/>
+        <!-- forearm bones -->
+        <rect x="278" y="150" width="18" height="80" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <rect x="324" y="150" width="18" height="80" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="287" y="245" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">ulna</text>
+        <text x="333" y="245" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">rádio</text>
+        <!-- LATERAL zone (right side, radius) -->
+        <circle cx="360" cy="150" r="10" fill="#c25646" opacity="0.4" stroke="#c25646" stroke-width="1"/>
+        <line x1="360" y1="150" x2="440" y2="120" stroke="#c25646" stroke-width="1"/>
+        <text x="445" y="105" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">Lateral</text>
+        <text x="445" y="122" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Tendinopatia ECRB (tenista)</text>
+        <text x="445" y="138" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">1–2 cm distal ao epicôndilo</text>
+        <text x="445" y="154" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">PIN (arcada de Frohse)</text>
+        <text x="445" y="170" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Bursite radio-humeral · OCD</text>
+        <!-- MEDIAL zone (left side, ulna) -->
+        <circle cx="260" cy="150" r="10" fill="#3b5bdb" opacity="0.4" stroke="#3b5bdb" stroke-width="1"/>
+        <line x1="260" y1="150" x2="180" y2="120" stroke="#3b5bdb" stroke-width="1"/>
+        <text x="30" y="105" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">Medial</text>
+        <text x="30" y="122" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Tendinopatia flexora/pronadora (golfe)</text>
+        <text x="30" y="138" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Entorse do LCM (arremessador — valgo)</text>
+        <text x="30" y="154" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Compressão do nervo ulnar</text>
+        <text x="30" y="170" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Avulsão do epicôndilo (adolesc.)</text>
+        <!-- POSTERIOR -->
+        <text x="30" y="205" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#4e8a6b">Posterior</text>
+        <text x="30" y="221" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">Bursite do olécrano · tríceps · impacto posterior</text>
+        <text x="30" y="237" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">(considerar gota)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Localização orienta o diferencial. Esquema original baseado em Brukner &amp; Khan, cap. 18.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Tratamento (nenhum isolado resolve — usar combinação).</strong> Controle da dor, órtese de contraforça (aplicada ~10 cm abaixo do cotovelo, não sobre a dor), alongamento e <strong style="font-weight:600">fortalecimento progressivo</strong> dos extensores (isométrico → concêntrico → excêntrico), terapia de tecidos moles, mobilização cervicotorácica e neural, correção de fatores predisponentes (técnica do backhand, empunhadura, raquete). Trinitrato de glicerila tem evidência nível 2. Corticosteroide: melhor a curto prazo, mas fisioterapia é superior a longo prazo (&gt;12 semanas). Cirurgia só após falha de ~12 meses de tratamento conservador de qualidade.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px"><strong style="font-weight:600">Diferencial lateral:</strong> encarceramento do <strong style="font-weight:600">nervo interósseo posterior</strong> (radial tunnel — dor máxima sobre o supinador, ~4 dedos abaixo do epicôndilo, dor à supinação resistida; visto em quem prona/supina repetidamente), bursite radio-humeral e <strong style="font-weight:600">osteocondrite do capítulo/cabeça do rádio</strong> em jovens que arremessam.</p>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cotovelo medial / posterior</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cotovelo medial, posterior e o LCM do arremessador</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A dor medial divide-se em dois grupos. (1) <strong style="font-weight:600">Tendinopatia flexora/pronadora</strong> ("cotovelo de golfista", equivalente medial da extensora) — patologia no pronador redondo/flexores; dor à flexão do punho e pronação resistidas, especialmente com estiramento passivo (Mills reverso). Tratamento análogo ao lateral; atenção ao nervo ulnar aprisionado em cicatriz.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">(2) <strong style="font-weight:600">Dor por arremesso.</strong> O arremesso gera <strong style="font-weight:600">estresse em valgo</strong> resistido pela porção oblíqua anterior do <strong style="font-weight:600">ligamento colateral medial (LCM)</strong>. Arremesso repetitivo (pior com "abrir cedo demais") alonga o LCM, gerando instabilidade em valgo, deformidade em flexão fixa por cicatrização, impacto secundário da ponta medial do olécrano na fossa (sinovite/corpo livre) e dano radiocapitelar. Exame: dor localizada + instabilidade leve ao estresse em valgo a <strong style="font-weight:600">30° de flexão</strong>. Tratamento inicial conservador; reconstrução ligamentar apenas se instabilidade significativa (resultados cirúrgicos podem decepcionar). A <strong style="font-weight:600">compressão do nervo ulnar</strong> acompanha (dor póstero-medial, parestesia no território ulnar, sinal de Tinel no sulco).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cascata do estresse em valgo no cotovelo do arremessador">
+        <defs><marker id="mc5" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cascata do estresse em valgo — cotovelo do arremessador</text>
+        <rect x="10" y="45" width="120" height="46" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="70" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Valgo repetitivo</text>
+        <text x="70" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">arremesso</text>
+        <rect x="160" y="45" width="120" height="46" fill="#fff" stroke="#c25646" stroke-width="1.3"/>
+        <text x="220" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Estiramento do LCM</text>
+        <text x="220" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">instabilidade valgo</text>
+        <rect x="310" y="20" width="130" height="42" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="375" y="38" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">Impacto olécrano</text>
+        <text x="375" y="53" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">sinovite · corpo livre</text>
+        <rect x="310" y="72" width="130" height="42" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.1"/>
+        <text x="375" y="90" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">Dano radiocapitelar</text>
+        <text x="375" y="105" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">compressão</text>
+        <rect x="470" y="45" width="140" height="46" fill="#fff" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="540" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Neurite ulnar</text>
+        <text x="540" y="82" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">tração no sulco</text>
+        <line x1="130" y1="68" x2="158" y2="68" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mc5)"/>
+        <line x1="280" y1="60" x2="308" y2="45" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mc5)"/>
+        <line x1="280" y1="76" x2="308" y2="90" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mc5)"/>
+        <line x1="440" y1="68" x2="468" y2="68" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mc5)"/>
+        <text x="10" y="150" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Na criança/adolescente, o valgo repetitivo lesa a epífise do epicôndilo medial — o "little leaguer's elbow"</text>
+        <text x="10" y="166" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">— pode progredir para avulsão se a atividade continuar.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Várias dessas entidades coexistem. Esquema original baseado no cap. 18.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Dor posterior.</strong> Causas principais: <strong style="font-weight:600">bursite do olécrano</strong> (trauma único ou repetido — "cotovelo do estudante"; se infectar, é complicação séria que exige drenagem e antibiótico), tendinopatia do tríceps e <strong style="font-weight:600">impacto posterior</strong> (síndrome de sobrecarga em hiperextensão-valgo no jovem; osteoartrose no mais velho — deformidade em flexão fixa e dor à extensão forçada). <strong style="font-weight:600">Considerar gota sempre.</strong></p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 4px"><strong style="font-weight:600">Braço e antebraço.</strong> Dor no braço é mais comumente <strong style="font-weight:600">miofascial</strong> (trigger points no infraespinal referindo ao braço), mas considerar <strong style="font-weight:600">fratura de estresse do úmero</strong> (arremessadores, adolescentes com aumento recente de carga). Fraturas do rádio/ulna por queda sobre a mão; atenção às luxo-fraturas de <strong style="font-weight:600">Monteggia</strong> e <strong style="font-weight:600">Galeazzi</strong>.</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Não pode passar · síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Não pode passar · síntese · roteiro</h3></div>
+    </header>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 16px">
+      <aside style="background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:7px">Não pode passar · ombro</div>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Luxação com lesão neurovascular</strong> — avaliar nervo axilar (sensibilidade lateral) em toda luxação.</li>
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Fratura</strong> (clavícula, colo do úmero, escápula) — radiografar; perfil verdadeiro exclui luxação.</li>
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Tumor ósseo</strong> — no jovem; dor noturna exige excluir malignidade.</li>
+          <li style="margin-bottom:0"><strong style="font-weight:600">Dor referida cardíaca</strong>, diafragma/vesícula, ápice pulmonar, baço (ombro E), TVP axilar.</li>
+        </ul>
+      </aside>
+      <aside style="background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 15px;break-inside:avoid">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:7px">Não pode passar · cotovelo/braço</div>
+        <ul style="margin:0;padding-left:16px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#2e2e2b">
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Luxação posterior com comprometimento vascular</strong> — avaliar pulsos distais; reduzir com urgência.</li>
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Fratura supracondiliana</strong> (~12 anos) — emergência ortopédica (instável, risco neurovascular).</li>
+          <li style="margin-bottom:5px"><strong style="font-weight:600">Bursite do olécrano infectada</strong> — drenagem + antibiótico; risco de osteomielite/artrite séptica.</li>
+          <li style="margin-bottom:0"><strong style="font-weight:600">Avulsão do epicôndilo medial</strong> (adolescente) e <strong style="font-weight:600">dor referida cervical</strong>.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Cinco categorias do ombro:</strong> manguito, instabilidade, rigidez, AC, dor referida. Escápula e cadeia cinética atravessam todas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Impacto é sinal, não diagnóstico</strong> — identifique a causa (esporão, disfunção do manguito, instabilidade, discinesia). Busque instabilidade sempre.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Testes:</strong> Neer/Hawkins (impacto) · apreensão-recolocação (instabilidade anterior, mais confiável) · O'Brien/crank (SLAP) · Speed (bíceps) · Paxinos (AC).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Luxação anterior:</strong> Bankart ± Hill-Sachs; sem tipoia, imobilizar em RE; alta recidiva no jovem.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Cotovelo lateral × medial:</strong> tendinose do ECRB (Mills) × flexor/pronador (golfe) + LCM em valgo do arremessador. Nenhum tratamento isolado resolve.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Sempre excluir:</strong> fratura, luxação com lesão neurovascular, infecção, tumor no jovem e dor referida (cardíaca, cervical).</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descendo o membro superior, o <strong style="font-weight:600">BK-7</strong> chega ao <strong style="font-weight:600">punho, mão e dedos</strong> (cap. 19): a queda sobre a mão estendida (FOOSH), a fratura do escafoide que "some" na radiografia inicial, as lesões ligamentares intercárpicas e o trauma dos dedos nos esportes de bola e escalada.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 17 (Shoulder Pain).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 18 (Elbow and Arm Pain).</li>
+      <li style="margin-bottom:8px">Cain EL, Dugas JR, Wolf RS, et al. Elbow injuries in throwing athletes: a current concepts review. <em>Am J Sports Med.</em> 2003;31(4):621-35. (Leitura recomendada, cap. 18.)</li>
+      <li style="margin-bottom:8px">Bisset L, Paungmali A, Vicenzino B, et al. Physical interventions for lateral epicondylalgia: systematic review and meta-analysis. <em>Br J Sports Med.</em> 2005;39(7):411-22. (Cap. 18.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 6 — Ombro, cotovelo e braço</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHSLS · Roteiros da Prova Prática</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --paper:#fdfcf9; --cream:#f8f6f2; --card:#fff; --ink:#1a1a18; --body:#26251f;
+    --body-card:#3a392f; --soft:#57564e; --mono:#78776e; --border:#e2ded4; --line:#ece9e0;
+    --zebra:#faf8f3; --gold:#b58a12; --green:#5b7553; --red:#c75146; --blue:#2d4a6b;
+    --serif:'Playfair Display',serif; --sans:'Inter',sans-serif; --code:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper);color:var(--body);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .switch{display:flex;gap:0;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--paper);z-index:30;padding:14px 20px 0;flex-wrap:wrap}
+  .switch a{font-family:var(--code);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-2px}
+  .switch a:hover{color:var(--ink)}
+  .switch a.on{color:var(--ink);border-bottom-color:var(--gold);font-weight:600}
+  .wrap{max-width:900px;margin:0 auto;padding:40px 24px 100px}
+  .kicker{font-family:var(--code);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  h1{font-family:var(--serif);font-weight:700;font-size:42px;line-height:1.04;margin:0 0 8px;color:var(--ink)}
+  .sub{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--soft);margin:0 0 16px}
+  .intro{font-size:14.5px;color:var(--soft);max-width:46em;margin:0 0 24px}
+  /* backbone XABCDE */
+  .backbone{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px;margin:0 0 30px}
+  .backbone .bl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#d9b24e;margin-bottom:12px}
+  .xrow{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+  .xcell{background:#26251f;border:1px solid #3a392f;border-radius:7px;padding:9px 8px;text-align:center}
+  .xcell .l{font-family:var(--serif);font-weight:700;font-size:24px;color:#d9b24e;line-height:1}
+  .xcell .w{font-size:10.5px;color:#cfccc3;margin-top:4px;line-height:1.2}
+  .backbone .bn{font-size:12px;color:#b7b4ab;margin:12px 0 0;line-height:1.5}
+  /* seletor de casos */
+  .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:30px}
+  .case-btn{text-align:left;border:1px solid var(--border);background:var(--card);border-radius:9px;padding:15px 16px;cursor:pointer;transition:.15s;border-top:3px solid var(--gold)}
+  .case-btn.ref{border-top-color:var(--blue)}
+  .case-btn:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+  .case-btn.ref:hover{border-color:var(--blue)}
+  .case-btn.on{background:var(--ink);border-color:var(--ink)}
+  .case-btn.on .cb-t,.case-btn.on .cb-n{color:#fff}
+  .case-btn.on .cb-d{color:#cfccc3}
+  .cb-n{font-family:var(--code);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .case-btn.ref .cb-n{color:var(--blue)}
+  .cb-t{font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.15;color:var(--ink);margin-bottom:5px}
+  .cb-d{font-size:12.5px;color:var(--soft);line-height:1.4}
+  /* cenário */
+  .scen{background:var(--cream);border:1px solid var(--border);border-left:3px solid var(--blue);border-radius:0 8px 8px 0;padding:16px 20px;margin-bottom:8px}
+  .scen .lbl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+  .scen p{margin:0;font-size:14.5px;color:var(--body-card)}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
+  .btn{font-family:var(--code);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--border);background:#fff;border-radius:7px;cursor:pointer;color:var(--soft);transition:.15s}
+  .btn:hover{border-color:var(--gold);color:var(--ink)}
+  .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn.primary:hover{background:#000}
+  .prog{font-family:var(--code);font-size:11px;color:var(--mono);letter-spacing:.06em;margin-left:auto}
+  /* passos */
+  .step{border:1px solid var(--border);border-radius:9px;padding:0;margin:12px 0;overflow:hidden;background:var(--card)}
+  .step-head{display:flex;gap:12px;align-items:center;padding:12px 16px;background:var(--cream);border-bottom:1px solid var(--line)}
+  .step-num{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--gold);flex:none;width:34px;text-align:center}
+  .step-fase{font-family:var(--code);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mono)}
+  .step-body{padding:14px 18px 16px}
+  .line{display:flex;gap:10px;margin:0 0 10px;align-items:flex-start}
+  .line:last-child{margin-bottom:0}
+  .ic{flex:none;font-size:15px;line-height:1.5;width:22px;text-align:center}
+  .line .tx{font-size:14px;color:var(--body-card);line-height:1.55}
+  .line.diz .tx{font-style:italic;color:var(--ink)}
+  .line.diz .tx b{font-style:normal}
+  .line.nota{background:var(--zebra);border-radius:6px;padding:8px 10px;margin-top:12px}
+  .line.nota .tx{font-size:12.5px;color:var(--soft)}
+  /* red flags */
+  .rf{margin:22px 0 10px;border:1px solid #ecdcd9;background:#f8f1f0;border-left:3px solid var(--red);border-radius:0 8px 8px 0;padding:14px 18px}
+  .rf .lbl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+  .rf ul{margin:0;padding-left:18px;font-size:13px;color:var(--body-card)}
+  .rf li{margin-bottom:5px}
+  /* checklist */
+  .check{margin:22px 0 0;border:1px solid var(--border);border-top:2.5px solid var(--gold);border-radius:8px;padding:16px 20px;background:var(--card)}
+  .check .lbl{font-family:var(--code);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .check ol{margin:0;padding-left:20px;font-size:13.5px;color:var(--body-card)}
+  .check li{margin-bottom:5px}
+  .pearl{margin-top:14px;font-size:13px;color:var(--body-card);background:var(--cream);border-left:3px solid var(--green);padding:10px 14px;border-radius:0 6px 6px 0}
+  .pearl b{color:var(--green)}
+  /* referência */
+  .refblk h3{font-family:var(--serif);font-weight:600;font-size:21px;color:var(--ink);margin:26px 0 6px}
+  .refblk h3:first-child{margin-top:6px}
+  .refblk p{font-size:14px;color:var(--body-card);margin:0 0 12px}
+  .refblk ul{margin:6px 0 14px;padding-left:18px;font-size:13.5px;color:var(--body-card)}
+  .refblk li{margin-bottom:6px}
+  table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13px}
+  th{text-align:left;padding:8px 10px;border-bottom:1.5px solid var(--ink);font-family:var(--code);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mono);font-weight:500}
+  td{padding:8px 10px;border-bottom:1px solid var(--line);color:var(--body-card);vertical-align:top}
+  tr:nth-child(even) td{background:var(--zebra)}
+  td b{color:var(--ink)}
+  .tag2{display:inline-block;font-family:var(--code);font-size:9px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-right:6px}
+  .tag2.ok{background:#eef4ea;color:var(--green);border:1px solid #d7e3ce}
+  .tag2.no{background:#f8f1f0;color:var(--red);border:1px solid #ecdcd9}
+  .decor{background:var(--cream);border:1px solid var(--border);border-radius:9px;padding:16px 18px;margin:14px 0}
+  .decor .dh{font-family:var(--code);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .decor .big{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--ink);letter-spacing:.02em;margin-bottom:4px}
+  .decor p{font-size:13px;color:var(--body-card);margin:0}
+  .hidden{display:none!important}
+  /* quadros visuais por estacao */
+  .fig{margin:6px 0 16px}
+  .fig2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .fig-col{border:1.5px solid var(--border);border-radius:9px;padding:11px 13px;background:#fff}
+  .fig-col .fh{font-family:var(--code);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px;color:var(--mono)}
+  .fig-col b{font-size:15px;color:var(--ink)}
+  .fig-col.ok{background:#eef4ef;border-color:#cfe0d4}.fig-col.ok .fh{color:var(--green)}
+  .fig-col.no{background:#fbefec;border-color:#ecd3ce}.fig-col.no .fh{color:var(--red)}
+  .fig-note{font-size:12.5px;color:var(--body-card);margin-top:9px;line-height:1.5}
+  .ladder{display:flex;gap:5px;flex-wrap:wrap}
+  .ladder span{flex:1;min-width:88px;background:var(--cream);border:1px solid var(--border);border-radius:7px;
+    padding:8px 6px;font-size:11.5px;text-align:center;font-weight:600;color:var(--ink);position:relative}
+  .ladder span:not(:last-child)::after{content:"→";position:absolute;right:-8px;top:50%;transform:translateY(-50%);color:var(--gold);font-weight:700}
+  .thermo{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--border);border-radius:9px;padding:12px 14px}
+  /* modo simulacao / OSCE */
+  .sim-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#1a1a18;color:#fff;border-radius:10px;padding:12px 16px;margin:6px 0 14px}
+  .sim-clock{font-family:var(--code);font-size:24px;font-weight:700;letter-spacing:.04em}
+  .sim-bar .slbl{font-family:var(--code);font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+  .sim-bar .btn{margin-left:auto}
+  .sim-check{list-style:none;padding:0;margin:8px 0}
+  .sim-check li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--border);
+    border-radius:8px;margin-bottom:6px;cursor:pointer;font-size:13.5px;background:#fff;transition:.1s}
+  .sim-check li:hover{border-color:var(--ink)}
+  .sim-check li.done{background:#eef4ef;border-color:#cfe0d4;color:var(--body-card)}
+  .sim-check li .bx{width:18px;height:18px;border:2px solid var(--mono);border-radius:5px;flex:none;margin-top:1px;
+    font-size:12px;line-height:15px;text-align:center;color:#fff}
+  .sim-check li.done .bx{background:var(--green);border-color:var(--green)}
+  .sim-score{background:var(--cream);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin-top:10px}
+  .sim-score .pct{font-family:var(--serif);font-size:34px;font-weight:700;color:var(--ink)}
+  .foot{font-family:var(--code);font-size:10px;color:var(--mono);margin-top:40px;line-height:1.6;border-top:1px solid var(--border);padding-top:16px}
+  @media(max-width:640px){.wrap{padding:26px 16px 70px}h1{font-size:32px}.xrow{grid-template-columns:repeat(3,1fr)}.fig2{grid-template-columns:1fr}}
+</style>
+<style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.switch-toggle{display:none!important}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .switch,.gswitch{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-top:8px!important;padding-bottom:0!important}
+ .switch::-webkit-scrollbar,.gswitch::-webkit-scrollbar{display:none;height:0}
+ .switch>a,.gswitch>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important;width:auto!important;border-top:0!important;padding:10px 12px!important;margin:0!important}
+ .switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head>
+<body>
+<nav class="switch"><button class="switch-toggle" type="button" aria-label="menu" onclick="this.closest('.switch').classList.toggle('open')"><span class="bars"></span><span class="sw-label">Menu</span></button>
+  <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+  <a href="Ortopedia-Aprender.html">Ortopedia &middot; Brukner &amp; Khan</a>
+  <a href="PHSLS-Interativo.html">PHSLS &middot; Emerg&ecirc;ncias</a>
+  <a class="on" href="PHSLS-Roteiros.html">Roteiros da Pr&aacute;tica</a>
+  <a href="TEME-Aprender.html">Preparat&oacute;rio TEME 2026</a>
+  <a href="TEME-Simulado.html">Simulado</a>
+  <a href="TEME-Provas.html">Provas Comentadas</a>
+</nav>
+
+<div class="wrap">
+  <div class="kicker">PHSLS &middot; Prova pr&aacute;tica &middot; esta&ccedil;&otilde;es OSCE</div>
+  <h1>Roteiros da Prova Pr&aacute;tica</h1>
+  <p class="sub">Atendimento na sequ&ecirc;ncia do PHSLS &mdash; o que <em>dizer</em> e o que <em>fazer</em>, na ordem.</p>
+  <p class="intro">Todo caso segue a espinha dorsal <b>XABCDE</b>. No <b>modo ensaio</b> os passos v&ecirc;m um a um (antecipe antes de revelar). <span style="color:var(--gold)">&#128483; Diga</span> = o que verbalizar ao avaliador; <span style="color:var(--body-card)">&#9995; Fa&ccedil;a</span> = a a&ccedil;&atilde;o.</p>
+
+  <div class="backbone">
+    <div class="bl">A espinha dorsal &mdash; XABCDE (avalia&ccedil;&atilde;o prim&aacute;ria)</div>
+    <div class="xrow">
+      <div class="xcell"><div class="l">X</div><div class="w">Hemorragia catastr&oacute;fica</div></div>
+      <div class="xcell"><div class="l">A</div><div class="w">Vias a&eacute;reas + cervical</div></div>
+      <div class="xcell"><div class="l">B</div><div class="w">Ventila&ccedil;&atilde;o</div></div>
+      <div class="xcell"><div class="l">C</div><div class="w">Circula&ccedil;&atilde;o</div></div>
+      <div class="xcell"><div class="l">D</div><div class="w">Neurol&oacute;gico</div></div>
+      <div class="xcell"><div class="l">E</div><div class="w">Exposi&ccedil;&atilde;o</div></div>
+    </div>
+    <p class="bn">O <b>X</b> (hemorragia exsanguinante) vem <b>antes</b> do A. Em <b>C</b>, a pele diz o choque: <b>úmida/pegajosa</b> = hipovolêmico &middot; <b>seca</b> = neurogênico (lesão médulo-espinhal).</p>
+  </div>
+
+  <div class="cases" id="cases"></div>
+  <div id="stage"></div>
+
+  <p class="foot">Roteiros para treino de esta&ccedil;&otilde;es, na l&oacute;gica do PHSLS (Torres, Hess &amp; Yassine). Doses/joules conforme ACLS/AHA. N&atilde;o substitui o protocolo da banca / do seu servi&ccedil;o.</p>
+</div>
+
+<script>
+var CASES = [
+{
+  id:"solo",
+  n:"Caso 1",
+  titulo:"Atleta desmaiado — estou sozinho",
+  desc:"Encontrado caído no clube. Você é o único socorrista.",
+  cenario:"Durante o treino, um atleta é encontrado caído e não responsivo à beira do campo. Não há mais ninguém da equipe médica por perto. Conduza pela avaliação primária.",
+  passos:[
+    {fase:"Cena · segurança e cinemática", diz:"“Cena segura — sem risco de trânsito, elétrico ou queda. Calçando luvas. Qual o mecanismo?”", faz:"Avalia riscos antes de tocar; EPI; observa a cinemática (caiu? impacto? colapso sem contato?).", nota:"Verbalizar a segurança da cena costuma ser o 1º ponto da estação."},
+    {fase:"Avaliação · responsividade + ajuda", diz:"“Senhor, está me ouvindo?! Não responde. Acionando o 192 no viva-voz — preciso do DEA e da maleta.”", faz:"Estímulo nos ombros (AVDI). Sem resposta → aciona SAMU 192 no <b>viva-voz</b> e pede DEA. Não abandona a vítima.", nota:"Sozinho, o celular no viva-voz é a sua “segunda pessoa”."},
+    {fase:"X · Hemorragia catastrófica", diz:"“Varredura rápida por sangramento exsanguinante. Se houver, controlo AGORA — pressão direta / torniquete.”", faz:"Procura hemorragia catastrófica antes do A; controla com pressão direta, curativo compressivo ou torniquete.", nota:"No PHSLS o X vem antes das vias aéreas — sangramento maciço mata em minutos."},
+    {fase:"A · Vias aéreas + coluna cervical", diz:"“Abrindo via aérea. Se mecanismo de trauma, estabilizo a cervical e uso jaw-thrust.”", faz:"Sem trauma: inclina cabeça/eleva mento. Com trauma: estabilização manual em linha + <b>jaw-thrust</b>; remove corpo estranho visível."},
+    {fase:"B · Ventilação", diz:"“Vendo, ouvindo e sentindo. Expansibilidade simétrica? Frequência?”", faz:"Checa respiração (≤10 s). Gasping = NÃO é respiração normal. Se não respira → vai para PCR (Caso 2)."},
+    {fase:"C · Circulação", diz:"“Pulso central. Pele: úmida sugere hipovolêmico, seca sugere neurogênico. Sangramentos externos?”", faz:"Palpa carótida; avalia cor/temperatura/umidade da pele e enchimento capilar; controla sangramentos."},
+    {fase:"D · Neurológico", diz:"“Nível de consciência pela AVDI/Glasgow, pupilas e déficit focal.”", faz:"AVDI (Alerta/Verbal/Dor/Inconsciente) ou Glasgow; pupilas; movimenta os quatro membros?"},
+    {fase:"E · Exposição", diz:"“Exponho para procurar lesões e previno hipotermia.”", faz:"Expõe o necessário, procura lesões ocultas, cobre para evitar perda de calor."},
+    {fase:"Decisão", diz:"“Respira e tem pulso: posição de recuperação, monitoro e investigo a causa. Sem pulso: RCP.”", faz:"Estável → <b>posição lateral de segurança</b>, monitora, procura causa (síncope, hipoglicemia, calor). Sem pulso → RCP (Caso 2).", nota:"Colapso súbito sem contato no atleta = pensar Parada Cardíaca Súbita (protocolo FIFA), não “vasovagal”."}
+  ],
+  redflags:["Gasping / respiração agônica → tratar como PCR","Colapso sem contato → Parada Cardíaca Súbita, não convulsão","Sinais de trauma → estabilizar cervical, jaw-thrust","Pele seca + hipotensão → suspeitar choque neurogênico"],
+  checklist:["Cena segura + EPI + cinemática","Responsividade → 192 viva-voz + DEA","X hemorragia catastrófica","A via aérea + cervical","B ventilação","C circulação (pele!)","D neurológico","E exposição","Decisão: recuperação / RCP"],
+  pearl:"<b>Sozinho:</b> 192 no viva-voz e priorize <b>RCP + DEA</b>. E siga o XABCDE mesmo com pressa — pular o X é o erro clássico."
+},
+{
+  id:"pcr",
+  n:"Caso 2 · ★",
+  titulo:"Desmaio com possível PCR",
+  desc:"Colapso súbito, sem pulso. Parada no esporte + fases da PCR.",
+  fig:`<div class="fig"><div class="fig2"><div class="fig-col ok"><div class="fh">Chocável → desfibrilar</div><b>FV · TV sem pulso</b></div><div class="fig-col no"><div class="fh">Não chocável → RCP + adrenalina</div><b>Assistolia · AESP</b></div></div><div class="fig-note"><b>DEA:</b> tórax seco → “analisando, afastem-se” → choque se indicado → <b>RCP 2 min</b> antes de reanalisar. Compressões <b>100–120/min · 5–6 cm · 30:2</b>, pausa &lt;10 s. Colapso sem contato = PCS (protocolo FIFA).</div></div>`,
+  cenario:"Atleta jovem sofre colapso súbito em campo após impacto no tórax. Não responde, não respira normalmente e você não sente pulso. Conduza a parada.",
+  passos:[
+    {fase:"Reconhecer e declarar", diz:"“Não responsivo, sem respiração normal, sem pulso em 10 segundos. Parada cardiorrespiratória. Marcando a hora.”", faz:"Confirma os 3 critérios (≤10 s) e anuncia a PCR + horário.", nota:"Colapso sem contato = Parada Cardíaca Súbita (protocolo FIFA). Gasping é indicação de RCP, não sinal de vida."},
+    {fase:"Acionar + DEA", diz:"“Acionem o 192/SAV e tragam o DEA e o carrinho agora!”", faz:"Delega o acionamento e o DEA nominalmente (aponta e nomeia)."},
+    {fase:"Fases da PCR — o relógio manda", diz:"“0–4 min é fase elétrica: o choque resolve. 4–10 min circulatória: RCP antes do choque. 10–20 min metabólica: RCP + SAV.”", faz:"Se o DEA está à mão nos primeiros minutos, o <b>choque precoce</b> é prioridade; se demorou, RCP para “encher o tanque” antes.", nota:"Modelo trifásico de Weisfeldt — cai em prova."},
+    {fase:"RCP de alta qualidade", diz:"“Compressões no centro do tórax: 100–120 por minuto, 5–6 cm, retorno total, interrupções abaixo de 10 segundos. Reveza a cada 2 minutos.”", faz:"30:2 sem via aérea avançada.", nota:"100/min ≈ <em>Stayin' Alive</em>; 120/min ≈ <em>Marcha Imperial</em>."},
+    {fase:"DEA — aplicar e chocar", diz:"“Ligando o DEA, colando as pás. Analisando — afastem-se, ninguém encosta! Choque indicado: afastem. Retomo RCP imediatamente.”", faz:"Liga → pás → afasta na análise → choque se indicado → <b>RCP por 2 min</b> antes de reanalisar. (Detalhes de joules/ritmos no roteiro 🔌.)"},
+    {fase:"Ritmo chocável × não chocável", diz:"“Chocável (FV / TV sem pulso): choque + RCP + adrenalina após o 2º choque + amiodarona. Não chocável (assistolia / AESP): RCP + adrenalina a cada 3–5 min, sem choque.”", faz:"Adrenalina 1 mg IV/IO a cada 3–5 min; amiodarona 300 mg (→150 mg) no chocável refratário."},
+    {fase:"Causas reversíveis (5H/5T)", diz:"“Procuro causas: hipóxia, hipovolemia, H⁺, hipo/hiper-K, hipotermia; toxinas, tamponamento, pneumotórax hipertensivo, trombose coronária/pulmonar.”", faz:"No atleta: <b>commotio cordis</b>, miocardiopatia hipertrófica, distúrbio de K⁺, calor/hipotermia, drogas.", nota:"Commotio cordis: impacto precordial no tempo vulnerável → FV em coração normal → DEA precoce salva."},
+    {fase:"Pós-PCR (se retorno)", diz:"“Retorno de circulação: reavalio XABCDE, SpO₂ 94–98%, evito hipotensão, cabeceira elevada, transporte monitorizado.”", faz:"Cuidados pós-parada + encaminhamento."}
+  ],
+  redflags:["Gasping → é PCR, comece já","Atraso do DEA reduz sobrevida ~10% por minuto","Não interromper compressões >10 s","Pulso presente mas sem ventilar → 1 ventilação a cada 6 s, checar pulso a cada minuto"],
+  checklist:["Reconhece + declara PCR + hora","Aciona SAV + DEA","Situa a fase (elétrica/circulatória/metabólica)","RCP 100–120/min · 5–6 cm · 30:2","DEA: choque se indicado → RCP 2 min","Chocável × não chocável + drogas","5H/5T (commotio, MCH…)","Pós-PCR + transporte"],
+  pearl:"<b>Commotio cordis:</b> jovem + impacto no tórax + FV → o <b>DEA precoce</b> é a vida. Na fase elétrica, o choque vem primeiro."
+},
+{
+  id:"trauma",
+  n:"★ Trauma",
+  titulo:"Trauma no esporte (XABCDE)",
+  desc:"Politrauma / colisão. A avaliação primária na ordem — o X antes do A.",
+  cenario:"Colisão em alta velocidade (ciclismo/rúgbi). Atleta caído, gemendo, com sangramento visível na coxa e respiração ruidosa. Conduza a avaliação primária.",
+  fig:`<div class="fig"><div class="fig2"><div class="fig-col no"><div class="fh">Pele ÚMIDA / pegajosa</div><b>Choque hipovolêmico</b></div><div class="fig-col" style="background:#eef2fb;border-color:#cdd8f0"><div class="fh" style="color:#3b5bdb">Pele SECA + bradicardia</div><b>Choque neurogênico</b></div></div><div class="fig-note"><b>X</b> hemorragia exsanguinante → <b>A</b> via aérea + cervical → <b>B</b> ventilação → <b>C</b> circulação → <b>D</b> neuro → <b>E</b> exposição. <b>O X vem antes do A</b> — exsanguinação mata mais rápido que via aérea.</div></div>`,
+  passos:[
+    {fase:"Cena · segurança e equipe", diz:"“Cena segura, equipe com funções definidas, me identifico, avalio o mecanismo (alta energia?).”", faz:"Controla riscos, EPI, delega funções, lê a cinemática do trauma.", nota:"Mecanismo de alta energia já eleva a suspeita de lesão grave e cervical."},
+    {fase:"X · Hemorragia exsanguinante", diz:"“Varredura por sangramento catastrófico. Achei na coxa → pressão direta e TORNIQUETE proximal, marco a hora.”", faz:"Controla a hemorragia ANTES da via aérea: pressão direta → curativo compressivo → <b>torniquete</b> (anota o horário).", nota:"O X vem antes do A: exsanguinação externa é a morte evitável mais rápida."},
+    {fase:"A · Via aérea + controle cervical", diz:"“Estabilização cervical manual em linha. Abro a via aérea por JAW-THRUST; aspiro secreção/corpo estranho.”", faz:"Estabiliza a cervical, jaw-thrust (não hiperextende), inspeciona a cavidade oral; Guedel se inconsciente.", nota:"Respiração ruidosa = obstrução parcial → limpar/posicionar a via aérea."},
+    {fase:"B · Ventilação", diz:"“FR, expansibilidade e ausculta dos dois lados. O₂ alto fluxo; se inconsciente, Guedel + BVM.”", faz:"Avalia ventilação; procura pneumotórax/tórax instável; oferta O₂; ventila com BVM se preciso.", nota:"Achou timpanismo + MV abolido + instabilidade → pneumotórax hipertensivo (agulha, ver estação própria)."},
+    {fase:"C · Circulação + pele", diz:"“Pulsos central × periférico, PA, enchimento capilar. Pele ÚMIDA = hipovolêmico; SECA = neurogênico. 2 acessos calibrosos.”", faz:"Controla sangramentos, avalia perfusão, punciona 2 acessos, inicia reposição volêmica guiada.", nota:"A pele resolve o tipo de choque num toque — é ponto clássico de prova."},
+    {fase:"D · Neurológico", diz:"“Glasgow, pupilas (tamanho/simetria/reação) e função sensitivo-motora dos 4 membros.”", faz:"Aplica Glasgow; pupilas; procura déficit focal e nível sensitivo (lesão medular)."},
+    {fase:"E · Exposição + prevenir hipotermia", diz:"“Exponho de cabeça aos pés procurando lesões ocultas e cubro para evitar hipotermia.”", faz:"Exame completo, log-roll em bloco para dorso, aquece a vítima (tríade letal: hipotermia + acidose + coagulopatia)."},
+    {fase:"Empacotar e transportar", diz:"“Colar + prancha/maca scoop, rolamento em bloco com comando único, reavalio na prancha e transporto ao trauma de referência.”", faz:"Imobiliza em bloco, reavalia XABCDE, SAMPLA e passagem de caso ao serviço definitivo."}
+  ],
+  redflags:["Pular o X (hemorragia) para ir à via aérea","Hiperextender o pescoço no trauma (use jaw-thrust)","Não reconhecer choque neurogênico (pele SECA + bradicardia)","Esquecer a hipotermia — a tríade letal mata no hospital"],
+  checklist:["Cena + equipe + mecanismo","X: hemorragia exsanguinante (torniquete + hora)","A: via aérea + cervical (jaw-thrust)","B: ventilação + O₂","C: pele + pulsos + 2 acessos","D: Glasgow/pupilas/déficit","E: exposição + prevenir hipotermia","Imobiliza em bloco + transporte"],
+  pearl:"<b>O X vem antes do A.</b> Um torniquete a tempo salva mais que qualquer manobra depois. Pele diz o choque: úmida = hipovolêmico, seca = neurogênico."
+},
+{
+  id:"concussao",
+  n:"Caso 3 · ★",
+  titulo:"Possível concussão cerebral",
+  desc:"Trauma craniano. XABCDE primeiro, depois reconhecer e remover.",
+  fig:`<div class="fig"><div class="ladder"><span>1 · repouso relativo</span><span>2 · aeróbio leve</span><span>3 · específico s/ contato</span><span>4 · treino s/ contato*</span><span>5 · contato total*</span><span>6 · jogo</span></div><div class="fig-note"><b>≥24 h por degrau</b>, só progride assintomático (piora &gt;2 pts/0–10 ou &gt;1 h = volta um degrau). *passos 4–6 exigem liberação médica. <b>Na dúvida, remove — zero retorno no mesmo dia.</b></div></div>`,
+  cenario:"Após um choque de cabeça, o atleta levanta cambaleante, confuso e com olhar vago. Ele quer voltar a jogar. Conduza.",
+  passos:[
+    {fase:"Cena + XABCDE primeiro", diz:"“Cena segura. Antes da concussão, faço XABCDE — o que mata é via aérea, hemorragia e lesão cervical, não a concussão.”", faz:"Avaliação primária completa; concussão só depois de excluída ameaça à vida.", nota:"Erro comum: ir direto ao SCAT e esquecer o ABC/cervical."},
+    {fase:"A · proteger a coluna cervical", diz:"“Mantenho a cabeça alinhada. Dor cervical, parestesia ou déficit → imobilizo e uso jaw-thrust.”", faz:"Estabilização manual em linha; via aérea por jaw-thrust se necessário."},
+    {fase:"D · avaliação neurológica", diz:"“Glasgow, pupilas, déficit focal. Reconhecimento à beira do campo com Maddocks.”", faz:"Checa nível de consciência, pupilas, força; perguntas de Maddocks (orientação esportiva)."},
+    {fase:"Red flags → remoção imediata", diz:"“Sinais de alarme: rebaixamento, pupila anisócórica, convulsão, vômitos repetidos, cefaleia crescente, dor/parestesia cervical, déficit focal, agitação.”", faz:"Qualquer red flag → imobiliza e <b>encaminha ao hospital</b> (TC)."},
+    {fase:"Avaliar fora de campo", diz:"“Sem red flag, aplico o SCAT6 completo em ambiente calmo, longe do estímulo — sem pressa.”", faz:"Reconhecimento imediato (VOMS/Maddocks) → avaliação formal (SCAT6) fora de campo."},
+    {fase:"Regra de ouro — remover", diz:"“Na dúvida, tira de campo. Concussão suspeita ou confirmada: NÃO retorna no mesmo dia.”", faz:"“When in doubt, sit them out.” Zero retorno ao jogo no mesmo dia.", nota:"Segunda concussão precoce → síndrome do segundo impacto (rara, fatal)."},
+    {fase:"Retorno gradual (RTS)", diz:"“Escada de retorno em 6 passos, cada etapa ≥24 h e assintomático; volta ao estudo/trabalho antes do contato.”", faz:"Progressão em degraus; só avança sem sintomas."}
+  ],
+  redflags:["Glasgow <15 ou piorando","Pupila anisócórica / déficit focal","Convulsão, vômitos repetidos, cefaleia progressiva","Dor cervical, parestesia ou fraqueza em membros","Agitação / comportamento anormal crescente"],
+  checklist:["Cena + XABCDE (exclui ameaça à vida)","A: proteger cervical","D: Glasgow/pupilas/Maddocks","Red flags → hospital","SCAT6 fora de campo","Remover — sem retorno no mesmo dia","Escada de retorno assintomática"],
+  pearl:"<b>Regra de ouro:</b> na dúvida, remova. XABCDE vem antes do SCAT. <b>Zero retorno no mesmo dia.</b>"
+},
+{
+  id:"pneumotorax",
+  n:"Caso 4",
+  titulo:"Pneumotórax",
+  desc:"Trauma torácico. Problema de B — reconhecer o hipertensivo.",
+  cenario:"Após trauma torácico fechado, o atleta está com dispneia intensa e piorando, agitado e hipotenso. Conduza.",
+  passos:[
+    {fase:"X / A — antes do tórax", diz:"“Sem hemorragia catastrófica, via aérea pérvia com cervical protegida. Agora o B.”", faz:"Segue o XABCDE; o pneumotórax é um achado de B."},
+    {fase:"B · examinar o tórax", diz:"“No B: inspeciono, palpo, percuto e ausculto os dois lados.”", faz:"Inspeção (esforço, assimetria, ferida), palpação (<b>enfisema subcutâneo</b>, desvio de traqueia), percussão (<b>hipertimpanismo</b>), ausculta (murmúrio <b>abolido</b>).", nota:"Timpanismo + MV abolido + instabilidade = pense pneumotórax."},
+    {fase:"Reconhecer o HIPERTENSIVO (clínico!)", diz:"“Dispneia grave, hipotensão, turgência jugular, traqueia desviada para o lado oposto, timpanismo, MV abolido: pneumotórax hipertensivo. É clínico — não espero raio-X.”", faz:"Fecha o diagnóstico à beira do leito.", nota:"Esperar imagem no hipertensivo custa a vida — é o ponto que a banca quer."},
+    {fase:"Descompressão por agulha", diz:"“Jelco calibroso: 5º espaço intercostal na linha axilar anterior/média (ou 2º EIC linha hemiclavicular), por cima da costela.”", faz:"Punciona <b>na borda superior da costela</b> (feixe vasculonervoso passa por baixo).", nota:"ATLS atual privilegia o 5º EIC linha axilar anterior; o 2º EIC segue aceito."},
+    {fase:"Dreno torácico definitivo", diz:"“Depois de aliviar, dreno de tórax no 5º EIC, triângulo de segurança.”", faz:"Toracostomia em selo d'água no triângulo de segurança."},
+    {fase:"Ferida aspirativa (aberto)", diz:"“Ferida soprante: curativo de três pontas, valvulado; vigio conversão em hipertensivo.”", faz:"Curativo oclusivo em 3 lados; se sinais de tensão, abre/descomprime."},
+    {fase:"Suporte e transporte", diz:"“Oxigênio em alto fluxo, monitorização e transporte para serviço com cirurgia.”", faz:"O₂, monitor, acesso venoso, transporte prioritário."}
+  ],
+  redflags:["Hipotensão + turgência jugular + MV abolido → hipertensivo, descomprima JÁ","Desvio de traqueia é sinal TARDIO — não espere por ele","Ferida soprante sob curativo oclusivo total pode virar hipertensivo"],
+  checklist:["X / A / cervical","B: ver / palpar / percutir / auscultar","Reconhecer hipertensivo pela CLÍNICA","Descompressão por agulha (5º EIC LAA)","Dreno no triângulo de segurança","Ferida aberta → curativo de 3 pontas","O₂ + transporte"],
+  pearl:"<b>Hipertensivo é clínico e mata rápido:</b> a agulha vem <b>antes</b> da imagem."
+},
+{
+  id:"heatstroke",
+  n:"Caso 5 · ★",
+  titulo:"Golpe de calor (heat stroke)",
+  desc:"Colapso no calor + SNC alterado. Resfriar primeiro, transportar depois.",
+  fig:`<div class="fig"><div class="thermo"><svg viewBox="0 0 340 96" width="100%" style="max-width:360px" font-family="Inter,system-ui,sans-serif"><rect x="12" y="40" width="316" height="14" rx="7" fill="#f3ede2" stroke="#e0d3b3"/><line x1="70" y1="30" x2="70" y2="64" stroke="#c25646" stroke-width="2"/><text x="70" y="24" font-size="12" font-weight="700" fill="#c25646" text-anchor="middle">&gt;40°C</text><text x="70" y="78" font-size="9" fill="#78776e" text-anchor="middle">golpe de calor (retal)</text><line x1="210" y1="30" x2="210" y2="64" stroke="#4e8a6b" stroke-width="2"/><text x="210" y="24" font-size="12" font-weight="700" fill="#4e8a6b" text-anchor="middle">38,9°C</text><text x="210" y="78" font-size="9" fill="#78776e" text-anchor="middle">alvo em ≤30 min</text><line x1="256" y1="30" x2="256" y2="64" stroke="#2d4a6b" stroke-width="2"/><text x="256" y="24" font-size="12" font-weight="700" fill="#2d4a6b" text-anchor="middle">38,6°C</text><text x="256" y="78" font-size="9" fill="#78776e" text-anchor="middle">FREIO</text></svg></div><div class="fig-note"><b>Stay &amp; cool</b>: imersão em água gelada (2–15°C) ANTES de transportar → reduz mortalidade de <b>~50% para &lt;5%</b>. Temperatura sempre <b>RETAL</b>.</div></div>`,
+  cenario:"Corrida de rua, 34 °C. Um atleta cai nos últimos metros, confuso, agressivo e desorientado, pele quente. Conduza.",
+  passos:[
+    {fase:"Cena + reconhecimento", diz:"“Colapso no exercício em calor, com alteração do SNC — suspeito de golpe de calor por exercício. O campo é a emergência.”", faz:"Reconhece o quadro: exercício + calor + <b>disfunção neurológica</b> (confusão, agitação, convulsão, coma).", nota:"Golpe de calor por exercício (EHS) = T central >40 °C + alteração do SNC."},
+    {fase:"X · A · B", diz:"“Sem hemorragia catastrófica. Via aérea pérvia, ventilação adequada.”", faz:"Segue o XABCDE; protege via aérea (risco de rebaixamento/convulsão)."},
+    {fase:"C · Circulação", diz:"“Pulso, PA, monitor. Acesso venoso, mas o resfriamento não espera o transporte.”", faz:"Acesso IV, monitorização; hidratação conforme; atenção à hipotensão."},
+    {fase:"D · o marco: SNC alterado", diz:"“A alteração neurológica é o que define o golpe de calor — Glasgow, pupilas, convulsão.”", faz:"Avalia consciência; trata convulsão; a disfunção do SNC diferencia do simples esgotamento pelo calor."},
+    {fase:"E · Exposição + TEMPERATURA RETAL", diz:"“Exponho e meço a temperatura CENTRAL por via retal — axilar/timpânica não valem aqui.”", faz:"Confirma T <b>retal</b> >40 °C. Só a temperatura central guia a conduta.", nota:"Não usar antitérmico: não é febre hipotalâmica, é falha termorregulatória — não responde a dipirona/paracetamol."},
+    {fase:"“Stay and cool” — resfriar JÁ", diz:"“Diferente do trauma (scoop and run), aqui é stay and cool: resfrio completamente ANTES de transportar.”", faz:"<b>Imersão em água gelada</b> é o padrão-ouro (reduz mortalidade de ~50% para &lt;5%).", nota:"O campo vira a sala de emergência: resfriar no local salva mais que correr para o hospital."},
+    {fase:"Alvo e o FREIO", diz:"“Meta: baixar a retal para menos de 38,9 °C em 30 minutos. Paro o resfriamento ativo a 38,6 °C.”", faz:"Monitora a retal continuamente; <b>freia a 38,6 °C</b> para não causar reversão hipotérmica.", nota:"Esse “freio” a 38,6 °C é ponto clássico de prova."},
+    {fase:"Suporte e transporte", diz:"“Trato convulsão, vigio rabdomiólise/CIVD, e transporto já resfriado e monitorizado.”", faz:"Após controle térmico, encaminha; vigia complicações (rabdomiólise, lesão renal, hepática, coagulopatia)."}
+  ],
+  redflags:["Alteração do SNC no calor = heat stroke até prova em contrário","Medir só axilar/timpânica → subestima; use a RETAL","Transportar sem resfriar (“scoop and run”) é o erro grave","Antitérmico não funciona e pode piorar (hepatotoxicidade)"],
+  checklist:["Reconhece: exercício + calor + SNC alterado","XABCDE (via aérea no rebaixamento)","E: temperatura RETAL >40 °C","STAY AND COOL — imersão em água gelada","Alvo <38,9 °C em 30 min","FREIO do resfriamento a 38,6 °C","Suporte + vigiar rabdomiólise + transporte"],
+  pearl:"<b>Stay and cool, não scoop and run.</b> Retal >40 °C + SNC alterado → imersão gelada no local, alvo <38,9 °C/30 min, freio a 38,6 °C."
+},
+{
+  id:"afogamento",
+  n:"Caso 6",
+  titulo:"Afogamento",
+  desc:"Evento hipóxico → A-B-C (ventilar primeiro). Graus de Szpilman.",
+  cenario:"Prova de águas abertas. Um atleta é retirado da água inconsciente. Conduza — e classifique.",
+  passos:[
+    {fase:"Resgate seguro", diz:"“Resgato com segurança — não viro a segunda vítima. Retiro da água para superfície seca.”", faz:"Prioriza o próprio preparo/flutuador; remove a vítima da água antes de tratar."},
+    {fase:"É HIPÓXICO → A-B-C, não C-A-B", diz:"“No afogamento a causa é hipóxica: começo por VENTILAÇÃO, não por compressão.”", faz:"Inverte a ordem: ventilar primeiro.", nota:"Esse é o ponto que a banca adora — afogamento é o cenário que foge do C-A-B."},
+    {fase:"A · B — ventilações de resgate", diz:"“Abro via aérea e dou 2 (até 10) ventilações de resgate antes de qualquer compressão.”", faz:"2 a 10 ventilações iniciais; <b>não comprimir o abdome</b> (86% vomitam — risco de aspiração)."},
+    {fase:"C — se PCR, 30:2 + DEA", diz:"“Sem pulso: RCP 30:2. DEA com o tórax seco, nunca dentro da água.”", faz:"RCP 30:2; DEA após <b>secar o tórax</b>; epinefrina 1 mg IV/IO a cada 3–5 min; amiodarona 300→150 mg.", nota:"Não interromper a RCP >10 s procurando local seco."},
+    {fase:"Classificar por Szpilman (1–6)", diz:"“Classifico pela ausculta, PA e pulso: define o oxigênio e o destino.”", faz:"Ausculta separa graus 1–2; PA separa 3–4; pulso separa 5–6. (Tabela abaixo.)"},
+    {fase:"Quando iniciar / manter RCP", diz:"“Inicio RCP se submersão <1 h (ou desconhecida) sem rigidez, decomposição ou livores. Mantenho até T >34 °C e <37,5 °C.”", faz:"“Ninguém está morto até estar quente e morto.” Reaquece se hipotérmico associado."}
+  ],
+  extra:'<div class="rf" style="border-left-color:var(--blue);background:#eef2f6;border-color:#d7e0e8"><div class="lbl" style="color:var(--blue)">Graus de Szpilman — conduta</div>'
+    +'<table style="margin-top:4px"><thead><tr><th>Grau</th><th>Achado</th><th>Conduta</th></tr></thead><tbody>'
+    +'<tr><td><b>Resgate</b></td><td>Sem tosse/queixa</td><td>Dispensado (atenção a comorbidades)</td></tr>'
+    +'<tr><td><b>1</b></td><td>Tosse, ausculta normal</td><td>Observação, sem O₂</td></tr>'
+    +'<tr><td><b>2</b></td><td>Poucos estertores</td><td>Cateter nasal de O₂</td></tr>'
+    +'<tr><td><b>3</b></td><td>Estertores difusos, PA normal</td><td>Máscara O₂ 15 L/min (IOT+VM se SatO₂&lt;90%). Sem volume</td></tr>'
+    +'<tr><td><b>4</b></td><td>Estertores difusos + hipotensão</td><td>Máscara O₂ 15 L/min + volume IV</td></tr>'
+    +'<tr><td><b>5</b></td><td>Parada respiratória com pulso</td><td>TOT + VM / ventilação de resgate</td></tr>'
+    +'<tr><td><b>6</b></td><td>PCR</td><td>RCP 30:2 + DEA. Após sucesso, trate como Grau 4 e vigie 30 min</td></tr>'
+    +'</tbody></table><p style="font-size:12px;color:var(--soft);margin:6px 0 0">Ausculta separa 1–2 · PA separa 3–4 · pulso separa 5–6.</p></div>',
+  redflags:["Começar por compressão (C-A-B) → erro: é hipóxico, ventile primeiro","Comprimir o abdome para “tirar água” → 86% vomitam","Desfibrilar com a vítima molhada / na água","Liberar Grau 3–4 sem O₂ e observação"],
+  checklist:["Resgate seguro (não virar 2ª vítima)","A-B-C: 2–10 ventilações primeiro","Não comprimir abdome","PCR → 30:2 + DEA (tórax seco)","Classificar por Szpilman → O₂ conforme grau","RCP até T >34 °C; iniciar se submersão <1 h"],
+  pearl:"<b>Afogamento é hipóxico:</b> ventile primeiro (A-B-C). Szpilman guia o O₂; Grau 6 = RCP 30:2 + DEA e depois trate como Grau 4."
+},
+{
+  id:"hipotermia",
+  n:"Caso 7",
+  titulo:"Hipotermia / imersão em água gelada",
+  desc:"Manuseio ultra-suave. Miocárdio frio = irritável.",
+  cenario:"Atleta resgatado de água gelada, torporoso, sem tremores, pele fria. Conduza.",
+  passos:[
+    {fase:"Cena + manuseio ULTRA-SUAVE", diz:"“Retiro do frio, manuseio com extrema delicadeza — o miocárdio frio é irritável e pode fibrilar.”", faz:"Remove do ambiente frio, tira roupas molhadas, isola/aquece; evita movimentos bruscos.", nota:"Movimento brusco no coração hipotérmico → fibrilação ventricular."},
+    {fase:"Estadiar pela clínica", diz:"“35–32 °C: leve, com tremores. A 32 °C os tremores CESSAM — marco de gravidade. 28 °C: risco de FV. 24 °C: morte aparente.”", faz:"Reconhece o estágio; o fim dos tremores sinaliza falência metabólica."},
+    {fase:"X-A-B-C com pulso prolongado", diz:"“Checo pulso e respiração por ATÉ 1 minuto antes de decidir RCP — a bradicardia pode ser extrema.”", faz:"Avaliação primária; palpação de pulso central por até 60 s."},
+    {fase:"Se PCR — RCP + reaquecer", diz:"“RCP padrão + reaquecimento. Se muito frio, os choques e as drogas podem não responder até aquecer.”", faz:"RCP; reaquecimento ativo; em hipotermia grave, limitar repetição de choques/drogas até subir a temperatura (conforme protocolo)."},
+    {fase:"Reaquecer e não desistir", diz:"“Reaqueço 0,75–1,0 °C por hora e mantenho a RCP: ninguém está morto até estar quente e morto.”", faz:"Reaquecimento controlado; mantém suporte até T central adequada."}
+  ],
+  redflags:["Manuseio brusco → FV no miocárdio frio","Declarar óbito sem reaquecer (“quente e morto”)","Tremores que cessam = piora, não melhora","Reaquecimento rápido demais → colapso/arritmia"],
+  checklist:["Remover do frio + roupas molhadas + isolar","Manuseio ultra-suave","Estadiar (tremores cessam ~32 °C)","Pulso por até 1 min","PCR → RCP + reaquecer","Reaquecimento 0,75–1,0 °C/h"],
+  pearl:"<b>Miocárdio frio é irritável:</b> manuseio ultra-suave, pulso por até 1 min, reaquecer 0,75–1 °C/h. “Ninguém está morto até estar quente e morto.”"
+},
+{
+  id:"anafilaxia",
+  n:"Caso 8",
+  titulo:"Anafilaxia",
+  desc:"Adrenalina IM já — não é segunda linha.",
+  cenario:"Após picada de inseto em campo, o atleta apresenta urticária, edema de lábios, chiado e começa a ficar hipotenso. Conduza.",
+  passos:[
+    {fase:"Reconhecer rápido", diz:"“Início súbito após exposição, com pele/mucosa + respiratório + cardiovascular: é anafilaxia.”", faz:"Reconhece por ≥2 sistemas acometidos (pele, respiratório, CV, GI) ou hipotensão após alérgeno.", nota:"Não esperar “fechar critério” se o quadro é evidente — tempo é vida."},
+    {fase:"ADRENALINA IM — agora", diz:"“Adrenalina intramuscular, 0,3–0,5 mg (1:1000), no vasto lateral da coxa. Repito em 5–15 min se preciso.”", faz:"<b>Adrenalina IM é a 1ª linha</b>, imediata. Vasto lateral da coxa.", nota:"Corticoide e anti-histamínico NÃO substituem a adrenalina — são adjuvantes."},
+    {fase:"A · via aérea", diz:"“Vigio edema de glote e estridor — via aérea pode fechar rápido; preparo via aérea avançada.”", faz:"Avalia edema/rouquidão/estridor; O₂ alto fluxo; antecipa via aérea difícil."},
+    {fase:"B · ventilação", diz:"“Broncoespasmo: O₂ e beta-2 inalatório como adjuvante.”", faz:"Broncodilatador inalatório se sibilância."},
+    {fase:"C · circulação + POSIÇÃO", diz:"“Deito com as pernas elevadas — nunca sento nem levanto. Acesso venoso e volume se hipotenso.”", faz:"Decúbito com MMII elevados; soro IV em bolus na hipotensão.", nota:"Sentar/levantar o anafilático pode causar morte por “coração vazio” (empty ventricle)."},
+    {fase:"Observar recidiva", diz:"“Adjuvantes (anti-H1, corticoide) e observação prolongada pela reação bifásica.”", faz:"Monitora; alerta para retorno dos sintomas horas depois; encaminha."}
+  ],
+  redflags:["Trocar adrenalina por corticoide/anti-histamínico (atraso letal)","Sentar ou levantar o paciente hipotenso","Alta precoce → reação bifásica","Adrenalina IV em bolus fora de parada (arritmia) — a via é IM"],
+  checklist:["Reconhecer (≥2 sistemas / hipotensão)","ADRENALINA IM 0,3–0,5 mg coxa (repete 5–15 min)","A: via aérea + O₂","B: beta-2 se broncoespasmo","C: deitar + pernas elevadas + volume","Adjuvantes + observar reação bifásica"],
+  pearl:"<b>Adrenalina IM é a 1ª linha</b>, 0,3–0,5 mg na coxa. Deite com pernas elevadas — nunca sente. Corticoide não salva anafilaxia."
+},
+{
+  id:"convulsao",
+  n:"Caso 9",
+  titulo:"Crise convulsiva",
+  desc:"Proteger, cronometrar, e caçar a causa no atleta.",
+  cenario:"Atleta cai em convulsão tônico-clônica à beira do campo. Conduza — e pense na causa.",
+  passos:[
+    {fase:"Proteger — não conter", diz:"“Protejo a cabeça e afasto objetos. NÃO contenho os movimentos nem coloco nada na boca.”", faz:"Protege de trauma; nada na cavidade oral; cronometra o início.", nota:"Meter objeto na boca quebra dente/obstrui — proibido."},
+    {fase:"Cronometrar", diz:"“Marco o tempo: acima de 5 minutos é estado de mal epiléptico.”", faz:"Mede a duração da crise."},
+    {fase:"Pós-crise: A-B-C", diz:"“Cessou: lateralizo, abro via aérea, ofereço O₂ e avalio no XABCDE.”", faz:"Posição lateral, aspira secreção, O₂; reavalia consciência."},
+    {fase:"Estado de mal → benzodiazepínico", diz:"“>5 min ou crises subentrantes: midazolam IM/intranasal (ou diazepam), conforme protocolo.”", faz:"Benzodiazepínico como 1ª droga do estado de mal."},
+    {fase:"Caçar a causa no atleta", diz:"“No esporte, descarto glicemia baixa, hiponatremia por hiper-hidratação, golpe de calor, concussão — e o principal: parada cardíaca súbita com movimentos anóxicos.”", faz:"Glicemia capilar; considera hipoNa, hipertermia, TCE; <b>sempre checar pulso</b> — colapso súbito pode ser PCR, não epilepsia.", nota:"Movimento tipo convulsão no colapso do atleta pode ser PCS (protocolo FIFA) — na dúvida, cheque o pulso e trate como parada."}
+  ],
+  redflags:["Colapso “convulsivo” súbito = pode ser PCR → cheque o pulso","Conter o paciente / objeto na boca","Não medir glicemia no pós-ictal","Crise >5 min sem benzodiazepínico"],
+  checklist:["Proteger (sem conter, nada na boca)","Cronometrar (>5 min = estado de mal)","Pós-crise: lateralizar + via aérea + O₂","Estado de mal → benzodiazepínico","Glicemia + causas (hipoNa, calor, TCE)","Checar pulso — descartar PCR"],
+  pearl:"<b>No atleta, convulsão súbita pode ser parada cardíaca.</b> Proteja sem conter, cronometre (>5 min = benzodiazepínico) e sempre cheque o pulso."
+},
+{
+  id:"fratura",
+  n:"Caso 10",
+  titulo:"Fratura exposta / luxação",
+  desc:"Não se distrair com o óbvio — XABCDE primeiro. Neurovascular.",
+  cenario:"Após entrada dura, o atleta tem deformidade grosseira da perna com osso exposto e sangramento. Conduza.",
+  passos:[
+    {fase:"XABCDE antes do óbvio", diz:"“A deformidade chama atenção, mas faço o XABCDE primeiro — o que mata não é a fratura.”", faz:"Avaliação primária completa antes de tratar o membro.", nota:"“Distração da lesão óbvia” é armadilha clássica — não pule o ABC."},
+    {fase:"X · controlar hemorragia", diz:"“Controlo o sangramento: pressão direta, curativo compressivo, torniquete se exsanguinante.”", faz:"Hemostasia é prioridade (o X do XABCDE)."},
+    {fase:"Avaliação neurovascular DISTAL", diz:"“Checo pulso, perfusão, sensibilidade e motricidade distais — antes e depois de qualquer manobra.”", faz:"Documenta o estado neurovascular pré e pós imobilização/redução.", nota:"Pé frio/sem pulso = urgência — o membro está em risco."},
+    {fase:"Ferida e imobilização", diz:"“Cubro com curativo estéril, não reintroduzo o osso, alinho com tração leve e imobilizo incluindo as articulações acima e abaixo.”", faz:"Curativo estéril (úmido); não recoloca fragmento; imobiliza; analgesia."},
+    {fase:"Luxação", diz:"“Luxação: imobilizo como encontrei; só reduzo se houver comprometimento vascular e eu for treinado, reavaliando o neurovascular.”", faz:"Imobiliza na posição; redução apenas com indicação e competência."},
+    {fase:"Exposto: profilaxia + transporte", diz:"“Fratura exposta: antibiótico precoce e profilaxia antitetânica; transporte para avaliação cirúrgica.”", faz:"ATB + antitetânica; encaminha."}
+  ],
+  redflags:["Tratar a fratura e pular o XABCDE","Não checar pulso/sensibilidade distais","Reintroduzir o osso exposto na ferida","Membro sem pulso / pálido e frio → isquemia, urgência"],
+  checklist:["XABCDE primeiro","X: controlar hemorragia","Neurovascular distal (antes e depois)","Curativo estéril, não reintroduzir","Alinhar + imobilizar (articulação acima/abaixo)","Exposto → ATB + antitetânica + transporte"],
+  pearl:"<b>Não se distraia com o óbvio:</b> XABCDE antes do osso. Avalie o <b>neurovascular distal</b> antes e depois; exposto = ATB + antitetânica."
+},
+{
+  id:"medular",
+  n:"Caso 11",
+  titulo:"Lesão medular / imobilização cervical",
+  desc:"Restrição de movimento espinhal. Choque neurogênico.",
+  cenario:"Mergulho em piscina rasa; o atleta flutua consciente mas não move as pernas. Conduza a imobilização.",
+  passos:[
+    {fase:"Suspeita pelo mecanismo", diz:"“Mecanismo de alto risco — restrição de movimento espinhal desde já.”", faz:"Reconhece mecanismo (mergulho, queda, impacto axial); inicia restrição de movimento."},
+    {fase:"Estabilização manual em linha", diz:"“Mantenho a cabeça alinhada em posição neutra com estabilização manual, sem tração.”", faz:"Alinhamento manual em linha; mantém até imobilização definitiva."},
+    {fase:"A · via aérea com alinhamento", diz:"“Abro a via aérea por JAW-THRUST, preservando o alinhamento cervical.”", faz:"Jaw-thrust (não hiperextende); aspira se necessário."},
+    {fase:"Imobilização definitiva", diz:"“Colar cervical de tamanho correto + prancha/maca scoop + coxins laterais e fixação da cabeça.”", faz:"Colar + dispositivo rígido + head blocks + tirantes; movimenta em bloco (rolamento em monobloco)."},
+    {fase:"Avaliar déficit + choque neurogênico", diz:"“Avalio força e sensibilidade. Pele SECA + bradicardia + hipotensão = choque neurogênico.”", faz:"Exame neurológico; reconhece choque neurogênico (vasodilatação + bradicardia).", nota:"Pele seca/quente + bradicardia diferencia do choque hipovolêmico (pele úmida + taquicardia)."},
+    {fase:"Critério para liberar (se aplicável)", diz:"“Só descarto imobilização se: alerta, sem intoxicação, sem dor na linha média, sem déficit e sem lesão distratora.”", faz:"Aplica regra tipo NEXUS antes de liberar a coluna; na dúvida, mantém."}
+  ],
+  redflags:["Hiperextender o pescoço para abrir via aérea","Sentar/mobilizar sem imobilização em bloco","Confundir choque neurogênico (pele seca) com hipovolêmico","Liberar coluna com dor na linha média ou déficit"],
+  checklist:["Suspeita pelo mecanismo → restrição de movimento","Estabilização manual em linha (neutra)","A: jaw-thrust preservando alinhamento","Colar + prancha + head blocks (bloco)","Déficit + choque neurogênico (pele seca)","Critério NEXUS antes de liberar"],
+  pearl:"<b>Estabilização em linha + jaw-thrust</b> e mobilização em bloco. Choque neurogênico = pele <b>seca</b> + bradicardia + hipotensão."
+},
+/* ---------- REFERÊNCIAS ---------- */
+{
+  id:"dea",
+  n:"🔌 Referência",
+  titulo:"Desfibrilação — DEA & manual",
+  desc:"Ritmos chocáveis, joules, escalonar ou não, configuração.",
+  ref:true,
+  html:`
+    <div class="refblk">
+      <h3>Quais ritmos são chocáveis?</h3>
+      <table>
+        <thead><tr><th>Chocável — desfibrilar</th><th>NÃO chocável — só RCP + droga</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="tag2 ok">choca</span> <b>Fibrilação ventricular (FV)</b><br><span class="tag2 ok">choca</span> <b>TV sem pulso</b></td>
+            <td><span class="tag2 no">não</span> <b>Assistolia</b><br><span class="tag2 no">não</span> <b>AESP</b> (atividade elétrica sem pulso)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Regra:</b> só se desfibrila <b>FV</b> e <b>TV sem pulso</b>. Assistolia e AESP → RCP + adrenalina + tratar a causa (5H/5T); <u>nunca</u> chocar assistolia.</p>
+
+      <h3>DEA (desfibrilador automático externo)</h3>
+      <ul>
+        <li><b>Ele decide o choque</b> — analisa o ritmo e só carrega se for chocável. Você <b>não configura joules</b>: é bifásico com energia pré-programada. Siga os comandos de voz.</li>
+        <li><b>Sequência:</b> ligar → colar as pás (tórax seco) → afastar todos na análise → “choque indicado” → afastar e apertar → <b>RCP imediata por 2 min</b> → reanalisa.</li>
+        <li><b>Pás:</b> anterolateral (infraclavicular direita + linha axilar anterior esquerda). Afaste ~8 cm de marca-passo/CDI implantado.</li>
+        <li><b>Criança &lt;8 anos / &lt;25 kg:</b> pás pediátricas ou atenuador (reduz a carga). Sem atenuador, use o adulto.</li>
+        <li><b>Ambiente molhado (afogamento):</b> tire da água, <b>seque o tórax</b>, nunca desfibrile na água; não pare a RCP &gt;10 s procurando local seco.</li>
+      </ul>
+
+      <h3>Desfibrilador MANUAL — preciso subir os joules?</h3>
+      <table>
+        <thead><tr><th>Aparelho</th><th>1ª carga</th><th>Cargas seguintes</th></tr></thead>
+        <tbody>
+          <tr><td><b>Bifásico</b> (atual)</td><td>120–200 J (conforme o fabricante; na dúvida, use o <b>máximo</b>)</td><td><b>Igual ou maior</b> — pode escalonar até o máximo se refratário</td></tr>
+          <tr><td><b>Monofásico</b> (antigo)</td><td>360 J</td><td>360 J (sempre o máximo)</td></tr>
+        </tbody>
+      </table>
+      <p><b>Escalonar (subir) os joules?</b> No <b>bifásico</b>: a orientação é “igual ou maior” — se a primeira descarga não reverteu, <b>subir para o máximo é razoável</b>. Não se fica aumentando à toa: FV refratária = máxima energia + adrenalina + amiodarona + procurar causa. No <b>monofásico</b> já se usa 360 J desde a 1ª — não há o que escalonar.</p>
+
+      <h3>Desfibrilação × cardioversão (não confundir)</h3>
+      <ul>
+        <li><b>Desfibrilação</b> — FV / TV <u>sem pulso</u>: alta energia, modo <b>NÃO sincronizado</b> (não há QRS para sincronizar).</li>
+        <li><b>Cardioversão sincronizada</b> — taquiarritmia <u>com pulso</u>, mas instável: energia menor, <b>sincronizada</b> com o QRS. (Não é o cenário da PCR.)</li>
+        <li>Em FV, se apertar “sincronizar” o aparelho não dispara (não acha QRS) → deixe em <b>não sincronizado</b>.</li>
+      </ul>
+      <div class="pearl"><b>Frase de prova.</b> “Choco FV e TV sem pulso; assistolia e AESP não. DEA decide sozinho; no manual bifásico uso 120–200 J (máximo na dúvida) e posso escalonar; monofásico é 360 J fixo.”</div>
+    </div>
+  `
+},
+{
+  id:"decorar",
+  n:"🧠 Referência",
+  titulo:"Para decorar",
+  desc:"Os números e mnemônicos que têm que sair na hora.",
+  ref:true,
+  html:`
+    <div class="refblk">
+      <div class="decor"><div class="dh">A sequência</div><div class="big">X · A · B · C · D · E</div><p>Hemorragia catastrófica → Vias aéreas + cervical → Ventilação → Circulação → Neurológico → Exposição. <b>O X vem antes do A.</b></p></div>
+
+      <div class="decor"><div class="dh">Pele no C</div><div class="big">Úmida = hipovolêmico · Seca = neurogênico</div><p>Diaforética/pegajosa → choque hipovolêmico. Seca → choque neurogênico (lesão médulo-espinhal).</p></div>
+
+      <div class="decor"><div class="dh">Fases da PCR (relógio)</div><div class="big">0–4 elétrica · 4–10 circulatória · 10–20 metabólica</div><p>0–4 min → choque (DEA). 4–10 min → RCP antes do choque. 10–20 min → RCP + SAV.</p></div>
+
+      <div class="decor"><div class="dh">RCP de qualidade</div><div class="big">30:2 · 100–120/min · 5–6 cm</div><p>Retorno total, interrupções &lt;10 s, reveza a cada 2 min. 100/min ≈ <em>Stayin' Alive</em>; 120/min ≈ <em>Marcha Imperial</em>.</p></div>
+
+      <div class="decor"><div class="dh">Pulso sem ventilação</div><div class="big">1 ventilação a cada 6 s</div><p>Checa o pulso a cada 1 minuto.</p></div>
+
+      <div class="decor"><div class="dh">Ritmos</div><div class="big">Choca: FV + TV sem pulso · Não: assistolia + AESP</div><p>Chocável → desfibrila. Não chocável → RCP + adrenalina 1 mg a cada 3–5 min.</p></div>
+
+      <div class="decor"><div class="dh">Joules</div><div class="big">Bifásico 120–200 (máx na dúvida) · Monofásico 360</div><p>Bifásico: subsequentes iguais ou maiores (pode escalonar). Amiodarona 300 → 150 mg no chocável refratário.</p></div>
+
+      <div class="decor"><div class="dh">Concussão</div><div class="big">Na dúvida, remove · Zero retorno no mesmo dia</div><p>XABCDE antes do SCAT6. Escada de retorno em 6 passos, ≥24 h por etapa, assintomático.</p></div>
+
+      <div class="decor"><div class="dh">Pneumotórax hipertensivo</div><div class="big">Clínico → agulha 5º EIC linha axilar anterior</div><p>Não espere raio-X. Desvio de traqueia é sinal tardio. Depois, dreno no triângulo de segurança.</p></div>
+
+      <div class="decor"><div class="dh">Bandeira vermelha do atleta</div><div class="big">Colapso sem contato = Parada Cardíaca Súbita</div><p>Protocolo FIFA. Não confundir com convulsão. Gasping é RCP.</p></div>
+    </div>
+  `
+}
+];
+
+var cur=null, revealed=0, ensaio=true;
+var sim=false, simSet=null, simRunning=false, simTimer=null, simSecs=0;
+function stopSim(){ if(simTimer){clearInterval(simTimer);simTimer=null;} }
+function fmt(s){ var m=Math.floor(s/60), r=s%60; return (m<10?"0":"")+m+":"+(r<10?"0":"")+r; }
+var casesEl=document.getElementById("cases"), stageEl=document.getElementById("stage");
+
+function renderCases(){
+  casesEl.innerHTML="";
+  CASES.forEach(function(c){
+    var b=document.createElement("button");
+    b.className="case-btn"+(c.ref?" ref":"")+(cur&&cur.id===c.id?" on":"");
+    b.innerHTML='<div class="cb-n">'+c.n+'</div><div class="cb-t">'+c.titulo+'</div><div class="cb-d">'+c.desc+'</div>';
+    b.onclick=function(){ selCase(c); };
+    casesEl.appendChild(b);
+  });
+}
+function selCase(c){ cur=c; ensaio=true; revealed=1; sim=false; stopSim(); renderCases(); renderStage(); window.scrollTo({top:0,behavior:"smooth"}); }
+
+function stepHTML(p,i){
+  var h='<div class="step"><div class="step-head"><div class="step-num">'+(i+1)+'</div><div class="step-fase">'+p.fase+'</div></div><div class="step-body">';
+  if(p.diz) h+='<div class="line diz"><span class="ic">🗣</span><span class="tx"><b>Diga:</b> '+p.diz+'</span></div>';
+  if(p.faz) h+='<div class="line"><span class="ic">✋</span><span class="tx"><b>Faça:</b> '+p.faz+'</span></div>';
+  if(p.nota) h+='<div class="line nota"><span class="ic">💡</span><span class="tx">'+p.nota+'</span></div>';
+  h+='</div></div>';
+  return h;
+}
+function renderStage(){
+  if(!cur){ stageEl.innerHTML=""; return; }
+  if(cur.ref){ stopSim(); stageEl.innerHTML=cur.html; return; }
+  if(sim){ renderSim(); return; }
+  var total=cur.passos.length;
+  var show = ensaio ? Math.min(revealed,total) : total;
+  var h='<div class="scen"><div class="lbl">Cenário da estação</div><p>'+cur.cenario+'</p></div>';
+  if(cur.fig) h+=cur.fig;
+  h+='<div class="toolbar">';
+  h+='<button class="btn '+(ensaio?"primary":"")+'" id="b-ensaio">▸ Modo ensaio</button>';
+  h+='<button class="btn '+(ensaio?"":"primary")+'" id="b-tudo">▤ Ver tudo</button>';
+  h+='<button class="btn" id="b-sim">⏱ Simular estação</button>';
+  h+='<span class="prog">'+show+' / '+total+' passos</span>';
+  h+='</div>';
+  for(var i=0;i<show;i++) h+=stepHTML(cur.passos[i],i);
+  if(ensaio && revealed<total){
+    h+='<div class="toolbar"><button class="btn primary" id="b-next">Próximo passo →</button>';
+    h+='<button class="btn" id="b-all">revelar todos</button></div>';
+  }
+  if(!ensaio || revealed>=total){
+    if(cur.extra) h+=cur.extra;
+    if(cur.redflags){ h+='<div class="rf"><div class="lbl">⚠ Red flags — ação imediata</div><ul>';
+      cur.redflags.forEach(function(r){h+='<li>'+r+'</li>';}); h+='</ul></div>'; }
+    h+='<div class="check"><div class="lbl">Checklist da estação</div><ol>';
+    cur.checklist.forEach(function(x){h+='<li>'+x+'</li>';}); h+='</ol>';
+    if(cur.pearl) h+='<div class="pearl"><b>Pérola.</b> '+cur.pearl+'</div>';
+    h+='</div>';
+  }
+  stageEl.innerHTML=h;
+  var be=document.getElementById("b-ensaio"), bt=document.getElementById("b-tudo"),
+      bn=document.getElementById("b-next"), ba=document.getElementById("b-all"), bs=document.getElementById("b-sim");
+  if(be) be.onclick=function(){ ensaio=true; if(revealed<1)revealed=1; renderStage(); };
+  if(bt) bt.onclick=function(){ ensaio=false; renderStage(); };
+  if(bs) bs.onclick=function(){ startSim(); };
+  if(bn) bn.onclick=function(){ revealed=Math.min(revealed+1,total); renderStage();
+    var steps=stageEl.querySelectorAll(".step"); if(steps.length) steps[steps.length-1].scrollIntoView({behavior:"smooth",block:"center"}); };
+  if(ba) ba.onclick=function(){ revealed=total; renderStage(); };
+}
+function startSim(){ sim=true; simRunning=true; simSecs=0; simSet=new Set();
+  stopSim(); simTimer=setInterval(function(){ simSecs++; var c=document.getElementById("clk"); if(c)c.textContent=fmt(simSecs); },1000);
+  renderStage(); window.scrollTo({top:0,behavior:"smooth"}); }
+function renderSim(){
+  var total=cur.checklist.length, done=simSet.size, pct=Math.round(100*done/total);
+  var h='<div class="scen"><div class="lbl">Simulação · '+cur.titulo+'</div><p>'+cur.cenario+'</p></div>';
+  if(cur.fig) h+=cur.fig;
+  h+='<div class="sim-bar"><div><div class="slbl">tempo</div><div class="sim-clock" id="clk">'+fmt(simSecs)+'</div></div>';
+  if(simRunning){
+    h+='<div style="font-size:12px;opacity:.85;max-width:320px;line-height:1.45">Faça e <b>verbalize</b> a estação de memória, na ordem. Toque em cada item ao executá-lo — <b>sem olhar os passos</b>.</div>';
+    h+='<button class="btn primary" id="b-fim">Encerrar &amp; pontuar</button></div>';
+    h+='<ul class="sim-check">';
+    cur.checklist.forEach(function(x,i){ var on=simSet.has(i);
+      h+='<li class="'+(on?"done":"")+'" data-i="'+i+'"><span class="bx">'+(on?"✓":"")+'</span><span>'+x+'</span></li>'; });
+    h+='</ul>';
+    h+='<div class="toolbar"><button class="btn" id="b-cancel">← sair da simulação</button></div>';
+  } else {
+    h+='<div class="slbl" style="opacity:.85">estação concluída</div><button class="btn primary" id="b-again">↻ refazer</button></div>';
+    var msg = pct>=80?"Pronto para a banca.":pct>=50?"Quase lá — repita até automatizar.":"Refaça: a ordem é o que pontua.";
+    h+='<div class="sim-score"><div class="slbl" style="color:#78776e">Sua pontuação</div><div class="pct">'+pct+'%</div>'+
+       '<p style="margin:4px 0 0;font-size:13px;color:var(--body-card)"><b>'+done+'/'+total+'</b> itens em <b>'+fmt(simSecs)+'</b>. '+msg+'</p></div>';
+    h+='<div class="check"><div class="lbl">Gabarito — checklist da estação</div><ol>';
+    cur.checklist.forEach(function(x,i){ h+='<li style="'+(simSet.has(i)?"":"color:#c25646")+'">'+x+(simSet.has(i)?"":" — <em>faltou</em>")+'</li>'; }); h+='</ol>';
+    if(cur.redflags){ h+='<div class="rf"><div class="lbl">⚠ Red flags</div><ul>'; cur.redflags.forEach(function(r){h+='<li>'+r+'</li>';}); h+='</ul></div>'; }
+    if(cur.pearl) h+='<div class="pearl"><b>Pérola.</b> '+cur.pearl+'</div>';
+    h+='</div><div class="toolbar"><button class="btn" id="b-cancel">← voltar ao roteiro</button></div>';
+  }
+  stageEl.innerHTML=h;
+  var items=stageEl.querySelectorAll(".sim-check li");
+  items.forEach(function(li){ li.onclick=function(){ var i=+li.dataset.i; if(simSet.has(i))simSet.delete(i); else simSet.add(i);
+    li.classList.toggle("done"); li.querySelector(".bx").textContent=simSet.has(i)?"✓":""; }; });
+  var bf=document.getElementById("b-fim"); if(bf) bf.onclick=function(){ simRunning=false; stopSim(); renderStage(); window.scrollTo({top:0,behavior:"smooth"}); };
+  var bc=document.getElementById("b-cancel"); if(bc) bc.onclick=function(){ sim=false; simRunning=false; stopSim(); renderStage(); };
+  var bg=document.getElementById("b-again"); if(bg) bg.onclick=function(){ startSim(); };
+}
+renderCases();
+</script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch");if(!nav)return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body>
+</html>

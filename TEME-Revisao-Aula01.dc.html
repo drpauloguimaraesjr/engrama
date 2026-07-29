@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.6in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:6px 0 4px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e">Revisão TEME · Curso Franz (SBME) enriquecido · Aula 1 de 10</div>
+    <div style="height:2px;background:#1a1a18;margin:14px 0 16px;width:100%"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-weight:600;font-size:38px;line-height:1.05;letter-spacing:-.02em;margin:0;color:#1a1a18">Fundamentos clínicos e fisiológicos</h1>
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:#57564e;margin:8px 0 0;line-height:1.3">Da homeostase à morte súbita — revisão densa, cruzada com o curso completo</p>
+    <p style="font-family:'Inter',sans-serif;font-size:12.5px;line-height:1.55;color:#57564e;margin:12px 0 0;max-width:52em">Condensado das anotações da Aula 1 do Dr. Franz, verificado e corrigido onde necessário contra McArdle, Ellestad, Wasserman e Brukner &amp; Khan — as mesmas fontes do curso completo (M1–M4). Onde o material do Franz diverge do que já verificamos, a divergência está marcada.</p>
+    <div style="display:flex;gap:10px;margin:14px 0 0;flex-wrap:wrap">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#c75146;background:#f8f1f0;border:1px solid #ecdcd9;padding:4px 9px">1 correção nesta aula</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#78776e;background:#f8f6f2;border:1px solid #e2ded4;padding:4px 9px">Ver M1–M4 do curso completo</div>
+    </div>
+  </section>
+
+  <!-- ============ 1. FUNDAMENTOS ============ -->
+  <section id="s1" style="margin-top:22px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">01 · Homeostase, dose-resposta e as 3 categorias</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Estímulo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Resposta celular</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Desfecho</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Insuficiente</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Sem demanda adaptativa</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Desadaptação, atrofia</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8;font-weight:600;color:#5b7553">Adequado (eustress)</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Lesão sub-lesional → supercompensação</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Hipertrofia, ganho funcional</td></tr>
+        <tr><td style="padding:5px 8px;font-weight:600;color:#c75146">Excessivo (distress)</td><td style="padding:5px 8px">Lesão supera capacidade de reparo</td><td style="padding:5px 8px">Fibrose, perda de função</td></tr>
+      </tbody>
+    </table>
+    <div style="background:#f8f6f2;border-left:2.5px solid #b58a12;padding:7px 10px;font-family:'Inter',sans-serif;font-size:11.5px;color:#3a392f;margin:0 0 10px"><strong style="font-weight:600">Ponto de prova:</strong> a <strong style="font-weight:600">magnitude</strong> do estímulo — não o tipo — decide eustress × distress. Dose-resposta é o eixo de todo raciocínio de prescrição.</div>
+
+    <table style="width:100%;border-collapse:collapse;margin:0 0 6px;font-family:'Inter',sans-serif;font-size:11.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Atributo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Atividade física</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Exercício</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Esporte</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Planejamento</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Espontâneo</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Estruturado</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Estruturado + competitivo</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Risco</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Muito baixo</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Baixo, controlado</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Aumentado (aceito)</td></tr>
+        <tr><td style="padding:5px 8px;font-weight:600">Lugar clínico</td><td style="padding:5px 8px">Política pública</td><td style="padding:5px 8px">Conduta terapêutica (HAS, DM2, obesidade)</td><td style="padding:5px 8px">Risco-benefício individual</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic;margin:0 0 4px">Mantra: atividade física é política pública; exercício é conduta terapêutica; esporte não é saúde — o risco supera o benefício.</div>
+  </section>
+
+  <!-- ============ 2. RESPOSTA CV ============ -->
+  <section id="s2" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">02 · Resposta cardiovascular e o risco da parada abrupta</div>
+    <div style="font-family:'JetBrains Mono',monospace;background:#f8f6f2;border:1px solid #e2ded4;padding:7px 10px;font-size:12px;color:#1a1a18;text-align:center;margin:0 0 8px">Q̇ = FC × VS &nbsp;·&nbsp; V̇O₂ = FC × VS × C(a−v̄)O₂</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11.5px">
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600;width:34%">Q̇ repouso</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">5–5,6 L/min · predomínio vagal, FC 60–100</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Q̇ esforço máximo</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">~25 L/min (~5×)</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Q̇ atleta de elite</td><td style="padding:4px 8px">30–35 L/min — maior volume sistólico</td></tr>
+      </tbody>
+    </table>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 8px">
+      <div style="background:#fdfcf9;border:1px solid #e2ded4;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b7553;margin-bottom:5px">Retorno venoso — 4 bombas</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">Plantar · muscular (sóleo/gastrocnêmio) · respiratória (Δ pressão intratorácica) · vasodilatação muscular.</div>
+      </div>
+      <div style="background:#f8f1f0;border:1px solid #ecdcd9;padding:8px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#c75146;margin-bottom:5px">Cascata da parada abrupta</div>
+        <div style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">Cessa bomba muscular → ↓retorno venoso → ↓Q̇ → ↓perfusão coronária → isquemia → arritmia (FV/TV).</div>
+      </div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic;margin:0 0 4px">Mantra: cooldown gradual interrompe a cascata — crítico em hipertensos com bloqueador de canal de cálcio + betabloqueador. No teste ergométrico, o risco de isquemia é máximo no fim do esforço.</div>
+  </section>
+
+  <!-- ============ 3. FARMACOLOGIA DA OBESIDADE ============ -->
+  <section id="s3" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">03 · Farmacologia da obesidade — 4 gerações</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Geração</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Exemplo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Mecanismo</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Ponto de atenção</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Anorexígeno</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Mazindol, femproporex</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Modula apetite (anfetamínico)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">↑FC, ↑PA, humor, sono</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Sacietógeno</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Sibutramina</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Inibe recaptação de aminas</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Menor efeito CV que anfetamínico</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Desabsortivo</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Orlistat</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Inibe absorção de lipídios</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Escape fecal</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;font-weight:600">Agonista GLP-1</td><td style="padding:4px 8px">Tirzepatida e análogos</td><td style="padding:4px 8px">Saciedade + esvaziamento lento</td><td style="padding:4px 8px">Náusea; humor/ideação suicida</td></tr>
+      </tbody>
+    </table>
+    <div style="background:#f8f6f2;border-left:2.5px solid #b58a12;padding:7px 10px;font-family:'Inter',sans-serif;font-size:11.5px;color:#3a392f;margin:0 0 6px"><strong style="font-weight:600">Número que cai:</strong> com GLP-1, <strong style="font-weight:600">19,34%</strong> do peso perdido é <strong style="font-weight:600">massa magra</strong> — não só gordura. Obesidade sarcopênica = menos estabilidade articular. "Monjaro babies": trânsito alterado reduz biodisponibilidade do anticoncepcional oral.</div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Mantra: enquanto se vê gordura como doença, veja músculo como saúde.</div>
+  </section>
+
+  <!-- ============ 4. MORTE SÚBITA — com correção ============ -->
+  <section id="s4" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">04 · Morte súbita no atleta</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Faixa etária</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Causa principal</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Substrato</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">&lt; 35 anos</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Cardiomiopatia hipertrófica (~36%)</td><td style="padding:5px 8px;border-bottom:1px solid #e6e2d8">Desarranjo de miócitos — ver correção abaixo</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:5px 8px;font-weight:600">≥ 35 anos</td><td style="padding:5px 8px">Doença arterial coronariana</td><td style="padding:5px 8px">Aterosclerose, isquemia sob demanda</td></tr>
+      </tbody>
+    </table>
+
+    <div style="margin:0 0 10px;background:#fff8ec;border:1.5px solid #e8c468;border-left:4px solid #b58a12;padding:10px 12px;break-inside:avoid">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#8f6d0e;margin-bottom:6px">⚠ Correção · o Franz simplifica demais aqui</div>
+      <p style="font-family:'Inter',sans-serif;font-size:11.5px;line-height:1.5;color:#3a392f;margin:0 0 6px">A anotação do Franz usa <strong style="font-weight:600">um único corte</strong>: "normal 7–13 mm, patológico &gt; 13 mm". Isso <strong style="font-weight:600">apaga a zona cinzenta</strong> — justamente o ponto mais cobrado em prova sobre coração de atleta × HCM.</p>
+      <table style="width:100%;border-collapse:collapse;margin:0 0 4px;font-family:'Inter',sans-serif;font-size:11px">
+        <tbody>
+          <tr><td style="padding:3px 6px;font-weight:600;color:#5b7553">≤ 12 mm</td><td style="padding:3px 6px">Fisiológico — coração de atleta</td></tr>
+          <tr><td style="padding:3px 6px;font-weight:600;color:#b58a12">13–15 mm</td><td style="padding:3px 6px"><strong style="font-weight:600">Zona cinzenta</strong> — sobreposição real com HCM leve; precisa de VEDD, Doppler transmitral, resposta ao destreino</td></tr>
+          <tr><td style="padding:3px 6px;font-weight:600;color:#c75146">≥ 15 mm</td><td style="padding:3px 6px">Favorece HCM fortemente</td></tr>
+        </tbody>
+      </table>
+      <p style="font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f;margin:0">Fonte: Brukner &amp; Khan, cap. morte súbita cardíaca (usado no M3 do curso completo). Guarde os <strong style="font-weight:600">3 números</strong>, não 2.</p>
+    </div>
+
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Causa</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Marca</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Nota</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Miocardite</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Infiltrado inflamatório</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Risco pós-infecção viral</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Cardiopatia dilatada</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">↓ fração de ejeção</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Coração globalmente aumentado</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Doença de Chagas</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Destruição miocárdica</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Particularidade brasileira</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">DAVD</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Fibrogorduroso do VD</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Vêneto (Itália) — ver M4</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Anomalia coronária</td><td style="padding:4px 8px">Trajeto intramiocárdico</td><td style="padding:4px 8px">Obstrui sob alta demanda</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Mantras: HCM &lt;35 · DAC ≥35 — decore a dicotomia. Marfan: longilíneo/aracnodactilia, risco em basquete/vôlei. Commotio cordis é <em>timing</em> no ciclo cardíaco, não energia do trauma.</div>
+  </section>
+
+  <!-- ============ 5. CONTRAINDICAÇÕES E CALOR ============ -->
+  <section id="s5" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">05 · Contraindicações absolutas · calor · rabdomiólise · sódio</div>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11.5px">
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600;width:44%">ECG mudança recente / IAM agudo</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Instabilidade elétrica e isquêmica</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Angina instável · arritmia não controlada</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Isquemia em progressão · risco de FV/TV</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">IC descompensada</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Reserva cardíaca esgotada</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Infecção aguda ou febre</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8"><strong style="font-weight:600">Absoluta e indiscutível</strong> — miocardite/endocardite; esperar 24–72h após resolução</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Estenose aórtica grave sintomática</td><td style="padding:4px 8px">Obstrução fixa ao fluxo</td></tr>
+      </tbody>
+    </table>
+    <table style="width:100%;border-collapse:collapse;margin:0 0 8px;font-family:'Inter',sans-serif;font-size:11px">
+      <thead><tr>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Marcador</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Valor</th>
+        <th style="text-align:left;padding:5px 8px;border-bottom:1.5px solid #1a1a18;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#78776e">Leitura</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">CK normal / rabdomiólise</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">&lt; 165 / &gt; 7.000</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Mioglobina é o marcador que preocupa; CK contextualiza</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Mioglobinúria</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Urina cor de Coca-Cola</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Sinal clínico direto</td></tr>
+        <tr><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Temperatura crítica</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">&gt; 41 °C</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">Desnaturação proteica (heat stroke)</td></tr>
+        <tr style="background:#faf8f3"><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8;font-weight:600">Cancelar atividade (jovens)</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">WBGT &gt; 29 °C</td><td style="padding:4px 8px;border-bottom:1px solid #e6e2d8">ACSM</td></tr>
+        <tr><td style="padding:4px 8px;font-weight:600">Sódio normal</td><td style="padding:4px 8px">135–145 mEq/L</td><td style="padding:4px 8px">Ganho de 3–5 kg na maratona → hiponatremia dilucional (Almond, NEJM 2005)</td></tr>
+      </tbody>
+    </table>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#78776e;font-style:italic">Mantra: mioglobinúria = urina cor de Coca-Cola. Corredor confuso/cambaleante no calor = emergência — resfriar já, vigiar rabdomiólise secundária.</div>
+  </section>
+
+  <!-- ============ 6. TIER 1 RÁPIDO ============ -->
+  <section id="s6" style="margin-top:16px;padding-top:14px;border-top:1px solid #e2ded4;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#b58a12;margin-bottom:8px">06 · Recall relâmpago</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-family:'Inter',sans-serif;font-size:11px;line-height:1.5;color:#3a392f">
+      <div><strong style="font-weight:600">Causa MS &lt; 35a?</strong> HCM (~36%)</div>
+      <div><strong style="font-weight:600">Causa MS ≥ 35a?</strong> DAC</div>
+      <div><strong style="font-weight:600">Septo — 3 faixas?</strong> ≤12 / 13–15 (cinzenta) / ≥15 mm</div>
+      <div><strong style="font-weight:600">Massa magra perdida no GLP-1?</strong> 19,34%</div>
+      <div><strong style="font-weight:600">CK sugestivo de rabdomiólise?</strong> &gt; 7.000</div>
+      <div><strong style="font-weight:600">Ganho de peso que sinaliza hiponatremia?</strong> 3–5 kg</div>
+      <div><strong style="font-weight:600">Contraindicação absoluta indiscutível?</strong> Infecção aguda/febre</div>
+      <div><strong style="font-weight:600">Commotio cordis — o que importa?</strong> Timing, não energia</div>
+    </div>
+  </section>
+
+  <!-- ============ Referências ============ -->
+  <section data-screen-label="Referências" style="margin-top:22px;padding-top:12px;border-top:2px solid #1a1a18;break-inside:avoid">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#78776e;margin-bottom:8px">Referências</div>
+    <ol style="margin:0;padding-left:18px;font-family:'Inter',sans-serif;font-size:10.5px;line-height:1.5;color:#3a392f">
+      <li style="margin-bottom:4px">Aula 1 do Dr. Franz (Paulo Coelho Guimarães Jr.), curso SBME — base condensada nesta revisão.</li>
+      <li style="margin-bottom:4px">McArdle WD, Katch FI, Katch VL. <em>Essentials of Exercise Physiology.</em> 4ª ed. LWW, 2010.</li>
+      <li style="margin-bottom:4px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> Oxford University Press, 2003.</li>
+      <li style="margin-bottom:4px">Brukner &amp; Khan. <em>Clinical Sports Medicine</em> — cap. morte súbita cardíaca (fonte da correção do septo; ver M3 do curso completo).</li>
+      <li style="margin-bottom:4px">Maron BJ et al. Sudden deaths in young competitive athletes. <em>Circulation</em>, 2007.</li>
+      <li style="margin-bottom:4px">Almond CSD et al. Hyponatremia among runners in the Boston Marathon. <em>N Engl J Med</em> 2005;352:1550-6.</li>
+    </ol>
+    <p style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#a5a299;margin:14px 0 0;letter-spacing:.04em">Revisão TEME · Aula 1 de 10 · Enriquecida com o curso Medicina do Esporte Ilustrado (M1–M4)</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

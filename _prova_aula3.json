@@ -1,0 +1,111 @@
+[
+ {"n":1,"area":"Ergometria & teste de esforço","gab":"C","inferido":false,
+  "stem":"Durante um teste de esforço incremental máximo, são esperadas as seguintes respostas fisiológicas do sistema cardiovascular para a maioria das pessoas, EXCETO:",
+  "opts":{"A":"O débito cardíaco aumenta progressivamente do repouso até o esforço máximo.","B":"A frequência cardíaca aumenta de maneira progressiva até o esforço máximo.","C":"O volume sistólico aumenta progressivamente até o esforço máximo.","D":"Ocorre progressiva redução da resistência vascular periférica pela vasodilatação nos músculos ativos.","E":"Ocorre aumento da diferença arteriovenosa de O₂ pelo incremento da extração pelos tecidos ativos."},
+  "com":"A afirmação FALSA (o que a questão pede) é a C. O volume sistólico sobe só no início do esforço e depois se estabiliza (~40–60% do VO₂máx); quem continua subindo até o máximo é a frequência cardíaca. No começo o débito cardíaco sobe por VS + FC; no final, só por FC. As demais (débito ↑, FC ↑, queda da RVP no incremental, aumento da dif a-v) são corretas. [Aula 3 · Franz]"},
+
+ {"n":2,"area":"Cardiologia · morte súbita & ECG","gab":"B","inferido":false,
+  "stem":"Quais características podem ser encontradas na síndrome do coração de atleta?",
+  "opts":{"A":"Forame oval patente.","B":"Aumento das quatro câmaras cardíacas.","C":"Disfunção diastólica do ventrículo esquerdo.","D":"Hipertrofia apical do ventrículo esquerdo.","E":"Todas as alternativas acima estão corretas."},
+  "com":"Gabarito B. A adaptação fisiológica do coração de atleta cursa com aumento das quatro câmaras, sem disfunção. Disfunção diastólica de VE é do hipertenso; hipertrofia apical remete à cardiomiopatia hipertrófica; forame oval patente é anomalia (não faz parte). A fração de ejeção pode estar 'baixa' em repouso (adaptação + bradicardia, diâmetro diastólico aumentado) e sobe no esforço. Endurance → hipertrofia excêntrica (pré-carga); musculação → concêntrica (pós-carga). [Aula 3 · Franz]"},
+
+ {"n":3,"area":"Cardiologia · morte súbita & ECG","gab":"E","inferido":false,
+  "stem":"Qual das variáveis abaixo NÃO pode influenciar as adaptações do coração ao treinamento esportivo?",
+  "opts":{"A":"Intensidade do treinamento.","B":"Volume de treinamento.","C":"Etnia.","D":"Modalidade esportiva e idade.","E":"Nenhuma das anteriores."},
+  "com":"Gabarito E — todas influenciam, logo 'nenhuma das anteriores' é a que NÃO influencia. A etnia influencia inclusive o ECG: no atleta afrodescendente, inversão de onda T ASSOCIADA a supra de ST em V1–V2 pode ser fisiológica (padrão do atleta negro); se houver T invertida SEM supra, investigar. [Aula 3 · Franz]"},
+
+ {"n":4,"area":"Ergometria & teste de esforço","gab":"C","inferido":false,
+  "stem":"Para a realização de um teste de esforço máximo, entre os protocolos abaixo, qual proporciona a melhor capacidade de discriminação (sobretudo no atleta)?",
+  "opts":{"A":"Bruce.","B":"Balke.","C":"Rampa.","D":"Naughton.","E":"Ellestad."},
+  "com":"Gabarito C. 'Falou de atleta / ergoespirometria = rampa.' O protocolo de rampa é customizado (individualizado), mexendo velocidade E inclinação, com duração ideal de 8 a 12 minutos. [Aula 3 · Franz]"},
+
+ {"n":5,"area":"Ergometria & teste de esforço","gab":"A","inferido":false,
+  "stem":"Quando avaliado no teste de esforço, o parâmetro de importância para determinar o limiar isquêmico e que reflete o consumo de oxigênio do miocárdio é:",
+  "opts":{"A":"Duplo produto (frequência cardíaca × pressão arterial sistólica).","B":"Consumo máximo de oxigênio.","C":"Volume sistólico.","D":"Presença de arritmia.","E":"Produção de lactato."},
+  "com":"Gabarito A. Duplo produto = FC × PAS = consumo de O₂ do miocárdio (MVO₂). Aplicação: paciente com síndrome metabólica tem duplo produto de repouso mais alto (coração trabalha mais); o atleta, com bradicardia, tem duplo produto de repouso baixo. [Aula 3 · Franz]"},
+
+ {"n":6,"area":"Ergometria & teste de esforço","gab":"B","inferido":false,
+  "stem":"Qual opção descreve melhor o protocolo em rampa?",
+  "opts":{"A":"Incrementos individualizados da carga a cada 2–3 minutos.","B":"Incrementos individualizados e contínuos da carga até o esforço máximo.","C":"Incremento padronizado e contínuo da carga.","D":"Aumento de carga exclusivamente por inclinação da esteira.","E":"Incrementos a cada 3 minutos com dosagem de lactato."},
+  "com":"Gabarito B. A rampa é INDIVIDUALIZADA (customizada) e contínua, atingindo o esforço máximo idealmente em 8–12 min, mexendo velocidade e inclinação. Incrementos a cada 2–3 min com dosagem de lactato caracterizam o protocolo para limiar de lactato, não a rampa. [Aula 3 · Franz]"},
+
+ {"n":7,"area":"Ergometria & teste de esforço","gab":"A","inferido":false,
+  "stem":"Qual dos parâmetros abaixo pode ser considerado indicativo de obtenção do VO₂ máximo no teste?",
+  "opts":{"A":"Estabilização do consumo de O₂ apesar do aumento da carga (platô de VO₂).","B":"Frequência cardíaca superior a 85% da máxima prevista.","C":"Razão de troca respiratória (R) superior a 1,10.","D":"Todas as alternativas apresentam parâmetros usados como critério de validação do VO₂ máximo."},
+  "com":"Gabarito A — o platô do VO₂ é o critério clássico do VO₂ máximo. R > 1,10 também valida esforço máximo, mas a FC (>85% da prevista) NÃO é critério confiável (esquecer FC como critério). Por isso 'todas' (D) fica incorreta. Critérios de teste máximo: platô de VO₂, R > 1,10 e exaustão voluntária (Borg máximo). [Aula 3 · Franz]"},
+
+ {"n":8,"area":"Cardiologia · morte súbita & ECG","gab":"B","inferido":false,
+  "stem":"Podem-se esperar como alterações fisiológicas no eletrocardiograma de um atleta, EXCETO:",
+  "opts":{"A":"Bradicardia sinusal.","B":"Prolongamento do intervalo QT.","C":"Aumento da voltagem em derivações precordiais esquerdas.","D":"BAV de 2º grau Mobitz I.","E":"Supra de ST em domo com T invertida de V1 a V4 em atletas afrodescendentes."},
+  "com":"Gabarito B (é a alteração NÃO fisiológica). QT longo (> 460 ms no homem / > 440 ms na mulher) sugere canalopatia. Achados normais do atleta: bradicardia sinusal, BAV de 1º grau, BAV 2º Mobitz I, BRD incompleto, repolarização precoce, aumento de voltagem. T invertida SEM supra = investigar; T invertida COM supra em V1–V2 no afrodescendente = fisiológico. [Aula 3 · Franz]"},
+
+ {"n":9,"area":"Ergometria & teste de esforço","gab":"C","inferido":false,
+  "stem":"São indicações absolutas para interrupção do teste de esforço, EXCETO:",
+  "opts":{"A":"Taquicardia ventricular sustentada.","B":"Solicitação do indivíduo para interromper o teste.","C":"Atingir frequência cardíaca superior a 85% da prevista.","D":"Falha/problema com a monitorização.","E":"Sinais de má perfusão periférica."},
+  "com":"Gabarito C. Atingir uma dada FC não é critério de interrupção (nem de teste máximo) — esqueça a FC. TV sustentada, solicitação do paciente, falha de monitorização e má perfusão são indicações de parar. [Aula 3 · Franz]"},
+
+ {"n":10,"area":"Ergoespirometria & limiares","gab":"C","inferido":false,
+  "stem":"Durante teste ergoespirométrico, a carga na qual se observa aumento significativo e perda da linearidade da curva do equivalente ventilatório de CO₂ (VE/VCO₂) indica que:",
+  "opts":{"A":"Essa seria a carga do primeiro limiar.","B":"Houve redução na extração de O₂ pelos músculos ativos.","C":"A carga do segundo limiar ventilatório (ponto de compensação respiratória) acaba de ser ultrapassada.","D":"Houve redução no consumo muscular de O₂.","E":"Houve início da fase de predominância aeróbia."},
+  "com":"Gabarito C. VE/VCO₂ (equivalente ventilatório de CO₂) marca o SEGUNDO limiar (ponto de compensação respiratória). VE/VO₂ marca o PRIMEIRO limiar. Mais didático ainda: PET-CO₂ que estava subindo faz a deflexão = 2º limiar. [Aula 3 · Franz]"},
+
+ {"n":11,"area":"Ergoespirometria & limiares","gab":"C","inferido":true,
+  "stem":"A respeito de um teste de esforço cardiopulmonar com cargas incrementais até a exaustão, é correto afirmar (pegadinha do critério de esforço máximo):",
+  "opts":{"A":"O teste é máximo se o indivíduo atinge a frequência cardíaca máxima para a idade.","B":"O teste é máximo se ocorre estabilização do consumo de O₂ mesmo com incremento progressivo da carga.","C":"O teste é máximo se a razão de troca respiratória (R) for superior a 1,0.","D":"O primeiro limiar ventilatório é o ponto em que, nas cargas acima dele, ocorre aumento do VE/VO₂ com concomitante aumento do PET-O₂.","E":"O teste é máximo apenas se a FC ultrapassar 90% da prevista."},
+  "com":"As afirmações corretas são B (platô de VO₂) e D (definição do 1º limiar). PEGADINHA em C: o critério é R > 1,10 (exato) — 1,0 (que inclui 1,01…1,09) NÃO vale. A FC não é critério de teste máximo. ⚠ gabarito inferido: questão de múltiplas assertivas; a chave é reconhecer a pegadinha do 1,0 × 1,10. [Aula 3 · Franz]"},
+
+ {"n":12,"area":"Ergoespirometria & limiares","gab":"C","inferido":false,
+  "stem":"Sobre o pulso de oxigênio no teste ergoespirométrico (relação VO₂/FC), assinale a alternativa correta:",
+  "opts":{"A":"Analisa a relação do consumo de O₂ com a saturação de O₂ medida pelo oxímetro de pulso.","B":"Reflete a capacidade de consumo de O₂ a cada respiração.","C":"Avalia a capacidade de extração de O₂ a cada sístole; quando não se eleva, sugere comprometimento da contratilidade/eficiência do VE.","D":"É indicador de deficiência cardíaca congestiva quando aumentado.","E":"Seu comportamento durante o esforço não tem relevância clínica."},
+  "com":"Gabarito C. Pulso de O₂ = VO₂/FC = extração de O₂ por sístole = eficiência do ventrículo esquerdo. É a variável mais nobre que se ganha ao acrescentar análise de gases (aumenta a sensibilidade do teste ergométrico, que é mais específico do que sensível). Se a carga sobe e o pulso de O₂ não sobe (deflexão) → ineficiência de bomba = mau prognóstico. [Aula 3 · Franz]"},
+
+ {"n":13,"area":"Cardiologia · morte súbita & ECG","gab":"C","inferido":false,
+  "stem":"Entre os achados eletrocardiográficos a seguir, assinale a opção que NÃO é habitualmente considerada compatível com o coração de atleta:",
+  "opts":{"A":"BAV de 1º grau.","B":"BAV de 2º grau Mobitz I.","C":"BAV de 2º grau Mobitz II.","D":"Bloqueio de ramo direito incompleto.","E":"Bradicardia sinusal."},
+  "com":"Gabarito C. O BAV de 2º grau Mobitz II não é achado do coração de atleta. São aceitáveis: BAV de 1º grau, Mobitz I, BRD incompleto (o completo é borderline) e bradicardia sinusal. [Aula 3 · Franz]"},
+
+ {"n":14,"area":"Ergometria & teste de esforço","gab":"B","inferido":false,
+  "stem":"O protocolo em rampa consiste em uma estratégia para realizar o teste de esforço com:",
+  "opts":{"A":"Rampa de inclinação de mais de 10%.","B":"Aumentos contínuos e individualizados da carga, de modo a atingir o esforço máximo em 8 a 12 minutos.","C":"Aumentos contínuos e padronizados da carga.","D":"Aumento de carga a cada 3 minutos.","E":"Aumento utilizando predominantemente a mesma inclinação."},
+  "com":"Gabarito B. Rampa = aumentos contínuos e INDIVIDUALIZADOS (customizados), mexendo velocidade e inclinação, mirando 8–12 min até a exaustão. [Aula 3 · Franz]"},
+
+ {"n":15,"area":"Ergoespirometria & limiares","gab":"B","inferido":false,
+  "stem":"Sobre indicadores de MAU PROGNÓSTICO na ergoespirometria (insuficiência cardíaca), assinale a alternativa correta:",
+  "opts":{"A":"VE/VCO₂ slope < 35.","B":"VE/VCO₂ slope > 35.","C":"VO₂ do primeiro limiar < 60% do VO₂ máximo previsto.","D":"Pulso de oxigênio elevado.","E":"Delta VO₂/delta W alto e R > 1,35."},
+  "com":"Gabarito B. Os principais marcadores de mau prognóstico são VE/VCO₂ slope > 35 e VO₂ pico BAIXO (PET-CO₂ e reserva respiratória também têm valor). A deflexão do pulso de O₂ e da relação delta VO₂/delta W (VO₂ pela carga) indica ineficiência de bomba = mau prognóstico. 'Decore para o verso da folha: VE/VCO₂ > 35 e VO₂ baixo.' [Aula 3 · Franz]"},
+
+ {"n":16,"area":"Ergoespirometria & limiares","gab":"A","inferido":false,
+  "stem":"O primeiro limiar ventilatório (limiar anaeróbio) pode ser estabelecido, nas cargas acima dele, por:",
+  "opts":{"A":"Aumento do equivalente ventilatório de O₂ (VE/VO₂), sem aumento do VE/VCO₂, com concomitante aumento da pressão parcial expirada final de O₂ (PET-O₂).","B":"Aumento do VE/VCO₂ com queda do PET-CO₂.","C":"Queda simultânea de VE/VO₂ e VE/VCO₂.","D":"Aumento isolado do PET-CO₂.","E":"Estabilização do VO₂ apesar do aumento da carga."},
+  "com":"Gabarito A. 1º limiar: sobe o VE/VO₂ (perde a linearidade) SEM subir o VE/VCO₂, e o PET-O₂ — que vinha em declínio — faz a inflexão e sobe. O 2º limiar (compensação respiratória) é quando o VE/VCO₂ sobe e o PET-CO₂ faz a deflexão. [Aula 3 · Franz]"},
+
+ {"n":17,"area":"Ergoespirometria & limiares","aberta":true,
+  "stem":"DISSERTATIVA — Paciente RSF, masculino, 67 anos, hipertenso em uso de betabloqueador (atenolol 100 mg/dia), sedentário, técnico de informática. Avaliação pré-participação (retorno ao exercício, cansaço aos esforços do cotidiano). TCPE: VO₂ máx 20 (previsto 27); FC máx 106 (prevista 132); VE/VCO₂ slope 46; R = 1,1; VO₂ no 1º limiar 12,7; reserva respiratória 61,7%. Responda: (A) o teste pode ser considerado máximo? (B) a limitação é circulatória ou ventilatória — justifique; (C) há parâmetros de mau prognóstico? (D) qual prescrição de exercício?",
+  "resposta":"<b>(A) SIM — foi máximo</b>, porque a razão de troca respiratória R ≥ 1,10. (A FC baixa é coerente com o betabloqueador, não invalida.)<br><b>(B) Limitação CIRCULATÓRIA.</b> A reserva respiratória está alta (61,7%; > 20%), o que afasta causa ventilatória; há limitação real (VO₂ 20 vs 27 previsto).<br><b>(C) SIM, há mau prognóstico:</b> VE/VCO₂ slope > 35 (46) e VO₂ pico baixo.<br><b>(D) Prescrição:</b> como o prognóstico é ruim, não prescrever alta intensidade — recomendação de população geral: ~<b>150 min/semana</b>, intensidade <b>leve a moderada</b> (pode citar percepção de esforço/Borg), podendo acrescentar 2×/semana de treino de força. Objetividade: não 'complicar' com % de FC do limiar (o enunciado deu a carga, não a FC do limiar).",
+  "com":"Padrão de dissertativa que cai todo ano — muda só o gráfico. Regra: R ≥ 1,10 = máximo; reserva respiratória > 20% = limitação circulatória; VE/VCO₂ > 35 + VO₂ baixo = mau prognóstico; prescrição de mau prognóstico = geral, 150 min/sem, leve-moderada. [Aula 3 · Franz]"},
+
+ {"n":18,"area":"Ergoespirometria & limiares","aberta":true,
+  "stem":"DISSERTATIVA — Paciente ISS, 43 anos, feminina, funcionária pública, com intolerância progressiva aos esforços há 1 ano. TCPE: VO₂ máx 9,8 (previsto 23); FC máx 102 (prevista 154); VE/VCO₂ slope 43,5; R no pico 1,11; VO₂ no 1º limiar 9,1; reserva respiratória 50%. Responda: (A) o teste foi máximo? (B) a limitação é circulatória ou ventilatória? (C) há mau prognóstico?",
+  "resposta":"<b>(A) SIM</b> — R = 1,11 (≥ 1,10).<br><b>(B) CIRCULATÓRIA</b> — reserva respiratória alta (50%; > 20%) afasta causa ventilatória.<br><b>(C) SIM</b> — VE/VCO₂ slope > 35 (43,5) e VO₂ pico muito baixo (9,8, próximo de critério de transplante). O 1º limiar (9,1) quase no máximo confirma péssima aptidão.",
+  "com":"Mesmo padrão do caso RSF. VO₂ ~10 aproxima-se do critério de transplante cardíaco (que não é valor fixo isolado — depende de sexo/idade). [Aula 3 · Franz]"},
+
+ {"n":19,"area":"Reabilitação & cardiopatia","aberta":true,
+  "stem":"DISSERTATIVA — Paciente IFP, masculino, 69 anos, coronariopata hipertenso, revascularização miocárdica há 12 anos; cineangio há 6 meses com DAC grave e difusa sem opção intervencionista (em olmesartana, bisoprolol, trimetazidina, AAS, rosuvastatina, ezetimiba). Cintilografia de esforço: capacidade funcional 9 METs, com dor precordial típica a partir de 7 METs, na FC de 115 bpm (limiar de isquemia), sem arritmia. Como planejar a intensidade do exercício aeróbico? Treinaria na zona isquêmica? Justifica treino de força?",
+  "resposta":"<b>Intensidade aeróbia:</b> COM supervisão médica direta → treina <b>NO limiar de isquemia</b> (115 bpm), pois estimula neovascularização/circulação colateral (VEGF) e vai retardando progressivamente o limiar. SEM supervisão médica direta → treina <b>15% ABAIXO</b> da FC do limiar de isquemia (15% abaixo de 115 bpm) — a zona de segurança que a banca padroniza.<br><b>Treino de força: SIM, é benéfico/mandatório.</b> Com as cargas habituais, o duplo produto (FC × PAS) do treino de força é MENOR que o do aeróbio, e a força melhora o fluxo coronariano (↑ PA diastólica → o seio coronariano é supravalvar). 'Cardiopata pode e deve fazer força.'",
+  "com":"Ponto de prova: 15% abaixo do limiar de isquemia sem supervisão (o gabarito da sociedade usa 15%, embora se cite 10–20%). No limiar, com supervisão. [Aula 3 · Franz]"},
+
+ {"n":20,"area":"Ergoespirometria & limiares","aberta":true,
+  "stem":"DISSERTATIVA (com gráfico de PET-O₂ e PET-CO₂) — Paciente OM, 67 anos, hipertenso em uso de telmisartana 80 mg/dia, sedentário, empresário. Check-up para retorno ao exercício / risco cardiovascular. TCPE: VO₂ máx 23,9 (previsto 28,9); FC máx 135 (prevista 148); VE/VCO₂ slope 29; R no esforço 1,01; reserva respiratória 41,7%. Responda: (A) o teste foi máximo? (B) os dados auxiliam na avaliação de risco prognóstico? (C) nas curvas, quais setas indicam o 1º limiar (anaeróbio) e o 2º limiar (compensação respiratória)?",
+  "resposta":"<b>(A) NÃO foi máximo</b> — o R (coeficiente respiratório) foi 1,01, abaixo do critério de 1,10. (Verbalize '1,10' para não cair na pegadinha do 1,0.)<br><b>(B)</b> Cite os critérios de mau prognóstico (VE/VCO₂ slope > 35, VO₂ baixo, reserva respiratória baixa), MAS ressalve que eles valem para um teste MÁXIMO — e este NÃO foi máximo (R < 1,10). Aqui, aliás, VE/VCO₂ = 29 (< 35) e reserva > 20%: sem sinais de mau prognóstico, mas a leitura fica limitada por não ter sido máximo.<br><b>(C) Setas:</b> o <b>1º limiar (anaeróbio)</b> é a inflexão do <b>PET-O₂</b> (curva que vinha caindo e sobe) → <b>seta vermelha</b>; o <b>2º limiar (compensação respiratória)</b> → <b>seta laranja</b>.",
+  "com":"Pegadinha central: R = 1,01 não é teste máximo (1,10 exato). PET-O₂ faz inflexão = 1º limiar; PET-CO₂ faz deflexão = 2º limiar. [Aula 3 · Franz]"},
+
+ {"n":21,"area":"Ergoespirometria & limiares","aberta":true,
+  "stem":"DISSERTATIVA — Corredor de rua amador, TCPE em esteira: FC do limiar ventilatório 1 (LV1) = 150 bpm (velocidade 10 km/h); FC do limiar 2 (LV2 / ponto de compensação respiratória) = 165 bpm (velocidade 13 km/h). Para as velocidades 10; 11,5; 13 e 14,5 km/h, descreva a tendência da curva de lactato (coleta seriada a partir do repouso, treino contínuo) e em qual delas se espera queda significativa do pH.",
+  "resposta":"<b>10 km/h (no LV1):</b> lactato em MANUTENÇÃO, pouco acima do repouso, em steady-state; ainda não hiperventila; pH mantido.<br><b>11,5 km/h (entre LV1 e LV2):</b> lactato sobe um pouco mais, mas com equilíbrio produção/remoção; pH estável porque está hiperventilando/compensando.<br><b>13 km/h (no LV2 / OBLA ≈ 4 mmol/L):</b> aumento do lactato com subsequente equilíbrio em nível mais alto — máximo estado estável de lactato; pH ainda compensado pela hiperventilação.<br><b>14,5 km/h (acima do LV2 — anaeróbio descompensado):</b> aumento CONTÍNUO e progressivo do lactato e <b>QUEDA SIGNIFICATIVA DO pH</b> — nem hiperventilando compensa.<br>➡ <b>Queda significativa do pH só acima do 2º limiar (14,5 km/h).</b> Unidade do lactato = mmol/L; valor no LV2 ≈ 4 mmol/L (OBLA).",
+  "com":"O pH só cai 'de vez' acima do 2º limiar (compensação respiratória), quando nem a hiperventilação compensa. Entre os limiares o lactato sobe mas o pH se mantém pela hiperventilação. [Aula 3 · Franz]"},
+
+ {"n":22,"area":"Reabilitação & cardiopatia","aberta":true,
+  "stem":"DISSERTATIVA (questão aberta comentada por Franz) — Paciente de 72 anos INTERROMPEU o teste de ergoespirometria por DOR EM MEMBROS INFERIORES (sugestiva de doença arterial obstrutiva periférica — DAOP), com melhora logo após a interrupção. Antecedente de infarto prévio já tratado (procedimento intervencionista). Eco com FE 30%; cintilografia com dipiridamol SEM isquemia/viabilidade; ECG normal, sem dor precordial. TCPE: VO₂ 14; VE/VCO₂ slope 29; R (RER) ≈ 0,9. Qual o melhor programa de controle da intensidade do exercício?",
+  "resposta":"<b>Interprete primeiro:</b> o teste NÃO foi máximo (R ≈ 0,9, < 1,10) — foi interrompido por <b>claudicação</b>, não por causa cardíaca. A limitação foi <b>PERIFÉRICA (DAOP)</b>, não cardíaca: coração já revascularizado, cintilografia sem isquemia, ECG normal, VE/VCO₂ 29 (< 35).<br><b>Como não há limiares metabólicos úteis</b> (parou por dor, não atingiu o máximo), controle a intensidade pela <b>percepção subjetiva de esforço (Borg), guiada pela dor</b> — conceito de <b>'limiar de claudicação'</b> (análogo ao limiar de isquemia): na frequência/carga em que começa a claudicar, você limita.<br><b>Chave:</b> a claudicação é <b>VOLUME-dependente, não intensidade-dependente</b> — se o paciente caminha ~10 min até o desconforto, trabalhe DENTRO desses 10 min e progrida aos poucos (aumenta o tempo/distância livre de dor).<br><b>Modalidade:</b> caminhada faz sentido (a contração do tríceps sural otimiza o retorno venoso); cicloergômetro é opção; treino de força também é benéfico. Lembrar que a arteriopatia é <b>sistêmica</b> (placa numa artéria sugere em outras).",
+  "com":"Ponto de prova: parada por claudicação = teste NÃO máximo (R baixo); limitação periférica ≠ cardíaca; claudicação é VOLUME-dependente; prescrever por Borg/dor (limiar de claudicação), caminhada favorece retorno venoso. [Aula 3 · Franz — questão aberta do ano anterior, retomada hoje]"}
+]

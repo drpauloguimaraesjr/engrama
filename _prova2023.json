@@ -1,0 +1,1502 @@
+[
+ {
+  "n": 1,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Considere dois cenários: (1) uma tricampeã olímpica no levantamento de peso olímpico, cujos movimentos snatch e clean and jerk exigem levantar acima da cabeça pesos que chegam a 2,5 vezes o peso corporal; (2) o último brasileiro a vencer a São Silvestre, correndo os 15 km em 44 min e 3 s. Qual a via de ressíntese de ATP predominante em cada competição?",
+  "opts": {
+   "A": "Ambas predominantemente oxidativas (aeróbicas).",
+   "B": "Ambas predominantemente anaeróbicas láticas.",
+   "C": "Levantamento de peso oxidativa; São Silvestre anaeróbica.",
+   "D": "Levantamento de peso anaeróbica (ATP-CP); São Silvestre oxidativa (aeróbica).",
+   "E": "Levantamento de peso anaeróbica lática; São Silvestre anaeróbica alática."
+  },
+  "com": "Exercício de alta intensidade e curtíssima duração (LPO) usa a via anaeróbica alática (ATP-CP); exercício de longa duração e intensidade moderada (São Silvestre) usa o sistema oxidativo/aeróbico."
+ },
+ {
+  "n": 2,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a reação ADP + fosfocreatina → ATP + creatina e as vias de ressíntese de ATP, assinale a alternativa correta.",
+  "opts": {
+   "A": "A reação ADP+fosfocreatina→ATP é catalisada pela fosfofrutoquinase.",
+   "B": "O sistema ADP+fosfocreatina→ATP depende da fosfofrutoquinase.",
+   "C": "Na glicólise o processo depende sempre da mitocôndria.",
+   "D": "O saldo energético da via oxidativa é o maior de todas as vias, tendo como metabólitos finais CO2 e água.",
+   "E": "Entre os substratos da via oxidativa, os carboidratos proporcionam as maiores taxas de produção energética."
+  },
+  "com": "A via oxidativa gera o maior saldo de ATP (gordura ~129, carboidrato ~36 ATP) e seus metabólitos finais são CO2 e água. A 1ª via (alática) gera 1 ATP e a 2ª (lática) 2 a 3 ATPs."
+ },
+ {
+  "n": 3,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Maria Antônia, 60 anos, sem tratamento hormonal, quer treinar musculação para saúde e qualidade de vida, mas sempre desiste após cerca de 3 meses por sentir estagnação na evolução. De acordo com o gráfico de Sale (1988), assinale a correta.",
+  "opts": {
+   "A": "Por estar na menopausa, a falta de reposição com esteroides anabolizantes é fator de risco para complicações.",
+   "B": "A estagnação é esperada por seus baixos níveis de androgênios, o que não ocorreria com reposição hormonal.",
+   "C": "Houve melhora rápida de força na fase inicial por adaptação neural predominante; depois há desaceleração natural, pois passa a depender da hipertrofia, que limita a evolução, especialmente em mulheres.",
+   "D": "Houve parada na adaptação neural, que provocou desaceleração da hipertrofia dependente dessa melhora neuromotora.",
+   "E": "Faltaram exercícios neuromotores no treino e por isso não desenvolveu hipertrofia."
+  },
+  "com": "As respostas iniciais ao treino de musculação decorrem da adaptação neural; após essa fase a evolução depende da hipertrofia, o que explica a desaceleração."
+ },
+ {
+  "n": 4,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Joana, 32 anos, sedentária, sem sintomas musculoesqueléticos, cardiovasculares ou respiratórios, exames e ECG normais, IMC 26, sem TECP máximo. Qual orientação de prescrição melhor atinge os objetivos básicos mínimos de treino aeróbico?",
+  "opts": {
+   "A": "Aeróbico 3x/semana, 20 min por sessão.",
+   "B": "Aeróbico 2x/semana, alta intensidade, 30 min por sessão.",
+   "C": "Atividade aeróbica 5x/semana, moderada intensidade, 30 min por sessão, totalizando 150 min semanais.",
+   "D": "Aeróbico 7x/semana, leve, 15 min por sessão.",
+   "E": "Sessões aeróbicas de moderada intensidade, 3x/semana, 30 min por sessão."
+  },
+  "com": "O mínimo recomendado é atividade aeróbica moderada 5x/semana, 30 min por sessão, totalizando 150 min semanais."
+ },
+ {
+  "n": 5,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Em relação ao treino de FORÇA, qual a melhor prescrição para a mesma paciente atingir os objetivos básicos mínimos?",
+  "opts": {
+   "A": "3x/semana, cargas moderadas, exercícios uniarticulares, grupos deficitários.",
+   "B": "2x/semana, sessões de 60 min, grupos deficitários.",
+   "C": "2x/semana envolvendo os principais grupos musculares, cargas moderadas, exercícios multiarticulares de preferência.",
+   "D": "1x/semana, cargas elevadas, uniarticulares.",
+   "E": "2x/semana, cargas elevadas, multiarticulares."
+  },
+  "com": "O mínimo é pelo menos 2x/semana, principais grupos musculares, cargas moderadas, exercícios multiarticulares, com ao menos 1 dia de descanso entre sessões."
+ },
+ {
+  "n": 6,
+  "area": "Populações especiais & clínica",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre o treino de FLEXIBILIDADE da mesma paciente, avalie: (1) sessões 2x/semana; (2) exercícios envolvendo os principais grupos músculo-tendíneos; (3) cada exercício com duração de 10 a 30 segundos.",
+  "opts": {
+   "A": "Todas as afirmações estão corretas.",
+   "B": "Todas as afirmações estão erradas.",
+   "C": "Apenas 1 e 3 estão corretas.",
+   "D": "Apenas 2 e 3 estão corretas.",
+   "E": "Apenas 1 e 2 estão corretas."
+  },
+  "com": "O estímulo mínimo de flexibilidade é 2x/semana, principais grupos músculo-tendíneos, 10 a 30 s por exercício. Todas as afirmações estão corretas."
+ },
+ {
+  "n": 7,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Gepeto, 70 anos, com dificuldades nas AVDs e algumas quedas sem consequência, check-up (inclusive cardiológico) normal. Com base nas diretrizes do ACSM, avalie: (1) treino de força ≥2 dias/semana, flexibilidade ≥2 dias/semana e aeróbico 30–60 min moderado; (2) exercícios vigorosos são contraindicados para idosos; (3) incorporar exercícios neuromotores (propriocepção e equilíbrio) para prevenção de quedas.",
+  "opts": {
+   "A": "Todas as afirmações estão corretas.",
+   "B": "Todas as afirmações estão erradas.",
+   "C": "Apenas 1 e 3 estão corretas.",
+   "D": "Apenas 1 e 2 estão corretas.",
+   "E": "Apenas 2 e 3 estão corretas."
+  },
+  "com": "O item 2 é falso: exercício vigoroso NÃO é contraindicado ao idoso. Os itens 1 e 3 estão corretos."
+ },
+ {
+  "n": 8,
+  "area": "Populações especiais & clínica",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre o envelhecimento, assinale a alternativa correta.",
+  "opts": {
+   "A": "O envelhecimento bem-sucedido chama-se senilidade (quedas fisiológicas esperadas) e a senescência é a perda por doença.",
+   "B": "Episódios de hipotensão são a principal causa de quedas em idosos.",
+   "C": "O teste de sentar e levantar avalia principalmente a resistência muscular de MMII.",
+   "D": "Idosos têm perda de fibras tipo 1 mais expressiva que a de fibras tipo 2.",
+   "E": "A velocidade de marcha é importante indicador de saúde, e valores muito baixos têm relação com mortalidade geral."
+  },
+  "com": "Senescência é a perda fisiológica esperada com a idade e senilidade a patológica; hipotensão não é a principal causa de quedas; o teste sentar-levantar avalia força; idosos perdem mais fibras tipo 2; a velocidade de marcha relaciona-se com mortalidade (letra E correta)."
+ },
+ {
+  "n": 9,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre recomendações de exercício em crianças e adolescentes, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "Treinos aeróbicos diários, sendo ≥3x/semana de intensidade vigorosa.",
+   "B": "Tempo total de atividade ≥60 min/dia.",
+   "C": "Atividades de impacto devem ser proibidas pelo risco de lesões articulares e da placa epifisária.",
+   "D": "O tempo de tela tem relação com sedentarismo e deve ser combatido.",
+   "E": "Treinos de força com sobrecarga óssea devem ser estimulados para ganho de massa óssea."
+  },
+  "com": "É incorreto afirmar que atividades de impacto devem ser proibidas; elas são benéficas para a massa óssea nessa faixa etária."
+ },
+ {
+  "n": 10,
+  "area": "Populações especiais & clínica",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Orientações para os pais de um adolescente sem comorbidades que vai iniciar exercícios. Assinale a correta.",
+  "opts": {
+   "A": "Aeróbico 3–5x/sem moderado; resistido 2x/sem; flexibilidade 2x/sem.",
+   "B": "Aeróbico diário moderado e intenso (este ≥3x/sem); resistidos e sobrecarga óssea ≥3x/sem cada.",
+   "C": "Aeróbico diário só moderado; flexibilidade ≥3x/sem; resistidos evitados por risco à placa de crescimento.",
+   "D": "Aeróbico diário moderado e intenso; resistidos ≥2x/sem; sobrecarga óssea deve ser evitada.",
+   "E": "Alternar diariamente aeróbico, resistido e sobrecarga óssea; sessões ≥30 min."
+  },
+  "com": "Em adolescentes há liberdade para intensidades maiores (moderada e intensa) além de resistidos e sobrecarga óssea ≥3x/semana."
+ },
+ {
+  "n": 11,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre exercício na gestação, assinale a alternativa que apresenta CONTRAINDICAÇÕES ABSOLUTAS.",
+  "opts": {
+   "A": "Obesidade mórbida e desnutrição.",
+   "B": "Transtorno alimentar e DM1 não controlado.",
+   "C": "Arritmia cardíaca materna e sedentarismo pré-gestacional.",
+   "D": "Incompetência/insuficiência istmocervical e restrição de crescimento intrauterino.",
+   "E": "Bronquite crônica ou transtorno convulsivo mal controlado."
+  },
+  "com": "As duas contraindicações absolutas são incompetência cervical e restrição de crescimento intrauterino. (Bronquite crônica não é absoluta, o que descarta a letra E.)"
+ },
+ {
+  "n": 12,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre escalada em alta altitude, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "As principais intercorrências são a doença aguda da montanha, o edema cerebral e o edema pulmonar da altitude.",
+   "B": "A mais comum é a doença aguda da montanha.",
+   "C": "Cefaleia e náuseas são sintomas característicos e específicos da doença aguda da montanha, diferenciando-a das demais.",
+   "D": "O edema cerebral pode cursar com ataxia, alteração de consciência e coma.",
+   "E": "O edema pulmonar da altitude cursa com sinais respiratórios (dispneia, taquipneia, tosse) e é potencialmente fatal."
+  },
+  "com": "Cefaleia e náusea NÃO são específicos da doença aguda da montanha. Tratamento: mal agudo com acetazolamida, edema cerebral com dexametasona, edema pulmonar com sildenafil/nifedipina; nas duas últimas, descer + O2."
+ },
+ {
+  "n": 13,
+  "area": "Emergências & trauma",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre as doenças da escalada em altitude, avalie: (1) o medicamento profilático mais indicado é a dexametasona; (2) quando surgem sinais/sintomas moderados a severos, descer para altitude menor é tratamento efetivo para todas; (3) na doença aguda da montanha a primeira linha é medicamento específico (acetazolamida) junto ao descenso, enquanto nas outras duas a prioridade é descida rápida + oxigenoterapia/câmara hiperbárica.",
+  "opts": {
+   "A": "Todas corretas.",
+   "B": "Todas erradas.",
+   "C": "Apenas 1 e 2 corretas.",
+   "D": "Apenas 1 e 3 corretas.",
+   "E": "Apenas 2 e 3 corretas."
+  },
+  "com": "O item 1 está errado (dexametasona é para edema cerebral; a profilaxia do mal agudo é acetazolamida). Os itens 2 e 3 estão corretos."
+ },
+ {
+  "n": 14,
+  "area": "Emergências & trauma",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Qual o tratamento inicial da doença descompressiva no mergulho?",
+  "opts": {
+   "A": "Recompressão (câmara hiperbárica).",
+   "B": "Diazepam.",
+   "C": "Aspirina.",
+   "D": "Suplementação de oxigênio.",
+   "E": "Sildenafil."
+  },
+  "com": "A doença descompressiva, por descompressão inadequada, é tratada com recompressão em câmara hiperbárica. Distingue-se da embolia gasosa arterial, embora ambas usem a câmara."
+ },
+ {
+  "n": 15,
+  "area": "Emergências & trauma",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Um mergulhador entrou em pânico com a aproximação de um tubarão e fez subida de emergência (subida boiada); foi avistado inconsciente, porém respirando. Qual o diagnóstico mais provável?",
+  "opts": {
+   "A": "Afogamento induzido pelo pânico.",
+   "B": "Blackout de água rasa.",
+   "C": "Barotrauma.",
+   "D": "Narcose.",
+   "E": "Embolismo gasoso arterial cerebral."
+  },
+  "com": "A subida rápida é o principal fator causal de embolia gasosa arterial."
+ },
+ {
+  "n": 16,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Qual grupo de atividades gera MENOS benefício no ganho de massa óssea?",
+  "opts": {
+   "A": "Musculação, treinamento funcional e levantamento de peso.",
+   "B": "Natação, hidroginástica e caminhada.",
+   "C": "Levantamento de peso, corrida e crossfit.",
+   "D": "Basquete, vôlei e musculação.",
+   "E": "HIIT, ginástica olímpica e fisiculturismo."
+  },
+  "com": "Atividades sem impacto (baixo weight-bearing) como natação e hidroginástica estimulam menos os osteoblastos; a musculação estimula por tração tendão-osso (efeito piezoelétrico)."
+ },
+ {
+  "n": 17,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre atletas cadeirantes, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "As lesões por sobrecarga são mais comuns nos MMSS.",
+   "B": "Uma das articulações mais acometidas é o ombro.",
+   "C": "O controle de tronco não altera o risco de lesões por sobrecarga.",
+   "D": "As fraturas são mais comuns nos MMII.",
+   "E": "A falta de programa de treino específico é fator de risco."
+  },
+  "com": "O controle de tronco TEM relação direta com as lesões por sobrecarga, o que torna a letra C incorreta."
+ },
+ {
+  "n": 18,
+  "area": "Ergometria & teste de esforço",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre o teste de Wingate, é INCORRETO afirmar que:",
+  "opts": {
+   "A": "A potência anaeróbica corresponde à potência máxima desenvolvida no teste.",
+   "B": "A capacidade anaeróbica corresponde à potência média desenvolvida.",
+   "C": "O índice de fadiga é a queda de desempenho durante o teste.",
+   "D": "A motivação do avaliado pode influenciar o resultado.",
+   "E": "É considerado específico para modalidades que demandam os MMII."
+  },
+  "com": "O Wingate (30 s all-out em cicloergômetro) não é específico apenas para MMII, o que torna a letra E incorreta."
+ },
+ {
+  "n": 19,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Notícia sobre atletas olímpicos prejudicados pela pandemia. Sobre o DESTREINAMENTO, assinale a correta.",
+  "opts": {
+   "A": "Ocorre quando o atleta cessa completamente o treino, com redução parcial ou total das adaptações.",
+   "B": "Ocorre quando há redução/perda de adaptações após no mínimo 8 semanas de interrupção total.",
+   "C": "Ocorre quando há perda total de adaptações após diminuição ou interrupção total.",
+   "D": "No destreinamento o metabolismo muscular aeróbico sofre redução mais rápida e significativa das adaptações que o anaeróbico.",
+   "E": "Todas as alternativas estão incorretas."
+  },
+  "com": "No destreinamento perdem-se primeiro as capacidades da fibra tipo 1 (densidade/tamanho mitocondrial, enzimas oxidativas), ou seja, o metabolismo aeróbico é reduzido mais rápida e significativamente a curto prazo."
+ },
+ {
+  "n": 20,
+  "area": "Populações especiais & clínica",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre idosos e quedas, avalie: (1) a sarcopenia é predominante nas fibras rápidas; (2) o déficit neuromotor não tem influência no risco de quedas; (3) a diminuição da potência muscular é fator de risco importante.",
+  "opts": {
+   "A": "Apenas 1 está correta.",
+   "B": "Apenas 2 está correta.",
+   "C": "Apenas 3 está correta.",
+   "D": "Apenas 1 e 2 estão corretas.",
+   "E": "Apenas 1 e 3 estão corretas."
+  },
+  "com": "A sarcopenia predomina em fibras rápidas (tipo 2) — item 1 correto; o déficit neuromotor TEM influência nas quedas — item 2 errado; a queda de potência é fator de risco — item 3 correto."
+ },
+ {
+  "n": 21,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Atleta de maratona feminina, 22 anos, em ciclo olímpico 2024. Há 4 meses não atinge seus objetivos; apresenta fadiga e indisposição. POMS mostra aumento de fadiga, tensão, raiva e depressão, com queda de vigor. Teve IVAS de repetição nos últimos 2 meses. Laboratório sem anemia, alteração tireoidiana ou diabetes. Assinale diagnóstico, característica e conduta corretos.",
+  "opts": {
+   "A": "Síndrome da fadiga crônica; adaptações fisiológicas negativas; antidepressivos e cafeína.",
+   "B": "Overreaching funcional; adaptações positivas; aguardar melhora por supercompensação.",
+   "C": "Overreaching não funcional; adaptações negativas; terapia de reposição hormonal.",
+   "D": "Síndrome de overtraining; adaptações fisiológicas negativas; repouso relativo com diminuição do treino.",
+   "E": "Erro de periodização; adaptações insuficientes; aumentar o volume."
+  },
+  "com": "Quadro de overtraining (POMS alterado, distimia, IVAS de repetição): há adaptações fisiológicas negativas e a conduta é o repouso prolongado/relativo com redução do treino."
+ },
+ {
+  "n": 22,
+  "area": "Populações especiais & clínica",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Homem de 35 anos com dois exames de composição corporal: bioimpedância 16,5% (acima da média) e dobras cutâneas 14% (abaixo da média), realizados com 2 dias de intervalo, sem mudança de rotina ou peso. Avalie as afirmações: (1) considerar a bioimpedância e ignorar a outra, pois a dobra costuma superestimar; (2) a diferença é esperada, pois a bioimpedância tende a dar valores até ~3,5% mais baixos; (3) a diferença mostra que os métodos são ineficazes para acompanhamento, devendo-se usar USG ou DEXA.",
+  "opts": {
+   "A": "Nenhuma afirmação está correta.",
+   "B": "Apenas a afirmação 1 está correta.",
+   "C": "Apenas a afirmação 2 está correta.",
+   "D": "Apenas a afirmação 3 está correta.",
+   "E": "Todas as afirmações estão corretas."
+  },
+  "com": "Deve-se sempre comparar o mesmo método de forma seriada (bioimpedância com bioimpedância, dobra com dobra); não se compara um método com o outro. Portanto nenhuma afirmação está correta (todas erradas)."
+ },
+ {
+  "n": 23,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre a RED-S (Relative Energy Deficiency in Sport), conforme o COI 2014, todas as afirmações são verdadeiras EXCETO uma. Assinale a falsa.",
+  "opts": {
+   "A": "Atletas de modalidades de endurance ou em que a aparência é fundamental têm maior risco.",
+   "B": "A disponibilidade energética é calculada pela ingestão energética diária total menos o dispêndio do exercício, dividido pela massa magra.",
+   "C": "A síndrome é restrita a atletas de alto rendimento, pois recreativos têm baixo gasto energético.",
+   "D": "Pode ocorrer mesmo sem distúrbio alimentar.",
+   "E": "Não se deve priorizar tratamento hormonal para corrigir a amenorreia."
+  },
+  "com": "A RED-S ampliou o conceito da tríade e não depende de anorexia/bulimia; qualquer atleta que não supra a demanda energética entra em déficit, não sendo restrita ao alto rendimento. A letra C é a falsa."
+ },
+ {
+  "n": 24,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre o tratamento da RED-S, assinale a alternativa correta.",
+  "opts": {
+   "A": "Deve ser centrado no endocrinologista para restaurar as alterações neuro-hormonais.",
+   "B": "Exige desqualificação do esporte por pelo menos 30 dias.",
+   "C": "O tratamento farmacológico é fundamental na maioria dos casos.",
+   "D": "O manejo não farmacológico (aumento da ingestão calórica e redução do gasto do exercício) tem alta eficácia na resolução.",
+   "E": "Cálcio e vitamina D são pouco importantes para a restauração óssea."
+  },
+  "com": "O tratamento visa corrigir o fator causal: aumentar a ingestão e reduzir o gasto para reequilibrar a disponibilidade energética. Manejo não farmacológico é altamente eficaz."
+ },
+ {
+  "n": 25,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre as respostas do sistema respiratório/pulmonar em um teste incremental máximo, assinale a alternativa correta.",
+  "opts": {
+   "A": "O aumento do volume corrente tem comportamento linear com ascensão contínua até a exaustão.",
+   "B": "O sistema respiratório é, na maioria, o grande limitador do esforço máximo.",
+   "C": "O aumento da ventilação-minuto ocorre com predomínio do aumento do volume corrente inicialmente e da frequência respiratória nas fases finais.",
+   "D": "O estímulo para o aumento da ventilação é exclusivamente metabólico (pH, PO2, PCO2).",
+   "E": "A ventilação-minuto é a razão entre volume corrente e frequência respiratória."
+  },
+  "com": "No início do esforço o aumento da ventilação decorre sobretudo do volume corrente; nas fases finais predomina o aumento da frequência respiratória."
+ },
+ {
+  "n": 26,
+  "area": "Ergoespirometria & limiares",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre informações obtidas no TECP, assinale a alternativa correta.",
+  "opts": {
+   "A": "O VO2 é padrão-ouro e o potencial genético tem pouca importância no resultado.",
+   "B": "O pulso de oxigênio é marcador da função sistólica do VE e, na maioria, tem comportamento ascendente contínuo até a exaustão.",
+   "C": "A queda/deflexão do pulso de oxigênio no esforço progressivo máximo pode indicar limiar de isquemia em coronariopatas.",
+   "D": "O VO2 máximo não é índice importante de prognóstico em saudáveis, ao contrário dos cardiopatas.",
+   "E": "Quando a curva de VO2 não platoniza e sobe até o final, o maior valor deve ser chamado de VO2 máximo."
+  },
+  "com": "O pulso de O2 (VO2/FC) equivale ao volume sistólico × diferença arteriovenosa (Fick). Sua queda no teste incremental sinaliza limiar de isquemia em coronariopatas."
+ },
+ {
+  "n": 27,
+  "area": "Ergoespirometria & limiares",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre o TECP incremental até a exaustão, avalie as afirmações: (1) teste máximo se atingir ≥95% da FC máxima predita; (2) teste máximo se ocorrer estabilização do VO2, o que por definição é VO2 de pico; (3) o 1º limiar ventilatório é a carga em que o coeficiente respiratório (RER) é igual a 1; (4) o ponto de compensação respiratória (2º limiar) corresponde à carga acima da qual há quebra de linearidade e incremento do VE/VCO2, com queda progressiva da PetCO2; (5) o 1º limiar ventilatório corresponde à carga acima da qual há quebra de linearidade e incremento do VE/VO2, com aumento da PetO2, sem aumento concomitante do VE/VCO2.",
+  "opts": {
+   "A": "Estão corretas 1, 2 e 3.",
+   "B": "Estão corretas 2, 4 e 5.",
+   "C": "Estão corretas 2, 3, 4 e 5.",
+   "D": "Estão corretas 3, 4 e 5.",
+   "E": "Estão corretas apenas 4 e 5."
+  },
+  "com": "FC não é critério de teste máximo (1 errado); estabilização do VO2 é platô, não VO2 de pico (2 errado); o 1º limiar não se define por RER=1 (3 errado). Corretos: 4 (2º limiar = VE/VCO2 e PetCO2) e 5 (1º limiar = VE/VO2 e PetO2)."
+ },
+ {
+  "n": 28,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre as respostas cardiovasculares esperadas em um teste incremental máximo, assinale a alternativa INCORRETA (exceção).",
+  "opts": {
+   "A": "O débito cardíaco aumenta progressivamente do repouso até o esforço máximo.",
+   "B": "A frequência cardíaca aumenta progressivamente até o esforço máximo.",
+   "C": "O volume sistólico aumenta progressivamente até o esforço máximo.",
+   "D": "Há vasodilatação nos músculos ativos durante o esforço.",
+   "E": "Há aumento da diferença arteriovenosa de O2 pela maior extração tecidual."
+  },
+  "com": "O volume sistólico aumenta apenas na fase inicial, atingindo platô em torno de 40-60% do VO2máx, e não progressivamente até o esforço máximo. A letra C é a incorreta."
+ },
+ {
+  "n": 29,
+  "area": "Fisiologia do exercício",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre o comportamento da pressão arterial no exercício aeróbico versus resistido, assinale a alternativa correta.",
+  "opts": {
+   "A": "No resistido, durante a contração isométrica, mediadores locais (ácido lático, CO2, adenosina) causam hiperemia reativa aumentando o fluxo local.",
+   "B": "No resistido, a compressão direta do leito arterial pela contração muscular aumenta a resistência vascular periférica e a PA, com incrementos proporcionalmente maiores conforme a massa muscular envolvida.",
+   "C": "No aeróbico espera-se PA sistólica mais elevada que no resistido.",
+   "D": "No aeróbico, débito cardíaco e RVP se comportam de forma semelhante (ambos sobem).",
+   "E": "Pela grande elevação de PA no resistido, seu uso é contraindicado a hipertensos."
+  },
+  "com": "No exercício resistido a contração colaba vasos de pequeno calibre, comprimindo o leito arterial e aumentando a RVP e a PA, tanto maior quanto maior a massa muscular envolvida."
+ },
+ {
+  "n": 30,
+  "area": "Ergoespirometria & limiares",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre o lactato e sua cinética no exercício incremental máximo, assinale a alternativa correta.",
+  "opts": {
+   "A": "O lactato causa fadiga muscular e tem ascensão logarítmica após o 2º limiar.",
+   "B": "O lactato pode servir como substrato energético e, na acidose do exercício, não se pode imputar a queda do pH apenas à sua produção/presença.",
+   "C": "A determinação do MLSS é de fácil execução, encontrada rapidamente em testes < 15 min sem interrupções.",
+   "D": "O lactato é marcador de acidose tecidual; após o 1º limiar mantém-se constante e só se eleva após o 2º limiar.",
+   "E": "Usar valores fixos de lactato de 2 e 4 mmol para 1º e 2º limiar é mais eficaz e preciso que escalas de cinética."
+  },
+  "com": "O lactato pode ser usado como substrato energético e a acidose do exercício não decorre exclusivamente dele (há corpos cetônicos e outros cetoácidos). A letra B é a correta."
+ },
+ {
+  "n": 31,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre as respostas hormonais ao exercício, todas as afirmações são verdadeiras EXCETO uma. Assinale a falsa.",
+  "opts": {
+   "A": "O exercício é potente estímulo para o ADH/vasopressina, que conserva líquidos.",
+   "B": "O exercício eleva a amplitude do pulso de GH e a quantidade secretada por pulso, favorecendo o crescimento de músculos, ossos e tecido conjuntivo.",
+   "C": "O cortisol eleva-se com a intensidade, com níveis altíssimos após maratona/triatlo, e certo grau de hipercortisolismo pode ser comum em altamente treinados.",
+   "D": "A epinefrina estimula glicogenólise e lipólise, fornecendo substratos ao músculo.",
+   "E": "A testosterona é excelente marcador do estado energético e a maioria dos praticantes de endurance tem níveis elevados de testosterona."
+  },
+  "com": "O estímulo à testosterona endógena vem do treino de força, não do endurance; praticantes de endurance não têm testosterona elevada. A letra E é a falsa."
+ },
+ {
+  "n": 32,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a variabilidade da frequência cardíaca (VFC), todas as afirmações são corretas EXCETO uma. Assinale a incorreta.",
+  "opts": {
+   "A": "Representa a variação entre dois batimentos consecutivos (intervalo RR); a redução persistente relaciona-se a disfunção autonômica com efeitos adversos.",
+   "B": "Maior VFC é parâmetro positivo, associado a maior sobrevida e melhor prognóstico.",
+   "C": "É método não invasivo para avaliar a reação do organismo à carga de treino, buscando o desbalanço simpático/parassimpático.",
+   "D": "É variável de difícil aferição em atletas, exigindo equipamentos caros e complexos e equipe altamente treinada; idealmente 5-10 min para resultado ótimo.",
+   "E": "Não está necessariamente relacionada à força muscular."
+  },
+  "com": "É falso dizer que a VFC é de difícil aferição: hoje diversos gadgets fazem essa leitura de forma prática (score de recuperação). A letra D é a incorreta."
+ },
+ {
+  "n": 33,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre a deficiência de ferro em atletas, assinale a alternativa correta.",
+  "opts": {
+   "A": "Tem maior prevalência em homens adultos.",
+   "B": "A fosforilação oxidativa (membrana interna mitocondrial) é o principal sistema de geração de ATP e não depende de ferro.",
+   "C": "Um dos principais mecanismos etiopatogênicos é a perda de ferro por microisquemias/estresse do trato gastrointestinal durante o treinamento.",
+   "D": "A evolução em estágios (redução de ferritina, depois de VCM/HCM) faz com que só na anemia ferropriva já instalada haja impacto no desempenho.",
+   "E": "O ferro é facilmente disponibilizado, com absorção pelos enterócitos superior a 90%."
+  },
+  "com": "Um dos principais mecanismos etiopatogênicos é a perda de ferro por estresse/microisquemias do trato gastrointestinal durante o treinamento (efeito gravitacional e dos impactos da corrida). A letra C é a correta."
+ },
+ {
+  "n": 34,
+  "area": "Fisiologia do exercício",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre o tapering (polimento), assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "O conceito surgiu no fim dos anos 80, da observação de treinadores que perceberam melhora ao reduzir a carga antes da prova-alvo.",
+   "B": "É extrapolação do princípio geral do treinamento (após o estímulo, fase de fadiga, recuperação e supercompensação, aumentando a capacidade de trabalho).",
+   "C": "As variáveis principais a reduzir são a frequência e a duração da sessão, com consequente redução do volume total.",
+   "D": "A variável principal a ser reduzida é a intensidade da carga, evitando os domínios pesado/muito pesado pelo alto risco de lesão.",
+   "E": "É modalidade-dependente e atleta-dependente."
+  },
+  "com": "No tapering reduz-se o volume (duração/frequência), preservando-se a intensidade. Afirmar que a intensidade é a variável a reduzir (letra D) é incorreto."
+ },
+ {
+  "n": 35,
+  "area": "Ergoespirometria & limiares",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a Fat Max, assinale a alternativa correta.",
+  "opts": {
+   "A": "O metabolismo das gorduras contribui pouco durante o repouso e os exercícios de baixa intensidade.",
+   "B": "O uso de carboidratos e gorduras tende a ocorrer em quantidades semelhantes no domínio muito pesado.",
+   "C": "A maioria dos estudos mostra melhor correlação da Fat Max com o 2º limiar ventilatório do que com o 1º.",
+   "D": "Estar na carga da sua Fat Max não significa que o indivíduo tenha maior queima de gordura em termos absolutos do que em uma intensidade mais alta.",
+   "E": "Quem quer emagrecer deve sempre treinar na Fat Max, pois queima mais gordura naquela carga."
+  },
+  "com": "Estar na carga da Fat Max (maior taxa relativa de oxidação de gordura) não implica maior queima absoluta de gordura do que em intensidades mais altas. A letra D é a correta."
+ },
+ {
+  "n": 36,
+  "area": "Nutrição esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre agentes ergogênicos, conforme as diretrizes do COI, assinale a alternativa correta.",
+  "opts": {
+   "A": "A cafeína tem propriedades ergogênicas em endurance na dose de 5-10 mg/kg, 60 min antes.",
+   "B": "A suplementação de creatina auxilia o sistema creatina-fosfato, otimizando exercícios de alta intensidade e curta duração; o consumo com proteína e carboidrato facilita a captação muscular.",
+   "C": "A beta-alanina otimiza o tamponamento e tem maior benefício em esportes anaeróbicos aláticos.",
+   "D": "A coenzima Q10 é chave na cadeia de transporte de elétrons e prescrição fundamental para corredores de longa distância.",
+   "E": "O ômega-3 está claramente associado à redução de IVAS em atletas."
+  },
+  "com": "A dose ergogênica correta de cafeína é 3-5 mg/kg (não 5-10), cerca de 60 min antes. A afirmação sobre a creatina (letra B) é a correta."
+ },
+ {
+  "n": 37,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre sono e recuperação, todas as afirmações são corretas EXCETO uma. Assinale a incorreta.",
+  "opts": {
+   "A": "Atletas têm maior risco de disfunções do sono.",
+   "B": "A privação do sono é o distúrbio mais comum; treinos cedo e sessões noturnas contribuem para a perda acumulada de horas.",
+   "C": "Em adultos saudáveis deve-se garantir 7-9 h de sono; adolescentes precisam de mais.",
+   "D": "Viagens com mudança de fuso impactam o ciclo circadiano, sendo mais difíceis as adaptações em viagens do Leste para o Oeste.",
+   "E": "A higiene do sono (rotina, evitar luz/telas, limitar cafeína, técnicas de relaxamento) é adjuvante importante."
+  },
+  "com": "É o contrário: a maior dificuldade de adaptação é nas viagens de Oeste para Leste (necessidade de antecipar a fase circadiana). A letra D é a incorreta."
+ },
+ {
+  "n": 38,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre hipertenso e exercício, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "Todas as diretrizes recomendam exercício regular como conduta não medicamentosa, com nível máximo de evidência (IA) nas diretrizes brasileira, americana e europeia.",
+   "B": "Reduzir o tempo sedentário, mesmo por curtos períodos, diminui a mortalidade.",
+   "C": "A diretriz brasileira recomenda aeróbico 30-60 min/sessão, 3-5x/semana, moderada (40-60% da FC máxima), e os exercícios resistidos dinâmico e isométrico devem ser evitados.",
+   "D": "Não se deve iniciar a sessão se PA > 160/105 mmHg.",
+   "E": "A hipotensão pós-exercício pode durar mais de 24 h."
+  },
+  "com": "É incorreto afirmar que o exercício resistido deve ser evitado no hipertenso; ele é recomendado. A letra C é a incorreta."
+ },
+ {
+  "n": 39,
+  "area": "Populações especiais & clínica",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre a prescrição de exercício na população diabética, assinale a alternativa correta.",
+  "opts": {
+   "A": "Recomendar que DM2 ou pré-diabéticos reduzam o tempo sedentário (sitting time) para reduzir o risco cardiovascular.",
+   "B": "Recomendar orientação de exercício por escrito para melhorar a adesão e o entendimento.",
+   "C": "Recomendar aos DM2, especialmente idosos, treinos de equilíbrio e flexibilidade para reduzir quedas.",
+   "D": "A estratégia ideal combina aeróbico e resistido, sem permanecer mais de 2 dias consecutivos sem atividade.",
+   "E": "Todas as alternativas acima estão corretas."
+  },
+  "com": "Todas as recomendações (reduzir tempo sedentário, orientação por escrito, treino de equilíbrio/flexibilidade em idosos, combinar aeróbico e resistido sem mais de 2 dias sem atividade) estão corretas."
+ },
+ {
+  "n": 40,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre a síndrome metabólica e o exercício, todas descrevem adaptações positivas EXCETO uma. Assinale a incorreta.",
+  "opts": {
+   "A": "Aeróbico e resistido reduzem a HbA1c em 0,6-0,8%; a contração muscular aumenta a captação de glicose de forma insulino-independente (translocação de GLUT-4).",
+   "B": "Além da queda da RVP, o exercício reduz a PA por menor atividade simpática, menor inflamação e melhor complacência arterial.",
+   "C": "O efeito na dislipidemia é caracterizado por grandes elevações do HDL.",
+   "D": "O aeróbico associa-se a perdas modestas de peso, mas mesmo pequenas perdas reduzem a gordura visceral e hepática.",
+   "E": "O aeróbico reduz marcadores inflamatórios (PCR, IL-6) e aumenta células progenitoras endoteliais, melhorando a função endotelial."
+  },
+  "com": "O exercício não causa grandes elevações do HDL (são discretas); reduz mais os triglicerídeos e o LDL. A letra C é a incorreta."
+ },
+ {
+  "n": 41,
+  "area": "Populações especiais & clínica",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Cardiopatia hipertrófica (CMH) e exercício — assinale a INCORRETA.",
+  "opts": {
+   "A": "Indivíduos com CMH são de alto risco e devem preferencialmente ser desqualificados de atividade moderada e de alta intensidade; só exercícios estáticos e dinâmicos de baixa intensidade seriam possíveis.",
+   "B": "Na avaliação pré-participação recomenda-se modelo de decisão compartilhada, no qual o indivíduo ciente dos riscos pode decidir, com família/staff, por continuar, mesmo de alto rendimento.",
+   "C": "Historicamente as recomendações (36th Bethesda Conference) foram restritivas.",
+   "D": "A recomendação de evitar qualquer atividade causa impacto negativo — mais de 50% não fazem o mínimo de atividade e cerca de 70% têm sobrepeso/obesidade, acumulando risco cardiometabólico às vezes pior que a própria CMH.",
+   "E": "Evidências recentes sugerem estratificar por sintomas, score de risco de morte súbita, gradiente de via de saída do VE, resposta pressórica e arritmia ao esforço, individualizando a prescrição, incluindo alta intensidade em baixo risco."
+  },
+  "com": "Hoje a conduta é individualizar pela estratificação de risco (letra E reflete a realidade atual). Logo, a afirmação da letra A (desqualificar preferencialmente) é a incorreta."
+ },
+ {
+  "n": 42,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Prescrição de exercício para idosos — podemos afirmar.",
+  "opts": {
+   "A": "O impacto do exercício é de pequena magnitude, principalmente em quem foi sedentário a vida toda.",
+   "B": "Prescrever 75–150 min de aeróbico moderado ou 50–75 min de alta intensidade por semana.",
+   "C": "Prescrever pelo menos uma sessão de resistido moderado envolvendo os maiores grupos por semana.",
+   "D": "O treinamento com pesos é uma das formas mais eficazes de aumentar força muscular, resistência aeróbica, equilíbrio e flexibilidade.",
+   "E": "Pela fragilidade e risco de doença cardíaca silenciosa, o aeróbico de alta intensidade deve sempre ser evitado."
+  },
+  "com": "O treino multicomponente é fundamental; o melhor exercício é o que é efetivamente realizado, estimulando as principais variáveis (aptidão cardiorrespiratória, força, resistência, flexibilidade e equilíbrio)."
+ },
+ {
+  "n": 43,
+  "area": "Populações especiais & clínica",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Atividade física e neoplasias malignas — todas as afirmações são verdadeiras, EXCETO.",
+  "opts": {
+   "A": "O sedentarismo é fator de risco para diversos cânceres.",
+   "B": "A prescrição para pessoas em tratamento de câncer segue os mesmos princípios das saudáveis, considerando a condição física/clínica atual.",
+   "C": "Há evidências muito sólidas do exercício na prevenção de neoplasias hematológicas, de próstata e de ovário.",
+   "D": "A obesidade é fator de risco para diferentes neoplasias.",
+   "E": "Em pacientes em quimioterapia, a atividade física melhora escores de qualidade de vida."
+  },
+  "com": "Afirmar que há evidências muito sólidas na prevenção de neoplasias hematológicas e de ovário é um erro; as evidências mais robustas são para outros tipos (ex.: cólon e mama)."
+ },
+ {
+  "n": 44,
+  "area": "Populações especiais & clínica",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Adulto jovem com obesidade grau 1 (IMC 31) reiniciou exercícios aeróbicos; após 90 dias apresenta cefaleia unilateral pulsátil de moderada intensidade ao final de remo por tempo prolongado, com melhora ao uso de analgésico; nega vômito, diplopia ou perda de consciência. Sobre a cefaleia do exercício, assinale a INCORRETA.",
+  "opts": {
+   "A": "É uma cefaleia primária, sem alteração estrutural do SNC responsável.",
+   "B": "Critérios: ao menos 2 episódios de dor provocada apenas durante/logo após atividade extenuante, com duração inferior a 48 h.",
+   "C": "Extremos de temperatura, altitude e desidratação são fatores de risco.",
+   "D": "Red flags (início após 50 anos, caráter súbito/abrupto, duração prolongada, disfunção neurológica focal) sinalizam a necessidade de investigar causas secundárias.",
+   "E": "Apresenta prognóstico ruim, sem boa resposta à terapia medicamentosa e com baixas taxas de remissão espontânea."
+  },
+  "com": "É o oposto: a cefaleia primária do exercício tem bom prognóstico e boa resposta ao tratamento. A letra E é a incorreta."
+ },
+ {
+  "n": 45,
+  "area": "Fisiologia do exercício",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Treinamento em alta altitude em atletas de endurance — qual afirmação é verdadeira?",
+  "opts": {
+   "A": "O racional é adaptar/estimular os pneumócitos tipo 2 a melhorar a absorção de O2.",
+   "B": "Treinar/passar a maior parte do tempo em altitude não traz nenhuma vantagem fisiológica.",
+   "C": "A metodologia Live High, Train Low tem o maior nível de evidência — o atleta passa a maior parte do tempo sob efeito da altitude e treina ao nível do mar.",
+   "D": "Live High, Train High é a metodologia mais aceita.",
+   "E": "Live Low, Train High é a metodologia mais aceita."
+  },
+  "com": "A hipóxia da altitude induz eritropoiese; como na altitude o treino fica prejudicado, treina-se em baixa altitude. O Live High, Train Low é o mais fisiológico e aceito."
+ },
+ {
+  "n": 46,
+  "area": "Nutrição esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Ordene a velocidade de absorção dos suplementos proteicos derivados do leite: caseína, whey isolado e whey hidrolisado, RESPECTIVAMENTE.",
+  "opts": {
+   "A": "Rápida, lenta e intermediária.",
+   "B": "Intermediária, lenta e rápida.",
+   "C": "Rápida, intermediária e lenta.",
+   "D": "Lenta, rápida e a mais rápida.",
+   "E": "Todas com a mesma velocidade de absorção."
+  },
+  "com": "A caseína tem absorção lenta (orientada à noite); o whey isolado (sem caseína) é rápido; o whey hidrolisado (digestão facilitada) é o mais rápido de todos."
+ },
+ {
+  "n": 47,
+  "area": "Nutrição esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre a beta-alanina, considere os itens: (1) ao ser ingerida forma no músculo a carnosina, substância tamponante que reduz/neutraliza a acidose do esforço, melhorando a resistência muscular; (2) modalidades que geram desequilíbrio ácido-base (aumento de H+ intramuscular) se beneficiam do seu uso; (3) origina no ambiente intramuscular a elastina e a carnosina, a primeira melhorando o metabolismo glicolítico e a outra como tamponante. Assinale a correta.",
+  "opts": {
+   "A": "Apenas o item 1 está correto.",
+   "B": "Apenas o item 2 está correto.",
+   "C": "Os itens 1 e 2 estão corretos.",
+   "D": "Os itens 1, 2 e 3 estão corretos.",
+   "E": "Todos os itens estão incorretos."
+  },
+  "com": "O item 3 está errado — a carnosina é formada por beta-alanina + L-histidina (não elastina). Os itens 1 e 2 estão corretos."
+ },
+ {
+  "n": 48,
+  "area": "Nutrição esportiva",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Reposição de líquidos — de acordo com a recomendação do ACSM, qual a estratégia correta?",
+  "opts": {
+   "A": "5–7 mL/kg pelo menos 4 h antes; se houver necessidade de recuperação rápida após o exercício, ingerir 1,5 L por kg de peso perdido.",
+   "B": "1,5–3 mL/kg pelo menos 4 h antes; 1 L/kg após.",
+   "C": "5–7 mL/kg pelo menos 1 h antes; 1,5 L/kg após.",
+   "D": "10–14 mL/kg pelo menos 1 h antes; 1,5 L/kg após.",
+   "E": "1,5–3 mL/kg pelo menos 1 h antes; 1,5 L após."
+  },
+  "com": "ACSM: 5–7 mL/kg pelo menos 4 h antes; se recuperação rápida, 1,5 L por kg de peso perdido. O esvaziamento gástrico é de cerca de 17 mL/min (~255 mL em 15 min); ingerir tudo apenas 1 h antes deixa o estômago pesado."
+ },
+ {
+  "n": 49,
+  "area": "Nutrição esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Fisiologia do sistema digestório — considere os itens: (1) a grelina estimula o apetite; (2) a leptina reduz o apetite; (3) a concentração adequada de carboidratos numa solução repositora hídrica é de 6–8%; (4) os carboidratos numa solução repositora devem ser polissacarídeos. Assinale a correta.",
+  "opts": {
+   "A": "Apenas os itens 1 e 2 estão corretos.",
+   "B": "Apenas o item 3 está correto.",
+   "C": "Os itens 1, 2, 3 e 4 estão corretos.",
+   "D": "Os itens 1, 2 e 3 estão corretos.",
+   "E": "Apenas os itens 3 e 4 estão corretos."
+  },
+  "com": "A grelina estimula o apetite (1 correto), a leptina o reduz (2 correto) e a concentração de carboidratos deve ser de 6–8% (3 correto). O item 4 é errado: polissacarídeo é molécula grande, de digestão lenta, inadequada para reposição."
+ },
+ {
+  "n": 50,
+  "area": "Fisiologia do exercício",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre os efeitos metabólicos do GH (hormônio do crescimento), assinale a correta.",
+  "opts": {
+   "A": "Aumento da lipólise para produção de energia.",
+   "B": "Aumento da proteólise muscular.",
+   "C": "Aumento da glicólise com efeito hipoglicemiante.",
+   "D": "Todas as anteriores estão corretas.",
+   "E": "Apenas as alternativas A e C estão corretas."
+  },
+  "com": "No metabolismo, o GH destaca-se pelo efeito lipolítico, sendo hiperglicemiante em decorrência dessa lipólise."
+ },
+ {
+  "n": 51,
+  "area": "Ergoespirometria & limiares",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Curvas do teste ergoespirométrico — assinale a correta.",
+  "opts": {
+   "A": "O 1º limiar ventilatório mostra o VE/VO2 (equivalente ventilatório de O2) com quebra de linearidade e incremento progressivo, iniciando durante a carga correspondente a esse limiar.",
+   "B": "O VE/VCO2 (equivalente ventilatório de CO2) mostra quebra de linearidade com incremento progressivo iniciando em carga imediatamente posterior à carga do 2º limiar ventilatório.",
+   "C": "O incremento progressivo do lactato que se inicia na carga do 1º limiar indica acidose incremental a partir dessa intensidade.",
+   "D": "O VE/VCO2 mostra quebra de linearidade iniciando em carga imediatamente posterior ao 1º limiar e novamente depois do 2º.",
+   "E": "O VE/VO2 mostra quebra de linearidade iniciando na carga do 1º limiar e novamente no 2º limiar."
+  },
+  "com": "O 1º limiar corresponde ao VE/VO2 e à PetO2; o 2º limiar ao VE/VCO2 e à PetCO2, com quebra de linearidade iniciando imediatamente na carga posterior ao 2º limiar (letra B correta)."
+ },
+ {
+  "n": 52,
+  "area": "Ergoespirometria & limiares",
+  "gab": "A",
+  "inferido": false,
+  "stem": "EPOC (excesso de consumo de oxigênio pós-exercício) — considere os itens: (1) o valor médio de gasto é de cerca de 5 kcal por litro de O2 consumido acima do repouso; (2) exercícios de alta intensidade tendem a apresentar maior EPOC que os de baixa, para o mesmo indivíduo; (3) para a maioria, o gasto calórico do EPOC não é alto/significativo a ponto de ser estratégia prioritária de emagrecimento. Assinale a correta.",
+  "opts": {
+   "A": "Todos os itens estão corretos.",
+   "B": "Todos os itens estão errados.",
+   "C": "Apenas os itens 1 e 2 estão corretos.",
+   "D": "Os itens 1, 2 e 3 estão corretos.",
+   "E": "Apenas os itens 1 e 3 estão corretos."
+  },
+  "com": "Todos os itens estão corretos, o que corresponde à letra A. (No áudio o professor menciona 'letra D' ao listar, mas conclui que todos estão corretos = letra A; considerar letra A.)"
+ },
+ {
+  "n": 53,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Maratonista amador de 25 anos, prova de verão, WBGT/IBUTG 27°C e umidade ~75%. Aos 2/3 da prova apresenta cefaleia, náuseas e corrida descoordenada; hidratação insuficiente (apenas 4 copos). Após mais 10 min: vômitos, desmaio e crise tônico-clônica. Ao exame: temperatura central 42°C, inconsciente e anidrose. Qual o diagnóstico?",
+  "opts": {
+   "A": "Exaustão pelo calor (insolação).",
+   "B": "Heat stroke (intermação/golpe de calor).",
+   "C": "Síncope pelo calor.",
+   "D": "Desidratação grave.",
+   "E": "Hipernatremia."
+  },
+  "com": "Temperatura central acima de 40°C associada à inconsciência caracteriza o heat stroke (intermação)."
+ },
+ {
+  "n": 54,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Ainda sobre o caso anterior (heat stroke), considere: (1) o diretor da prova tinha obrigação de cancelar a competição pelo WBGT elevado; (2) a medida por via retal é a mais indicada para determinar a temperatura central; (3) estratégias de resfriamento imediato não são indicadas pelo risco de choque térmico. Assinale a correta.",
+  "opts": {
+   "A": "Apenas o item 1 está correto.",
+   "B": "Apenas o item 2 está correto.",
+   "C": "Apenas o item 3 está correto.",
+   "D": "Todos os itens estão corretos.",
+   "E": "Todos os itens estão errados."
+  },
+  "com": "WBGT de 27°C não obriga cancelamento (limite em torno de 30°C, ou ~32,3°C em aclimatizados); a via retal é a correta para temperatura central; o resfriamento imediato (imersão em água gelada) É indicado. Apenas o item 2 está correto."
+ },
+ {
+  "n": 55,
+  "area": "Emergências & trauma",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Qual o tratamento imediato do atleta anterior (heat stroke, inconsciente)?",
+  "opts": {
+   "A": "Apenas colocá-lo à sombra em local fresco e aguardar recuperação espontânea.",
+   "B": "Somente compressas frias e hidratação oral.",
+   "C": "Hidratação endovenosa isolada, sem resfriamento externo.",
+   "D": "Colocá-lo à sombra em local fresco, compressas frias, hidratação oral e, se necessário, endovenosa, imersão em água fria/gelo e molhar as roupas.",
+   "E": "Aquecimento progressivo para evitar choque térmico."
+  },
+  "com": "A conduta correta inclui a imersão em água fria/gelo (o paciente está inconsciente), medida mandatória no heat stroke, além do resfriamento externo e hidratação."
+ },
+ {
+  "n": 56,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Corrida de rua de longa duração em ambiente muito frio — podemos afirmar.",
+  "opts": {
+   "A": "Vestuário, chuva, vento e composição corporal podem aumentar o risco de hipotermia.",
+   "B": "Hipotermia é definida como temperatura central retal inferior a 35°C.",
+   "C": "A condutividade térmica do ar é cerca de 25 vezes MAIOR que a da água.",
+   "D": "O índice Wind Chill (WCT) considera a temperatura do ar e a velocidade do vento.",
+   "E": "Broncoespasmo induzido pelo exercício, asma e DAC podem ser agravados pelo frio."
+  },
+  "com": "A condutividade térmica do ar é cerca de 25 vezes MENOR que a da água (a água conduz muito mais calor); portanto, a letra C está errada e é a resposta (embora seja gabarito questionável)."
+ },
+ {
+  "n": 57,
+  "area": "Emergências & trauma",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Prevenção de distúrbios térmicos em corrida em ambiente quente — considere: (1) o IBUTG mede de forma mais precisa as condições do ambiente e deve ser preferido à estação meteorológica mais próxima; (2) o IBUTG considera 4 condições — temperatura ambiente, umidade do ar, velocidade do vento e radiação térmica — fornecendo índice de estresse térmico; (3) como médico responsável, com IBUTG de 31°C, a conduta é pedir o cancelamento do evento. Assinale a correta.",
+  "opts": {
+   "A": "Todos os itens estão corretos.",
+   "B": "Apenas os itens 1 e 2 estão corretos.",
+   "C": "Apenas os itens 1 e 3 estão corretos.",
+   "D": "Apenas os itens 2 e 3 estão corretos.",
+   "E": "Todos os itens estão errados."
+  },
+  "com": "Todos os itens estão corretos: o IBUTG é mais preciso, considera as quatro variáveis descritas e, com IBUTG de 31°C, a conduta é solicitar o cancelamento do evento."
+ },
+ {
+  "n": 58,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "A hipertermia em um corredor é caracterizada quando a temperatura:",
+  "opts": {
+   "A": "ambiente é superior a 42°C.",
+   "B": "central do atleta é superior a 40°C.",
+   "C": "axilar é superior a 38°C.",
+   "D": "ambiente é superior a 40°C.",
+   "E": "retal é superior a 38°C."
+  },
+  "com": "A hipertermia é caracterizada por temperatura central superior a 40°C."
+ },
+ {
+  "n": 59,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Competição aquática em mar aberto com afogamento. A vítima apresenta pulso radial presente, dificuldade respiratória, cianose de mucosas/extremidades, edema pulmonar, grande quantidade de secreção nas vias aéreas, agitação, taquicardia e sem hipertensão. Qual o grau de afogamento?",
+  "opts": {
+   "A": "Grau 1.",
+   "B": "Grau 2.",
+   "C": "Grau 3.",
+   "D": "Grau 4.",
+   "E": "Grau 5."
+  },
+  "com": "Desconforto respiratório (sem parada) associado à cianose caracteriza o afogamento grau 3. O grau 4 corresponde à parada respiratória e o grau 5 à parada cardíaca."
+ },
+ {
+  "n": 60,
+  "area": "Emergências & trauma",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Na classificação de afogamento (graus 1 a 6), a partir de qual grau, na ausência de outras condições, a vítima deve ser OBRIGATORIAMENTE encaminhada ao pronto-socorro?",
+  "opts": {
+   "A": "A partir do grau 2.",
+   "B": "A partir do grau 3.",
+   "C": "A partir do grau 4.",
+   "D": "A partir do grau 5.",
+   "E": "A partir do grau 1."
+  },
+  "com": "A partir do grau 2 a vítima deve ser obrigatoriamente encaminhada ao pronto-socorro. O grau 3 já cursa com desconforto respiratório e cianose."
+ },
+ {
+  "n": 61,
+  "area": "Populações especiais & clínica",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a hiponatremia associada ao exercício e a encefalopatia hiponatrêmica, assinale a alternativa FALSA.",
+  "opts": {
+   "A": "Hiponatremia é sódio < 135 mEq, ocorrendo durante ou até 24 h do exercício, a maioria durante ou logo após.",
+   "B": "Os sintomas são inespecíficos (mal-estar, náusea, tontura); casos graves cursam com alteração mental, convulsões e coma.",
+   "C": "São fatores de risco: uso de AINEs, pensamento lento/baixa performance, ingestão excessiva de fluidos, inexperiência e treino inadequado.",
+   "D": "O principal fator causal é a perda excessiva de sais minerais pelo suor e pela via respiratória.",
+   "E": "Os AINEs agem indiretamente no eixo renina-angiotensina-aldosterona, facilitando a retenção de água pelo ducto coletor, podendo facilitar a hiponatremia."
+  },
+  "com": "O principal fator causal é a hiper-hidratação (hiponatremia dilucional), não a perda de sódio. Logo a letra D é falsa."
+ },
+ {
+  "n": 62,
+  "area": "Emergências & trauma",
+  "gab": "D",
+  "inferido": false,
+  "stem": "No atendimento pré-hospitalar esportivo ao trauma, o exame primário rápido segue a sequência do ABCDE. Assinale a alternativa que melhor resume essa sequência.",
+  "opts": {
+   "A": "A = ambiente; B = respiração; C = circulação; D = disfunção; E = exposição.",
+   "B": "A = analgesia; B = respiração; C = coluna; D = disfunção; E = exposição.",
+   "C": "A = via aérea; B = sangramento; C = circulação; D = déficit; E = exposição.",
+   "D": "A = via aérea com proteção da coluna cervical; B = respiração/ventilação; C = circulação com controle da hemorragia; D = incapacidade/estado neurológico; E = exposição/controle do ambiente.",
+   "E": "A = via aérea; B = respiração; C = consciência; D = desfibrilação; E = exposição."
+  },
+  "com": "ABCDE: Airway (com proteção cervical), Breathing, Circulation (com controle da hemorragia), Disability (neurológico) e Exposure. Alternativa D."
+ },
+ {
+  "n": 63,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "O uso do colar cervical é CONTRAINDICADO quando:",
+  "opts": {
+   "A": "O paciente apresenta ferimento na cabeça.",
+   "B": "O paciente está inconsciente.",
+   "C": "O alinhamento da cabeça não puder ser obtido.",
+   "D": "Houver sangramento na região do pescoço.",
+   "E": "Todas as anteriores estão corretas."
+  },
+  "com": "Quando não se consegue o alinhamento da cabeça em posição neutra, o colar cervical é contraindicado."
+ },
+ {
+  "n": 64,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre a concussão no esporte, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "O atleta com concussão ou suspeita deve ser afastado imediatamente do evento.",
+   "B": "Se sofreu concussão pela manhã e à tarde está sem sintomas, pode retomar as atividades normalmente.",
+   "C": "Na recuperação, progredir com atividades incrementais (limitadas por sintomas → aeróbico leve → específico da modalidade).",
+   "D": "A concussão não afeta só o rendimento; deve-se orientar sobre atividades escolares e laborais.",
+   "E": "A concussão cursa com sintomas que podem ou não estar associados à perda de consciência."
+  },
+  "com": "Retornar às atividades no mesmo dia é incorreto; o retorno deve ser gradual e limitado por sintomas."
+ },
+ {
+  "n": 65,
+  "area": "Populações especiais & clínica",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre natação e gasto energético, assinale a alternativa INCORRETA.",
+  "opts": {
+   "A": "Em maratonas aquáticas com água muito fria, mulheres tendem a ter maior dificuldade de equilíbrio térmico e maior tendência à hipotermia por apresentarem menor relação superfície/massa corporal.",
+   "B": "Fatores do atrito incluem as dimensões corporais.",
+   "C": "A eficiência mecânica na natação é tão baixa que o gasto energético por uma distância pode ser cerca de 4x maior do que correr a mesma distância.",
+   "D": "A hipotermia é risco em provas aquáticas longas e prejudica a biomecânica.",
+   "E": "Os componentes da resistência dinâmica total são resistência de ondas, atrito da pele e pressão viscosa."
+  },
+  "com": "Menor relação superfície/massa seria fator protetor contra hipotermia; a afirmação da letra A está errada."
+ },
+ {
+  "n": 66,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "O tendão de um adulto jovem que pratica esportes é formado basicamente por:",
+  "opts": {
+   "A": "Glicosamina.",
+   "B": "Glicosamina e condroitina.",
+   "C": "Colágeno.",
+   "D": "Tenócitos.",
+   "E": "Células endoteliais."
+  },
+  "com": "Em nível molecular, o tendão é formado basicamente por colágeno (os próprios tenócitos são majoritariamente estrutura de colágeno)."
+ },
+ {
+  "n": 67,
+  "area": "Ortopedia esportiva",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Qual a manobra mais sensível para avaliar a insuficiência do ligamento cruzado anterior?",
+  "opts": {
+   "A": "Teste de Lachman com flexão de 90°.",
+   "B": "Teste de Lachman com o joelho fletido a 30°.",
+   "C": "Teste de Apley.",
+   "D": "Teste da gaveta anterior.",
+   "E": "Nenhuma das anteriores."
+  },
+  "com": "O teste de Lachman a 30° (fixando o fêmur distal e anteriorizando a tíbia proximal) tem a melhor sensibilidade para insuficiência do LCA."
+ },
+ {
+  "n": 68,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Diante de uma luxação do joelho, você deve pensar que:",
+  "opts": {
+   "A": "As luxações anteriores são as mais frequentes e a extremidade superior da tíbia está deslocada para trás, com ruptura posterior da cápsula e dos cruzados.",
+   "B": "As luxações posteriores são muito frequentes e a tíbia está deslocada para a frente.",
+   "C": "As luxações anteriores são as mais frequentes; a extremidade superior da tíbia está deslocada para adiante em relação aos côndilos femorais, com ruptura da região posterior da cápsula e dos cruzados.",
+   "D": "Dificilmente haverá dano vascular.",
+   "E": "Há grande probabilidade de cicatrização dos cruzados."
+  },
+  "com": "A luxação anterior é a mais comum (tíbia anteriorizada em relação ao fêmur), com ruptura posterior da cápsula e dos ligamentos cruzados."
+ },
+ {
+  "n": 69,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "A síndrome do impacto do ombro é caracterizada por:",
+  "opts": {
+   "A": "Escápula alada.",
+   "B": "Sinal do Popeye.",
+   "C": "Perda da flexão do cotovelo.",
+   "D": "Dor noturna e dificuldade para dormir sobre o ombro afetado.",
+   "E": "O músculo mais comumente afetado é o infraespinhal."
+  },
+  "com": "O estreitamento do espaço subacromial gera atrito do manguito; a clínica marcante é dor noturna, com dificuldade de dormir sobre o ombro e piora nos movimentos overhead."
+ },
+ {
+  "n": 70,
+  "area": "Ortopedia esportiva",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Sobre a capsulite adesiva do ombro, considere as afirmações: (1) é mais comum em diabéticos; (2) em muitos casos a causa é desconhecida; (3) o tratamento cirúrgico é o preferencial; (4) normalmente é autolimitada. Assinale a correta.",
+  "opts": {
+   "A": "Todas estão corretas.",
+   "B": "Apenas 1 e 4.",
+   "C": "1, 3 e 4.",
+   "D": "2, 3 e 4.",
+   "E": "1, 2 e 4."
+  },
+  "com": "É mais comum em diabéticos (1), muitas vezes idiopática (2) e autolimitada (4); o tratamento cirúrgico não é o preferencial (3 errado). Ombro + diabetes na prova → pensar em capsulite adesiva."
+ },
+ {
+  "n": 71,
+  "area": "Ortopedia esportiva",
+  "gab": "E",
+  "inferido": false,
+  "stem": "A maioria das lesões tendíneas do tornozelo e pé é por overuse. Sobre esse tema, podemos dizer:",
+  "opts": {
+   "A": "As entesites também podem ocorrer por microtraumas nos tornozelos e pés de atletas e amadores.",
+   "B": "As lesões do LCA são mais comuns, mas a do LCP é rara.",
+   "C": "A ruptura do tibial posterior (completa ou parcial) incide mais em adultos de meia-idade e mais raramente em jovens.",
+   "D": "Nas rupturas do tendão de Aquiles deve-se sempre pensar no tratamento cirúrgico em jovens que praticam esporte.",
+   "E": "Todas as afirmativas estão corretas."
+  },
+  "com": "Todas corretas. Lembrar que a ruptura do tendão de Aquiles em atleta jovem tende ao direcionamento cirúrgico."
+ },
+ {
+  "n": 72,
+  "area": "Emergências & trauma",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre o colar cervical, considere: (1) deve ser utilizado apenas em vítimas com suspeita de trauma de coluna cervical; (2) deve ser instalado sempre em decúbito dorsal horizontal; (3) antes da instalação, quando não há contraindicação, deve ser feita a estabilização manual da cabeça e cervical, com alinhamento em postura neutra. Assinale a correta.",
+  "opts": {
+   "A": "1, 2 e 3.",
+   "B": "Apenas 1.",
+   "C": "Apenas 3.",
+   "D": "1 e 2.",
+   "E": "2 e 3."
+  },
+  "com": "O colar tem aspecto preventivo (não só na suspeita), tornando o item 1 errado; o item 2 também é errado. Apenas o item 3 está correto."
+ },
+ {
+  "n": 73,
+  "area": "Ortopedia esportiva",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre o complexo articular do tornozelo e as entorses, assinale a opção correta.",
+  "opts": {
+   "A": "Ainda na fase aguda podem ser usados métodos proprioceptivos.",
+   "B": "Não se deve propor exercícios em cadeia cinética fechada, pois trariam maior comprometimento à articulação talocrural.",
+   "C": "O tornozelo é articulação sinovial complexa (cápsula, ligamentos e músculos); a instabilidade pode resultar em entorses por inversão ou eversão; o mecanismo por inversão consiste em flexão plantar, supinação e adução, justificado pela posição lateral do ligamento talofibular anterior; a maior incidência lateral decorre de ligamentos menos espessos/fortes que os mediais e do posicionamento tíbia/fíbula.",
+   "D": "A fíbula não exerce qualquer papel na limitação da inversão do tornozelo.",
+   "E": "O tornozelo deve ser tratado com imobilização gessada por 6 semanas mais órtese por 4 semanas, e a fisioterapia só após o fim da imobilização."
+  },
+  "com": "A letra C descreve corretamente a articulação; o ligamento talofibular anterior é o mais acometido nas entorses em inversão (mecanismo mais comum). As demais têm erros de conduta."
+ },
+ {
+  "n": 74,
+  "area": "Ortopedia esportiva",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Atleta de futebol amador, 29 anos, com dor súbita na coxa direita após chutar; dor à flexão e abdução do quadril direito, com diminuição de força; tratou com AINE/analgésico e fisioterapia à distância por vídeo por 2 meses; após 1 ano procura orientação (lesão da inserção do iliopsoas). Qual a conduta?",
+  "opts": {
+   "A": "Fisioterapia presencial e retorno ao futebol em 30 dias, normalmente.",
+   "B": "Tratamento cirúrgico, fisioterapia no pós-operatório imediato e retorno em 90 dias.",
+   "C": "Contraindicar o esporte definitivamente por lesão irreversível.",
+   "D": "Orientar fisioterapia e reforço muscular com estabilização dinâmica da cintura pélvica, informando sobre possível/provável limitação para o futebol, sem data para retorno, aguardando a evolução.",
+   "E": "Acupuntura e quiropraxia, liberando em 120 dias."
+  },
+  "com": "Lesão miofascial do iliopsoas (flexor do quadril); conduta conservadora com fisioterapia e reforço/estabilização pélvica, com prognóstico aguardando a evolução."
+ },
+ {
+  "n": 75,
+  "area": "Ortopedia esportiva",
+  "gab": "E",
+  "inferido": false,
+  "stem": "A presença de hemartrose aguda após entorse de joelho indica maior possibilidade de:",
+  "opts": {
+   "A": "Lesão de menisco medial.",
+   "B": "Fratura de platô da tíbia.",
+   "C": "Lesão do ligamento cruzado posterior.",
+   "D": "Fratura do fêmur.",
+   "E": "Lesão do ligamento cruzado anterior."
+  },
+  "com": "Hemartrose aguda associada a entorse de joelho aponta para lesão do LCA (rica vascularização; a ruptura completa compromete a cicatrização)."
+ },
+ {
+  "n": 76,
+  "area": "Emergências & trauma",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Esporte de contato, atleta com fratura de arco costal. Sobre os primeiros socorros, considere: (1) retire o atleta de todas as atividades; (2) aplique gelo local; (3) peça que o atleta incline o tronco para avaliar a extensão da lesão; (4) encaminhe ao hospital; (5) se houver dificuldade para respirar, acione a equipe de resgate. Assinale a alternativa com todas as corretas.",
+  "opts": {
+   "A": "1, 2 e 3.",
+   "B": "1, 2, 4 e 5.",
+   "C": "2, 3, 4 e 5.",
+   "D": "1, 3, 4 e 5.",
+   "E": "Todas as afirmativas."
+  },
+  "com": "O item 3 é manobra de risco (pode haver espícula óssea); deve-se evitar a movimentação, levar ao pronto-socorro e fazer imagem. Corretas: 1, 2, 4 e 5."
+ },
+ {
+  "n": 77,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "C",
+  "inferido": false,
+  "stem": "A miocardiopatia hipertrófica foi por muito tempo a principal causa de morte súbita no exercício em menores de 35 anos, mas necropsias mostram frequentemente corações estruturalmente normais. Qual situação explica morte súbita em coração estruturalmente normal?",
+  "opts": {
+   "A": "Miocardite.",
+   "B": "Displasia arritmogênica do ventrículo direito.",
+   "C": "Canalopatias.",
+   "D": "Anomalia congênita de coronária.",
+   "E": "Estenose aórtica."
+  },
+  "com": "As canalopatias cursam com coração estruturalmente normal. Miocardite e displasia arritmogênica do VD são outras causas, mas deixam alterações à necropsia."
+ },
+ {
+  "n": 78,
+  "area": "Emergências & trauma",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Ao término de uma maratona, atletas chegam cambaleantes. Que condição(ões) podem ser consideradas EMERGÊNCIAS e necessitam de pronto atendimento?",
+  "opts": {
+   "A": "Intermação com temperatura retal acima de 40°C.",
+   "B": "Intolerância ortostática após o exercício.",
+   "C": "Hiponatremia.",
+   "D": "Intermação com temperatura axilar acima de 39°C.",
+   "E": "As alternativas A e C."
+  },
+  "com": "As emergências são a intermação (heat stroke, temperatura central/retal > 40°C) e a hiponatremia; a intolerância ortostática pós-exercício é benigna. Gabarito não foi lido com clareza no áudio; combinação A e C inferida."
+ },
+ {
+  "n": 79,
+  "area": "Reabilitação cardíaca",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Quais variáveis são importantes na avaliação de PROGNÓSTICO de um paciente com insuficiência cardíaca no teste cardiopulmonar (TECP)?",
+  "opts": {
+   "A": "PetCO2, VO2 máximo e VE/VCO2 slope.",
+   "B": "PetO2, reserva respiratória e achatamento da curva de pulso de O2.",
+   "C": "PetCO2, VE/VCO2 slope e reserva respiratória.",
+   "D": "As alternativas A e B estão corretas.",
+   "E": "PetO2, VO2 máximo e reserva respiratória."
+  },
+  "com": "Marcadores prognósticos na IC: VO2 (pico) baixo, VE/VCO2 slope (especialmente > 35) e PetCO2. Alternativa A."
+ },
+ {
+  "n": 80,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Qual característica é encontrada na síndrome/adaptação do coração de atleta?",
+  "opts": {
+   "A": "Forame oval patente.",
+   "B": "Aumento das quatro câmaras cardíacas.",
+   "C": "Disfunção diastólica do ventrículo esquerdo.",
+   "D": "Espessamento apical do ventrículo esquerdo.",
+   "E": "Todas as anteriores estão corretas."
+  },
+  "com": "A adaptação fisiológica do coração de atleta cursa com aumento das câmaras cardíacas, sem disfunção. Alternativa B."
+ },
+ {
+  "n": 81,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Assinale o achado considerado NORMAL no ECG do atleta.",
+  "opts": {
+   "A": "Bloqueio atrioventricular de 2º grau Mobitz I (Wenckebach)",
+   "B": "Intervalo PR curto",
+   "C": "Presença de onda J (ponto J) proeminente",
+   "D": "Intervalo QT longo",
+   "E": "Nenhuma das anteriores"
+  },
+  "com": "Achados normais no coração de atleta incluem aumento de voltagem do QRS, bloqueio de ramo direito incompleto, repolarização precoce do ST, BAV de 1º grau e BAV de 2º grau Mobitz I (Wenckebach). PR curto sugere WPW (onda delta) e QT longo não são normais; onda J associa-se mais à hipotermia."
+ },
+ {
+  "n": 82,
+  "area": "Fisiologia do exercício",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Qual variável NÃO pode influenciar as adaptações ao treinamento?",
+  "opts": {
+   "A": "Intensidade e volume de treino",
+   "B": "Etnia",
+   "C": "Modalidade esportiva",
+   "D": "Idade",
+   "E": "Nenhuma das anteriores"
+  },
+  "com": "Todas as variáveis citadas (intensidade e volume, etnia, modalidade e idade) influenciam as adaptações ao treinamento; portanto, nenhuma das anteriores deixa de influenciar."
+ },
+ {
+  "n": 83,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Em relação à síncope associada ao exercício, qual é critério de BOM prognóstico?",
+  "opts": {
+   "A": "Síncope após a interrupção do exercício",
+   "B": "Palpitações antecedendo a síncope",
+   "C": "Síncope durante o exercício",
+   "D": "Nenhuma das anteriores",
+   "E": "Todas as anteriores"
+  },
+  "com": "A síncope que ocorre APÓS a interrupção do exercício (hipotensão pós-esforço) é de bom prognóstico. Síncope durante o esforço e palpitações prévias são sinais de alerta."
+ },
+ {
+  "n": 84,
+  "area": "Morte súbita & ECG do atleta",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Qual condição é CONTRAINDICAÇÃO ABSOLUTA para corrida de rua em nível competitivo?",
+  "opts": {
+   "A": "Hipertensão arterial sistêmica",
+   "B": "Fibrilação atrial",
+   "C": "Cardiopatia hipertrófica",
+   "D": "Cardiopatia/displasia arritmogênica",
+   "E": "Prolapso de valva mitral"
+  },
+  "com": "A contraindicação absoluta remete ao potencial arritmogênico: a cardiopatia/displasia arritmogênica (do ventrículo direito) é contraindicação absoluta à competição."
+ },
+ {
+  "n": 85,
+  "area": "Ergometria & teste de esforço",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a prescrição de intensidade pela FC máxima estimada por fórmula, assinale a correta.",
+  "opts": {
+   "A": "A fórmula fornece precisão com margem máxima de 5 bpm para cima ou para baixo",
+   "B": "A variabilidade interindividual é muito baixa e o método tem alta precisão",
+   "C": "É dispensável o teste de esforço máximo, pois o cálculo é preciso",
+   "D": "O padrão dessas fórmulas tem margem de erro de 10–12 bpm; pelo critério estatístico, o cálculo estaria sujeito a até cerca de 24 bpm de variação, sendo método apenas aproximado",
+   "E": "Em geral a estimativa por fórmula e o teste dão resultados muito semelhantes"
+  },
+  "com": "As fórmulas de FC máxima têm margem de erro de 10–12 bpm (até cerca de 24 bpm em abordagem estatística), sendo método apenas aproximado. O ideal é realizar o teste de esforço."
+ },
+ {
+  "n": 86,
+  "area": "Ergometria & teste de esforço",
+  "gab": "E",
+  "inferido": false,
+  "stem": "São critérios de isquemia no teste de esforço, EXCETO:",
+  "opts": {
+   "A": "Infradesnivelamento horizontal do ST ≥ 0,2 mV em 5 ou mais derivações",
+   "B": "Supradesnivelamento do ST nas derivações citadas",
+   "C": "Queda da pressão arterial durante o esforço com posterior aumento após a redução do esforço",
+   "D": "Dor precordial típica desencadeada no esforço",
+   "E": "Infradesnivelamento ascendente rápido do ST nas derivações citadas"
+  },
+  "com": "O infradesnivelamento ascendente rápido do ST NÃO tem correlação com isquemia, diferente do infra horizontal ou descendente. As demais são critérios de isquemia."
+ },
+ {
+  "n": 87,
+  "area": "Ergometria & teste de esforço",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Qual protocolo de esforço máximo proporciona melhor capacidade de discriminação?",
+  "opts": {
+   "A": "Ellestad",
+   "B": "Bruce",
+   "C": "Naughton",
+   "D": "Sheffield",
+   "E": "Rampa"
+  },
+  "com": "O protocolo de RAMPA é customizado ao perfil do indivíduo, com incrementos suaves e contínuos, proporcionando melhor capacidade de discriminação."
+ },
+ {
+  "n": 88,
+  "area": "Reabilitação cardíaca",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Sobre a programação do treinamento na reabilitação cardíaca, assinale a correta.",
+  "opts": {
+   "A": "O treino contínuo deve usar FC acima do 2º limiar ventilatório",
+   "B": "No HIIT devem-se alternar períodos com FC abaixo do 1º limiar com FC entre o 1º e o 2º limiar",
+   "C": "Na fibrilação atrial usar a FC dos limiares ventilatórios para prescrever",
+   "D": "A escala de Borg é ótimo parâmetro para prescrição dos exercícios aeróbicos em cardiopatas",
+   "E": "Quando não identificamos os limiares na ergometria, não é possível prescrever"
+  },
+  "com": "A escala de Borg (original 6–20 ou adaptada 0–10) é ótimo parâmetro para prescrever exercício aeróbico em cardiopatas, sobretudo quando a FC não é confiável ou os limiares não foram identificados."
+ },
+ {
+  "n": 89,
+  "area": "Reabilitação cardíaca",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre o treinamento de indivíduos com claudicação intermitente, assinale a correta.",
+  "opts": {
+   "A": "Conseguem ter desempenho melhor na bicicleta do que na esteira",
+   "B": "O treinamento de MMII deve ser evitado",
+   "C": "Devem evitar o treino na bicicleta",
+   "D": "A musculação não traz benefícios adicionais",
+   "E": "Devem fazer musculação somente em MMSS"
+  },
+  "com": "Na doença arterial periférica trabalha-se o conceito de limiar isquêmico, prescrevendo na intensidade do limiar (com supervisão) ou 10–15% abaixo. Esses pacientes conseguem desempenho melhor na bicicleta do que na esteira."
+ },
+ {
+  "n": 90,
+  "area": "Reabilitação cardíaca",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Qual é a CONTRAINDICAÇÃO ABSOLUTA para ingresso em programa de reabilitação cardíaca?",
+  "opts": {
+   "A": "Cardiodesfibrilador implantável",
+   "B": "Lesão de tronco de coronária",
+   "C": "Angina aos médios esforços",
+   "D": "Insuficiência cardíaca",
+   "E": "Nenhuma das respostas anteriores"
+  },
+  "com": "As condições listadas (CDI, lesão de tronco, angina aos médios esforços, insuficiência cardíaca) são indicações ou situações que entram em reabilitação cardíaca; nenhuma delas é contraindicação absoluta."
+ },
+ {
+  "n": 91,
+  "area": "Reabilitação cardíaca",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Sobre o pré-condicionamento isquêmico na reabilitação cardíaca, assinale a correta.",
+  "opts": {
+   "A": "Os efeitos agudos estão relacionados à liberação de óxido nítrico",
+   "B": "Não apresenta efeito nos vasos colaterais",
+   "C": "Piora a remodelação do coração",
+   "D": "É contraindicação absoluta na disfunção ventricular",
+   "E": "Não deve ser realizado na fibrilação atrial"
+  },
+  "com": "Os efeitos agudos do pré-condicionamento isquêmico relacionam-se à liberação de óxido nítrico (melhora endotelial). A médio prazo há otimização do leito capilar/colaterais via VEGF e, a longo prazo, até regressão de placa."
+ },
+ {
+  "n": 92,
+  "area": "Reabilitação cardíaca",
+  "gab": "C",
+  "inferido": false,
+  "stem": "Sobre o treinamento aeróbico na reabilitação de pós-transplante cardíaco, assinale a correta.",
+  "opts": {
+   "A": "Alta intensidade não deve ser prescrita",
+   "B": "FC de repouso mais baixa e FC de pico mais alta que o habitual",
+   "C": "FC de repouso mais alta que o habitual e FC de pico mais baixa",
+   "D": "FC de repouso mais alta e FC de pico mais alta",
+   "E": "FC de repouso mais baixa e FC de pico mais baixa"
+  },
+  "com": "O coração transplantado é desnervado; por isso apresenta FC de repouso mais alta (perda do tônus vagal) e FC de pico mais baixa que o habitual, com resposta cronotrópica lenta ao esforço."
+ },
+ {
+  "n": 93,
+  "area": "Doping & WADA",
+  "gab": "C",
+  "inferido": false,
+  "stem": "A WADA, em outubro de 2022, comunicou a proibição de uma substância a partir de 1º de janeiro de 2024, dando antecedência para adequação das equipes médicas. Qual é essa substância?",
+  "opts": {
+   "A": "Codeína",
+   "B": "Morfina",
+   "C": "Tramadol",
+   "D": "Bupropiona",
+   "E": "Cafeína"
+  },
+  "com": "Em meio à epidemia de opioides, a WADA anunciou que o TRAMADOL passaria a ser proibido em competição a partir de 1º de janeiro de 2024, com antecedência para adequação das equipes médicas."
+ },
+ {
+  "n": 94,
+  "area": "Doping & WADA",
+  "gab": "B",
+  "inferido": false,
+  "stem": "Sobre o padrão internacional da WADA para concessão de Autorização de Uso Terapêutico (AUT), assinale a correta.",
+  "opts": {
+   "A": "A AUT autoriza automaticamente qualquer substância proibida desde que prescrita por médico",
+   "B": "Em cada país, somente a respectiva organização nacional antidopagem (NADO) está credenciada a constituir uma comissão de AUT",
+   "C": "As federações internacionais podem constituir grupos de monitoramento, mas não emitir AUT",
+   "D": "Para obter AUT basta a indicação clínica da substância proibida",
+   "E": "A AUT pode ser emitida para tratar efeitos colaterais de uma substância proibida usada sem AUT"
+  },
+  "com": "Somente a organização nacional antidopagem (NADO) de cada país está credenciada a constituir a comissão de AUT e analisar a documentação, seguindo os critérios do padrão internacional."
+ },
+ {
+  "n": 95,
+  "area": "Doping & WADA",
+  "gab": "D",
+  "inferido": false,
+  "stem": "Fazem parte do Programa de Monitoramento 2023 da WADA as seguintes substâncias, EXCETO:",
+  "opts": {
+   "A": "Bupropiona",
+   "B": "Tramadol",
+   "C": "Codeína",
+   "D": "Levotiroxina",
+   "E": "Cafeína"
+  },
+  "com": "A levotiroxina NÃO faz parte do programa de monitoramento da WADA; bupropiona, tramadol, codeína e cafeína integram esse programa de monitoramento (substâncias não proibidas, mas vigiadas para detectar padrões de uso indevido)."
+ },
+ {
+  "n": 96,
+  "area": "Doping & WADA",
+  "gab": "A",
+  "inferido": false,
+  "stem": "Os seguintes beta-2 agonistas são permitidos por via inalatória em doses terapêuticas convencionais, EXCETO:",
+  "opts": {
+   "A": "Fenoterol",
+   "B": "Salmeterol",
+   "C": "Formoterol",
+   "D": "Vilanterol",
+   "E": "Salbutamol"
+  },
+  "com": "São permitidos por via inalatória em doses terapêuticas (com limites de dose) o salbutamol, o salmeterol, o formoterol e o vilanterol. O FENOTEROL não está entre os beta-2 agonistas permitidos, permanecendo proibido."
+ },
+ {
+  "n": 97,
+  "area": "Doping & WADA",
+  "gab": "E",
+  "inferido": false,
+  "stem": "No tratamento de uma atleta com diabetes tipo 2, será necessário obter AUT para qual classe terapêutica?",
+  "opts": {
+   "A": "Inibidor de DPP-4",
+   "B": "Inibidor de SGLT2",
+   "C": "Análogo de GLP-1",
+   "D": "Sulfonilureia",
+   "E": "Nenhuma das classes acima demanda AUT"
+  },
+  "com": "O tratamento do diabetes tipo 2 (sem uso de insulina) com essas classes de antidiabéticos orais/injetáveis não proibidas não demanda AUT."
+ },
+ {
+  "n": 98,
+  "area": "Doping & WADA",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Os betabloqueadores são classe proibida EM COMPETIÇÃO nos seguintes esportes, EXCETO:",
+  "opts": {
+   "A": "Snowboard half-pipe",
+   "B": "Automobilismo",
+   "C": "Tiro com arco",
+   "D": "Golfe",
+   "E": "Curling"
+  },
+  "com": "Os betabloqueadores são proibidos em competição em esportes de precisão/estabilidade como automobilismo, golfe e tiro com arco (neste, também fora de competição), e por período estavam vetados no snowboard. A exceção (não proibido) é o CURLING."
+ },
+ {
+  "n": 99,
+  "area": "Doping & WADA",
+  "gab": "D",
+  "inferido": false,
+  "stem": "A classe S4 da lista de substâncias proibidas da WADA (hormônios e moduladores metabólicos) é heterogênea. Assinale a substância que NÃO pertence à classe S4.",
+  "opts": {
+   "A": "Insulina",
+   "B": "Trimetazidina",
+   "C": "Anastrozol",
+   "D": "Hormônio de crescimento",
+   "E": "Tamoxifeno"
+  },
+  "com": "O hormônio de crescimento (GH) pertence à classe S2 (hormônios peptídicos, fatores de crescimento e miméticos), não à S4. Insulina, trimetazidina, anastrozol (inibidor da aromatase) e tamoxifeno (SERM) integram a S4."
+ },
+ {
+  "n": 100,
+  "area": "Doping & WADA",
+  "gab": "E",
+  "inferido": false,
+  "stem": "Atleta de 42 anos, praticante de iatismo (vela), com diagnóstico de hipertensão arterial sem comorbidades. O médico pode prescrever SEM necessidade de AUT quais classes?",
+  "opts": {
+   "A": "Bloqueador de receptores de angiotensina (BRA)",
+   "B": "Inibidor da ECA",
+   "C": "Bloqueador de canais de cálcio",
+   "D": "Betabloqueador",
+   "E": "Todas as classes acima"
+  },
+  "com": "Os betabloqueadores só são proibidos em certas modalidades (tiro, dentro e fora de competição; automobilismo e golfe em competição). No iatismo/vela não há essa restrição, de modo que todas as classes anti-hipertensivas podem ser prescritas sem AUT."
+ }
+]

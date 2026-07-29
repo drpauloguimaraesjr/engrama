@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 15 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Emergências e sintomas<br>cardiorrespiratórios</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Do atendimento no local aos sintomas de esforço</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O atleta que colapsa ou adoece durante a atividade exige uma sequência disciplinada: garantir a cena, conduzir a avaliação primária (ABCDE) e reconhecer a minoria de quadros que matam em minutos — parada cardíaca súbita, trauma craniano/raquimedular, tórax e abdome instáveis. Fora da emergência, os mesmos sistemas geram sintomas de esforço — dor torácica, síncope, palpitação, dispneia, sintomas gastrintestinais — cada um com uma bandeira vermelha própria. Resumo dos capítulos 44 a 47 de Brukner &amp; Khan.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">A</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">No local</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Cena segura → avaliação primária ABCDE → RCP/DEA → transporte. O atleta caído.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">B</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Cardíaco</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dor torácica, síncope e palpitação — e a morte súbita por trás delas.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">C</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Pulmão · trato GI</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Broncoespasmo do exercício, dispneia e os sintomas gastrintestinais do corredor.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Como este capítulo se encaixa</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A lógica de Brukner &amp; Khan reaparece: primeiro a <strong style="font-weight:600">emergência</strong> — reconhecer e estabilizar o que ameaça a vida (cap. 44) — e depois o <strong style="font-weight:600">sintoma de esforço</strong> — avaliar de forma ordenada e separar o benigno da causa que <strong style="font-weight:600">não pode passar</strong> (caps. 45–47). Cartões vermelhos marcam os diagnósticos que não se pode perder. O BK-16 seguirá com termorregulação e as emergências ambientais.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Preparação e abordagem ao atleta caído</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Avaliação primária — ABCDE</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Parada cardíaca súbita, RCP e DEA</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Trauma craniano e raquimedular</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Dor torácica, síncope e palpitação</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Morte súbita cardíaca no atleta</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Sintomas respiratórios e broncoespasmo</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Sintomas gastrintestinais no exercício</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte E · Problemas médicos</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Emergências e sintomas cardiorrespiratórios</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">No local</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Preparação e abordagem ao atleta caído</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O cuidado eficaz do atleta grave depende de <strong style="font-weight:600">planejamento antecipado</strong>: educação da equipe, definição de um <strong style="font-weight:600">líder</strong>, comunicação eficaz e ensaio dos papéis. A avaliação e a ressuscitação, embora descritas em sequência, são idealmente conduzidas <strong style="font-weight:600">em paralelo</strong> por uma equipe coordenada. No local devem estar disponíveis, no mínimo, fármacos para anafilaxia (<strong style="font-weight:600">adrenalina 1:1000</strong>), hipoglicemia (glucagon, glicose) e exacerbação de asma (β-agonista de curta ação com espaçador).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O conhecimento do <strong style="font-weight:600">mecanismo de lesão</strong> orienta a busca por lesões ocultas: velocidade do impacto, colisão com objeto fixo, uso de equipamento de proteção e relato de testemunhas. A abordagem organiza-se em quatro tempos: <strong style="font-weight:600">(1) segurança da cena</strong>, <strong style="font-weight:600">(2) avaliação primária</strong> com ressuscitação e tratamento imediato de ameaças à vida/membro, <strong style="font-weight:600">(3) avaliação secundária</strong> detalhada e <strong style="font-weight:600">(4) cuidado definitivo</strong>. Estabelecer a segurança da cena é a primeira prioridade — riscos ambientais (queda de rochas, água, fogo, eletricidade) devem ser resolvidos antes de abordar o paciente.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo de abordagem ao atleta caído no local">
+        <defs>
+          <marker id="ma1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Atleta caído — os quatro tempos da abordagem</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="10" y="40" width="130" height="58" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="75" y="63" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">1 · Cena</text>
+          <text x="75" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">segura?</text>
+          <rect x="164" y="40" width="130" height="58" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="229" y="63" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">2 · Primária</text>
+          <text x="229" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">ABCDE + RCP</text>
+          <rect x="318" y="40" width="130" height="58" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="383" y="63" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">3 · Secundária</text>
+          <text x="383" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">cabeça aos pés</text>
+          <rect x="472" y="40" width="130" height="58" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="537" y="63" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">4 · Definitivo</text>
+          <text x="537" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">transporte</text>
+          <line x1="140" y1="69" x2="162" y2="69" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ma1)"/>
+          <line x1="294" y1="69" x2="316" y2="69" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ma1)"/>
+          <line x1="448" y1="69" x2="470" y2="69" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ma1)"/>
+          <rect x="164" y="140" width="438" height="70" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+          <text x="180" y="162" font-size="11.5" font-weight="600" fill="#c25646">Chame ajuda cedo</text>
+          <text x="180" y="182" font-size="11" fill="#2e2e2b">Ao reconhecer condição que ameaça a vida ou o membro, peça</text>
+          <text x="180" y="198" font-size="11" fill="#2e2e2b">socorro e o DEA imediatamente — filosofia de "carrega e vai".</text>
+          <line x1="229" y1="98" x2="229" y2="138" stroke="#c25646" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ma1)"/>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O objetivo da primária é decidir cedo se há condição crítica, minimizar o tempo de cena e acionar recursos.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A história passada rápida usa o mnemônico <strong style="font-weight:600">AMPLE</strong>: <strong style="font-weight:600">A</strong>lergias, <strong style="font-weight:600">M</strong>edicações, <strong style="font-weight:600">P</strong>assado (doenças), <strong style="font-weight:600">L</strong>ast meal (última refeição) e <strong style="font-weight:600">E</strong>ventos em torno da lesão. Perguntar não só <em>o quê/como</em>, mas <strong style="font-weight:600">por que</strong> a lesão ocorreu <em>agora</em> pode revelar uma causa médica de base (arritmia, hipoglicemia, convulsão).</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Avaliação primária</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">A sequência ABCDE</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A avaliação primária começa por uma <strong style="font-weight:600">impressão geral</strong>: se o atleta está alerta, fala em voz normal, sem dor cervical nem hemorragia, a primária está completa. Falha de resposta ou lesão maior exige avaliação rápida e intervenção — muitas vezes já a caminho do hospital. O protocolo <strong style="font-weight:600">ABCDE</strong> ordena as prioridades.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 330" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="passos do protocolo ABCDE da avaliacao primaria">
+        <defs>
+          <marker id="mb1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">ABCDE — do mais letal para o menos letal</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="10" y="36" width="600" height="46" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="26" y="58" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">A</text>
+          <text x="56" y="55" font-size="12.5" font-weight="600" fill="#1c1c1a">Airway + coluna cervical</text>
+          <text x="56" y="72" font-size="11" fill="#2e2e2b">Via aérea pérvia com estabilização manual em linha; jaw thrust (não hiperestende o pescoço).</text>
+          <rect x="10" y="90" width="600" height="46" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="26" y="112" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">B</text>
+          <text x="56" y="109" font-size="12.5" font-weight="600" fill="#1c1c1a">Breathing — ventilação</text>
+          <text x="56" y="126" font-size="11" fill="#2e2e2b">Excluir 4 letais: pneumotórax hipertensivo/aberto, tórax instável, tamponamento. O₂ alto fluxo.</text>
+          <rect x="10" y="144" width="600" height="46" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="26" y="166" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">C</text>
+          <text x="56" y="163" font-size="12.5" font-weight="600" fill="#1c1c1a">Circulation + hemorragia</text>
+          <text x="56" y="180" font-size="11" fill="#2e2e2b">Cor da pele, enchimento capilar (&lt;2 s), pulsos; controle de sangramento por pressão direta.</text>
+          <rect x="10" y="198" width="600" height="46" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="26" y="220" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">D</text>
+          <text x="56" y="217" font-size="12.5" font-weight="600" fill="#1c1c1a">Disability — neurológico breve</text>
+          <text x="56" y="234" font-size="11" fill="#2e2e2b">AVPU (alerta / voz / dor / irresponsivo); Glasgow para comunicar. Pupila desigual = alarme.</text>
+          <rect x="10" y="252" width="600" height="46" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="26" y="274" font-family="'Satoshi','DM Sans',sans-serif" font-size="20" font-weight="600" fill="#c25646">E</text>
+          <text x="56" y="271" font-size="12.5" font-weight="600" fill="#1c1c1a">Expose — exponha, proteja o calor</text>
+          <text x="56" y="288" font-size="11" fill="#2e2e2b">Retire as roupas para examinar; previna hipotermia com cobertores/aquecimento.</text>
+        </g>
+        <text x="10" y="318" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Reavalie os ABCs continuamente após qualquer intervenção ou mudança de estado.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A via aérea é a primeira prioridade; a estabilização cervical em linha acompanha sua abertura.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar · Breathing</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Quatro condições letais no B: <strong style="font-weight:600">pneumotórax hipertensivo</strong>, pneumotórax <strong style="font-weight:600">aberto</strong>, <strong style="font-weight:600">tórax instável</strong> (flail) e <strong style="font-weight:600">tamponamento cardíaco</strong>.</li>
+        <li style="margin-bottom:6px">Pneumotórax hipertensivo alivia-se por punção com agulha 14G no <strong style="font-weight:600">2º espaço intercostal, linha hemiclavicular</strong> do lado afetado.</li>
+        <li style="margin-bottom:0">Tríade de Beck (bulhas abafadas, turgência jugular, hipotensão) sugere <strong style="font-weight:600">tamponamento</strong> — transporte urgente.</li>
+      </ul>
+    </aside>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Escala de Coma de Glasgow</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componentes</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Abertura ocular (E)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">4 espontânea · 3 à voz · 2 à dor · 1 nenhuma</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Resposta verbal (V)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">5 orientada · 4 confusa · 3 palavras · 2 sons · 1 nenhuma</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Resposta motora (M)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">6 normal · 5 localiza · 4 retira · 3 decorticação · 2 descerebração · 1 nenhuma</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Total = E + V + M</td><td style="padding:7px 10px;color:#2e2e2b">GCS &lt; 8 indica via aérea definitiva (intubação); relate cada componente (ex.: E4 V5 M6 = 15).</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Parada cardíaca</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Parada cardíaca súbita, RCP e DEA</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Qualquer trauma ou colapso espontâneo com perda de consciência exige avaliação rápida dos <strong style="font-weight:600">ABCs</strong>. Se a via aérea está pérvia, mas não há respiração espontânea e o pulso não é palpável, inicie a <strong style="font-weight:600">RCP sem demora</strong>. As diretrizes enfatizam: <strong style="font-weight:600">comprimir forte e rápido</strong>, permitir o retorno total do tórax e <strong style="font-weight:600">minimizar interrupções</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Diante do colapso súbito, o socorrista isolado deve <strong style="font-weight:600">primeiro chamar ajuda e o DEA</strong> e então iniciar ciclos de <strong style="font-weight:600">30 compressões : 2 ventilações</strong>. O DEA, quando disponível, aplica um <strong style="font-weight:600">choque único</strong> antes de retomar a RCP; completam-se cinco ciclos de RCP antes do próximo choque. Com dois socorristas e via aérea avançada instalada, as compressões seguem a <strong style="font-weight:600">100/min sem pausas</strong> e a ventilação a 8–10/min.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cadeia de sobrevivencia da parada cardiaca subita">
+        <defs>
+          <marker id="mc1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.6"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Cadeia de sobrevivência — colapso súbito no esporte</text>
+        <g font-family="'DM Sans',sans-serif">
+          <circle cx="70" cy="95" r="42" fill="#fff" stroke="#4e8a6b" stroke-width="1.6"/>
+          <text x="70" y="88" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Reconhecer</text>
+          <text x="70" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">chamar ajuda</text>
+          <circle cx="200" cy="95" r="42" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.6"/>
+          <text x="200" y="88" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">RCP</text>
+          <text x="200" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">30:2 · forte/rápido</text>
+          <circle cx="330" cy="95" r="42" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.6"/>
+          <text x="330" y="88" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">DEA</text>
+          <text x="330" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">choque único</text>
+          <circle cx="460" cy="95" r="42" fill="#fff" stroke="#4e8a6b" stroke-width="1.6"/>
+          <text x="460" y="88" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">SAV</text>
+          <text x="460" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">via aérea avançada</text>
+          <circle cx="580" cy="95" r="34" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.6"/>
+          <text x="580" y="92" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1c1a">Hospital</text>
+          <line x1="112" y1="95" x2="156" y2="95" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#mc1)"/>
+          <line x1="242" y1="95" x2="286" y2="95" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#mc1)"/>
+          <line x1="372" y1="95" x2="416" y2="95" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#mc1)"/>
+          <line x1="502" y1="95" x2="544" y2="95" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#mc1)"/>
+        </g>
+        <text x="10" y="188" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">5 ciclos de RCP entre choques · com via aérea avançada: compressões contínuas a 100/min, ventilação 8–10/min.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A desfibrilação precoce é o elo decisivo — por isso o DEA deve ser pedido junto com o socorro.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No <strong style="font-weight:600">commotio cordis</strong>, um impacto torácico de baixa energia sobre o coração, num intervalo vulnerável de <strong style="font-weight:600">15–30 ms antes do pico da onda T</strong>, desencadeia arritmia ventricular letal. Em ~10% dos casos o colapso não é imediato: o atleta pode dar alguns passos ou falar antes da parada — o que não deve retardar a RCP e o DEA.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Trauma neurológico</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Trauma craniano e raquimedular</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Todo atleta <strong style="font-weight:600">inconsciente</strong>, ou que se queixe de <strong style="font-weight:600">dormência, fraqueza, paralisia ou dor cervical</strong>, deve ser tratado como portador de lesão da coluna cervical até prova em contrário. A imobilização é feita em decúbito dorsal sobre superfície firme e plana, com a cabeça e o pescoço em posição neutra por estabilização em linha. O atleta <strong style="font-weight:600">não deve ser removido do campo</strong> até que os ABCs e a coluna estejam estabilizados; o capacete pode permanecer e ser retirado no ambiente controlado da emergência.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O atleta com <strong style="font-weight:600">convulsão</strong> deve ser protegido de nova lesão e posto em posição de recuperação, com proteção cervical se a crise foi não presenciada ou pós-traumática. Crises de primeira vez ou prolongadas exigem avaliação de emergência. Qualquer suspeita de trauma craniano remove o atleta do jogo até liberação por médico experiente no manejo de concussão: <em>ouça-o falar, veja-o andar e olhe seus olhos</em>.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · encaminhamento neurocirúrgico urgente</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Perda de consciência prolongada (mais de 5 minutos).</li>
+        <li style="margin-bottom:6px">Cefaleia crescente, náusea e vômitos.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Pupilas desiguais.</strong></li>
+        <li style="margin-bottom:6px">Aumento gradual da pressão arterial ou queda da frequência cardíaca.</li>
+        <li style="margin-bottom:6px">Convulsão.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Sinais neurológicos em mudança</strong> — sinais que mudam significam patologia que muda.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Para liberar a coluna cervical no paciente alerta, estável e sem déficit, dois instrumentos ajudam a decidir sobre a radiografia: os <strong style="font-weight:600">critérios de baixo risco NEXUS</strong> e a <strong style="font-weight:600">regra canadense da coluna cervical</strong>. Fora dessas condições, o exame físico isolado não basta e a coluna permanece imobilizada até avaliação radiográfica e clínica adequadas.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 200" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="criterios de baixo risco NEXUS para coluna cervical">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">NEXUS — cinco critérios de baixo risco (todos presentes dispensam radiografia)</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#1c1c1a">
+          <rect x="10" y="34" width="290" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+          <text x="22" y="53" fill="#2e2e2b">1 · Sem dor à palpação da linha média cervical</text>
+          <rect x="10" y="70" width="290" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+          <text x="22" y="89" fill="#2e2e2b">2 · Sem déficit neurológico focal</text>
+          <rect x="10" y="106" width="290" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+          <text x="22" y="125" fill="#2e2e2b">3 · Alerta normal</text>
+          <rect x="320" y="34" width="290" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+          <text x="332" y="53" fill="#2e2e2b">4 · Sem intoxicação</text>
+          <rect x="320" y="70" width="290" height="30" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+          <text x="332" y="89" fill="#2e2e2b">5 · Sem lesão dolorosa que distraia</text>
+          <rect x="320" y="106" width="290" height="30" fill="#fbefec" stroke="#f0d9d3" stroke-width="1"/>
+          <text x="332" y="125" fill="#c25646" font-weight="600">Falha em qualquer item → radiografar</text>
+        </g>
+        <text x="10" y="168" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Mecanismo perigoso (carga axial: rúgbi, mergulho; colisão de alta velocidade) é fator de alto risco na regra canadense.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Regras válidas apenas no atleta alerta e estável, com trauma fechado e sem déficit neurológico.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Sintomas cardiovasculares</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor torácica, síncope e palpitação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As apresentações cardiovasculares do exercício — <strong style="font-weight:600">palpitação, síncope e dor torácica</strong> — exigem avaliação criteriosa. A palpitação costuma ser benigna: o modo de início/fim distingue a taquicardia sinusal (gradual) das ectópicas (instantâneas). A investigação típica inclui ECG durante a crise, Holter e teste de esforço. Já a <strong style="font-weight:600">dor torácica</strong> no jovem é mais vezes musculoesquelética (inclusive referida da coluna torácica), mas obriga a considerar causa cardíaca (doença coronariana, estenose aórtica, MCH, pericardite) ou vascular (dissecção de aorta, embolia pulmonar).</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · síncope durante o esforço</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">A distinção crucial é <strong style="font-weight:600">quando</strong> a síncope ocorreu. Se <strong style="font-weight:600">após</strong> a parada (fim de prova de endurance), é provável o <em>colapso associado ao exercício</em> por acúmulo de sangue nos membros — geralmente benigno, tratado com posição de Trendelenburg. Mas <strong style="font-weight:600">síncope <em>durante</em> o exercício indica problema médico sério</strong> e exige história, exame e investigação completos.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na síncope de esforço, pesquise fatores de risco cardíaco: história familiar de eventos cardíacos em parentes com menos de 65 anos, diabetes, doença valvar/febre reumática, hipercolesterolemia, hipertensão e tabagismo. O exame foca o pulso carotídeo, o ictus e a ausculta de sopros — testados com <strong style="font-weight:600">Valsalva e agachamento</strong> para detectar MCH e valvopatias. Sopros diastólicos são <strong style="font-weight:600">sempre patológicos</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 280" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="algoritmo da dor toracica e sincope de suspeita cardiaca no atleta">
+        <defs>
+          <marker id="md1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.5"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Dor torácica / síncope de suspeita cardíaca — abordagem</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="220" y="30" width="180" height="40" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="310" y="47" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">História + exame</text>
+          <text x="310" y="62" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">ECG de repouso</text>
+          <line x1="310" y1="70" x2="310" y2="94" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#md1)"/>
+          <rect x="220" y="96" width="180" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="310" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Teste de esforço</text>
+          <line x1="220" y1="113" x2="150" y2="150" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#md1)"/>
+          <line x1="400" y1="113" x2="470" y2="150" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#md1)"/>
+          <text x="175" y="140" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">normal</text>
+          <text x="440" y="140" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">anormal / positivo</text>
+          <rect x="40" y="152" width="215" height="52" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+          <text x="147" y="173" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Tranquilizar</text>
+          <text x="147" y="190" text-anchor="middle" font-size="10" fill="#2e2e2b">buscar outra causa (respiratória,</text>
+          <text x="147" y="202" text-anchor="middle" font-size="10" fill="#2e2e2b">GI, musculoesquelética, coluna)</text>
+          <rect x="365" y="152" width="215" height="52" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+          <text x="472" y="173" text-anchor="middle" font-size="11" font-weight="600" fill="#c25646">Encaminhar ao cardiologista</text>
+          <text x="472" y="190" text-anchor="middle" font-size="10" fill="#2e2e2b">angiografia / cintilografia se</text>
+          <text x="472" y="202" text-anchor="middle" font-size="10" fill="#2e2e2b">suspeita de falso-positivo (&lt;35 a)</text>
+          <rect x="150" y="228" width="320" height="34" fill="#fff" stroke="#3b5bdb" stroke-width="1.2"/>
+          <text x="310" y="250" text-anchor="middle" font-size="10.5" fill="#3b5bdb">Ecocardiograma é o exame de escolha para MCH e HVE</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Na dúvida ao manejar problema cardíaco no atleta, o sobre-encaminhamento é preferível ao sub-encaminhamento.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Morte súbita</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Morte súbita cardíaca no atleta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A morte súbita cardíaca relacionada ao exercício é incomum, mas talvez o maior desafio do médico do esporte. A causa provável varia com a idade: convém dividir os atletas em <strong style="font-weight:600">&lt; 35 anos</strong> e <strong style="font-weight:600">&gt; 35 anos</strong>. Nos jovens, predominam as <strong style="font-weight:600">lesões estruturais congênitas</strong> — sobretudo a <strong style="font-weight:600">cardiomiopatia hipertrófica (MCH)</strong>. Acima dos 35, a <strong style="font-weight:600">doença arterial coronariana</strong> é a principal causa. Infelizmente, a morte súbita é frequentemente a primeira manifestação: a maioria dos atletas era assintomática.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Causas de morte súbita &lt; 35 anos</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Frequência</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Cardiomiopatia hipertrófica</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Comum — a mais frequente (≈36% das mortes em um estudo)</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Anomalias congênitas das coronárias</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Comum</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ruptura de aorta (Marfan)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Comum</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Miocardite · prolapso da mitral · estenose aórtica</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Menos comum</td></tr>
+        <tr><td style="padding:7px 10px;color:#2e2e2b">Displasia arritmogênica do VD · WPW · QT longo · MCD</td><td style="padding:7px 10px;color:#2e2e2b">Menos comum</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Na <strong style="font-weight:600">MCH</strong>, o ecocardiograma é o exame de escolha: ventrículo esquerdo hipertrofiado e não dilatado, com espessura de parede quase sempre &gt; 15 mm. Na dúvida com o "coração de atleta", ajudam: septo &lt; 15 mm, cavidade diastólica alargada (&gt; 55 mm, típica do atleta), Doppler transmitral normal e a <strong style="font-weight:600">redução da espessura com 3 meses de destreino</strong> (incompatível com hipertrofia patológica). Prodromos, quando existem, incluem dispneia de esforço (o mais comum), dor torácica, palpitação e pré-síncope/síncope.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · achados que exigem cardiologista</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Sopro sistólico &gt; 3/6 de intensidade, ou <strong style="font-weight:600">qualquer sopro diastólico</strong>.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Morte súbita em parente de 1º grau</strong>; parente com MCH, Marfan ou miocardiopatia inexplicada.</li>
+        <li style="margin-bottom:6px">Síncope, dispneia ou dor torácica induzidas pelo exercício ou inexplicadas.</li>
+        <li style="margin-bottom:0">Arritmias de início recente; recuperação prolongada de doença viral/sistêmica.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Sintomas respiratórios</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dispneia e broncoespasmo do exercício</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Algum grau de <strong style="font-weight:600">falta de ar (dispneia)</strong> é resposta fisiológica normal ao exercício intenso. Mas dispneia, aperto no peito ou sibilância excessivos — sobretudo em repouso ou em baixa intensidade — sugerem condição respiratória ou cardíaca. A causa mais importante do ponto de vista atlético é a asma / <strong style="font-weight:600">broncoespasmo induzido pelo exercício (BIE)</strong>. No atleta mais velho, sobretudo tabagista, considere DPOC ou isquemia cardíaca. O exame pode ser normal em repouso tanto no BIE quanto na isquemia — daí a necessidade de <strong style="font-weight:600">espirometria pré e pós-broncodilatador</strong> e, se preciso, teste de provocação brônquica.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No BIE, a broncoconstrição em geral <strong style="font-weight:600">não ocorre durante</strong> os primeiros minutos de exercício, mas <strong style="font-weight:600">nos primeiros minutos da recuperação</strong> — o nadir dos fluxos costuma vir 5–12 min após cessar o esforço. O estímulo primário é a <strong style="font-weight:600">evaporação da água</strong> que reveste as vias aéreas, secundária ao aumento da ventilação. A hipótese osmótica (Anderson) — mais aceita — propõe que o aumento da osmolaridade da mucosa desencadeia a <strong style="font-weight:600">degranulação de mastócitos</strong> e a liberação de mediadores broncoconstritores.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mecanismo do broncoespasmo induzido pelo exercicio">
+        <defs>
+          <marker id="me1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Broncoespasmo do exercício — a cascata osmótica</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="8" y="40" width="118" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="67" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">↑ Ventilação</text>
+          <text x="67" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">até 200 L/min</text>
+          <rect x="150" y="40" width="118" height="52" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="209" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Evaporação</text>
+          <text x="209" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">da água da mucosa</text>
+          <rect x="292" y="40" width="118" height="52" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="351" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">↑ Osmolaridade</text>
+          <text x="351" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">da via aérea</text>
+          <rect x="434" y="40" width="118" height="52" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+          <text x="493" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Mastócitos</text>
+          <text x="493" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#f3e6c4">degranulam</text>
+          <line x1="126" y1="66" x2="148" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me1)"/>
+          <line x1="268" y1="66" x2="290" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me1)"/>
+          <line x1="410" y1="66" x2="432" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#me1)"/>
+          <rect x="240" y="128" width="140" height="52" fill="#fbefec" stroke="#c25646" stroke-width="1.4"/>
+          <text x="310" y="150" text-anchor="middle" font-size="11.5" font-weight="600" fill="#c25646">Broncoconstrição</text>
+          <text x="310" y="166" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">↓ FEV₁ na recuperação</text>
+          <line x1="493" y1="92" x2="380" y2="140" stroke="#c25646" stroke-width="1.4" marker-end="url(#me1)"/>
+        </g>
+        <text x="10" y="212" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Fatores agravantes: ar frio &gt; quente · seco &gt; úmido · poluentes (SO₂, ozônio); nadadores — cloro.</text>
+        <text x="10" y="230" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Diagnóstico exige queda do FEV₁ pós-provocação (≥10% em exercício/EVH); sintomas isolados enganam.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O período refratário (até ~4 h em &gt;50% dos atletas) e o aquecimento prévio reduzem a intensidade do BIE.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O diagnóstico de BIE <strong style="font-weight:600">não se faz por sintomas</strong> — estes têm alta taxa de erro. Depende de demonstrar queda do <strong style="font-weight:600">FEV₁</strong> após provocação: <strong style="font-weight:600">≥10%</strong> em desafio de exercício ou hiperpneia voluntária eucápnica (EVH), ou <strong style="font-weight:600">≥12% de aumento</strong> pós-broncodilatador. Tratamento não farmacológico (máscara, respiração nasal, aquecimento) baseia-se em conservar água/calor; o pilar farmacológico é o β-agonista, com estabilizador de mastócito (cromoglicato) e corticoide inalatório conforme a gravidade.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Sintomas gastrintestinais</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Sintomas gastrintestinais no exercício</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os sintomas gastrintestinais são comuns, sobretudo em corredores, e dividem-se em <strong style="font-weight:600">trato superior</strong> (pirose, refluxo, náusea, vômito, distensão, dor epigástrica) e <strong style="font-weight:600">trato inferior</strong> (cólica, urgência para evacuar, diarreia, sangramento retal, flatulência). Muitos decorrem do próprio ato de correr, que <strong style="font-weight:600">sacode o trato GI</strong> e reduz o fluxo sanguíneo esplâncnico (queda de até 75% na intensidade elevada). O refluxo gastresofágico é queixa frequente e mais comum quando se exercita após a refeição.</p>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A base do tratamento é <strong style="font-weight:600">reduzir o conteúdo gástrico</strong>: evitar sólidos por ~3 h antes do esforço intenso, com refeição pré-evento rica em carboidrato e pobre em gordura/proteína, e limitar a fibra nos dias que antecedem a prova. Antiácidos e, raramente, antagonistas H₂ ajudam na pirose. A <strong style="font-weight:600">diarreia do corredor</strong> ("runner's trots") relaciona-se à intensidade e à ansiedade competitiva; reduz-se com dieta de baixa fibra e, se necessário, loperamida (não de rotina). A hidratação adequada previne o agravamento da isquemia relativa.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · sintomas GI que exigem investigação</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Dor torácica ao esforço</strong> atribuída a refluxo/espasmo esofágico — excluir causa cardíaca sempre.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sangramento GI</strong> evidente ou persistente — investigar a fonte; não presumir ser "do exercício". NSAIDs contribuem.</li>
+        <li style="margin-bottom:6px">Ferritina baixa (&lt; 30 ng/mL mulheres, &lt; 50 ng/mL homens) — anemia ferropriva por perda oculta.</li>
+        <li style="margin-bottom:0">Dor abdominal — considerar sempre <strong style="font-weight:600">dor referida da coluna torácica</strong>; diarreia crônica exige investigar DII.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Cena → primária → secundária → definitivo.</strong> A primária é o ABCDE; via aérea com controle cervical vem primeiro.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Colapso súbito:</strong> chamar ajuda + DEA, RCP 30:2, desfibrilação precoce. Commotio cordis mata coração normal.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Inconsciente ou dor cervical = lesão cervical</strong> até prova em contrário. GCS &lt; 8 → via aérea definitiva. NEXUS / regra canadense.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Síncope DURANTE o esforço = sério;</strong> após a parada = colapso associado ao exercício (benigno).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Morte súbita:</strong> &lt;35 a → MCH (eco é o exame); &gt;35 a → doença coronariana. Sopro diastólico é sempre patológico.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">BIE:</strong> piora na recuperação; diagnóstico por queda de FEV₁ (≥10%) pós-provocação, não por sintomas.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">GI do corredor:</strong> tratar reduzindo conteúdo gástrico e fibra; sangramento e dor torácica exigem investigação.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Estabilizado o atleta e triados os sintomas de esforço, o <strong style="font-weight:600">BK-16</strong> aborda o outro grande grupo de emergências no esporte: as <strong style="font-weight:600">causas ambientais e metabólicas do colapso</strong> — hipertermia e insolação, hipotermia, hiponatremia e o colapso associado ao exercício.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 44 — On-site management of the acutely ill or injured athlete.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 45 — Cardiovascular Symptoms During Exercise.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 46 — Respiratory Symptoms During Exercise.</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 47 — Gastrointestinal Symptoms During Exercise.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 15 — Emergências e sintomas cardiorrespiratórios</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

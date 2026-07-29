@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 2 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Respostas agudas<br>ao exercício</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Cardiovascular, pulmonar e muscular</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Estabelecida a rota metabólica no M1, este módulo mostra como o organismo <em>entrega</em> o O₂ à maquinaria muscular. A equação de Fick é o fio condutor: coração, pulmão e músculo somam-se para elevar o V̇O₂ do repouso ao máximo. Entender cada elo — débito cardíaco, extração periférica, ventilação, recrutamento de fibras — organiza todo o diagnóstico diferencial da ergometria e do TECP. Construído a partir de McArdle, Ellestad e Wasserman.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Sistemas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Cardiovascular, pulmonar e muscular — a cadeia de transporte de O₂.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Equação</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Fick — organiza todo o diagnóstico diferencial da resposta ao esforço.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">5×</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Reserva</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Débito cardíaco sobe ~5×; o V̇O₂ pode subir mais de 10× do repouso ao máximo.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A resposta aguda liga o que veio antes ao que vem depois: no <strong style="font-weight:600">M1</strong>, a bioenergética definiu a <strong style="font-weight:600">demanda</strong> de ATP e O₂; aqui, o organismo <strong style="font-weight:600">entrega</strong> esse O₂ (equação de Fick) num único evento de exercício; no <strong style="font-weight:600">M3</strong>, essas respostas repetidas viram <strong style="font-weight:600">adaptações crônicas</strong> (treinamento); e no <strong style="font-weight:600">M5–M6</strong>, cada elo desta cadeia vira uma <strong style="font-weight:600">variável medida</strong> na ergometria e no TECP. Símbolos: V̇O₂ consumo de O₂; DC débito cardíaco; VS volume sistólico; FC frequência cardíaca; C(a-v̄)O₂ diferença arteriovenosa de O₂; V̇E ventilação-minuto.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Equação de Fick: a cadeia do O₂</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Resposta cardiovascular: FC, VS e DC</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Pressão arterial no esforço</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Diferença arteriovenosa de O₂</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Pulso de O₂: proxy do volume sistólico</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Resposta pulmonar e ventilatória</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Componente muscular e periférico</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Fisiologia aguda do exercício</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fundamento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Equação de Fick: a cadeia do O₂</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Todo o consumo de oxigênio do corpo pode ser escrito como o produto de quanto sangue o coração bombeia pelo quanto de O₂ os tecidos extraem desse sangue. É a <strong style="font-weight:600">equação de Fick</strong>, o eixo que organiza toda a resposta aguda e todo o diagnóstico diferencial do exercício: quando o V̇O₂ está baixo, o problema está em <em>algum</em> destes fatores — e a equação diz onde procurar.</p>
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:14px;color:#1c1c1a;text-align:center;margin:12px 0 8px;break-inside:avoid">V̇O₂ = Débito cardíaco × C(a-v̄)O₂ = (FC × VS) × C(a-v̄)O₂</div>
+    <div style="margin:0 0 12px;background:#fff;border:1px solid #e7e6e2;border-left:2.5px solid #c0872e;padding:12px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:8px">O que cada símbolo significa · e a unidade</div>
+      <div style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.4;color:#2e2e2b">
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">V̇O₂</span><span>consumo de oxigênio (o que a equação calcula)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">mL·kg⁻¹·min⁻¹</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">DC</span><span>débito cardíaco — quanto o coração bombeia por minuto</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">L/min</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">FC</span><span>frequência cardíaca</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">bpm</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">VS</span><span>volume sistólico — sangue ejetado a cada batimento</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">mL</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">C(a-v̄)O₂</span><span>diferença arteriovenosa de O₂ — quanto o músculo <strong style="font-weight:600">extrai</strong> do sangue</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">mL/dL</span>
+      </div>
+    </div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">componente central</strong> (débito cardíaco = FC × VS) governa a <em>entrega</em> de O₂; o <strong style="font-weight:600">componente periférico</strong> (a diferença arteriovenosa) governa a <em>extração</em>. No indivíduo saudável, ambos aumentam do repouso ao máximo, e é a combinação dos dois que multiplica o V̇O₂ por mais de dez vezes.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 260" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cascata de transporte de oxigenio de Fick com valores de repouso e maximo">
+        <defs><marker id="m1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A cascata de O₂ — repouso → máximo (Fick)</text>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- Pulmão -->
+          <rect x="10" y="60" width="120" height="86" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="70" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1c1a">Pulmão</text>
+          <text x="70" y="103" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">V̇E captação</text>
+          <text x="70" y="122" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#3b5bdb">6 → &gt;100 L/min</text>
+          <text x="70" y="137" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">não limita (saudável)</text>
+          <!-- Coração -->
+          <rect x="158" y="60" width="120" height="86" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="218" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1c1a">Coração</text>
+          <text x="218" y="103" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">DC = FC × VS</text>
+          <text x="218" y="122" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c25646">5 → 20–25 L/min</text>
+          <text x="218" y="137" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">principal limitante</text>
+          <!-- Sangue -->
+          <rect x="306" y="60" width="120" height="86" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="366" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1c1a">Sangue</text>
+          <text x="366" y="103" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">transporte (Hb)</text>
+          <text x="366" y="122" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#6e6e68">CaO₂ ~ constante</text>
+          <text x="366" y="137" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">redistribuição</text>
+          <!-- Músculo -->
+          <rect x="454" y="60" width="120" height="86" fill="#eef4ef" stroke="#4e8a6b" stroke-width="2.5"/>
+          <text x="514" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1c1a">Músculo</text>
+          <text x="514" y="103" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#57564e">C(a-v̄)O₂ extração</text>
+          <text x="514" y="122" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#4e8a6b">5 → 15–17 mL/dL</text>
+          <text x="514" y="137" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">mitocôndrias</text>
+          <!-- arrows -->
+          <line x1="130" y1="103" x2="156" y2="103" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1)"/>
+          <line x1="278" y1="103" x2="304" y2="103" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1)"/>
+          <line x1="426" y1="103" x2="452" y2="103" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1)"/>
+        </g>
+        <text x="10" y="176" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Entrega central (coração + sangue) × extração periférica (músculo) — o O₂ atravessa a cadeia em série.</text>
+        <text x="10" y="210" font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#1c1c1a">V̇O₂: ~0,25 L/min (repouso) → 3–5 L/min (máximo) — multiplicação de ~10–15×</text>
+        <text x="10" y="230" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#6e6e68">Um elo fraco em qualquer caixa reduz o V̇O₂máx — a equação localiza o gargalo.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A cadeia em série: cada caixa multiplica sua contribuição do repouso ao esforço máximo.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A subida do V̇O₂ vem de <strong style="font-weight:600">dois fatores em série</strong>: mais fluxo (DC) e mais extração (a-v̄).</li>
+        <li style="margin-bottom:6px">O <strong style="font-weight:600">DC</strong> contribui com o maior salto (~5×); a extração periférica cerca de <strong style="font-weight:600">3×</strong>.</li>
+        <li style="margin-bottom:0">Doença de qualquer elo — pulmão, bomba, sangue ou músculo — aparece como V̇O₂máx reduzido.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Cardiovascular</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Resposta cardiovascular: FC, VS e DC</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">débito cardíaco</strong> é o produto de dois componentes que se comportam de forma diferente. A <strong style="font-weight:600">frequência cardíaca (FC)</strong> sobe de forma essencialmente <strong style="font-weight:600">linear</strong> com o V̇O₂ e com a carga, até a FC máxima (FCmáx ≈ 220 − idade, ou, mais precisa, 208 − 0,7 × idade). Já o <strong style="font-weight:600">volume sistólico (VS)</strong> sobe rápido no início e atinge um <strong style="font-weight:600">platô por volta de 40–50% do V̇O₂máx</strong> — no não-treinado, próximo de 120 bpm de FC.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Assim, acima do platô do VS, novos aumentos de débito dependem quase só da FC. O <strong style="font-weight:600">débito cardíaco</strong> sobe de ~5 L/min em repouso para <strong style="font-weight:600">20–25 L/min</strong> no esforço máximo (no atleta de endurance, 35–40 L/min). Em paralelo, o fluxo é <strong style="font-weight:600">redistribuído</strong>: dos ~15–20% que iam à musculatura em repouso para <strong style="font-weight:600">80–85%</strong> no exercício intenso, por vasodilatação local e vasoconstrição esplâncnica.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FC linear, volume sistolico em plato e debito cardiaco versus intensidade">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">FC (linear) · VS (platô) · DC × intensidade</text>
+        <line x1="52" y1="40" x2="52" y2="250" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="250" x2="596" y2="250" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,150) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">resposta (relativa)</text>
+        <text x="324" y="288" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Intensidade / carga (% do V̇O₂máx)</text>
+        <!-- x ticks -->
+        <text x="52" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">rep.</text>
+        <text x="188" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">40–50%</text>
+        <text x="596" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">máx</text>
+        <!-- FC linear -->
+        <polyline points="52,214 188,168 330,120 460,80 596,52" fill="none" stroke="#c25646" stroke-width="2.6"/>
+        <!-- DC (product) - keeps rising, slope flattens a bit after plateau -->
+        <polyline points="52,224 188,172 330,124 460,86 596,58" fill="none" stroke="#3b5bdb" stroke-width="2.6" stroke-dasharray="1 0"/>
+        <!-- VS plateau -->
+        <path d="M52,208 C110,150 160,120 188,116 L330,113 L460,112 L596,110" fill="none" stroke="#4e8a6b" stroke-width="2.6"/>
+        <!-- plateau marker -->
+        <line x1="188" y1="40" x2="188" y2="250" stroke="#1c1c1a" stroke-width="1" stroke-dasharray="4 3"/>
+        <circle cx="188" cy="116" r="3.4" fill="#4e8a6b"/>
+        <text x="196" y="106" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">platô do VS (~120 bpm)</text>
+        <!-- labels -->
+        <text x="470" y="46" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#c25646">FC · linear</text>
+        <text x="360" y="72" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#3b5bdb">DC = FC × VS</text>
+        <text x="360" y="132" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#4e8a6b">VS · platô</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Após o platô do VS (~40–50% do V̇O₂máx), o débito adicional vem quase só do aumento da FC.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">A fundo · o que eleva o volume sistólico (sem mexer na FC)</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0 0 8px">Até o platô, o coração melhora a resposta ao esforço por mecanismos <strong style="font-weight:600">independentes da frequência cardíaca</strong> — todos aumentando o volume ejetado por batimento:</p>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Frank-Starling (pré-carga):</strong> o maior <strong style="font-weight:600">retorno venoso</strong> enche mais o ventrículo na diástole → o estiramento das fibras gera uma contração mais forte. Esse retorno é impulsionado pela <strong style="font-weight:600">bomba muscular</strong> (a musculatura ativa comprime as veias, cujas válvulas mantêm o fluxo unidirecional ao coração) e pela <strong style="font-weight:600">venoconstrição</strong> (as veias enrijecem e reduzem seu reservatório).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Complacência e enchimento diastólico:</strong> o relaxamento mais rápido (lusitropismo) permite encher bem o ventrículo mesmo com a diástole encurtada.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Inotropismo positivo (contratilidade):</strong> o estímulo simpático/catecolaminas aumenta a força de ejeção → menor volume ao fim da sístole → maior VS. A <strong style="font-weight:600">redução da pós-carga</strong> pela vasodilatação muscular também facilita a ejeção.</li>
+        <li style="margin-bottom:0">Esses fatores elevam o VS até seu <strong style="font-weight:600">teto (~40–50% do V̇O₂máx)</strong> — mais alto e mais tardio <strong style="font-weight:600">quanto mais treinado</strong> o atleta. Atingido o platô, o débito só cresce pela <strong style="font-weight:600">FC</strong>.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">volume sistólico atinge platô em ~40–50% do V̇O₂máx</strong> no não-treinado (perto de 120 bpm). Acima disso, o aumento do débito cardíaco depende essencialmente da <strong style="font-weight:600">FC</strong> — por isso a FC é um marcador tão útil da intensidade relativa.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Hemodinâmica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Pressão arterial no esforço</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No exercício dinâmico, a <strong style="font-weight:600">pressão sistólica (PAS)</strong> sobe progressivamente com a carga — refletindo o aumento do débito cardíaco — podendo chegar a <strong style="font-weight:600">~200 mmHg</strong> no pico. A <strong style="font-weight:600">pressão diastólica (PAD)</strong> permanece estável ou cai levemente, porque a vasodilatação muscular reduz a resistência periférica total. O resultado é um aumento da <strong style="font-weight:600">pressão de pulso</strong> (PAS − PAD).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A leitura clínica desse padrão é central na ergometria. A resposta <strong style="font-weight:600">esperada</strong> é PAS crescente. Uma <strong style="font-weight:600">queda da PAS com o aumento do esforço</strong> (resposta anormal, ou incompetência do débito) é um <strong style="font-weight:600">sinal de alerta</strong> — pode indicar disfunção ventricular, isquemia extensa ou obstrução ao fluxo — e costuma ser critério para interromper o teste.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Variável</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Resposta normal ao esforço</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinal de alerta</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">PAS (sistólica)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sobe progressivamente até <strong style="font-weight:600">~200 mmHg</strong>.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Queda</strong> ou não elevação com carga crescente.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">PAD (diastólica)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estável ou <strong style="font-weight:600">leve queda</strong> (vasodilatação).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Elevação acentuada (&gt; ~10–15 mmHg).</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Pressão de pulso</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Aumenta</strong> (PAS sobe, PAD estável).</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Estreitamento (queda do VS / débito).</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">queda da PAS ao esforço</strong> (resposta hipotensiva ao exercício progressivo) é um <strong style="font-weight:600">sinal de alerta maior</strong> na ergometria — sugere falha em elevar o débito cardíaco e é critério clássico de interrupção. Contraste com a resposta normal: PAS sobe, PAD estável, pressão de pulso alargada.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Extração periférica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Diferença arteriovenosa de O₂</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">diferença arteriovenosa de O₂ — C(a-v̄)O₂</strong> — mede quanto oxigênio os tecidos extraem de cada 100 mL de sangue. Em repouso, o sangue arterial carrega ~20 mL/dL e retorna com ~15, uma extração de cerca de <strong style="font-weight:600">5 mL/dL</strong>. No exercício máximo, o músculo ativo extrai muito mais, e a diferença alarga-se para <strong style="font-weight:600">15–17 mL/dL</strong> — o sangue venoso que sai do músculo fica quase "esvaziado" de O₂.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Esse alargamento é o <strong style="font-weight:600">componente periférico</strong> da equação de Fick. Depende de fatores locais — densidade capilar, número de mitocôndrias, desvio da curva de dissociação da hemoglobina (efeito Bohr, com ↑CO₂, ↑temperatura, ↓pH) e da <strong style="font-weight:600">redistribuição do fluxo</strong> para os músculos ativos.</p>
+    <div style="margin:0 0 12px;background:#edf0fc;border:1px solid #d3dcf7;border-left:2.5px solid #3b5bdb;padding:11px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#3b5bdb;margin-bottom:5px">Efeito Bohr — o que é</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b;margin:0">No músculo em atividade, o aumento de <strong style="font-weight:600">CO₂</strong>, de <strong style="font-weight:600">H⁺ (acidez)</strong> e da <strong style="font-weight:600">temperatura</strong> desloca a curva de dissociação da hemoglobina <strong style="font-weight:600">para baixo e para a direita</strong> — a hemoglobina passa a <strong style="font-weight:600">soltar o O₂ com mais facilidade</strong>, entregando mais oxigênio exatamente onde ele está sendo mais consumido.</p>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="diferenca arteriovenosa alargando e redistribuicao do fluxo sanguineo repouso versus exercicio">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Extração de O₂ alarga · fluxo redistribui</text>
+        <!-- LEFT: a-v difference bars -->
+        <text x="20" y="42" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">C(a-v̄)O₂ — extração</text>
+        <!-- rest -->
+        <text x="20" y="66" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Repouso</text>
+        <rect x="20" y="72" width="240" height="22" fill="#e7e6e2"/>
+        <rect x="20" y="72" width="60" height="22" fill="#3b5bdb"/>
+        <text x="266" y="88" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">~5 mL/dL</text>
+        <!-- max -->
+        <text x="20" y="118" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Máximo</text>
+        <rect x="20" y="124" width="240" height="22" fill="#e7e6e2"/>
+        <rect x="20" y="124" width="196" height="22" fill="#c25646"/>
+        <text x="266" y="140" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">15–17 mL/dL</text>
+        <text x="20" y="172" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">A barra colorida = O₂ extraído; o restante volta no sangue venoso.</text>
+        <!-- RIGHT: flow redistribution donut-ish -->
+        <text x="360" y="42" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Fluxo → músculo</text>
+        <!-- rest ring -->
+        <text x="410" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Repouso</text>
+        <circle cx="410" cy="118" r="40" fill="none" stroke="#e7e6e2" stroke-width="16"/>
+        <circle cx="410" cy="118" r="40" fill="none" stroke="#3b5bdb" stroke-width="16" stroke-dasharray="45 251" transform="rotate(-90 410 118)"/>
+        <text x="410" y="115" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#1c1c1a">~18%</text>
+        <text x="410" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">ao músculo</text>
+        <!-- exercise ring -->
+        <text x="540" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Exercício</text>
+        <circle cx="540" cy="118" r="40" fill="none" stroke="#e7e6e2" stroke-width="16"/>
+        <circle cx="540" cy="118" r="40" fill="none" stroke="#c25646" stroke-width="16" stroke-dasharray="211 251" transform="rotate(-90 540 118)"/>
+        <text x="540" y="115" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#1c1c1a">~84%</text>
+        <text x="540" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#6e6e68">ao músculo</text>
+        <text x="360" y="185" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">Vasodilatação muscular + vasoconstrição esplâncnica.</text>
+        <!-- baseline separator -->
+        <line x1="20" y1="212" x2="600" y2="212" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="20" y="236" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Extração ×3 + redistribuição do fluxo = componente periférico da equação de Fick.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A extração triplica e o fluxo migra dos ~15–20% de repouso para ~80–85% do débito no músculo ativo.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A extração periférica <strong style="font-weight:600">triplica</strong> (~5 → ~15–17 mL/dL): mais O₂ retirado de cada litro de sangue.</li>
+        <li style="margin-bottom:6px">Some-se a isso a <strong style="font-weight:600">redistribuição</strong>: quase todo o débito vai ao músculo ativo no pico.</li>
+        <li style="margin-bottom:0">Central (DC) e periférico (a-v̄) multiplicam-se — juntos explicam o V̇O₂máx.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Marcador derivado</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Pulso de O₂: proxy do volume sistólico</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">pulso de O₂</strong> é o consumo de oxigênio dividido pela frequência cardíaca — a quantidade de O₂ captada por batimento. Reorganizando a equação de Fick, ele é exatamente o produto do volume sistólico pela extração periférica. Como a extração tende a maximizar-se no esforço, o pulso de O₂ funciona como <strong style="font-weight:600">proxy não invasivo do volume sistólico</strong>, medido no TECP sem cateter.</p>
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:14px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">Pulso de O₂ = V̇O₂ / FC = VS × C(a-v̄)O₂</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Ao longo de um teste incremental, o pulso de O₂ <strong style="font-weight:600">ascende</strong> e tende a um <strong style="font-weight:600">platô no pico</strong>. Um pulso de O₂ que estabiliza cedo, baixo ou com formato achatado sugere limitação do volume sistólico — por exemplo, disfunção cardíaca ou isquemia — sendo uma das leituras mais úteis do teste cardiopulmonar.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">Pulso de O₂ = V̇O₂ / FC</strong>. Como equivale a VS × C(a-v̄)O₂ e a extração satura no esforço, ele serve de <strong style="font-weight:600">proxy do volume sistólico</strong>. Platô precoce ou valor baixo = suspeita de limitação cardíaca (VS insuficiente).</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Pulmonar</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Resposta pulmonar e ventilatória</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">ventilação-minuto (V̇E)</strong> acompanha o V̇O₂ e o V̇CO₂, subindo de ~6 L/min em repouso para <strong style="font-weight:600">mais de 100 L/min</strong> no esforço máximo. O aumento é feito em duas fases: primeiro por <strong style="font-weight:600">volume corrente</strong> (respirações mais profundas), e só depois, em intensidades altas, por <strong style="font-weight:600">frequência respiratória</strong> (respirações mais rápidas).</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A ventilação torna-se também mais <strong style="font-weight:600">eficiente</strong>: a fração de espaço morto do volume corrente <strong style="font-weight:600">(VD/VT)</strong> cai de ~0,30 em repouso para <strong style="font-weight:600">&lt; 0,20</strong> no pico, e as trocas gasosas permanecem preservadas no indivíduo saudável. O ponto de prova essencial: no saudável, sobra <strong style="font-weight:600">reserva ventilatória</strong> — a <strong style="font-weight:600">ventilação NÃO é o fator limitante do V̇O₂máx</strong>; o limitante é o débito cardíaco.</p>
+
+    <div style="margin:0 0 12px;background:#fff;border:1px solid #e7e6e2;border-left:2.5px solid #c0872e;padding:12px 15px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:8px">Ventilação · o que cada sigla significa · e a unidade</div>
+      <div style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.4;color:#2e2e2b">
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">V̇E</span><span>ventilação-minuto — todo o ar que entra e sai do pulmão por minuto (= VC × FR)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">L/min</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">VC (VT)</span><span>volume corrente — o ar de cada respiração</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">mL</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">VD</span><span>volume do espaço morto — o ar que <strong style="font-weight:600">não troca gás</strong> (fica nas vias de condução)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">mL</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">VD/VT</span><span>fração do espaço morto — a proporção "desperdiçada" da respiração; <strong style="font-weight:600">cai</strong> no exercício = mais eficiente</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c0872e;white-space:nowrap;text-align:right">—</span>
+      </div>
+    </div>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Variável ventilatória</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Repouso → máximo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Comentário</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">V̇E (ventilação-minuto)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">~6 → <strong style="font-weight:600">&gt;100 L/min</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Primeiro por volume corrente, depois por frequência.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">VD/VT (espaço morto)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">0,30 → <strong style="font-weight:600">&lt;0,20</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Ventilação mais eficiente; melhor relação V/Q.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Reserva ventilatória</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Preservada</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">No saudável, a ventilação <strong style="font-weight:600">não</strong> limita o V̇O₂máx.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A V̇E acompanha o metabolismo; a queda do <strong style="font-weight:600">VD/VT</strong> mostra ventilação cada vez mais eficiente.</li>
+        <li style="margin-bottom:6px">Sobrar reserva ventilatória no pico é o <strong style="font-weight:600">normal</strong> — o teto é cardiovascular, não pulmonar.</li>
+        <li style="margin-bottom:0">Reserva ventilatória <strong style="font-weight:600">esgotada</strong> aponta para causa <em>pulmonar</em> da limitação (DPOC, restritivo).</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;border-left:2.5px solid #3b5bdb;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">A fundo · como saber se a reserva ventilatória se esgotou</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 9px">O exame é a <strong style="font-weight:600">ergoespirometria (teste cardiopulmonar de exercício)</strong>. A leitura chama-se <strong style="font-weight:600">reserva ventilatória (BR, <em>breathing reserve</em>)</strong> e compara dois números:</p>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-family:'DM Sans',sans-serif;font-size:12.6px;line-height:1.45;color:#2e2e2b;margin:0 0 10px">
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">VVM</span><span>ventilação voluntária máxima — medida <strong style="font-weight:600">em repouso</strong>, na espirometria (o teto ventilatório do paciente)</span>
+        <span style="font-family:'IBM Plex Mono',monospace;color:#1c1c1a;font-weight:600">V̇E máx</span><span>a ventilação-minuto atingida <strong style="font-weight:600">no pico do esforço</strong>, durante o teste incremental</span>
+      </div>
+      <div style="background:#fff;border:1px solid #d3dcf7;padding:9px 13px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#1c1c1a;text-align:center;margin:0 0 10px">BR = VVM − V̇E máx&nbsp;&nbsp;·&nbsp;&nbsp;ou&nbsp;&nbsp;BR% = (VVM − V̇E máx) / VVM × 100</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b">
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Sobra folga</strong> (BR alta, V̇E máx bem abaixo da VVM) = normal → a ventilação <strong style="font-weight:600">não</strong> foi o limitante; o teto foi cardiovascular.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Esgotada</strong> (BR baixa, V̇E máx encostando na VVM) = limitação <em>ventilatória</em> — padrão de DPOC / doença restritiva.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Muscular / periférico</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Componente muscular e periférico</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O músculo é o destino final da cadeia de O₂ e determina a extração periférica. As fibras não são iguais: as <strong style="font-weight:600">tipo I</strong> (lentas, oxidativas) são ricas em mitocôndrias e capilares, resistentes à fadiga; as <strong style="font-weight:600">tipo IIa</strong> (intermediárias, oxidativo-glicolíticas) somam potência e resistência; as <strong style="font-weight:600">tipo IIx</strong> (rápidas, glicolíticas) geram muita força, mas fadigam depressa.</p>
+
+    <div style="margin:0 0 14px;background:#f6f6f4;border:1px solid #e7e6e2;border-left:2.5px solid #c0872e;padding:13px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:9px">Fibra vermelha × fibra branca · é o mesmo nome, por outra via</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div style="background:#eef4ef;border:1px solid #d8e6dc;padding:11px 13px">
+          <div style="font-family:'DM Sans',sans-serif;font-size:13.5px;font-weight:600;color:#1c1c1a;margin-bottom:4px">Fibra vermelha = <span style="color:#4e8a6b">tipo I</span></div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:12.6px;line-height:1.5;color:#2e2e2b">A cor vem da <strong style="font-weight:600">mioglobina</strong> (pigmento que estoca O₂), das <strong style="font-weight:600">muitas mitocôndrias</strong> e da rica <strong style="font-weight:600">capilarização</strong>. Lenta, oxidativa, <strong style="font-weight:600">resistente à fadiga</strong>.</div>
+        </div>
+        <div style="background:#faf3f2;border:1px solid #ecd6d2;padding:11px 13px">
+          <div style="font-family:'DM Sans',sans-serif;font-size:13.5px;font-weight:600;color:#1c1c1a;margin-bottom:4px">Fibra branca = <span style="color:#c25646">tipo II</span> <span style="font-weight:400;color:#6e6e68;font-size:11.5px">(sobretudo IIx)</span></div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:12.6px;line-height:1.5;color:#2e2e2b">Pálida por ser <strong style="font-weight:600">pobre em mioglobina e mitocôndrias</strong>. Rápida, <strong style="font-weight:600">glicolítica</strong>, gera muita força e <strong style="font-weight:600">fadiga depressa</strong>.</div>
+        </div>
+      </div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:9px">«vermelha/branca» é só a aparência histológica das mesmas fibras tipo I e tipo II.</div>
+    </div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O recrutamento segue o <strong style="font-weight:600">princípio do tamanho</strong>: com o aumento da intensidade, entram progressivamente I → IIa → IIx. A capacidade de extração depende da <strong style="font-weight:600">capilarização</strong>, da <strong style="font-weight:600">densidade mitocondrial</strong> e das enzimas oxidativas. No indivíduo saudável, porém, o <strong style="font-weight:600">fator central (débito cardíaco) é o principal limitante</strong> do V̇O₂máx; o componente periférico limita mais em condições específicas (doença vascular, mitocondrial ou destreino acentuado).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 280" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="escada de recrutamento de fibras tipo I IIa IIx pela intensidade">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Escada de recrutamento de fibras × intensidade</text>
+        <line x1="52" y1="36" x2="52" y2="228" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="228" x2="596" y2="228" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,132) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">unidades recrutadas</text>
+        <text x="324" y="266" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Intensidade / força exigida →</text>
+        <!-- step 1: Type I -->
+        <rect x="52" y="168" width="182" height="60" fill="#4e8a6b" opacity="0.85"/>
+        <text x="143" y="196" text-anchor="middle" font-size="12" font-weight="600" font-family="'DM Sans',sans-serif" fill="#fff">Tipo I</text>
+        <text x="143" y="212" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#eaf0e6">lenta · oxidativa</text>
+        <!-- step 2: Type IIa -->
+        <rect x="234" y="108" width="182" height="120" fill="#c0872e" opacity="0.85"/>
+        <text x="325" y="150" text-anchor="middle" font-size="12" font-weight="600" font-family="'DM Sans',sans-serif" fill="#fff">Tipo IIa</text>
+        <text x="325" y="166" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3e6c4">intermediária</text>
+        <!-- step 3: Type IIx -->
+        <rect x="416" y="52" width="180" height="176" fill="#c25646" opacity="0.85"/>
+        <text x="506" y="120" text-anchor="middle" font-size="12" font-weight="600" font-family="'DM Sans',sans-serif" fill="#fff">Tipo IIx</text>
+        <text x="506" y="136" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f6dcd8">rápida · glicolítica</text>
+        <!-- stair outline -->
+        <polyline points="52,168 234,168 234,108 416,108 416,52 596,52" fill="none" stroke="#1c1c1a" stroke-width="1.6"/>
+        <!-- x ticks -->
+        <text x="143" y="242" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">baixa</text>
+        <text x="325" y="242" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">moderada</text>
+        <text x="506" y="242" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">alta / máxima</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Princípio do tamanho: I → IIa → IIx são somadas à medida que a intensidade cresce.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#edf0fc;border:1px solid #d3dcf7;border-left:2.5px solid #3b5bdb;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">A fundo · o que o eixo "intensidade" quer dizer — carga ou velocidade?</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 9px">O gatilho do recrutamento não é a intensidade em abstrato, mas a <strong style="font-weight:600">força / potência que o músculo precisa gerar naquele instante</strong>. É isso que o princípio do tamanho ordena: unidades de baixo limiar (tipo I) primeiro, unidades de alto limiar (tipo II) só quando a demanda sobe.</p>
+      <ul style="margin:0 0 9px;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.5;color:#2e2e2b">
+        <li style="margin-bottom:5px"><strong style="font-weight:600">Carga alta</strong> (peso pesado) exige muita força → recruta fibras rápidas, mesmo em movimento lento.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Movimento rápido e explosivo</strong> (sprint, saltos) também exige alta força/potência num átimo → recruta as tipo II <em>progressivamente até as IIx no pico</em>.</li>
+      </ul>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.8px;line-height:1.6;color:#2e2e2b;margin:0">Por isso um <strong style="font-weight:600">peso leve levantado devagar</strong> fica quase só nas fibras lentas — pouca demanda, pouca fibra rápida. Ou seja: <strong style="font-weight:600">carga E velocidade</strong> entram pela mesma porta, a da força/potência exigida.</p>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No indivíduo <strong style="font-weight:600">saudável</strong>, o <strong style="font-weight:600">débito cardíaco (fator central)</strong> é o principal limitante do V̇O₂máx — não a ventilação nem o músculo. O recrutamento de fibras obedece ao <strong style="font-weight:600">princípio do tamanho</strong>: I → IIa → IIx com o aumento da intensidade.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Fick organiza tudo:</strong> V̇O₂ = (FC × VS) × C(a-v̄)O₂ — entrega central × extração periférica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Coração:</strong> FC linear (FCmáx ≈ 220−idade); VS platô em ~40–50% V̇O₂máx; DC ~5 → 20–25 L/min (atleta 35–40).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Pressão:</strong> PAS sobe (~200 mmHg), PAD estável/↓, pulso alarga. <strong style="font-weight:600">Queda da PAS = alerta.</strong></span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Extração:</strong> C(a-v̄)O₂ ~5 → 15–17 mL/dL; fluxo ao músculo ~18% → ~84%.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Pulso de O₂</strong> = V̇O₂/FC = VS × C(a-v̄)O₂ — proxy do volume sistólico; platô no pico.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Pulmão:</strong> V̇E 6 → &gt;100 L/min; VD/VT 0,30 → &lt;0,20; reserva preservada — <strong style="font-weight:600">não limita</strong> no saudável.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Músculo:</strong> recrutamento I→IIa→IIx (princípio do tamanho); no saudável, <strong style="font-weight:600">DC é o limitante central</strong>.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descrita a resposta <em>aguda</em> a um único esforço, o <strong style="font-weight:600">M3</strong> mostra como a repetição dessas respostas gera <strong style="font-weight:600">adaptações crônicas</strong> (↑VS, ↑volume sanguíneo, ↑capilares e mitocôndrias) — e o <strong style="font-weight:600">M5–M6</strong> transforma cada elo desta cadeia em <strong style="font-weight:600">variável medida</strong> na ergometria e no TECP.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">McArdle WD, Katch FI, Katch VL. <em>Essentials of Exercise Physiology.</em> 4ª ed. Lippincott Williams &amp; Wilkins, 2010. (Caps. 9–11: sistemas cardiovascular, pulmonar e neuromuscular no exercício.)</li>
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003. (Cap. 2: respostas cardiovascular e pulmonar ao esforço.)</li>
+      <li style="margin-bottom:8px">Wasserman K, Hansen JE, Sue DY, et al. <em>Principles of Exercise Testing and Interpretation.</em> 5ª ed. Lippincott Williams &amp; Wilkins, 2012. (Fisiologia do exercício e equação de Fick.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 2 — Respostas agudas ao exercício</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

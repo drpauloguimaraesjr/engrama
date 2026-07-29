@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 18 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Medicina esportiva<br>na prática</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Pré-participação, cobertura de equipe, doping e ética</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O último bloco do livro sai da lesão isolada e trata do ofício do médico do esporte: rastrear o atleta antes de competir, cobrir o time no campo e na estrada, montar a estrutura médica de um evento de <em>endurance</em>, entender o universo das drogas e do sistema antidoping, e navegar os dilemas éticos que surgem quando o médico serve, ao mesmo tempo, ao atleta e à equipe. Construído a partir dos capítulos 56 a 62 de Brukner &amp; Khan, <em>Clinical Sports Medicine</em> (3ª ed.).</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">9</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Classes proibidas</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Lista da WADA — 5 fora e 4 em competição, mais 3 métodos e substâncias por esporte.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Critérios</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Uma substância entra na lista se atende a 2 de 3: performance, saúde, espírito do esporte.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Regra de ouro</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">O dever primário do médico é sempre com o atleta — nunca com o time.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Escopo · o que este capítulo cobre</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Avaliação pré-participação (PPE) e triagem cardiovascular <strong style="font-weight:600">(cap. 56)</strong>; rastreio do atleta de elite <strong style="font-weight:600">(cap. 57)</strong>; cobertura de equipe e a bolsa médica <strong style="font-weight:600">(cap. 58)</strong>; viagem com o time e <em>jet lag</em> <strong style="font-weight:600">(cap. 59)</strong>; cobertura de eventos de <em>endurance</em> e o corredor em colapso <strong style="font-weight:600">(cap. 60)</strong>; drogas, doping e o sistema WADA <strong style="font-weight:600">(cap. 61)</strong>; ética e conflito de interesse <strong style="font-weight:600">(cap. 62)</strong>.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Avaliação pré-participação (PPE)</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Coração e morte súbita no jovem</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Triagem do atleta de elite</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Cobertura de equipe e viagem</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Cobertura de eventos de <em>endurance</em></span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Drogas e o atleta: a lista da WADA</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Doping por classe e os métodos</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Ética: atleta × equipe</span></a>
+      <a href="#s9" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">09</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte F · Medicina esportiva prática</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O ofício do médico do esporte</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Pré-participação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Avaliação pré-participação (PPE)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O objetivo da <strong style="font-weight:600">avaliação pré-participação</strong> (<em>preparticipation evaluation</em>, PPE) é permitir que o atleta participe do seu esporte com segurança, <strong style="font-weight:600">sem dano a si mesmo ou a outros</strong>. Ela se estrutura em três componentes: <strong style="font-weight:600">história</strong> abrangente, <strong style="font-weight:600">exame físico</strong> por clínicos experientes e <strong style="font-weight:600">testes diagnósticos</strong> seletivos. A história cobre condições médicas e ortopédicas agudas e crônicas, uso de medicações e suplementos, alergias, imunizações e — na mulher — história menstrual, além de comportamentos de risco.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exame físico foca <strong style="font-weight:600">achados cardiovasculares, neurológicos e ortopédicos</strong> que identifiquem atletas em alto risco de incapacidade ou morte, e coleta dados de base (PA, peso, altura, função orgânica) úteis em caso de lesão futura. O conceito de <strong style="font-weight:600">liberação (<em>clearance</em>)</strong> guia o atleta para atividades compatíveis com seu estado, classificando os esportes por carga <strong style="font-weight:600">dinâmica × estática</strong> e por grau de <strong style="font-weight:600">contato</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo da avaliação pré-participação">
+        <defs><marker id="ppeA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">O fluxo da PPE — do questionário à liberação</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="10" y="40" width="118" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="69" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">História</text>
+          <text x="69" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">sistemas + CV familiar</text>
+          <rect x="152" y="40" width="118" height="52" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="211" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Exame físico</text>
+          <text x="211" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">CV · neuro · ortopédico</text>
+          <rect x="294" y="40" width="118" height="52" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="353" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Achado?</text>
+          <text x="353" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">sintoma / sopro / HF</text>
+          <rect x="436" y="24" width="174" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+          <text x="523" y="41" text-anchor="middle" font-size="11" font-weight="600" fill="#3b5bdb">Testes dirigidos</text>
+          <text x="523" y="56" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">ECG · eco · teste de esforço</text>
+          <rect x="436" y="72" width="174" height="40" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.2"/>
+          <text x="523" y="89" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">Liberação</text>
+          <text x="523" y="104" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">por esporte · dinâmico/estático</text>
+          <line x1="128" y1="66" x2="150" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ppeA)"/>
+          <line x1="270" y1="66" x2="292" y2="66" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ppeA)"/>
+          <line x1="412" y1="54" x2="434" y2="46" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ppeA)"/>
+          <line x1="412" y1="80" x2="434" y2="90" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ppeA)"/>
+          <text x="425" y="30" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">sim</text>
+          <text x="425" y="112" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">não</text>
+          <path d="M523,64 L523,72" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#ppeA)"/>
+          <text x="10" y="150" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">Base AHA: história + exame são a pedra angular. O teste diagnóstico é dirigido, não universal.</text>
+        </g>
+        <rect x="10" y="172" width="600" height="110" fill="#fafaf8" stroke="#e7e6e2"/>
+        <text x="22" y="192" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Encaminhar / investigar SEMPRE que houver:</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">
+          <text x="26" y="214">• síncope ou pré-síncope no esforço</text>
+          <text x="26" y="234">• dor torácica ou dispneia inexplicada ao exercício</text>
+          <text x="26" y="254">• história familiar de morte súbita ou coronariopatia precoce</text>
+          <text x="320" y="214">• sopro cardíaco</text>
+          <text x="320" y="234">• hipertensão</text>
+          <text x="320" y="254">• estigmas de síndrome de Marfan / coarctação da aorta</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A PPE é um funil: a triagem em massa é clínica; o exame complementar entra só quando há bandeira de alerta.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Um <strong style="font-weight:600">teste de rastreio ideal</strong> visa condição prevalente, causa morbimortalidade, é acurado, prático, custo-efetivo, seguro e detecta doença <strong style="font-weight:600">tratável</strong>. A crítica do livro é honesta: a PPE, como praticada hoje, <strong style="font-weight:600">pode não preencher</strong> todos esses critérios — daí a controvérsia sobre formato, frequência e uso de exames.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Triagem cardiovascular</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Coração e morte súbita no jovem</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A prevalência de doenças cardiovasculares capazes de causar morte súbita no atleta jovem é <strong style="font-weight:600">muito baixa</strong>, e varia entre regiões do mundo. História e exame baseados nas recomendações da <strong style="font-weight:600">American Heart Association</strong> permanecem a pedra angular do rastreio cardíaco. O <strong style="font-weight:600">ECG</strong> de rotina é barato e útil — na Itália é feito há anos e detecta cardiomiopatia hipertrófica — mas sua sensibilidade e especificidade são baixas demais para triagem universal do jovem. Ecocardiograma e teste de esforço <strong style="font-weight:600">não</strong> são sugeridos como rotina.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">No <strong style="font-weight:600">atleta master</strong> a lógica se inverte: a doença coronariana aterosclerótica é a forma mais comum de cardiopatia, e o ECG de rotina passa a ser recomendado — sobretudo se for iniciar treino vigoroso súbito.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Grupo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Doenças-alvo</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Cardiomiopatias</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Cardiomiopatia hipertrófica (CMH); cardiomiopatia arritmogênica de VD (CAVD)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Conectivo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Síndrome de Marfan</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Canalopatias</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Síndrome do QT longo (SQTL); síndrome de Brugada; taquicardia ventricular polimórfica catecolaminérgica (TVPC)</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Síncope de esforço, dispneia ou dor torácica inexplicadas</strong> — podem ser o primeiro sinal de uma cardiopatia genética; devem ser exaustivamente avaliadas.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">História familiar de morte súbita ou coronariopatia precoce</strong> (ou afogamento inexplicado) — exige investigação adicional e referência.</li>
+        <li style="margin-bottom:0">Concussão prévia: recomenda-se avaliação cognitiva de base (ex.: SCAT de Praga) e testes neuropsicológicos em esportes de alto risco — rúgbi, futebol, hóquei no gelo, futebol americano.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Elite</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Triagem do atleta de elite</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A triagem do atleta de alto rendimento <strong style="font-weight:600">difere da PPE</strong>: enquanto a pré-participação é orientada à segurança, a triagem de elite é orientada tanto à <strong style="font-weight:600">saúde quanto à performance</strong>. Ela costuma revelar problemas nunca diagnosticados — o rastreio pode ser a primeira vez em muitos anos que um médico ausculta o coração ou mede a PA do atleta, que raramente procura assistência por estar habitualmente saudável.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="oito objetivos da triagem do atleta de elite">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os oito objetivos da triagem de elite</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11">
+          <g>
+            <circle cx="40" cy="52" r="12" fill="#4e8a6b"/><text x="40" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">1</text>
+            <text x="60" y="50" font-weight="600" fill="#1c1c1a">Saúde médica ótima</text>
+            <text x="60" y="65" font-size="9.5" fill="#6e6e68">achar e monitorar (asma, diabetes, Marfan…)</text>
+          </g>
+          <g>
+            <circle cx="40" cy="98" r="12" fill="#4e8a6b"/><text x="40" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">2</text>
+            <text x="60" y="96" font-weight="600" fill="#1c1c1a">Saúde musculoesquelética</text>
+            <text x="60" y="111" font-size="9.5" fill="#6e6e68">lesão atual, déficit residual, lesão oculta</text>
+          </g>
+          <g>
+            <circle cx="40" cy="144" r="12" fill="#4e8a6b"/><text x="40" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">3</text>
+            <text x="60" y="142" font-weight="600" fill="#1c1c1a">Otimizar performance</text>
+            <text x="60" y="157" font-size="9.5" fill="#6e6e68">nutrição, psicologia, biomecânica</text>
+          </g>
+          <g>
+            <circle cx="40" cy="190" r="12" fill="#4e8a6b"/><text x="40" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">4</text>
+            <text x="60" y="188" font-weight="600" fill="#1c1c1a">Prevenção de lesões</text>
+            <text x="60" y="203" font-size="9.5" fill="#6e6e68">flexibilidade, força, propriocepção</text>
+          </g>
+          <g>
+            <circle cx="330" cy="52" r="12" fill="#3b5bdb"/><text x="330" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">5</text>
+            <text x="350" y="50" font-weight="600" fill="#1c1c1a">Rever medicações e vacinas</text>
+          </g>
+          <g>
+            <circle cx="330" cy="98" r="12" fill="#3b5bdb"/><text x="330" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">6</text>
+            <text x="350" y="96" font-weight="600" fill="#1c1c1a">Coletar dados de base</text>
+            <text x="350" y="111" font-size="9.5" fill="#6e6e68">força, ADM, densitometria, neuropsico</text>
+          </g>
+          <g>
+            <circle cx="330" cy="144" r="12" fill="#3b5bdb"/><text x="330" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">7</text>
+            <text x="350" y="142" font-weight="600" fill="#1c1c1a">Relação com o atleta</text>
+            <text x="350" y="157" font-size="9.5" fill="#6e6e68">vínculo profissional para o futuro</text>
+          </g>
+          <g>
+            <circle cx="330" cy="190" r="12" fill="#3b5bdb"/><text x="330" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">8</text>
+            <text x="350" y="188" font-weight="600" fill="#1c1c1a">Educação</text>
+            <text x="350" y="203" font-size="9.5" fill="#6e6e68">aquecimento, sobretreino, reporte precoce</text>
+          </g>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A triagem é mais que rastreio de doença: é oportunidade de vínculo, dados de base e educação. Atletas devem ser rastreados na primeira oportunidade — antes ou logo após entrarem no time.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Dados de base coletados na triagem — <strong style="font-weight:600">testes neuropsicológicos e densidade óssea</strong> — ganham valor só depois: permitem comparar pré e pós-concussão, ou detectar perda óssea na tríade da atleta. O rastreio é um investimento na <strong style="font-weight:600">linha de base</strong>, não só no presente.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Equipe e estrada</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cobertura de equipe e viagem</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A cobertura de equipe organiza um <strong style="font-weight:600">time de apoio médico</strong> — que pode ser um único profissional ou, em times profissionais, um grupo com médico, fisioterapeuta, massoterapeuta, podólogo, nutricionista, psicólogo e ortopedista. O médico define <strong style="font-weight:600">áreas de responsabilidade claras</strong> para evitar conflito, e um líder assume as decisões difíceis. Além do atendimento, cabe a ele: avaliação pré-temporada, educação do atleta e — em esportes com controle de dopagem — orientar que <strong style="font-weight:600">nenhuma medicação seja tomada sem checar antes</strong> com a equipe médica.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Essenciais: <strong style="font-weight:600">instalações</strong> (sala privativa com maca, equipamento de emergência incluindo DEA), <strong style="font-weight:600">registro médico</strong> rigoroso, <strong style="font-weight:600">confidencialidade</strong> e presença ativa junto ao time. Viajar com a equipe multiplica os papéis do clínico e exige planejamento minucioso do destino (clima, altitude, água, vacinas) e da <strong style="font-weight:600">bolsa médica</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="organização da cobertura de equipe">
+        <defs><marker id="teamA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Organização da equipe de apoio médico</text>
+        <rect x="235" y="30" width="150" height="42" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+        <text x="310" y="49" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">Líder da equipe</text>
+        <text x="310" y="63" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#f3e6c4">decisão final de retorno</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#1c1c1a">
+          <rect x="16" y="110" width="112" height="40" fill="#fff" stroke="#1c1c1a" stroke-width="1"/><text x="72" y="134" text-anchor="middle">Médico</text>
+          <rect x="140" y="110" width="112" height="40" fill="#fff" stroke="#1c1c1a" stroke-width="1"/><text x="196" y="134" text-anchor="middle">Fisioterapeuta</text>
+          <rect x="264" y="110" width="112" height="40" fill="#fff" stroke="#1c1c1a" stroke-width="1"/><text x="320" y="129" text-anchor="middle">Massoterapeuta</text>
+          <text x="320" y="142" text-anchor="middle" font-size="9" fill="#6e6e68">/ trainer</text>
+          <rect x="388" y="110" width="100" height="40" fill="#fff" stroke="#1c1c1a" stroke-width="1"/><text x="438" y="134" text-anchor="middle">Podólogo</text>
+          <rect x="500" y="110" width="104" height="40" fill="#fff" stroke="#1c1c1a" stroke-width="1"/><text x="552" y="129" text-anchor="middle">Nutrição /</text><text x="552" y="142" text-anchor="middle">psicologia</text>
+        </g>
+        <line x1="310" y1="72" x2="310" y2="90" stroke="#6e6e68" stroke-width="1.4"/>
+        <line x1="72" y1="90" x2="552" y2="90" stroke="#6e6e68" stroke-width="1.2"/>
+        <line x1="72" y1="90" x2="72" y2="108" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#teamA)"/>
+        <line x1="196" y1="90" x2="196" y2="108" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#teamA)"/>
+        <line x1="320" y1="90" x2="320" y2="108" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#teamA)"/>
+        <line x1="438" y1="90" x2="438" y2="108" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#teamA)"/>
+        <line x1="552" y1="90" x2="552" y2="108" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#teamA)"/>
+        <rect x="16" y="182" width="284" height="118" fill="#fafaf8" stroke="#e7e6e2"/>
+        <text x="28" y="202" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Bolsa do clínico — o essencial</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="30" y="222">• Diagnóstico: estetoscópio, oto/oftalmoscópio, PA</text>
+          <text x="30" y="240">• Sutura e curativos; anestésico local</text>
+          <text x="30" y="258">• Analgésicos, AINEs, antibióticos, broncodilatador</text>
+          <text x="30" y="276">• Vias aéreas, colar cervical, talas, tape</text>
+          <text x="30" y="294">• Lista de substâncias proibidas</text>
+        </g>
+        <rect x="312" y="182" width="292" height="118" fill="#edf0fc" stroke="#d3dcf7"/>
+        <text x="324" y="202" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#3b5bdb">Viagem — planejar antes</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="326" y="222">• Destino: clima, altitude, água, apoio médico</text>
+          <text x="326" y="240">• Vacinas e profilaxia de malária</text>
+          <text x="326" y="258">• Aclimatação a calor/altitude (chegar antes)</text>
+          <text x="326" y="276">• Kit autosuficiente + hip bag na cabine</text>
+          <text x="326" y="294">• Não levar narcóticos; tramadol p/ dor intensa</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Hierarquia clara + bolsa completa + preparação da viagem. Na estrada, o clínico frequentemente precisa "multiplicar habilidades".</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar — jet lag</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Voos curtos (até 3 h) não trazem problema; voos longos, sim. O <em>jet lag</em> é <strong style="font-weight:600">pior viajando para leste</strong>, e agravado por idade, desidratação, estresse, álcool e privação de sono.</li>
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">melatonina</strong> (5 mg à noite) é considerada eficaz pela Cochrane para 5+ fusos, sobretudo rumo leste; hipnóticos de curta ação (ex.: triazolam) são usados em voos noturnos.</li>
+        <li style="margin-bottom:0">Ao chegar, adotar o horário local e <strong style="font-weight:600">expor-se à luz natural</strong> ajuda a reajustar o ritmo circadiano.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Confidencialidade — regra do time</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Membros da equipe médica <strong style="font-weight:600">não discutem</strong> o problema médico de um jogador com outros atletas, dirigentes ou imprensa sem permissão expressa. A <em>British Olympic Association</em> publicou um formulário de consentimento: mesmo assinado, o atleta pode <strong style="font-weight:600">reter o consentimento</strong> para qualquer consulta, exame ou tratamento específico.</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Endurance</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Cobertura de eventos de endurance</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Organizadores de eventos de resistência — maratona, ultramaratona, triatlo, esqui cross-country — são <strong style="font-weight:600">obrigados a prover cobertura médica</strong>, tanto para o atendimento imediato quanto para aliviar os serviços locais. Um <strong style="font-weight:600">diretor médico</strong> deve ser nomeado meses antes para implementar as estratégias de prova. O livro usa uma <strong style="font-weight:600">maratona de 1000 competidores</strong> como base: a equipe médica deve ter cerca de <strong style="font-weight:600">20 pessoas</strong>, ao menos um terço médicos, com ~60% na área da chegada, 10% na linha de chegada, 20% nos postos ao longo do percurso (a cada 3–5 km) e 10% patrulhando a rota.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Atividade</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">% de largadas admitidas à central médica</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Corrida 42 km (maratona)</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">2–20%</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Corrida 21 km</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">1–5%</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ultratriatlo &gt; 200 km</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">15–30%</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ciclismo</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">5%</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Esqui cross-country</td><td style="padding:7px 10px;color:#2e2e2b">5%</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxo de triagem do corredor no evento de endurance">
+        <defs><marker id="endA" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Da chegada à alta — triagem em zonas verde e vermelha</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="12" y="90" width="104" height="46" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="64" y="110" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Admissão</text>
+          <text x="64" y="125" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">cartão · nº · hora</text>
+          <rect x="150" y="90" width="104" height="46" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.4"/>
+          <text x="202" y="108" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Triagem</text>
+          <text x="202" y="123" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">PA·pulso·Tº·glicemia</text>
+          <rect x="290" y="40" width="150" height="44" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.4"/>
+          <text x="365" y="59" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4e8a6b">Zona verde</text>
+          <text x="365" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">casos não graves</text>
+          <rect x="290" y="142" width="150" height="44" fill="#fbefec" stroke="#c25646" stroke-width="1.4"/>
+          <text x="365" y="161" text-anchor="middle" font-size="11.5" font-weight="600" fill="#c25646">Zona vermelha</text>
+          <text x="365" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#c25646">colapso CV · hipertermia · hipotermia</text>
+          <rect x="474" y="90" width="132" height="46" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="540" y="110" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Alta</text>
+          <text x="540" y="125" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">casa · ou hospital</text>
+          <line x1="116" y1="113" x2="148" y2="113" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#endA)"/>
+          <line x1="254" y1="104" x2="288" y2="70" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#endA)"/>
+          <line x1="254" y1="122" x2="288" y2="158" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#endA)"/>
+          <line x1="440" y1="62" x2="472" y2="100" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#endA)"/>
+          <line x1="440" y1="164" x2="472" y2="126" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#endA)"/>
+        </g>
+        <text x="10" y="222" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">A zona vermelha fica adjacente à triagem, com ambulância ao lado — emergências letais deixam de se perder no tumulto de queixas musculoesqueléticas.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Modelo do ultramaratona Two Oceans (56 km, Cidade do Cabo). Na pico de uma prova de 10–20 mil, chegam 4–6 atletas por minuto — mais rápido que um trauma center.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova — o corredor em colapso</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">No atleta em colapso, macas <strong style="font-weight:600">rígidas com o pé elevado</strong> (posição de Trendelenburg) são o padrão inicial. Deve-se dosar <strong style="font-weight:600">sódio</strong> em todo "desidratado" que vá receber fluido IV: <strong style="font-weight:600">Na⁺ &lt; 130 mmol/L</strong> indica que o atleta está mais <strong style="font-weight:600">super-hidratado</strong> do que desidratado — hiponatremia associada ao exercício, não desidratação.</p>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Doping · o sistema</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Drogas e o atleta: a lista da WADA</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O uso de drogas para melhorar a performance é, segundo o livro, <strong style="font-weight:600">o maior problema do esporte atual</strong>. A palavra "doping" vem de "dop", um licor usado como estimulante por tribos sul-africanas. Após escândalos e mortes — o ciclista Tommy Simpson no Tour de 1967, o positivo de Ben Johnson em Seul 1988, o caso da EPO no Tour de 1998 — a <strong style="font-weight:600">Declaração de Lausanne</strong> (1999) levou à criação da <strong style="font-weight:600">WADA</strong> (World Anti-Doping Agency), com representação paritária do Movimento Olímpico e de autoridades públicas.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A WADA mantém o <strong style="font-weight:600">Código Mundial Antidopagem</strong> e a <strong style="font-weight:600">Lista de Substâncias Proibidas</strong>, revista anualmente. Uma substância entra na lista se atende a <strong style="font-weight:600">dois de três critérios</strong>: (1) potencial de melhorar a performance; (2) potencial de prejudicar a saúde; (3) violação do <strong style="font-weight:600">espírito do esporte</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 360" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="taxonomia das classes proibidas pela WADA">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Taxonomia da Lista Proibida (WADA, 1 jan 2006)</text>
+        <!-- col 1: in and out of competition -->
+        <rect x="10" y="30" width="196" height="196" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="20" y="48" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">PROIBIDAS EM E FORA DE COMPETIÇÃO</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <text x="22" y="74"><tspan font-weight="700" fill="#c25646">S1</tspan> Agentes anabólicos</text>
+          <text x="22" y="98"><tspan font-weight="700" fill="#c25646">S2</tspan> Hormônios (EPO, hGH…)</text>
+          <text x="22" y="122"><tspan font-weight="700" fill="#c25646">S3</tspan> Beta-2 agonistas</text>
+          <text x="22" y="146"><tspan font-weight="700" fill="#c25646">S4</tspan> Antiestrogênicos</text>
+          <text x="22" y="170"><tspan font-weight="700" fill="#c25646">S5</tspan> Diuréticos e mascarantes</text>
+        </g>
+        <text x="22" y="204" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">o corpo inteiro, o ano inteiro</text>
+        <!-- col 2: in competition only -->
+        <rect x="214" y="30" width="196" height="196" fill="#edf0fc" stroke="#d3dcf7"/>
+        <text x="224" y="48" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#3b5bdb">PROIBIDAS EM COMPETIÇÃO</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <text x="226" y="74"><tspan font-weight="700" fill="#3b5bdb">S6</tspan> Estimulantes</text>
+          <text x="226" y="98"><tspan font-weight="700" fill="#3b5bdb">S7</tspan> Narcóticos</text>
+          <text x="226" y="122"><tspan font-weight="700" fill="#3b5bdb">S8</tspan> Canabinoides</text>
+          <text x="226" y="146"><tspan font-weight="700" fill="#3b5bdb">S9</tspan> Glicocorticoides</text>
+        </g>
+        <text x="226" y="204" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">só no dia da prova</text>
+        <!-- col 3: methods + particular sports -->
+        <rect x="418" y="30" width="192" height="120" fill="#fafaf8" stroke="#e7e6e2"/>
+        <text x="428" y="48" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">MÉTODOS PROIBIDOS</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <text x="430" y="72"><tspan font-weight="700" fill="#1c1c1a">M1</tspan> Transporte de O₂</text>
+          <text x="430" y="96"><tspan font-weight="700" fill="#1c1c1a">M2</tspan> Manipulação química/física</text>
+          <text x="430" y="120"><tspan font-weight="700" fill="#1c1c1a">M3</tspan> Doping genético</text>
+        </g>
+        <rect x="418" y="158" width="192" height="68" fill="#fafaf8" stroke="#e7e6e2"/>
+        <text x="428" y="176" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">POR ESPORTE</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <text x="430" y="200"><tspan font-weight="700" fill="#1c1c1a">P1</tspan> Álcool</text>
+          <text x="430" y="220"><tspan font-weight="700" fill="#1c1c1a">P2</tspan> Betabloqueadores</text>
+        </g>
+        <!-- criteria band -->
+        <rect x="10" y="244" width="600" height="102" fill="#fff" stroke="#c0872e" stroke-width="1.2"/>
+        <text x="22" y="264" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#c0872e">Entra na lista se atende a 2 de 3 critérios:</text>
+        <g font-family="'DM Sans',sans-serif" font-size="12" fill="#1c1c1a">
+          <text x="30" y="290" font-weight="600">1 · Potencial de melhorar performance</text>
+          <text x="30" y="314" font-weight="600">2 · Potencial de prejudicar a saúde</text>
+          <text x="30" y="338" font-weight="600">3 · Viola o espírito do esporte</text>
+        </g>
+        <text x="330" y="292" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">TUE — isenção para uso terapêutico:</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10" fill="#57564e">
+          <text x="330" y="310">• dano à saúde sem a substância</text>
+          <text x="330" y="326">• sem ganho significativo de performance</text>
+          <text x="330" y="342">• sem alternativa terapêutica razoável</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Nove classes de substâncias, três métodos e duas categorias por esporte. A distinção-chave é <em>fora de competição</em> (S1–S5) × <em>em competição</em> (S6–S9).</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova — TUE</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O atleta com doença que exige medicação proibida pede uma <strong style="font-weight:600">Isenção para Uso Terapêutico (TUE)</strong> à sua Organização Antidopagem Nacional ou Federação Internacional — <strong style="font-weight:600">não à WADA</strong> (que só julga recursos). A TUE é avaliada por um comitê de médicos independentes (TUEC), para medicação, dose e prazo definidos, e o tratamento só começa <strong style="font-weight:600">após a autorização</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Doping · por classe</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Doping por classe e os métodos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cada classe tem uma lógica de uso e um perfil de risco próprios. Os <strong style="font-weight:600">esteroides anabolizantes (AAS)</strong> são derivados da testosterona, usados de forma cíclica em <strong style="font-weight:600">"pirâmide" e "stacking"</strong>, em doses de até 10–100× a fisiológica. Aumentam massa e força muscular — mas <strong style="font-weight:600">só quando</strong> combinados a treino de força intenso e ingestão proteica adequada. Efeitos adversos são muito comuns e potencialmente graves.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Classe</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Efeito buscado</th>
+        <th style="text-align:left;padding:7px 9px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#6e6e68;font-weight:500">Riscos à saúde</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Anabolizantes (AAS)<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9px">estanozolol, nandrolona</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">↑ massa e força; efeito anticatabólico; agressividade no treino</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Acne, alopecia, ginecomastia, ↓ espermatozoides/testículos, alteração hepática, HAS, dislipidemia, "roid rage"</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">EPO / hormônios<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9px">EPO, hGH, IGF-1, hCG</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">EPO: ↑ resistência (Hb +11%, V̇O₂máx +7%); hGH/IGF: anabólico (alegado)</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">EPO: hiperviscosidade → IAM/AVC; hGH: acromegalia, diabetes; IGF: hipoglicemia, ? mitogênico</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Estimulantes<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9px">anfetaminas, cocaína, efedrina</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Retardar fadiga, ↑ alerta, velocidade/potência</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">HAS, arritmia, IAM, convulsão, AVC, psicose, dependência; mortes com dose "normal" no esforço máximo</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Narcóticos<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9px">morfina, petidina</span></td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Sem efeito ergogênico — <strong style="font-weight:600">mascaram a dor</strong>, permitem competir lesionado</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Depressão respiratória, hipotensão, náusea, dependência</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Diuréticos / mascarantes</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Perda rápida de peso; <strong style="font-weight:600">diluir</strong> substâncias na urina</td>
+          <td style="padding:7px 9px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Desidratação, câimbras, distúrbio eletrolítico</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 9px;vertical-align:top;color:#1c1c1a;font-weight:600">Transporte de O₂ (M1)<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:9px">doping sanguíneo, HBOC/PFC</span></td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">↑ massa eritrocitária → ↑ resistência</td>
+          <td style="padding:7px 9px;vertical-align:top;color:#2e2e2b">Reação transfusional, hiperviscosidade, hepatite B/C, HIV</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar — os riscos que matam</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A mortalidade entre powerlifters suspeitos de abuso de esteroides foi de <strong style="font-weight:600">12,9%</strong> contra 3,1% dos controles; AAS associam-se a morte violenta por comportamento impulsivo/depressivo.</li>
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">EPO</strong> eleva o hematócrito e a viscosidade — o principal efeito adverso; a morte inexplicada de 18 ciclistas (1997–2000) foi <em>ligada</em> à EPO, sem prova concreta.</li>
+        <li style="margin-bottom:0">Compartilhar agulhas (AAS injetável) transmite <strong style="font-weight:600">HIV, hepatite B e C</strong> — 25% dos usuários adolescentes compartilhavam agulhas.</li>
+      </ul>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Entre os <strong style="font-weight:600">métodos proibidos</strong>, o <strong style="font-weight:600">doping sanguíneo</strong> (autólogo ou homólogo) caiu com a chegada da EPO recombinante (1987) e voltou quando surgiu o teste para EPO. A <strong style="font-weight:600">manipulação química/física</strong> (cateterização, troca de urina) é combatida pelo acompanhamento por um <em>chaperone</em> do mesmo sexo. O <strong style="font-weight:600">doping genético</strong> (M3) — transferência não terapêutica de genes como EPO ou IGF-1 — é a fronteira: extremamente difícil de detectar, pois os genes engenheirados parecem idênticos aos endógenos.</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Ética</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Ética: atleta × equipe</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O médico contratado por um time tem um <strong style="font-weight:600">conflito de interesse inerente</strong>: seu dever primário é ao atleta ou à equipe? Na maioria das vezes os interesses coincidem — mas quando divergem, a regra do livro é categórica: <strong style="font-weight:600">o dever primário é sempre com o atleta</strong>, por mais pressão que venha de técnicos, dirigentes ou pais. O médico deve dar <strong style="font-weight:600">plena disclosure</strong> sobre a lesão e ter a <strong style="font-weight:600">palavra final</strong> sobre o retorno ao jogo.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="dilemas éticos do médico de equipe">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os dilemas éticos do médico de equipe — dois senhores</text>
+        <!-- physician node -->
+        <ellipse cx="310" cy="70" rx="92" ry="30" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+        <text x="310" y="66" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#fff">Médico de equipe</text>
+        <text x="310" y="83" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#f3e6c4">"dois senhores a servir"</text>
+        <!-- athlete side -->
+        <rect x="24" y="150" width="188" height="46" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="118" y="169" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#4e8a6b">Atleta — paciente</text>
+        <text x="118" y="185" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">bem-estar é sempre paramount</text>
+        <!-- team side -->
+        <rect x="408" y="150" width="188" height="46" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="502" y="169" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Time — empregador</text>
+        <text x="502" y="185" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">bônus · contrato · mídia · "fan syndrome"</text>
+        <line x1="255" y1="92" x2="140" y2="148" stroke="#4e8a6b" stroke-width="1.6"/>
+        <line x1="365" y1="92" x2="480" y2="148" stroke="#c25646" stroke-width="1.6"/>
+        <text x="180" y="126" font-family="'DM Sans',sans-serif" font-size="10" fill="#4e8a6b">confidencialidade · consentimento</text>
+        <text x="392" y="126" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10" fill="#c25646">pressão para liberar</text>
+        <!-- tension bar -->
+        <rect x="24" y="222" width="572" height="66" fill="#fafaf8" stroke="#e7e6e2"/>
+        <text x="36" y="242" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">Guia para resolver o conflito de interesse:</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="38" y="262">• saúde do jogador é paramount   • consentimento informado   • disclosure plena</text>
+          <text x="38" y="280">• termo de isenção (waiver)   • contrato do médico e do jogador   • cautela com a mídia</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O médico serve dois senhores. A "síndrome do torcedor" (<em>fan syndrome</em>) distorce o julgamento clínico — e raramente o médico percebe que está sob seu efeito.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Competir lesionado — o dilema do curto × longo prazo</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Injeção de anestésico local</strong> é comum no esporte profissional (articulação AC, contusão de crista ilíaca/costela). Sem a dor como sinal de alerta, o jogador pode <strong style="font-weight:600">agravar a lesão</strong> — ex.: fasciíte plantar infiltrada que evolui para ruptura da fáscia.</li>
+        <li style="margin-bottom:6px">O médico deve pesar se jogar <strong style="font-weight:600">piora a lesão</strong> ou expõe o próprio jogador (ou colegas) a novo risco. Atletas <strong style="font-weight:600">subestimam</strong> o impacto da lesão.</li>
+        <li style="margin-bottom:0">Se o atleta legalmente competente (ou os pais do menor) insiste em contrariar a recomendação, deve-se pedir a assinatura de um <strong style="font-weight:600">termo de isenção (exculpatory waiver)</strong>.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova — confidencialidade e o dopado</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Quando o médico sabe que um atleta usa esteroides, o livro sustenta que a <strong style="font-weight:600">confidencialidade do paciente é paramount</strong> — mas deve-se tentar convencer o atleta a admitir. A exceção clássica: o médico tem o <strong style="font-weight:600">dever de alertar terceiros</strong> diante de dano iminente. Assim, o dever público de proteger pode <strong style="font-weight:600">sobrepor-se</strong> ao dever privado de confidencialidade quando a saúde física de <strong style="font-weight:600">outra pessoa</strong> está em risco (ex.: atleta com HIV em esporte de combate/contato).</p>
+    </aside>
+  </section>
+
+  <!-- 09 -->
+  <section id="s9">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">09</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+
+    <div style="break-inside:avoid;margin:6px 0 14px">
+      <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:7px">A <strong style="font-weight:600">PPE</strong> tem três pernas — história, exame, testes seletivos — e um objetivo: participação <strong style="font-weight:600">segura</strong>. História e exame (base AHA) são a pedra angular; ECG universal no jovem é controverso (baixa sensibilidade/especificidade), mas recomendado no <strong style="font-weight:600">master</strong>.</li>
+        <li style="margin-bottom:7px">Morte súbita no jovem: pense em <strong style="font-weight:600">CMH, CAVD, Marfan e canalopatias</strong> (QT longo, Brugada, TVPC). Síncope de esforço e história familiar de morte súbita <strong style="font-weight:600">não podem passar</strong>.</li>
+        <li style="margin-bottom:7px">A <strong style="font-weight:600">triagem de elite</strong> visa saúde <em>e</em> performance, cria vínculo e coleta dados de base (neuropsico, densitometria).</li>
+        <li style="margin-bottom:7px">Cobertura de equipe: hierarquia clara, sala privativa com <strong style="font-weight:600">DEA</strong>, registro, confidencialidade. Na viagem, planeje destino, vacinas e <em>jet lag</em> (pior a leste; melatonina, luz natural).</li>
+        <li style="margin-bottom:7px">Endurance: <strong style="font-weight:600">diretor médico</strong> antecipado, ~20 pessoas para 1000 corredores, zonas verde/vermelha. <strong style="font-weight:600">Na⁺ &lt; 130</strong> = super-hidratação, não desidratação.</li>
+        <li style="margin-bottom:7px">Doping: <strong style="font-weight:600">WADA</strong>, Código, Lista revista anualmente; entra se atende a <strong style="font-weight:600">2 de 3</strong> critérios. S1–S5 fora de competição; S6–S9 em competição; M1–M3 métodos; P1–P2 por esporte. <strong style="font-weight:600">TUE</strong> pela Federação/NADO.</li>
+        <li style="margin-bottom:0">Ética: dever <strong style="font-weight:600">primário ao atleta</strong>; palavra final do médico no retorno; cuidado com o anestésico local que apaga o alarme da dor; confidencialidade paramount, salvo dever de alertar terceiros.</li>
+      </ol>
+    </div>
+
+    <aside style="margin:18px 0 6px;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Fecho da série · Brukner &amp; Khan</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este é o <strong style="font-weight:600">capítulo 18 de 18</strong> — o último da série <em>Ortopedia no Esporte · Resumo de Brukner &amp; Khan</em>. A série percorreu do fundamento biológico e do diagnóstico regional (parte por parte do corpo) até este bloco final de <strong style="font-weight:600">medicina esportiva prática</strong>: como o profissional organiza a prevenção, a cobertura, o combate ao doping e a conduta ética. Se a lesão foi o "quê", este capítulo foi o "como se comporta o médico do esporte". Fim da série.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:34px;break-inside:avoid">
+    <div style="border-top:2px solid #1c1c1a;padding-top:14px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:10px">Referências</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.6;color:#57564e;margin:0 0 8px">Brukner P, Khan K. <em>Clinical Sports Medicine</em>. 3ª ed. Sydney: McGraw-Hill; 2006. Parte F — Practical Sports Medicine, caps. 56–62:</p>
+      <ul style="margin:0;padding-left:18px;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.6;color:#57564e">
+        <li style="margin-bottom:4px">Cap. 56 — <em>The Preparticipation Physical Evaluation</em> (avaliação pré-participação e triagem cardiovascular).</li>
+        <li style="margin-bottom:4px">Cap. 57 — <em>Screening the Elite Athlete</em> (objetivos e benefícios da triagem).</li>
+        <li style="margin-bottom:4px">Cap. 58 — <em>Providing Team Care</em> (organização, confidencialidade, bolsa do clínico).</li>
+        <li style="margin-bottom:4px">Cap. 59 — <em>Traveling with a Team</em> (preparação, kit médico, <em>jet lag</em>).</li>
+        <li style="margin-bottom:4px">Cap. 60 — <em>Medical Coverage of Endurance Events</em> (com T. Noakes; planejamento, colapso).</li>
+        <li style="margin-bottom:4px">Cap. 61 — <em>Drugs and the Athlete</em> (WADA, Lista Proibida, classes e métodos, TUE).</li>
+        <li style="margin-bottom:0">Cap. 62 — <em>Ethics and Sports Medicine</em> (conflito de interesse, confidencialidade, consentimento).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ RODAPÉ ============ -->
+  <div style="margin-top:26px;padding-top:12px;border-top:1px solid #e7e6e2">
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#6e6e68;margin:0;text-align:center">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 18 — Medicina esportiva na prática</p>
+  </div>
+
+</x-import></x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

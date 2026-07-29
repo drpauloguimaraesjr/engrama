@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 12 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Doping e recursos<br>ergogênicos</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Do suplemento baseado em evidência à substância proibida</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Tudo que modula a fisiologia estudada nos módulos anteriores — a bioenergética do M1, a entrega de O₂ do M2, as adaptações ao treino do M8 — pode ser empurrado por um recurso externo, legal ou ilegalmente. Este módulo separa o que a evidência sustenta (creatina, cafeína, nitrato, bicarbonato, β-alanina) do que a lista antidoping proíbe (esteroides, EPO, doping sanguíneo), e situa o médico do esporte entre a orientação e a ética. Construído a partir de McArdle (cap. 4), do Código Mundial Antidoping (WADA/AMA) e dos posicionamentos IOC/AIS sobre suplementos.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">5</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Categorias</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Nutricional, farmacológica, fisiológica, psicológica e mecânica.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">A</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Grupo AIS</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Cinco suplementos com boa evidência — o topo da pirâmide.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Código</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Um Código WADA/AMA e sua Lista de Proibições regem o esporte mundial.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este é o módulo que fecha o ciclo aplicando fármacos e nutrientes sobre a fisiologia já vista: o bicarbonato e a β-alanina tamponam o <strong style="font-weight:600">lactato/H⁺ do M1</strong>; o nitrato melhora a <strong style="font-weight:600">economia de O₂</strong>; a EPO e a autotransfusão elevam a <strong style="font-weight:600">massa eritrocitária e o V̇O₂máx do M2</strong>; os esteroides amplificam as <strong style="font-weight:600">adaptações de força do M8</strong>. A diferença entre ajuda e trapaça não é fisiológica — é definida pela <strong style="font-weight:600">Lista de Proibições</strong> e pela ética.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Taxonomia dos recursos ergogênicos</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Suplementos com boa evidência (grupo A)</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Esteroides anabolizantes androgênicos</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Doping do transporte de O₂: EPO e sangue</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Outros agentes proibidos</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>O sistema antidoping (WADA/AMA)</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Risco-benefício e papel do médico</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Mudanças recentes da WADA (2024–2026)</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte I</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O que é lícito ajudar</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Definição</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Taxonomia dos recursos ergogênicos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Um <strong style="font-weight:600">recurso ergogênico</strong> (do grego <em>ergon</em>, trabalho) é qualquer substância, procedimento ou dispositivo que busca melhorar a <strong style="font-weight:600">produção de trabalho, o desempenho ou a recuperação</strong> além do que o treino sozinho alcança. O termo é neutro quanto à legalidade: cobre desde a garrafa de água até o esteroide clandestino. A organização clássica (McArdle) divide os recursos em <strong style="font-weight:600">cinco categorias</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="árvore de taxonomia dos recursos ergogênicos com cinco ramos">
+        <defs><marker id="mt1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.3"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Recursos ergogênicos — cinco ramos</text>
+        <!-- root -->
+        <rect x="238" y="34" width="144" height="40" rx="4" fill="#1c1c1a"/>
+        <text x="310" y="52" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fafaf8">Recurso ergogênico</text>
+        <text x="310" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c9c6bd">melhora o desempenho</text>
+        <!-- connectors -->
+        <line x1="310" y1="74" x2="70" y2="122" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt1)"/>
+        <line x1="310" y1="74" x2="190" y2="122" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt1)"/>
+        <line x1="310" y1="74" x2="310" y2="122" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt1)"/>
+        <line x1="310" y1="74" x2="430" y2="122" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt1)"/>
+        <line x1="310" y1="74" x2="550" y2="122" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#mt1)"/>
+        <!-- branch 1 nutricional -->
+        <rect x="14" y="128" width="112" height="60" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="70" y="148" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Nutricional</text>
+        <text x="70" y="164" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">creatina, cafeína,</text>
+        <text x="70" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">nitrato, dieta</text>
+        <!-- branch 2 farmacológica -->
+        <rect x="134" y="128" width="112" height="60" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="190" y="148" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Farmacológica</text>
+        <text x="190" y="164" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">esteroides, EPO,</text>
+        <text x="190" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">estimulantes, GH</text>
+        <!-- branch 3 fisiológica -->
+        <rect x="254" y="128" width="112" height="60" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="310" y="148" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Fisiológica</text>
+        <text x="310" y="164" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">doping sanguíneo,</text>
+        <text x="310" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">altitude, hidratação</text>
+        <!-- branch 4 psicológica -->
+        <rect x="374" y="128" width="112" height="60" rx="4" fill="#fafaf8" stroke="#6e6e68" stroke-width="1.3"/>
+        <text x="430" y="148" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Psicológica</text>
+        <text x="430" y="164" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">imagética, foco,</text>
+        <text x="430" y="176" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">hipnose, música</text>
+        <!-- branch 5 mecânica -->
+        <rect x="494" y="128" width="112" height="60" rx="4" fill="#fafaf8" stroke="#6e6e68" stroke-width="1.3"/>
+        <text x="550" y="145" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Mecânica /</text>
+        <text x="550" y="158" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">biomecânica</text>
+        <text x="550" y="174" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">calçado, vestuário,</text>
+        <text x="550" y="184" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">equipamento</text>
+        <!-- legend -->
+        <rect x="14" y="222" width="12" height="12" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.1"/>
+        <text x="32" y="232" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#57564e">evidência / permitido</text>
+        <rect x="210" y="222" width="12" height="12" fill="#fbefec" stroke="#c25646" stroke-width="1.1"/>
+        <text x="228" y="232" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#57564e">contém agentes proibidos</text>
+        <text x="14" y="262" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">O ramo determina o mecanismo; a Lista de Proibições determina a licitude — são eixos independentes.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A mesma taxonomia contém tanto ajudas legítimas quanto substâncias banidas.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0"><strong style="font-weight:600">Ergogênico ≠ proibido.</strong> A categoria (nutricional, farmacológica…) descreve o <strong style="font-weight:600">mecanismo</strong>; a legalidade é definida separadamente pela <strong style="font-weight:600">Lista de Proibições da WADA/AMA</strong>. Cafeína e esteroide são ambos ergogênicos — só um é doping.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Evidência</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Suplementos com boa evidência (grupo A)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O Instituto Australiano do Esporte (AIS) classifica suplementos por força de evidência. No topo (<strong style="font-weight:600">grupo A</strong>) estão poucos itens com suporte robusto de eficácia e segurança para cenários específicos — todos <strong style="font-weight:600">permitidos</strong>. Abaixo, categorias com evidência emergente, pouca ou nenhuma. A pirâmide inverte a hierarquia do marketing: a maioria dos produtos de prateleira ocupa a base fraca.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="pirâmide de evidência de suplementos do forte ao fraco">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Pirâmide de evidência — do forte (topo) ao fraco (base)</text>
+        <!-- tier A (top) -->
+        <polygon points="310,32 366,84 254,84" fill="#4e8a6b"/>
+        <text x="310" y="72" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">Grupo A</text>
+        <!-- tier B -->
+        <polygon points="254,86 366,86 402,138 218,138" fill="#a9bda0"/>
+        <text x="310" y="118" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#25311f">Grupo B — evidência emergente</text>
+        <!-- tier C -->
+        <polygon points="218,140 402,140 438,192 182,192" fill="#e7e6e2"/>
+        <text x="310" y="172" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#2e2e2b">Grupo C — sem evidência / não recomendado</text>
+        <!-- tier D -->
+        <polygon points="182,194 438,194 474,246 146,246" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="310" y="222" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Grupo D — proibidos ou de alto risco</text>
+        <!-- group A callout -->
+        <line x1="366" y1="58" x2="470" y2="58" stroke="#4e8a6b" stroke-width="1"/>
+        <text x="476" y="48" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">Creatina · Cafeína</text>
+        <text x="476" y="61" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">Nitrato · Bicarbonato</text>
+        <text x="476" y="74" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">Beta-alanina</text>
+        <text x="10" y="276" font-family="'DM Sans',sans-serif" font-size="11" font-style="italic" fill="#57564e">Quanto mais alto o grupo, maior a chance de benefício real; a base concentra risco de contaminação e proibição.</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Só o vértice (grupo A) reúne evidência forte de eficácia e segurança.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Suplemento</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Mecanismo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Dose / janela de benefício</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Creatina<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">monoidratada</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">↑ fosfocreatina intramuscular → ressíntese de ATP do sistema fosfagênio (M1).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">~3–5 g/dia. Ganho de <strong style="font-weight:600">força/potência</strong> e <strong style="font-weight:600">massa magra</strong>; esforços repetidos de alta intensidade.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Cafeína</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Antagonista da adenosina → estímulo do <strong style="font-weight:600">SNC</strong>, ↓ percepção de esforço.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">~3–6 mg/kg</strong>, 60 min antes. <strong style="font-weight:600">Endurance</strong> e esforços de alta intensidade.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Nitrato<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">suco de beterraba</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Nitrato→nitrito→NO → ↑ economia de O₂ e função vascular/muscular.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">~5–9 mmol, 2–3 h antes. Melhora a <strong style="font-weight:600">economia de O₂</strong> e o <strong style="font-weight:600">endurance</strong>.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Bicarbonato<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">de sódio</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Tampão <strong style="font-weight:600">extracelular</strong> → tolera mais H⁺ da glicólise (M1).</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">~0,2–0,3 g/kg. Esforços intensos de <strong style="font-weight:600">1–7 min</strong>.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Beta-alanina</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">↑ carnosina muscular → tampão <strong style="font-weight:600">intramuscular</strong> de H⁺.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">~3–6 g/dia por semanas. Esforços de <strong style="font-weight:600">1–4 min</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Cada suplemento do grupo A tem uma <strong style="font-weight:600">janela de esforço</strong> específica — não são genéricos: bicarbonato e β-alanina servem à zona glicolítica; nitrato, à endurance.</li>
+        <li style="margin-bottom:6px">Bicarbonato tampona <strong style="font-weight:600">fora</strong> da célula; β-alanina, <strong style="font-weight:600">dentro</strong> — mecanismos complementares sobre o mesmo H⁺.</li>
+        <li style="margin-bottom:0">Todos são <strong style="font-weight:600">permitidos</strong>, mas o risco de <strong style="font-weight:600">contaminação</strong> do produto persiste (ver seção 06).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE II ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c25646;letter-spacing:.02em">Parte II</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O que é proibido</h2>
+  </div>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c25646;margin-bottom:3px">Força e massa</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Esteroides anabolizantes androgênicos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os <strong style="font-weight:600">esteroides anabolizantes androgênicos (EAA)</strong> são derivados sintéticos da testosterona. Ligam-se ao receptor androgênico e <strong style="font-weight:600">aumentam a síntese proteica</strong>, favorecendo ganho de <strong style="font-weight:600">massa muscular e força</strong> — amplificando, de forma farmacológica, as adaptações do treino resistido (M8). São <strong style="font-weight:600">proibidos em todos os momentos</strong> (dentro e fora de competição) e carregam toxicidade multissistêmica.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar · riscos</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Cardiovascular:</strong> dislipidemia, hipertrofia ventricular, HAS, eventos trombóticos e morte súbita.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Hepático:</strong> colestase, peliose e tumores (sobretudo formas orais 17-α-alquiladas).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Endócrino:</strong> supressão do eixo gonadal, atrofia testicular, ginecomastia, infertilidade; virilização e irregularidade menstrual em mulheres.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Psiquiátrico:</strong> agressividade, oscilação de humor, dependência e sintomas de abstinência.</li>
+      </ul>
+    </aside>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">EAA constam da classe <strong style="font-weight:600">S1 (agentes anabólicos)</strong> da Lista e são banidos <strong style="font-weight:600">o tempo todo</strong>. A detecção usa a razão testosterona/epitestosterona e o <strong style="font-weight:600">passaporte biológico do atleta</strong>, que rastreia variações longitudinais em vez de um único corte.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c25646;margin-bottom:3px">Transporte de O₂</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Doping do transporte de O₂: EPO e sangue</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">eritropoetina (EPO)</strong> recombinante e a <strong style="font-weight:600">autotransfusão</strong> (doping sanguíneo) atacam o mesmo ponto: aumentam a <strong style="font-weight:600">massa eritrocitária</strong>, elevando o conteúdo arterial de O₂ e, portanto, o <strong style="font-weight:600">V̇O₂máx</strong> — exatamente o termo de entrega de O₂ da equação de Fick vista no M2. O ganho de endurance é real, mas o sangue mais viscoso multiplica o <strong style="font-weight:600">risco trombótico</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cadeia de efeito do doping de oxigênio da EPO ao VO2max">
+        <defs><marker id="mo4" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.4"/></marker>
+        <marker id="mr4" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Doping de O₂ — ganho de desempenho e o risco atrelado</text>
+        <!-- inputs -->
+        <rect x="10" y="40" width="118" height="40" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="69" y="58" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">EPO recombinante</text>
+        <text x="69" y="72" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">↑ eritropoese</text>
+        <rect x="10" y="96" width="118" height="40" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="69" y="114" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Autotransfusão</text>
+        <text x="69" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">reinfusão de hemácias</text>
+        <!-- node massa -->
+        <rect x="176" y="68" width="120" height="42" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="236" y="86" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">↑ massa eritrocitária</text>
+        <text x="236" y="100" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">↑ hematócrito · Hb</text>
+        <!-- node CaO2 -->
+        <rect x="344" y="68" width="118" height="42" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="403" y="86" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">↑ CaO₂ · entrega O₂</text>
+        <text x="403" y="100" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">termo de Fick (M2)</text>
+        <!-- node VO2max -->
+        <rect x="508" y="60" width="100" height="58" rx="4" fill="#3b5bdb"/>
+        <text x="558" y="84" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">↑ V̇O₂máx</text>
+        <text x="558" y="100" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#cdd8e4">↑ endurance</text>
+        <!-- arrows blue -->
+        <line x1="128" y1="60" x2="174" y2="78" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mo4)"/>
+        <line x1="128" y1="116" x2="174" y2="98" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mo4)"/>
+        <line x1="296" y1="89" x2="342" y2="89" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mo4)"/>
+        <line x1="462" y1="89" x2="506" y2="89" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mo4)"/>
+        <!-- risk arrow red -->
+        <line x1="236" y1="110" x2="236" y2="168" stroke="#c25646" stroke-width="1.5" marker-end="url(#mr4)"/>
+        <rect x="150" y="170" width="172" height="30" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="236" y="189" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">↑ viscosidade → risco trombótico</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O mesmo aumento de hemácias que eleva o V̇O₂máx (azul) engrossa o sangue e ameaça trombose (vermelho).</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">EPO e transfusão alteram o mesmo termo de <strong style="font-weight:600">entrega de O₂</strong> (M2), por isso favorecem esportes de <strong style="font-weight:600">endurance</strong>.</li>
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">autotransfusão autóloga</strong> não deixa substância estranha — é rastreada pelo <strong style="font-weight:600">passaporte biológico</strong> (variações de Hb/reticulócitos).</li>
+        <li style="margin-bottom:0">Classe <strong style="font-weight:600">M1 (manipulação de sangue)</strong> da Lista, proibida em todos os momentos.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c25646;margin-bottom:3px">Panorama</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Outros agentes proibidos</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Além dos EAA e do doping de O₂, a Lista abrange outras classes, agrupáveis por <strong style="font-weight:600">alvo fisiológico</strong>. Um mapa por mecanismo ajuda a lembrar por que cada classe é buscada — e por que é banida.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa dos mecanismos de doping por alvo fisiológico">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa dos mecanismos de doping — por alvo fisiológico</text>
+        <!-- quadrant 1: transporte O2 -->
+        <rect x="10" y="30" width="296" height="98" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="22" y="50" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#3b5bdb">TRANSPORTE DE O₂</text>
+        <text x="22" y="72" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">EPO · doping sanguíneo</text>
+        <text x="22" y="90" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">estabilizadores de HIF</text>
+        <text x="22" y="114" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">→ ↑ V̇O₂máx, endurance</text>
+        <!-- quadrant 2: força/massa -->
+        <rect x="314" y="30" width="296" height="98" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="326" y="50" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#c25646">FORÇA / MASSA</text>
+        <text x="326" y="72" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">esteroides (EAA) · SARMs</text>
+        <text x="326" y="90" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">hormônio do crescimento (GH)</text>
+        <text x="326" y="114" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">→ ↑ síntese proteica</text>
+        <!-- quadrant 3: SNC -->
+        <rect x="10" y="134" width="296" height="98" rx="4" fill="#fafaf8" stroke="#6e6e68" stroke-width="1.2"/>
+        <text x="22" y="154" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#57564e">SISTEMA NERVOSO CENTRAL</text>
+        <text x="22" y="176" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">estimulantes (anfetaminas)</text>
+        <text x="22" y="194" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">β-2 agonistas (broncodilatação)</text>
+        <text x="22" y="218" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">→ ↑ estado de alerta, ↓ fadiga</text>
+        <!-- quadrant 4: recuperação/mascaramento -->
+        <rect x="314" y="134" width="296" height="98" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="326" y="154" font-family="'IBM Plex Mono',monospace" font-size="9.5" letter-spacing=".08em" fill="#c25646">RECUPERAÇÃO / MASCARAMENTO</text>
+        <text x="326" y="176" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">diuréticos (mascaram / diluem)</text>
+        <text x="326" y="194" font-family="'DM Sans',sans-serif" font-size="11.5" fill="#2e2e2b">moduladores hormonais / metabólicos</text>
+        <text x="326" y="218" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">→ ocultam ou potencializam outros</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Quatro alvos organizam o arsenal proibido: O₂, força/massa, SNC e recuperação/mascaramento.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Os <strong style="font-weight:600">estimulantes</strong> (anfetaminas) reduzem a percepção de fadiga; o <strong style="font-weight:600">hormônio do crescimento (GH)</strong> é buscado por efeitos anabólicos e sobre o tecido conjuntivo; os <strong style="font-weight:600">β-2 agonistas</strong> (exceto exceções inaladas específicas) são restritos; os <strong style="font-weight:600">diuréticos</strong> servem tanto para perda de peso quanto para <strong style="font-weight:600">mascarar</strong> outras substâncias diluindo a urina; e os <strong style="font-weight:600">SARMs</strong> (moduladores seletivos do receptor androgênico) prometem anabolismo com menos efeitos androgênicos — todos proibidos.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Alguns agentes são proibidos <strong style="font-weight:600">apenas em competição</strong> (ex.: estimulantes, muitos glicocorticoides), outros <strong style="font-weight:600">em todos os momentos</strong> (EAA, EPO, GH, SARMs, diuréticos). Saber a coluna correta da Lista é questão clássica de prova.</p>
+    </aside>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE III ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#3b5bdb;letter-spacing:.02em">Parte III</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">A governança e o médico</h2>
+  </div>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Governança</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">O sistema antidoping (WADA/AMA)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">Código Mundial Antidoping</strong>, da <strong style="font-weight:600">WADA/AMA</strong> (Agência Mundial Antidopagem), harmoniza as regras entre esportes e países. Seu instrumento operacional é a <strong style="font-weight:600">Lista de Proibições</strong>, revista anualmente, que separa substâncias proibidas <strong style="font-weight:600">em competição</strong> das proibidas <strong style="font-weight:600">o tempo todo</strong>. Uma substância entra na Lista se cumpre <strong style="font-weight:600">dois de três critérios</strong>: potencial ergogênico, risco à saúde, ou violação do espírito esportivo.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 200" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma do processo antidoping da lista ao resultado com TUE">
+        <defs><marker id="mf6" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker>
+        <marker id="mg6" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.4"/></marker>
+        <marker id="mv6" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Processo antidoping — da Lista ao resultado</text>
+        <!-- step 1 lista -->
+        <rect x="10" y="60" width="112" height="48" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="66" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Lista de</text>
+        <text x="66" y="94" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Proibições</text>
+        <!-- step 2 teste -->
+        <rect x="164" y="60" width="112" height="48" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="220" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Coleta / teste</text>
+        <text x="220" y="94" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">urina · sangue</text>
+        <!-- step 3 resultado -->
+        <rect x="318" y="60" width="112" height="48" rx="4" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="374" y="80" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">Análise do</text>
+        <text x="374" y="94" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11.5" font-weight="600" fill="#1c1c1a">resultado</text>
+        <!-- branch negative -->
+        <rect x="478" y="34" width="128" height="40" rx="4" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.2"/>
+        <text x="542" y="52" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3f5238">Negativo</text>
+        <text x="542" y="66" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">liberado</text>
+        <!-- branch positive -->
+        <rect x="478" y="96" width="128" height="46" rx="4" fill="#fbefec" stroke="#c25646" stroke-width="1.2"/>
+        <text x="542" y="114" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Achado adverso</text>
+        <text x="542" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">→ resultado / sanção</text>
+        <!-- TUE box feeding in -->
+        <rect x="164" y="150" width="266" height="40" rx="4" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.2"/>
+        <text x="297" y="168" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3b5bdb">Isenção de Uso Terapêutico (TUE / IUT)</text>
+        <text x="297" y="182" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">autoriza previamente uso médico necessário</text>
+        <!-- arrows -->
+        <line x1="122" y1="84" x2="162" y2="84" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf6)"/>
+        <line x1="276" y1="84" x2="316" y2="84" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#mf6)"/>
+        <line x1="430" y1="76" x2="476" y2="58" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#mg6)"/>
+        <line x1="430" y1="94" x2="476" y2="112" stroke="#c25646" stroke-width="1.4" marker-end="url(#mv6)"/>
+        <path d="M297,150 L297,120 L374,120 L374,110" fill="none" stroke="#3b5bdb" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#mf6)"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Uma TUE aprovada previamente reclassifica um achado positivo esperado como uso terapêutico legítimo.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar · dois pilares de risco jurídico</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Responsabilidade objetiva (<em>strict liability</em>):</strong> o atleta responde pela substância encontrada no seu corpo <strong style="font-weight:600">independentemente de intenção</strong> ou de saber como chegou lá.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Contaminação de suplementos:</strong> produtos legais podem conter substâncias proibidas não declaradas — por isso a orientação é usar apenas suplementos de <strong style="font-weight:600">lotes testados por terceiros</strong>.</li>
+        <li style="margin-bottom:0">A <strong style="font-weight:600">TUE/IUT</strong> deve ser solicitada e aprovada <strong style="font-weight:600">antes</strong> do uso (salvo emergência), com documentação de necessidade médica.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Risco-benefício e papel do médico</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O médico do esporte ocupa o ponto de decisão: traduz <strong style="font-weight:600">evidência</strong> em conduta, protege a <strong style="font-weight:600">segurança</strong> do atleta e sustenta a <strong style="font-weight:600">ética</strong> do esporte limpo. A régua é sempre a mesma — benefício comprovado <em>versus</em> risco à saúde e à elegibilidade.</p>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">Conduta = f( Evidência de eficácia · Segurança · Legalidade na Lista · Ética )</div>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Ergogênico não é sinônimo de doping</strong> — cinco categorias; a legalidade vem da Lista, não do mecanismo.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Grupo A (AIS):</strong> creatina, cafeína (~3–6 mg/kg), nitrato, bicarbonato, β-alanina — evidência forte, cada um com sua janela.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">EAA</strong> ↑ força/massa via síntese proteica, com toxicidade CV, hepática, endócrina e psiquiátrica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">EPO / doping sanguíneo</strong> ↑ massa eritrocitária e V̇O₂máx (Fick), à custa de trombose.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Outros proibidos:</strong> estimulantes, GH, β-2 agonistas, diuréticos (mascaramento), moduladores hormonais, SARMs.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Código WADA/AMA:</strong> Lista (em competição × fora), TUE/IUT, testes, responsabilidade objetiva e risco de contaminação.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Encerrado o eixo do que <em>modula</em> a fisiologia, o <strong style="font-weight:600">M13</strong> volta ao paciente concreto — as <strong style="font-weight:600">populações e condições especiais</strong> (atleta jovem, mulher, master, cardiopata) —, onde a decisão sobre suplementos e fármacos precisa ser individualizada.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Atualização</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Mudanças recentes da WADA (2024–2026)</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A Lista de Proibições é revisada <strong style="font-weight:600">anualmente</strong> (publicada por volta de outubro, em vigor em 1º de janeiro). Vale distinguir a <strong style="font-weight:600">Lista</strong> (substâncias/métodos proibidos) do <strong style="font-weight:600">Programa de Monitoramento</strong> — substâncias ainda <em>permitidas</em>, vigiadas para possível proibição futura. Os destaques recentes:</p>
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500;width:64px">Ano</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Principais mudanças</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">2024</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Tramadol</strong> passou a ser <strong style="font-weight:600">proibido em competição</strong> (S7, narcóticos) — risco de dependência/adicção e efeito ergogênico demonstrado.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">2025</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Doação de sangue</strong> em centros credenciados passou a ser permitida; <strong style="font-weight:600">betabloqueadores</strong> liberados em todas as modalidades de esqui/snowboard; ajuste no intervalo de dose do <strong style="font-weight:600">formoterol</strong>. Ao <strong style="font-weight:600">Programa de Monitoramento</strong> entraram ecdisterona, análogos de GnRH (mulheres &lt;18 anos), cafeína e nicotina (em competição), fentanil e tramadol e a <strong style="font-weight:600">semaglutida</strong>.</td></tr>
+        <tr><td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">2026</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Monóxido de carbono</strong> (uso não diagnóstico) proibido — nova seção <strong style="font-weight:600">M1.4</strong> (pode aumentar a eritropoiese; o uso diagnóstico para medir massa de hemoglobina permanece permitido); <strong style="font-weight:600">componentes celulares</strong> (núcleos e organelas — mitocôndrias, ribossomos) incluídos no doping gênico/celular; <strong style="font-weight:600">ésteres de agentes anabólicos</strong> explicitamente proibidos; <strong style="font-weight:600">salmeterol</strong> limitado a 100 µg/8 h (200 µg/24 h mantido); retirada de sangue proibida independentemente de reinfusão; alerta sobre <strong style="font-weight:600">glicocorticoides de liberação prolongada</strong> detectáveis após o washout.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">As duas "novidades" mais cobráveis: <strong style="font-weight:600">tramadol</strong> (proibido em competição desde 2024, S7) e <strong style="font-weight:600">monóxido de carbono</strong> (proibido em 2026, M1.4). Atenção à pegadinha: a <strong style="font-weight:600">semaglutida</strong> entrou apenas no <strong style="font-weight:600">Programa de Monitoramento (2025)</strong> — está sendo vigiada, mas <strong style="font-weight:600">não é proibida</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">McArdle WD, Katch FI, Katch VL. <em>Exercise Physiology: Nutrition, Energy, and Human Performance.</em> Lippincott Williams &amp; Wilkins. (Cap. 4: ajudas ergogênicas nutricionais e farmacológicas ao desempenho.)</li>
+      <li style="margin-bottom:8px">World Anti-Doping Agency. <em>Código Mundial Antidoping (WADA/AMA)</em> e <em>Lista de Substâncias e Métodos Proibidos.</em> Montreal: WADA, edição vigente.</li>
+      <li style="margin-bottom:8px">International Olympic Committee. <em>IOC Consensus Statement: Dietary Supplements and the High-Performance Athlete.</em> Br J Sports Med. 2018;52(7):439-455.</li>
+      <li style="margin-bottom:8px">Australian Institute of Sport (AIS). <em>Sports Supplement Framework</em> — classificação por grupos (A–D). AIS, edição vigente.</li>
+      <li style="margin-bottom:8px">World Anti-Doping Agency. <em>Prohibited List 2024 — Summary of Major Modifications and Explanatory Notes.</em> WADA, 2023 (em vigor 1 jan 2024) — inclusão do tramadol (S7). Disponível em <a href="https://www.wada-ama.org/en/prohibited-list">wada-ama.org/en/prohibited-list</a>.</li>
+      <li style="margin-bottom:8px">World Anti-Doping Agency. <em>Prohibited List 2025 — Summary of Major Modifications, Explanatory Notes and Monitoring Program.</em> WADA, 2024 — doação de sangue, betabloqueadores no esqui/snowboard, semaglutida no monitoramento.</li>
+      <li style="margin-bottom:8px">World Anti-Doping Agency. <em>Prohibited List 2026 — Summary of Major Modifications and Explanatory Notes.</em> WADA, 2025 (em vigor 1 jan 2026) — monóxido de carbono (M1.4), componentes celulares, ésteres de anabólicos, salmeterol. Ver <a href="https://www.wada-ama.org/en/news/wadas-2026-prohibited-list-now-force">wada-ama.org</a>.</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 12 — Doping e recursos ergogênicos</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

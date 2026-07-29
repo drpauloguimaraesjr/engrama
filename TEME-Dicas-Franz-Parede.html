@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<title>Dicas do Franz — o que decorar (parede)</title>
+<style>
+  @page{ size: A4 landscape; margin: 5mm; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#141412;--body:#2b2b28;--mut:#6a6a62;--line:#d9d3c6;--paper:#fbf9f4;
+        --indigo:#3b5bdb;--indigobg:#eef1fb;--red:#c2453a;--redbg:#fbeeec;--green:#3f7d5f;--greenbg:#eef4ef;
+        --gold:#b3841f;--goldbg:#faf3e3;--terra:#b5623a;--terrabg:#faf0ea}
+  html,body{background:#fff;font-family:'Inter',system-ui,sans-serif;color:var(--body);font-size:8px;line-height:1.28}
+  .head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:3px;margin-bottom:6px}
+  .head h1{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:800;color:var(--ink);line-height:1}
+  .head .kick{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .head .tag{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:7.5px;color:var(--mut);text-align:right;line-height:1.3}
+  .cols{column-count:4;column-gap:6px}
+  @media print{.cols{column-count:4}}
+  .card{break-inside:avoid;border:1px solid var(--line);border-radius:5px;padding:5px 6px 6px;margin:0 0 6px;background:var(--paper)}
+  .card.ergo{border-left:3px solid var(--indigo)} .card.ergo .h{color:var(--indigo)}
+  .card.ecg{border-left:3px solid var(--red)} .card.ecg .h{color:var(--red)}
+  .card.orto{border-left:3px solid var(--terra)} .card.orto .h{color:var(--terra)}
+  .card.star{border-left:3px solid var(--gold);background:var(--goldbg)} .card.star .h{color:var(--gold)}
+  .h{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:3px;display:block}
+  .card p{margin:0 0 2px}
+  .card b{color:var(--ink)}
+  .card .big{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:12px;color:var(--ink);line-height:1.05;margin:1px 0 2px}
+  ul{list-style:none;margin:0} li{margin:0 0 2px;padding-left:8px;position:relative}
+  li::before{content:"·";position:absolute;left:1px;color:var(--mut);font-weight:700}
+  .kv{display:flex;justify-content:space-between;gap:5px;border-bottom:1px dotted #ddd6c8;padding:1.5px 0}
+  .kv b{color:var(--ink);text-align:right;white-space:nowrap}
+  .hot{color:var(--red);font-weight:700}
+  .ok{color:var(--green);font-weight:700}
+  .foot{font-family:'JetBrains Mono',monospace;font-size:6.5px;color:var(--mut);margin-top:2px;border-top:1px solid var(--line);padding-top:3px}
+</style></head><body>
+
+<div class="head">
+  <div><div class="kick">Revisão TEME · intensivo Franz · pôster de parede</div><h1>O que decorar — pra escrever no verso da folha</h1></div>
+  <div class="tag">Ergoespirometria/TCPE · ECG do atleta · Ortopedia<br>Leitura diária · imprimir em paisagem</div>
+</div>
+
+<div class="cols">
+
+  <!-- ===================== ERGO ===================== -->
+  <div class="card star"><span class="h">★ Teste MÁXIMO — critérios</span>
+    <ul><li><b>Platô de VO₂</b> (↑carga sem ↑VO₂)</li>
+    <li><b>R (RER) &gt; 1,10</b> <span class="hot">exato</span> — 1,0 NÃO vale</li>
+    <li>Exaustão voluntária / Borg máximo</li>
+    <li class="hot">FC NÃO é critério de máximo</li></ul></div>
+
+  <div class="card star"><span class="h">★ Mau prognóstico (TCPE / IC)</span>
+    <ul><li><b>VE/VCO₂ slope &gt; 35</b></li>
+    <li><b>VO₂ pico baixo</b></li>
+    <li>(+ PET-CO₂ e reserva respiratória)</li>
+    <li>Deflexão do pulso de O₂ / ΔVO₂-ΔW = ineficiência de bomba</li></ul></div>
+
+  <div class="card ergo"><span class="h">Limitação do esforço</span>
+    <ul><li>Reserva respiratória <b>&gt; 20% = CIRCULATÓRIA</b></li>
+    <li>Reserva respiratória <b>&lt; 20% = ventilatória</b></li></ul></div>
+
+  <div class="card ergo"><span class="h">Limiares — como achar no gráfico</span>
+    <ul><li><b>1º limiar (anaeróbio):</b> VE/VO₂ sobe (perde linearidade); <b>PET-O₂</b> faz <b>inflexão</b> (vinha caindo, sobe)</li>
+    <li><b>2º limiar (compensação resp.):</b> VE/VCO₂ sobe; <b>PET-CO₂</b> faz <b>deflexão</b> (vinha subindo, desce)</li>
+    <li>Lactato: 1º ≈ <b>2 mmol/L</b> · 2º (OBLA) ≈ <b>4 mmol/L</b></li>
+    <li>pH só cai "de vez" <b>acima do 2º limiar</b></li></ul></div>
+
+  <div class="card ergo"><span class="h">Fórmulas-chave</span>
+    <div class="kv"><span>Pulso de O₂</span><b>VO₂ / FC = extração/sístole (VE)</b></div>
+    <div class="kv"><span>Duplo produto</span><b>FC × PAS = MVO₂</b></div>
+    <div class="kv"><span>Fick</span><b>VO₂=(FC×VS)×dif(a-v)O₂</b></div>
+    <div class="kv"><span>1 MET</span><b>3,5 mL O₂/kg/min</b></div>
+    <div class="kv"><span>Karvonen (FC reserva)</span><b>(FCmáx−FCrep)×%+FCrep</b></div>
+    <div class="kv"><span>Regra prática</span><b>%FC ≈ %VO₂ + 10</b></div></div>
+
+  <div class="card ergo"><span class="h">Resposta pressórica</span>
+    <div class="kv"><span>PAS normal até</span><b>220 mmHg</b></div>
+    <div class="kv"><span>Hiperreatividade</span><b>PAS ≥ 220 (→ HAS futura)</b></div>
+    <div class="kv"><span class="hot">Interrupção (PAS)</span><b class="hot">≥ 250 (AHA) / 260 (ACC)</b></div>
+    <div class="kv"><span>PAD</span><b>sobe ≤ 10 mmHg</b></div>
+    <div class="kv"><span>Interromper PAD</span><b>120 normo / 140 hiper</b></div></div>
+
+  <div class="card ergo"><span class="h">FC na recuperação</span>
+    <p class="big">↓ 12–18 bpm no 1º min</p>
+    <p><b>&lt; 12 bpm</b> = mau prognóstico.</p></div>
+
+  <div class="card ergo"><span class="h">Protocolo & prescrição</span>
+    <ul><li>Duração ideal TCPE <b>8–12 min</b></li>
+    <li>Atleta = <b>RAMPA</b> (velocidade + inclinação, individualizado)</li>
+    <li>Intensidade: %FCmáx · %VO₂ · %FC reserva · %VO₂ reserva (<b>FC reserva = mais individualizada</b>)</li></ul></div>
+
+  <div class="card ergo"><span class="h">Limiar de isquemia / claudicação</span>
+    <ul><li><b>Isquemia:</b> com supervisão → treina NO limiar; sem → <b class="hot">15% abaixo</b> da FC</li>
+    <li><b>Claudicação (DAOP):</b> é <b>volume-dependente</b>; guiar por <b>Borg/dor</b>; caminhada favorece retorno venoso</li></ul></div>
+
+  <div class="card ergo"><span class="h">VO₂ · vias · quociente</span>
+    <ul><li>VO₂ transplante ≈ <b>10–14</b> (não fixo; depende sexo/idade)</li>
+    <li>ATP por via: <b>ATP-CP 1</b> · <b>glicolítico 2–3</b> · <b>oxidativo 36–129</b></li>
+    <li>R repouso: <b>0,70 gordura</b> · <b>1,00 CHO</b> · 0,80 proteína</li></ul></div>
+
+  <div class="card ergo"><span class="h">Hemodinâmica no esforço</span>
+    <ul><li>Débito: início <b>VS + FC</b>; final <b>só FC</b> (VS platô ~40–60%)</li>
+    <li>Destreino → cai o <b>volume sistólico</b> (não a FC)</li>
+    <li>Ventilação: início V. corrente + FR; depois só <b>FR</b></li></ul></div>
+
+  <div class="card ergo"><span class="h">Coração de atleta</span>
+    <ul><li><b>Aumento das 4 câmaras</b> (sem disfunção)</li>
+    <li>FE pode estar baixa em repouso → <b>sobe no esforço</b></li>
+    <li>Endurance = hipertrofia <b>excêntrica</b> (pré-carga); força = <b>concêntrica</b> (pós-carga)</li></ul></div>
+
+  <!-- ===================== ECG / ARRITMIAS ===================== -->
+  <div class="card ecg star" style="border-left-color:var(--red);background:var(--redbg)"><span class="h" style="color:var(--red)">★ ECG do atleta — NORMAL</span>
+    <ul><li>Bradicardia sinusal</li><li>BAV 1º grau</li>
+    <li><b>BAV 2º grau Mobitz I</b> (Wenckebach)</li>
+    <li>BRD incompleto (completo = borderline)</li>
+    <li>Repolarização precoce · ↑ voltagem</li></ul></div>
+
+  <div class="card ecg"><span class="h">ECG do atleta — ANORMAL (investigar)</span>
+    <ul><li class="hot">BAV 2º grau Mobitz II</li>
+    <li><b>QT longo</b> (&gt; 460 ms H / &gt; 440 ms M = canalopatia)</li>
+    <li><b>T invertida SEM supra</b> → investigar (<b>CMH</b>: septo ≥ 13 mm)</li>
+    <li>BRE completo · infra de ST · pré-excitação (WPW)</li></ul></div>
+
+  <div class="card ecg"><span class="h">A exceção do afrodescendente</span>
+    <p><b>T invertida + supra de ST em V1–V2</b> = <span class="ok">fisiológico</span> (black athlete pattern).</p>
+    <p><b>T invertida SEM supra</b> = <span class="hot">investigar</span>.</p></div>
+
+  <!-- ===================== ORTOPEDIA ===================== -->
+  <div class="card orto star" style="border-left-color:var(--terra);background:var(--terrabg)"><span class="h" style="color:var(--terra)">★ Ortopedia — o macete</span>
+    <p><b>Saber as MANOBRAS.</b> A prova (sobretudo prática) cobra semiologia, não conduta cirúrgica.</p></div>
+
+  <div class="card orto"><span class="h">Lesões que caem (esporte)</span>
+    <ul><li>Fratura por estresse</li><li>Entorse de tornozelo (LTFA)</li>
+    <li>Ombro (manguito) · luxação</li><li>Tendinite · epicondilite (beach tennis, pedal)</li>
+    <li>Dor lombar = principal causa de dor; <b>autolimitada</b></li></ul></div>
+
+  <div class="card orto"><span class="h">Manobras-chave</span>
+    <div class="kv"><span>Joelho / LCA</span><b>Lachman</b></div>
+    <div class="kv"><span>Entorse joelho + hemartrose</span><b>= lesão do LCA</b></div>
+    <div class="kv"><span>Aquiles</span><b>Thompson</b></div>
+    <div class="kv"><span>De Quervain</span><b>Finkelstein</b></div>
+    <div class="kv"><span>Menisco</span><b>McMurray</b></div>
+    <div class="kv"><span>Ombro (impacto)</span><b>Neer / Hawkins</b></div>
+    <div class="kv"><span>Supraespinhal</span><b>Jobe</b></div></div>
+
+</div>
+
+<div class="foot">Revisão TEME · intensivo Franz (Aula 3 · Ergoespirometria + fechamento) · material de estudo, não substitui diretriz. Imprimir em PAISAGEM (A4).</div>
+</body></html>

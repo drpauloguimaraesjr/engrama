@@ -1,0 +1,123 @@
+[
+ {
+  "n": 1,
+  "area": "Ergoespirometria · teste máximo/prognóstico",
+  "aberta": true,
+  "treino": true,
+  "stem": "Paciente MSC, 61 anos, masculino, hipertenso, sedentário, procura avaliação para retomar exercício. Refere dispneia progressiva aos esforços. Realiza TCPE em esteira, interrompido por dispneia. Dados: VO2 pico 15,8 mL/kg/min (previsto 26,0); FC máx 118 bpm (prevista 138); R no pico 1,12; VE/VCO2 slope 41; VO2 no LV1 8,9 mL/kg/min; reserva respiratória 48%. a) O teste pode ser considerado máximo? Justifique. b) A limitação é de natureza circulatória ou ventilatória? Justifique. c) Cite dois parâmetros de mau prognóstico presentes. d) A curva de pulso de O2 está achatada — o que isso sugere fisiopatologicamente?",
+  "stemHtml": "<p>Paciente MSC, 61 anos, masculino, hipertenso, sedentário, procura avaliação para retomar exercício. Refere dispneia progressiva aos esforços. Realiza TCPE em esteira, interrompido por dispneia. Dados: VO2 pico 15,8 mL/kg/min (previsto 26,0); FC máx 118 bpm (prevista 138); R no pico 1,12; VE/VCO2 slope 41; VO2 no LV1 8,9 mL/kg/min; reserva respiratória 48%.<br>a) O teste pode ser considerado máximo? Justifique.<br>b) A limitação é de natureza circulatória ou ventilatória? Justifique.<br>c) Cite dois parâmetros de mau prognóstico presentes.<br>d) A curva de pulso de O2 está achatada — o que isso sugere fisiopatologicamente?</p>",
+  "resposta": "<p><b>a)</b> Sim, teste máximo — R no pico ≥ 1,10 (aqui 1,12).</p><p><b>b)</b> Limitação circulatória: VO2 pico muito abaixo do previsto (~61%), reserva respiratória preservada (48%, normal &gt;20%) e VO2 no LV1 &lt; 40% do VO2 previsto.</p><p><b>c)</b> Dois de: VO2 pico &lt; 14 mL/kg/min; VE/VCO2 slope 41 (classe III/IV de Arena); pulso de O2 achatado ao longo do teste.</p><p><b>d)</b> Achatamento/platô do pulso de O2 (VO2/FC) sugere que o volume sistólico deixou de aumentar — disfunção sistólica de VE ao esforço / isquemia miocárdica induzida.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Em (b) exigir a justificativa tripla (VO2, reserva respiratória, LV1). Em (c) aceitar quaisquer 2 dos 3 parâmetros.</div>",
+  "figs": [
+   "pulso_o2_achatado",
+   "ve_vco2_43"
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Ergoespirometria · limiares e prescrição",
+  "aberta": true,
+  "treino": true,
+  "stem": "Corredor amador, TCPE em esteira: LV1 (1º limiar ventilatório) na FC 148 bpm (10,5 km/h) e LV2 (ponto de compensação respiratória) na FC 168 bpm (13,5 km/h). a) Descreva o comportamento da ventilação (VE) ao ultrapassar o LV1 e depois o LV2. b) Para um treino contínuo de base (moderado), em que faixa de FC você prescreveria? c) Para um treino intervalado de alta intensidade, como usaria os dois limiares? d) Ao treinar de forma constante ACIMA do LV2, qual a situação metabólica esperada quanto ao equilíbrio ácido-base?",
+  "stemHtml": "<p>Corredor amador, TCPE em esteira: LV1 (1º limiar ventilatório) na FC 148 bpm (10,5 km/h) e LV2 (ponto de compensação respiratória) na FC 168 bpm (13,5 km/h).<br>a) Descreva o comportamento da ventilação (VE) ao ultrapassar o LV1 e depois o LV2.<br>b) Para um treino contínuo de base (moderado), em que faixa de FC você prescreveria?<br>c) Para um treino intervalado de alta intensidade, como usaria os dois limiares?<br>d) Ao treinar de forma constante ACIMA do LV2, qual a situação metabólica esperada quanto ao equilíbrio ácido-base?</p>",
+  "resposta": "<p><b>a)</b> Acima do LV1 há quebra de linearidade da VE (aumento desproporcional) pelo estímulo do CO2 extra do tamponamento do lactato; acima do LV2 a VE dispara ainda mais (hiperventilação de compensação), pois o tamponamento já não é suficiente.</p><p><b>b)</b> Entre LV1 e LV2 — aproximadamente 148–168 bpm, tendendo à porção inferior da faixa para treino de base.</p><p><b>c)</b> Fase intensa ACIMA do LV2 (&gt;168 bpm) alternada com recuperação próxima do LV1 (~148 bpm).</p><p><b>d)</b> Acidose metabólica progressiva — falência dos sistemas de tamponamento, acúmulo de lactato e queda do pH.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Em (a) exigir menção ao CO2 do tamponamento. Em (d) aceitar 'acidose progressiva / não-sustentável'.</div>",
+  "figs": [
+   "ve_lv1_lv2",
+   "lactato"
+  ]
+ },
+ {
+  "n": 3,
+  "area": "ECG do atleta · interpretação",
+  "aberta": true,
+  "treino": true,
+  "stem": "Analise 3 traçados e diga o achado e se há necessidade de investigação adicional (critérios internacionais de ECG do atleta, 2017): a) Jogador de futebol, masculino, 20 anos: PR curto (<120 ms) com empastamento inicial do QRS (onda delta). b) Nadadora, feminina, 17 anos: QT com QTc 0,49 s. c) Basquetebolista, masculino, afrodescendente, 24 anos: supra de ST convexo (“em domo”) seguido de T invertida de V1 a V4, isolado.",
+  "stemHtml": "<p>Analise 3 traçados e diga o achado e se há necessidade de investigação adicional (critérios internacionais de ECG do atleta, 2017):<br>a) Jogador de futebol, masculino, 20 anos: PR curto (&lt;120 ms) com empastamento inicial do QRS (onda delta).<br>b) Nadadora, feminina, 17 anos: QT com QTc 0,49 s.<br>c) Basquetebolista, masculino, afrodescendente, 24 anos: supra de ST convexo (“em domo”) seguido de T invertida de V1 a V4, isolado.</p>",
+  "resposta": "<p><b>a)</b> Pré-excitação ventricular (padrão WPW). Achado ANORMAL — investigar (risco de taquiarritmias / avaliar via acessória).</p><p><b>b)</b> QT longo (QTc ≥ 0,47 s em homens / ≥ 0,48 s em mulheres é limítrofe; 0,49 s é anormal). Investigar.</p><p><b>c)</b> Repolarização precoce “em domo” com T invertida de V1–V4 — variante NORMAL no atleta afrodescendente quando isolada. Não requer investigação.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item; exigir a conclusão investigar/não-investigar coerente com o achado. Em (c) a normalidade depende de ser afrodescendente e restrita a V1–V4.</div>",
+  "figs": [
+   "ecg_wpw",
+   "ecg_qt_longo",
+   "ecg_repol_afro"
+  ]
+ },
+ {
+  "n": 4,
+  "area": "Emergências · PCR no esporte (RCP)",
+  "aberta": true,
+  "treino": true,
+  "stem": "Durante uma partida de futebol amador, um atleta cai subitamente, sem contato, e fica imóvel. Ninguém viu trauma. Você é o médico da beira do campo. a) Qual a hipótese e a conduta imediata? b) Descreva a sequência correta da RCP (sigla e o que cada letra representa). c) Parâmetros de compressão torácica de alta qualidade (profundidade, frequência, troca de socorrista). d) Chegando o DEA e indicado choque, qual a conduta imediatamente após o choque?",
+  "stemHtml": "<p>Durante uma partida de futebol amador, um atleta cai subitamente, sem contato, e fica imóvel. Ninguém viu trauma. Você é o médico da beira do campo.<br>a) Qual a hipótese e a conduta imediata?<br>b) Descreva a sequência correta da RCP (sigla e o que cada letra representa).<br>c) Parâmetros de compressão torácica de alta qualidade (profundidade, frequência, troca de socorrista).<br>d) Chegando o DEA e indicado choque, qual a conduta imediatamente após o choque?</p>",
+  "resposta": "<p><b>a)</b> Considerar PCR até prova em contrário (colapso não testemunhado por trauma). Checar responsividade e respiração/pulso simultaneamente (≤10 s), acionar emergência e pedir o DEA, iniciar RCP.</p><p><b>b)</b> C-A-B: C = compressões torácicas (circulação); A = abertura de via aérea (airway); B = ventilação (breathing).</p><p><b>c)</b> Compressões de ~5 cm (não &gt;6 cm), 100–120/min, retorno total do tórax entre compressões, minimizar interrupções, trocar o socorrista a cada 2 min.</p><p><b>d)</b> Reiniciar imediatamente as compressões por 2 min antes de reavaliar ritmo/pulso (não checar pulso logo após o choque).</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Em (b) exigir a ordem C-A-B. Em (d) o ponto central é 'retomar compressões imediatamente'.</div>"
+ },
+ {
+  "n": 5,
+  "area": "Emergências · concussão + coluna cervical",
+  "aberta": true,
+  "treino": true,
+  "stem": "Atleta de rugby sofre choque cabeça-com-cabeça, fica desorientado por ~20 s, depois orientado, mas queixa dor cervical e parestesia no polegar direito. a) Conduta inicial de atendimento. b) A parestesia no polegar sugere acometimento de qual raiz cervical? c) Se estiver de capacete, retira ou não? Justifique. d) O diagnóstico de concussão pode ser encerrado por já estar orientado na chegada ao hospital?",
+  "stemHtml": "<p>Atleta de rugby sofre choque cabeça-com-cabeça, fica desorientado por ~20 s, depois orientado, mas queixa dor cervical e parestesia no polegar direito.<br>a) Conduta inicial de atendimento.<br>b) A parestesia no polegar sugere acometimento de qual raiz cervical?<br>c) Se estiver de capacete, retira ou não? Justifique.<br>d) O diagnóstico de concussão pode ser encerrado por já estar orientado na chegada ao hospital?</p>",
+  "resposta": "<p><b>a)</b> Atendimento como TCE + suspeita de lesão cervical: ABCDE com controle/imobilização cervical (colar), retirar do jogo, avaliação neurológica (orientação, motor e sensitivo comparando lados), aplicar protocolo de concussão (SCAT).</p><p><b>b)</b> C6 (dermátomo do polegar).</p><p><b>c)</b> Retira apenas se necessário para via aérea/ventilação e SEMPRE em bloco, com controle cervical (técnica adequada); do contrário, mantém.</p><p><b>d)</b> Não — sintomas de concussão evoluem; o atleta deve permanecer em observação e afastado, com protocolo de retorno gradual.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Em (a) exigir imobilização cervical. Em (b) aceitar C6. Em (d) o núcleo é 'não encerrar / observação'.</div>"
+ },
+ {
+  "n": 6,
+  "area": "Doping · AUT e Lista WADA",
+  "aberta": true,
+  "treino": true,
+  "stem": "Atleta de tiro esportivo, 50 anos, hipertenso e coronariopata pós-IAM, em uso de: Bisoprolol, Indapamida, Trimetazidina, AAS, Rosuvastatina. a) Quais substâncias constam da Lista Proibida e em que categorias? b) Para qual(is) você pediria AUT e com que justificativa? c) Qual poderia ser substituída, e por quê, segundo o Padrão Internacional de AUT? d) Com que periodicidade a Lista da WADA é atualizada?",
+  "stemHtml": "<p>Atleta de tiro esportivo, 50 anos, hipertenso e coronariopata pós-IAM, em uso de: Bisoprolol, Indapamida, Trimetazidina, AAS, Rosuvastatina.<br>a) Quais substâncias constam da Lista Proibida e em que categorias?<br>b) Para qual(is) você pediria AUT e com que justificativa?<br>c) Qual poderia ser substituída, e por quê, segundo o Padrão Internacional de AUT?<br>d) Com que periodicidade a Lista da WADA é atualizada?</p>",
+  "resposta": "<p><b>a)</b> Bisoprolol — P1 (Betabloqueadores, proibido para o Tiro); Indapamida — S5 (Diuréticos); Trimetazidina — S4 (Moduladores metabólicos). (AAS e rosuvastatina são permitidos.)</p><p><b>b)</b> Bisoprolol — reduz mortalidade pós-IAM, sem classe alternativa equivalente; Trimetazidina — anti-isquêmico necessário à otimização do tratamento.</p><p><b>c)</b> Indapamida — usada como anti-hipertensivo, pode ser trocada por classe permitida (ex.: bloqueador dos canais de cálcio); logo, não se justifica AUT.</p><p><b>d)</b> Anualmente.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Penalizar marcar como proibida uma substância permitida. Em (c) exigir a proposta de classe alternativa.</div>"
+ },
+ {
+  "n": 7,
+  "area": "Reabilitação cardíaca · treino em zona isquêmica",
+  "aberta": true,
+  "treino": true,
+  "stem": "Homem de 70 anos, coronariopata revascularizado, DAC difusa sem opção intervencionista, plenamente medicado. Cintilografia de esforço: angina a partir de 7 METs (FC 120 bpm), defeito reversível leve de parede anterior, CF 9 METs. a) Como planejar a intensidade do treino aeróbico? b) Incluiria treino de força? Justifique. c) O treino em zona isquêmica traz benefício com segurança? Em que condições?",
+  "stemHtml": "<p>Homem de 70 anos, coronariopata revascularizado, DAC difusa sem opção intervencionista, plenamente medicado. Cintilografia de esforço: angina a partir de 7 METs (FC 120 bpm), defeito reversível leve de parede anterior, CF 9 METs.<br>a) Como planejar a intensidade do treino aeróbico?<br>b) Incluiria treino de força? Justifique.<br>c) O treino em zona isquêmica traz benefício com segurança? Em que condições?</p>",
+  "resposta": "<p><b>a)</b> Treinar abaixo do limiar de angina — ~10–15 bpm (ou 10–20%) abaixo de 120 bpm; contínuo pela idade/aptidão, podendo ser intervalado.</p><p><b>b)</b> Sim — melhora a execução das tarefas aeróbicas, reduz risco de lesões musculoesqueléticas e melhora a reatividade vascular periférica; duplo-produto baixo, risco isquêmico pequeno.</p><p><b>c)</b> Sim, com benefícios (circulação colateral, aumento do limiar isquêmico, remodelamento positivo) DESDE QUE supervisionado por equipe experiente, monitorizado, mantendo dor fraca e sem infra de ST &gt; 2 mm.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item. Em (a) exigir 'abaixo do limiar de angina'. Em (c) exigir as condições de segurança (supervisão/monitorização/dor fraca).</div>"
+ },
+ {
+  "n": 8,
+  "area": "Ortopedia · entorse de tornozelo (Ottawa)",
+  "aberta": true,
+  "treino": true,
+  "stem": "Jogadora de vôlei, 24 anos, torce o tornozelo em inversão ao aterrissar; dor intensa, edema rápido, dificuldade de apoio. a) Quais critérios clínicos indicam radiografia (regras de Ottawa)? b) Qual ligamento é mais comumente lesado nesse mecanismo? c) Qual teste avalia a instabilidade tibiotalar?",
+  "stemHtml": "<p>Jogadora de vôlei, 24 anos, torce o tornozelo em inversão ao aterrissar; dor intensa, edema rápido, dificuldade de apoio.<br>a) Quais critérios clínicos indicam radiografia (regras de Ottawa)?<br>b) Qual ligamento é mais comumente lesado nesse mecanismo?<br>c) Qual teste avalia a instabilidade tibiotalar?</p>",
+  "resposta": "<p><b>a)</b> Regras de Ottawa: incapacidade de dar 4 passos (apoiar peso) logo após e no atendimento; dor à palpação da borda posterior/ponta do maléolo lateral ou medial; dor na base do 5º metatarso ou no navicular.</p><p><b>b)</b> Ligamento talofibular anterior (LTFA). Aceitável: calcaneofibular.</p><p><b>c)</b> Teste da gaveta anterior do tornozelo.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item. Em (a) exigir ao menos apoio de peso + dor maleolar. Em (b) aceitar LTFA.</div>"
+ },
+ {
+  "n": 9,
+  "area": "Ortopedia · joelho (LCA + menisco)",
+  "aberta": true,
+  "treino": true,
+  "stem": "Atleta de 26 anos torce o joelho com o pé fixo, sente estalo, dor e derrame; refere episódios de travamento. a) Cite o teste mais sensível para lesão do LCA e por que pode dar falso-negativo na fase aguda. b) Cite dois testes para lesão meniscal. c) Sinal de travamento articular sugere qual tipo de lesão meniscal?",
+  "stemHtml": "<p>Atleta de 26 anos torce o joelho com o pé fixo, sente estalo, dor e derrame; refere episódios de travamento.<br>a) Cite o teste mais sensível para lesão do LCA e por que pode dar falso-negativo na fase aguda.<br>b) Cite dois testes para lesão meniscal.<br>c) Sinal de travamento articular sugere qual tipo de lesão meniscal?</p>",
+  "resposta": "<p><b>a)</b> Teste de Lachman — mais sensível para LCA; pode dar falso-negativo na fase aguda por dor/espasmo/derrame que limitam o exame.</p><p><b>b)</b> Dois de: McMurray, Thessaly, Apley (compressão), palpação da linha articular.</p><p><b>c)</b> Lesão em alça de balde (fragmento deslocado que bloqueia a extensão).</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item. Em (a) exigir Lachman + razão do falso-negativo. Em (c) aceitar 'alça de balde / fragmento deslocado'.</div>"
+ },
+ {
+  "n": 10,
+  "area": "Fisiologia · VO2 (equação de Fick) e destreino",
+  "aberta": true,
+  "treino": true,
+  "stem": "Maratonista afastada 12 semanas por lesão, com queda progressiva do VO2 máx. a) Nas 2 primeiras semanas de destreino, qual variável da equação de Fick explica principalmente a queda? b) Nas semanas seguintes, qual variável passa a predominar? c) Cite 3 motivos fisiológicos para o VO2 máx relativo médio da mulher ser menor que o do homem.",
+  "stemHtml": "<p>Maratonista afastada 12 semanas por lesão, com queda progressiva do VO2 máx.<br>a) Nas 2 primeiras semanas de destreino, qual variável da equação de Fick explica principalmente a queda?<br>b) Nas semanas seguintes, qual variável passa a predominar?<br>c) Cite 3 motivos fisiológicos para o VO2 máx relativo médio da mulher ser menor que o do homem.</p>",
+  "resposta": "<p><b>a)</b> Queda do volume sistólico (e, por consequência, do débito cardíaco) — perda rápida da volemia/volume plasmático.</p><p><b>b)</b> Redução da diferença arteriovenosa de O2 (perdas periféricas: capilarização, enzimas oxidativas, mitocôndrias).</p><p><b>c)</b> Três de: maior % de gordura / menor massa magra; menor hemoglobina; menor volume cardíaco / VE / volume sistólico / débito; menor volume pulmonar / VE.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item. Em (a) volume sistólico; (b) dif. arteriovenosa. VO2 = DC × dif(a-v)O2.</div>"
+ },
+ {
+  "n": 11,
+  "area": "Fisiologia · termorregulação e sexo",
+  "aberta": true,
+  "treino": true,
+  "stem": "Compare homens e mulheres em maratonas sob condições térmicas extremas. a) Em ambiente quente e úmido, quem tende a ter vantagem? Justifique pela sudorese. b) Em ambiente frio, qual característica dá vantagem protetiva à mulher? c) Quanto à relação superfície corporal/massa, quem se beneficia no frio?",
+  "stemHtml": "<p>Compare homens e mulheres em maratonas sob condições térmicas extremas.<br>a) Em ambiente quente e úmido, quem tende a ter vantagem? Justifique pela sudorese.<br>b) Em ambiente frio, qual característica dá vantagem protetiva à mulher?<br>c) Quanto à relação superfície corporal/massa, quem se beneficia no frio?</p>",
+  "resposta": "<p><b>a)</b> Mulheres — com alta umidade a evaporação do suor é ineficiente; como produzem menos suor, têm menor perda líquida desnecessária, com menor risco de desequilíbrio hidroeletrolítico.</p><p><b>b)</b> Maior percentual de gordura corporal/tecido subcutâneo, que atua como isolante térmico.</p><p><b>c)</b> Homens — têm menor relação superfície/massa, logo menor exposição e menor perda de calor para o ambiente.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,33 por item. Em (a) exigir a lógica evaporação/umidade. Em (c) aceitar 'homens' com a razão superfície/massa.</div>"
+ },
+ {
+  "n": 12,
+  "area": "Emergências · afogamento em evento aquático",
+  "aberta": true,
+  "treino": true,
+  "stem": "Você é o médico de uma maratona aquática. Os guarda-vidas trazem um competidor resgatado: responsivo, grande quantidade de espuma na boca/nariz, pulso radial presente. a) Qual o grau de afogamento (classificação de Szpilman)? b) Qual a posição de segurança? c) Estando com edema agudo de pulmão e SatO2 > 90%, qual a conduta? d) Cite 3 alterações da fisiopatologia pulmonar do afogado.",
+  "stemHtml": "<p>Você é o médico de uma maratona aquática. Os guarda-vidas trazem um competidor resgatado: responsivo, grande quantidade de espuma na boca/nariz, pulso radial presente.<br>a) Qual o grau de afogamento (classificação de Szpilman)?<br>b) Qual a posição de segurança?<br>c) Estando com edema agudo de pulmão e SatO2 &gt; 90%, qual a conduta?<br>d) Cite 3 alterações da fisiopatologia pulmonar do afogado.</p>",
+  "resposta": "<p><b>a)</b> Grau 3 (responsivo, com espuma/edema e pulso radial presente).</p><p><b>b)</b> Decúbito lateral direito.</p><p><b>c)</b> Oxigênio em máscara facial de alto fluxo / não-reinalante, 15 L/min; observar para eventual parada respiratória; remoção hospitalar.</p><p><b>d)</b> Três de: redução da complacência; colabamento/atelectasia alveolar; aumento do shunt arteriovenoso; redução da troca gasosa; broncoespasmo.</p><div style=\"margin-top:10px;padding:9px 11px;background:#eef4ff;border:1px solid #cdd8f0;border-radius:8px;font-size:12.5px;color:#33507a\"><b>Critérios de pontuação (0–1,0):</b> 0,25 por item. Em (a) aceitar 'grau 3'. Em (c) o núcleo é O2 alto fluxo 15 L/min.</div>"
+ }
+]

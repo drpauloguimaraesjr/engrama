@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicina do Esporte · Curso Interativo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#fdfcf9; --cream:#f8f6f2; --card:#fff;
+  --ink:#1a1a18; --body:#26251f; --bodycard:#3a392f;
+  --soft:#57564e; --mono-soft:#78776e;
+  --hair:#e2ded4; --line:#e6e2d8; --line2:#ece9e0; --zebra:#faf8f3;
+  --gold:#b58a12; --green:#5b7553; --red:#c75146; --blue:#2d4a6b;
+  --green-bg:#f1f5ee; --green-bd:#dbe3d4;
+  --red-bg:#f8f1f0; --red-bd:#ecdcd9;
+  --blue-bg:#eef2f6; --blue-bd:#d7e0e8;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter',sans-serif;
+  --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--body);font-family:var(--sans)}
+body{max-width:980px;margin:0 auto;padding:28px 24px 80px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono-soft)}
+.hr{height:2px;background:var(--ink);margin:14px 0 22px;width:100%}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,5vw,50px);line-height:1.03;letter-spacing:-.02em;margin:0 0 8px;color:var(--ink)}
+.sub{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--soft);margin:0 0 18px;line-height:1.3}
+
+/* tabs */
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--hair);margin:22px 0 24px;flex-wrap:wrap}
+.tab{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mono-soft);
+  background:none;border:none;padding:12px 18px 10px;cursor:pointer;border-bottom:2.5px solid transparent;margin-bottom:-1px}
+.tab.active{color:var(--ink);border-bottom-color:var(--gold)}
+.tab:hover{color:var(--ink)}
+.panel{display:none}
+.panel.active{display:block}
+
+/* module map */
+.parte-label{font-family:var(--serif);font-size:14px;color:var(--gold);letter-spacing:.02em;margin:28px 0 4px}
+.parte-label:first-child{margin-top:0}
+.map-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:8px 0 6px}
+.mcard{background:var(--card);border:1px solid var(--hair);padding:13px 14px;cursor:pointer;transition:border-color .15s}
+.mcard:hover{border-color:var(--gold)}
+.mcard.open{border-color:var(--gold);border-top:2.5px solid var(--gold)}
+.mcard .num{font-family:var(--serif);font-size:22px;color:rgba(120,119,110,.34);line-height:1}
+.mcard .t{font-family:var(--sans);font-weight:600;font-size:13.5px;color:var(--ink);margin-top:4px;line-height:1.25}
+.mcard .s{font-family:var(--mono);font-size:9.5px;color:var(--mono-soft);margin-top:3px;text-transform:uppercase;letter-spacing:.04em}
+.detail{display:none;background:var(--cream);border:1px solid var(--hair);border-left:2.5px solid var(--ink);padding:16px 18px;margin:4px 0 18px}
+.detail.show{display:block}
+.detail h3{font-family:var(--serif);font-size:19px;margin:0 0 4px;color:var(--ink)}
+.detail .dsub{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--soft);margin:0 0 10px}
+.detail ul{margin:8px 0;padding-left:18px;font-size:13px;line-height:1.5;color:var(--bodycard)}
+.detail .pontos{margin-top:10px}
+.pcard{background:var(--card);border:1px solid var(--hair);border-top:2px solid var(--gold);padding:9px 12px;margin-bottom:7px;font-size:12.5px;line-height:1.5;color:var(--bodycard)}
+.pcard .pk{font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:3px;display:block}
+.pdflink{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px}
+.pdflink:hover{color:var(--gold)}
+
+/* interactive flow */
+.flow-box{background:var(--card);border:1px solid var(--hair);padding:20px;margin:14px 0 26px}
+.flow-box h2{font-family:var(--serif);font-size:22px;margin:0 0 4px;color:var(--ink)}
+.flow-box .desc{font-size:13.5px;color:var(--soft);margin:0 0 16px;line-height:1.5}
+.breadcrumb{font-family:var(--mono);font-size:10.5px;color:var(--mono-soft);margin-bottom:14px;letter-spacing:.03em;min-height:14px}
+.breadcrumb b{color:var(--gold)}
+.q-text{font-family:var(--sans);font-weight:600;font-size:15px;color:var(--ink);margin:0 0 12px}
+.opt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:8px}
+.opt-btn{background:var(--cream);border:1px solid var(--hair);padding:11px 14px;text-align:left;font-family:var(--sans);font-size:13px;color:var(--body);cursor:pointer;transition:.12s}
+.opt-btn:hover{border-color:var(--gold);background:#f4efe2}
+.leaf{padding:16px 18px;margin-top:6px}
+.leaf.green{background:var(--green-bg);border:1px solid var(--green-bd);border-left:3px solid var(--green)}
+.leaf.red{background:var(--red-bg);border:1px solid var(--red-bd);border-left:3px solid var(--red)}
+.leaf.blue{background:var(--blue-bg);border:1px solid var(--blue-bd);border-left:3px solid var(--blue)}
+.leaf .lk{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;display:block}
+.leaf.green .lk{color:var(--green)} .leaf.red .lk{color:var(--red)} .leaf.blue .lk{color:var(--blue)}
+.leaf h4{font-family:var(--serif);font-size:18px;margin:0 0 6px;color:var(--ink)}
+.leaf p{font-size:13.5px;line-height:1.55;margin:0;color:var(--bodycard)}
+.flow-actions{margin-top:14px;display:flex;gap:10px}
+.mini-btn{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;background:none;border:1px solid var(--hair);padding:7px 12px;cursor:pointer;color:var(--soft)}
+.mini-btn:hover{border-color:var(--ink);color:var(--ink)}
+
+/* borg + domains */
+.pill-row{display:flex;gap:8px;margin:10px 0 14px;flex-wrap:wrap}
+.pill{font-family:var(--mono);font-size:11px;letter-spacing:.04em;padding:8px 16px;border:1px solid var(--hair);background:var(--cream);cursor:pointer;text-transform:uppercase}
+.pill[data-active="1"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.domain-card{display:none;padding:14px 16px;border:1px solid var(--hair);background:var(--card)}
+.domain-card.show{display:block}
+table.borg{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:12px}
+table.borg th{text-align:left;padding:6px 8px;border-bottom:1.5px solid var(--ink);font-family:var(--mono);font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:var(--mono-soft);font-weight:500}
+table.borg td{padding:6px 8px;border-bottom:1px solid var(--line)}
+table.borg tr:nth-child(even){background:var(--zebra)}
+
+/* flashcards */
+.fc-controls{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.fc-controls select{font-family:var(--mono);font-size:11.5px;padding:7px 10px;border:1px solid var(--hair);background:var(--card);color:var(--ink)}
+.fc-counter{font-family:var(--mono);font-size:11px;color:var(--mono-soft);margin-left:auto}
+.fc-stage{display:flex;justify-content:center;padding:20px 0}
+.flashcard{width:100%;max-width:560px;min-height:220px;perspective:1400px;cursor:pointer}
+.fc-inner{position:relative;width:100%;height:100%;min-height:220px;transition:transform .5s;transform-style:preserve-3d}
+.flashcard.flipped .fc-inner{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--hair);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:26px;text-align:center}
+.fc-face.front{border-top:2.5px solid var(--gold)}
+.fc-face.back{transform:rotateY(180deg);border-top:2.5px solid var(--blue);background:var(--cream)}
+.fc-mod{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.fc-face.back .fc-mod{color:var(--blue)}
+.fc-prompt{font-family:var(--serif);font-size:19px;color:var(--ink);line-height:1.3}
+.fc-text{font-family:var(--sans);font-size:15px;line-height:1.55;color:var(--bodycard)}
+.fc-actions{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.fc-btn{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:9px 16px;border:1px solid var(--hair);background:var(--card);cursor:pointer}
+.fc-btn.know{border-color:var(--green);color:var(--green)}
+.fc-btn.dont{border-color:var(--red);color:var(--red)}
+.fc-btn:hover{opacity:.75}
+.fc-done{text-align:center;padding:40px 20px;font-family:var(--serif);font-size:20px;color:var(--ink)}
+
+/* quiz */
+.quiz-controls{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.quiz-controls select{font-family:var(--mono);font-size:11.5px;padding:7px 10px;border:1px solid var(--hair);background:var(--card);color:var(--ink)}
+.score-badge{font-family:var(--mono);font-size:11px;color:var(--mono-soft);margin-left:auto}
+.qz-box{background:var(--card);border:1px solid var(--hair);padding:22px}
+.qz-mod{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.qz-q{font-family:var(--serif);font-size:19px;color:var(--ink);margin:0 0 16px;line-height:1.35}
+.qz-opt{display:block;width:100%;text-align:left;background:var(--cream);border:1px solid var(--hair);padding:11px 14px;margin-bottom:8px;
+  font-family:var(--sans);font-size:13.5px;color:var(--body);cursor:pointer;transition:.12s}
+.qz-opt:hover{border-color:var(--gold)}
+.qz-opt.correct{background:var(--green-bg);border-color:var(--green);color:var(--ink)}
+.qz-opt.wrong{background:var(--red-bg);border-color:var(--red);color:var(--ink)}
+.qz-opt.disabled{cursor:default}
+.qz-exp{display:none;margin-top:14px;padding:12px 14px;background:var(--blue-bg);border:1px solid var(--blue-bd);border-left:3px solid var(--blue);font-size:13px;line-height:1.5;color:var(--bodycard)}
+.qz-exp.show{display:block}
+.qz-exp b{color:var(--blue)}
+.qz-next{margin-top:16px;text-align:right}
+.qz-done{text-align:center;padding:50px 20px}
+.qz-done .score{font-family:var(--serif);font-size:44px;color:var(--ink);margin:0}
+.qz-done p{font-family:var(--sans);font-size:14px;color:var(--soft)}
+
+footer{margin-top:50px;padding-top:16px;border-top:2px solid var(--ink);font-family:var(--mono);font-size:9.5px;color:#a5a299;letter-spacing:.04em}
+@media(max-width:600px){.opt-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="eyebrow">Medicina do Esporte · Curso ilustrado · Modo interativo</div>
+<div class="hr"></div>
+<h1>Estude em espiral</h1>
+<p class="sub">Aprenda, memorize com flashcards e teste-se com quiz — os 16 módulos, um único lugar.</p>
+
+<div class="tabs">
+  <button class="tab active" data-tab="aprender">Aprender</button>
+  <button class="tab" data-tab="flashcards">Flashcards</button>
+  <button class="tab" data-tab="quiz">Quiz</button>
+</div>
+
+<!-- ===================== APRENDER ===================== -->
+<section class="panel active" id="panel-aprender">
+
+  <div class="flow-box">
+    <h2>Algoritmo de leitura de arritmias</h2>
+    <p class="desc">Clique nas respostas e percorra o método dos 5 passos (M15) até o diagnóstico. Cor do resultado: <span style="color:var(--green);font-weight:600">verde = benigno</span> · <span style="color:var(--red);font-weight:600">vermelho = emergência/patológico</span> · <span style="color:var(--blue);font-weight:600">azul = investigar</span>.</p>
+    <div class="breadcrumb" id="arr-breadcrumb"></div>
+    <div id="arr-stage"></div>
+    <div class="flow-actions">
+      <button class="mini-btn" id="arr-back">← voltar</button>
+      <button class="mini-btn" id="arr-restart">reiniciar</button>
+    </div>
+  </div>
+
+  <div class="flow-box">
+    <h2>Domínios de intensidade &amp; escala de Borg</h2>
+    <p class="desc">Clique em um domínio (M7) para ver a âncora fisiológica, a faixa de FC de reserva e a escala de Borg correspondente.</p>
+    <div class="pill-row" id="domain-pills">
+      <button class="pill" data-domain="moderado">Moderado</button>
+      <button class="pill" data-domain="pesado">Pesado</button>
+      <button class="pill" data-domain="severo">Severo</button>
+    </div>
+    <div id="domain-content"></div>
+    <p class="desc" style="margin-top:16px">Referência completa — escala de Borg:</p>
+    <table class="borg">
+      <thead><tr><th>Borg 6–20</th><th>Percepção</th><th>CR10</th><th>Domínio / âncora</th></tr></thead>
+      <tbody>
+        <tr><td>6–8</td><td>Repouso a extremamente leve</td><td>0–1</td><td>Aquecimento / recuperação ativa</td></tr>
+        <tr><td>9–10</td><td>Muito leve</td><td>2</td><td>Leve — bem abaixo do LV1</td></tr>
+        <tr><td>11–12</td><td>Leve</td><td>3</td><td>Moderado (abaixo do LV1)</td></tr>
+        <tr><td>13–14</td><td>Um pouco intenso</td><td>4–5</td><td>Em torno do LV1 — limiar da fala</td></tr>
+        <tr><td>15–16</td><td>Intenso (pesado)</td><td>6–7</td><td>Pesado — entre LV1 e LV2</td></tr>
+        <tr><td>17–18</td><td>Muito intenso</td><td>8–9</td><td>Severo — acima do LV2/PCR</td></tr>
+        <tr><td>19–20</td><td>Extremo a máximo</td><td>10</td><td>Esforço máximo / pico</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 style="font-family:var(--serif);font-size:24px;color:var(--ink);margin:30px 0 4px">Mapa dos 16 módulos</h2>
+  <p style="font-size:13.5px;color:var(--soft);margin:0 0 8px">Clique em um módulo para ver o resumo, as seções e os pontos de prova.</p>
+  <div id="module-map"></div>
+
+</section>
+
+<!-- ===================== FLASHCARDS ===================== -->
+<section class="panel" id="panel-flashcards">
+  <div class="fc-controls">
+    <select id="fc-filter"></select>
+    <button class="mini-btn" id="fc-shuffle">embaralhar</button>
+    <span class="fc-counter" id="fc-counter"></span>
+  </div>
+  <div class="fc-stage" id="fc-stage"></div>
+</section>
+
+<!-- ===================== QUIZ ===================== -->
+<section class="panel" id="panel-quiz">
+  <div class="quiz-controls">
+    <select id="qz-filter"></select>
+    <button class="mini-btn" id="qz-restart">reiniciar</button>
+    <span class="score-badge" id="qz-score"></span>
+  </div>
+  <div id="qz-stage"></div>
+</section>
+
+<footer>Medicina do Esporte · Curso ilustrado · Modo interativo — Aprender · Flashcards · Quiz</footer>
+
+<script id="data-modules" type="application/json">[{"n": 1, "title": "Sistemas energéticose bioenergética", "subtitle": "Como o músculo obtém ATP — do fosfagênio à mitocôndria", "pdf": "Modulo-1-sistemas-energeticos.pdf", "sections": ["A moeda energética: o ATP", "Os três sistemas de ressíntese", "A via oxidativa em cascata", "Substratos e o crossover", "Lactato: produção e shuttle", "Déficit de O₂, cinética e EPOC", "Medindo a energia: calorimetria e MET", "Síntese e roteiro de prova"], "pontos": ["Os três sistemas não se ligam e desligam em sequência — atuam simultaneamente. O que muda com a intensidade e a duração é a contribuição relativa de cada um.", "R (RER) na boca ≈ QR (quociente respiratório) tecidual em estado estável. R ≈ 0,70 = oxidação de gordura; R ≈ 1,00 = carboidrato; R > 1,10–1,15 indica esforço intenso com tamponamento do lactato (CO₂ \"extra\").", "O tamponamento do lactato pelo bicarbonato produz CO₂ extra. Esse é o elo que liga a bioquímica muscular à ventilação — e a razão de o limiar anaeróbio ser detectável de forma não invasiva (V-slope, equivalentes ventilatórios — M6)."], "parte": "Parte I · Fundamentos"}, {"n": 2, "title": "Respostas agudasao exercício", "subtitle": "Cardiovascular, pulmonar e muscular", "pdf": "Modulo-2-respostas-ao-exercicio.pdf", "sections": ["Equação de Fick: a cadeia do O₂", "Resposta cardiovascular: FC, VS e DC", "Pressão arterial no esforço", "Diferença arteriovenosa de O₂", "Pulso de O₂: proxy do volume sistólico", "Resposta pulmonar e ventilatória", "Componente muscular e periférico", "Síntese e roteiro de prova"], "pontos": ["O volume sistólico atinge platô em ~40–50% do V̇O₂máx no não-treinado (perto de 120 bpm). Acima disso, o aumento do débito cardíaco depende essencialmente da FC — por isso a FC é um marcador tão útil da intensidade relativa.", "A queda da PAS ao esforço (resposta hipotensiva ao exercício progressivo) é um sinal de alerta maior na ergometria — sugere falha em elevar o débito cardíaco e é critério clássico de interrupção. Contraste com a resposta normal: PAS sobe, PAD estável, pressão de pulso alargada.", "Pulso de O₂ = V̇O₂ / FC. Como equivale a VS × C(a-v̄)O₂ e a extração satura no esforço, ele serve de proxy do volume sistólico. Platô precoce ou valor baixo = suspeita de limitação cardíaca (VS insuficiente).", "No indivíduo saudável, o débito cardíaco (fator central) é o principal limitante do V̇O₂máx — não a ventilação nem o músculo. O recrutamento de fibras obedece ao princípio do tamanho: I → IIa → IIx com o aumento da intensidade."], "parte": "Parte I · Fundamentos"}, {"n": 3, "title": "Adaptações ao treinamentoe coração de atleta", "subtitle": "Do remodelamento fisiológico ao diagnóstico diferencial", "pdf": "Modulo-3-adaptacoes-coracao-de-atleta.pdf", "sections": ["Princípios do treinamento", "Adaptações centrais (aeróbias)", "Adaptações periféricas", "Endurance vs força: dois remodelamentos", "O coração de atleta", "O ECG do atleta", "Diagnóstico diferencial e síntese"], "pontos": ["Guarde o par especificidade ↔ reversibilidade: a especificidade explica por que endurance e força produzem corações morfologicamente distintos; a reversibilidade é o que permite desmascarar uma cardiomiopatia — a hipertrofia patológica não regride com o destreinamento.", "Central vs periférico na equação de Fick — V̇O₂ = DC × dif. a-vO₂. Adaptações centrais elevam o DC (via VS); adaptações periféricas elevam a dif. a-vO₂ (mitocôndria, capilar, enzima). A transição de fibras segue o sentido IIx → IIa.", "Três números para decorar: parede do VE ≤ 12 mm (fisiológico), 13–15 mm (zona cinzenta) e > 15 mm (favorece cardiomiopatia). VEDD ≥ 60 mm pode ser normal em atleta de endurance. O selo do fisiológico é função sistólica e diastólica normais."], "parte": "Parte I · Fundamentos"}, {"n": 4, "title": "Avaliação pré-participaçãoe morte súbita no esporte", "subtitle": "Triagem, ECG e prevenção", "pdf": "Modulo-4-pre-participacao-morte-subita.pdf", "sections": ["Objetivos e componentes da APP", "Causas de MS por faixa etária", "Modelos de triagem: AHA × Itália", "ECG na triagem: fisiológico × alerta", "Sintomas e sinais de alarme", "Fluxo da APP e investigação dirigida", "PAE, DEA e cadeia de sobrevivência", "Síntese e roteiro de prova"], "pontos": ["Nenhum protocolo de APP tem sensibilidade de 100% — condições como anomalias coronarianas podem escapar de história, exame e até do ECG. A APP reduz, mas não elimina, o risco; por isso a prevenção terciária (DEA + RCP no local) é parte indissociável da estratégia.", "A voltagem isolada de HVE é adaptação e, sozinha, não investiga. Já a inversão de onda T (especialmente ínfero-lateral), o infra de ST, a onda Q patológica e a onda épsilon são bandeiras de cardiomiopatia (CMH/DAVD) e obrigam investigação.", "Decore o discriminador: síncope DURANTE o esforço é sinal de alarme cardíaco até prova em contrário; síncope após o esforço, na recuperação, costuma ser vasovagal. O sopro da CMH aumenta com Valsalva/ortostatismo (o oposto dos sopros orgânicos que dependem de pré-carga)."], "parte": "Parte II · Avaliação"}, {"n": 5, "title": "Teste ergométrico", "subtitle": "Ergometria: protocolos, isquemia e probabilidade pré-teste", "pdf": "Modulo-5-teste-ergometrico.pdf", "sections": ["Não é apenas ECG de esforço", "Esteira vs cicloergômetro", "Protocolos e sua indicação", "Indicações e contraindicações", "Critérios de interrupção", "Isquemia: o segmento ST", "Probabilidade pré-teste e Bayes", "Prognóstico e qualidade do laudo"], "pontos": ["Ergometria sem gases; ergoespirometria (M6) com gases. Na ergometria o V̇O₂ é estimado a partir da carga/velocidade/inclinação; no TECP é medido diretamente na boca.", "Na esteira o V̇O₂ pico é maior; no ciclo a carga é direta (watts) e o registro é mais limpo. A escolha depende do objetivo: funcionalidade e maior sensibilidade isquêmica favorecem a esteira; segurança e precisão de carga favorecem o ciclo.", "Mnemônico das absolutas: pense em instabilidade aguda — coronária (IAM recente, angina instável), elétrica (arritmia instável), obstrutiva (estenose aórtica grave sintomática), vascular (TEP/TVP), inflamatória (mio/pericardite) e de bomba (ICC descompensada).", "Bayes na prática: solicite ergometria para diagnóstico sobretudo na probabilidade intermediária. Em probabilidade muito baixa, um positivo tende a ser falso; em muito alta, encaminhe direto à investigação — o teste acrescenta pouco."], "parte": "Parte II · Avaliação"}, {"n": 6, "title": "Ergoespirometria", "subtitle": "Teste de Exercício Cardiopulmonar — TECP / CPET", "pdf": "Modulo-6-ergoespirometria.pdf", "sections": ["Conceito e finalidade", "Bases fisiológicas e transporte de O₂", "Instrumentação e variáveis primárias", "Protocolos e execução", "Parâmetros centrais e valores de referência", "Limiares metabólicos e ventilatórios", "O painel de 9 gráficos", "Resposta normal ao exercício incremental", "Aplicação prática no atleta", "Roteiro de interpretação do exame normal"], "pontos": ["No indivíduo saudável, o fator limitante do V̇O₂máx é o débito cardíaco (volume sistólico), não a ventilação. Guarde a equação de Fick: ela organiza todo o diagnóstico diferencial da Parte III.", "Os três domínios (abaixo do LV1 → moderado/base aeróbia; entre LV1 e LV2 → pesado/limiar; acima do LV2 → severo/HIIT) orientam o treino. Atletas treinados deslocam ambos os limiares para percentuais mais altos do V̇O₂máx — adaptação muitas vezes mais determinante de desempenho que o próprio V̇O₂máx."], "parte": "Parte II · Avaliação"}, {"n": 7, "title": "Prescriçãode exercício", "subtitle": "FITT-VP, limiares e zonas de treino", "pdf": "Modulo-7-prescricao-de-exercicio.pdf", "sections": ["O princípio FITT-VP", "Âncoras de intensidade", "Domínios de intensidade", "Zonas de treino pelo TECP", "Recomendações gerais (ACSM/OMS)", "Sessão e treino resistido", "Individualização e dose-resposta", "Síntese e roteiro de prova"], "pontos": ["O Volume é produto, não variável independente: V = F × I × T. Pode-se aumentar a dose por qualquer via — mais dias, mais forte ou mais tempo — mas a Intensidade é a única que muda o domínio metabólico do esforço.", "A relação-chave: %V̇O₂R ≈ %FCR. Como o V̇O₂ e a FC de reserva variam de forma quase linear e proporcional, um percentual da reserva de O₂ corresponde ao mesmo percentual da reserva de FC — o que torna a %V̇O₂R mais precisa que a %V̇O₂máx para prescrever.", "Ancorar a intensidade em domínios (LV1/LV2) é mais fisiológico que percentuais fixos porque dois atletas a \"75% da FCmáx\" podem estar em domínios diferentes. Os limiares individualizam a dose ao metabolismo real, não à média populacional.", "A relação é inversa: quanto maior a carga (%1RM), menos repetições são possíveis. Força usa carga alta / poucas reps / intervalo longo; resistência usa carga baixa / muitas reps / intervalo curto. A potência é o caso especial — carga submáxima movida em alta velocidade."], "parte": "Parte III · Prescrição & performance"}, {"n": 8, "title": "Performance, periodizaçãoe treinamento", "subtitle": "Determinantes, cargas e o modelo HIIT × volume", "pdf": "Modulo-8-performance-periodizacao.pdf", "sections": ["Os três determinantes da endurance", "Supercompensação e adaptação", "Periodização: macro, meso, micro", "Distribuição de intensidade · polarizado", "Alto volume (HVT / zona 2)", "HIIT: intervalados de alta intensidade", "Carga, overreaching e overtraining", "Síntese e roteiro de prova"], "pontos": ["Entre atletas de elite o V̇O₂máx satura e discrimina pouco; o que separa o campeão passa a ser o limiar (fração sustentável) e a economia. Por isso a avaliação de performance nunca se resume ao V̇O₂máx isolado.", "No taper reduz-se o volume (tipicamente 40–60%) mas mantém-se a intensidade. Cortar a intensidade destreina; cortar o volume dissipa fadiga e revela a supercompensação no dia da prova.", "A zona 2 é definida abaixo do LV1 (limiar aeróbio): esforço no qual se conversa confortavelmente e o lactato permanece próximo do basal. É esse controle da intensidade que permite acumular grande volume sem fadiga excessiva."], "parte": "Parte III · Prescrição & performance"}, {"n": 9, "title": "Populações especiais", "subtitle": "Mulher atleta, criança e adolescente, e o atleta master", "pdf": "Modulo-9-populacoes-especiais.pdf", "sections": ["Diferenças fisiológicas por sexo", "Tríade da mulher atleta e RED-S", "Ferro, LCA e gestação", "Crescimento e maturação", "Trainability e treino resistido em jovens", "Lesões por sobrecarga na infância", "Atleta master e envelhecimento", "Síntese e roteiro de prova"], "pontos": ["Diferença por sexo no V̇O₂máx é quantitativa (menor massa muscular, menor hemoglobina), não qualitativa. As respostas adaptativas ao treino são semelhantes — mulheres treinam pelos mesmos princípios do M7.", "Tríade clássica = baixa disponibilidade de energia → disfunção menstrual → baixa DMO. RED-S é o mesmo gatilho energético com repercussão em múltiplos sistemas e válido para ambos os sexos.", "Crianças têm termorregulação menos eficiente (maior superfície/massa, menor sudorese). E a maturação obedece à idade biológica, não à cronológica — decisivo ao classificar e avaliar jovens atletas.", "Apofisites (Osgood-Schlatter no joelho, Sever no calcâneo) são lesões de sobrecarga na apófise imatura. A especialização precoce aumenta sobrecarga, burnout e abandono — sem ganho de desempenho a longo prazo."], "parte": "Parte IV · Temas especiais"}, {"n": 10, "title": "Exercício na doença crônicae reabilitação cardíaca", "subtitle": "Do cardiopata ao doente metabólico", "pdf": "Modulo-10-cardiopatias-reabilitacao.pdf", "sections": ["Exercício como remédio: V̇O₂ como sinal vital", "Reabilitação cardíaca: as fases", "Pós-infarto e pós-revascularização", "Insuficiência cardíaca e classes de Weber", "Hipertensão e resposta pressórica", "Diabetes, metabólica, DPOC e DAP", "Estratificação de risco e síntese"], "pontos": ["Myers J et al. (NEJM 2002): a capacidade de exercício é o preditor mais forte de mortalidade entre homens encaminhados para teste de esforço; cada 1 MET a mais reduz o risco em cerca de 12%. Valores de referência: estudo FRIEND.", "Fase I = intra-hospitalar; Fase II = ambulatorial supervisionada e monitorizada; Fases III/IV = manutenção comunitária/domiciliar. A reabilitação cardíaca reduz mortalidade e reinternações — é intervenção de classe I.", "Na IC, o V̇O₂ de pico e o VE/VCO₂ slope são os dois marcadores prognósticos do TECP. Decore a régua de Weber e o corte de transplante: V̇O₂ pico <14 (<12 se betabloqueado).", "Exercício aeróbio reduz a PA em ~5–7 mmHg. No resistido, oriente expiração na fase de esforço e evite Valsalva. Queda da sistólica ao esforço progressivo é sinal de alarme (disfunção ventricular/isquemia)."], "parte": "Parte IV · Temas especiais"}, {"n": 11, "title": "Ambiente e performance", "subtitle": "Calor, frio, altitude e imersão", "pdf": "Modulo-11-ambiente-e-performance.pdf", "sections": ["Termorregulação no exercício", "Estresse pelo calor: o espectro", "Hidratação e hiponatremia", "Aclimatação ao calor", "Frio: hipotermia e congelamento", "Altitude: hipóxia hipobárica", "Imersão, mergulho e ar", "Síntese e roteiro de prova"], "pontos": ["A evaporação é a via dominante de perda de calor durante o exercício em ambiente quente — mas só funciona se o suor evapora. Suor que escorre não resfria. Por isso a umidade relativa alta, e não só a temperatura, define o risco térmico.", "Existem dois erros simétricos: beber de menos (desidratação, ↓volume plasmático) e beber de mais (hiponatremia por diluição). A reposição correta é individualizada pela taxa de sudorese — não uma meta fixa de litros, e nunca hiperidratação preventiva.", "Assinatura da aclimatação ao calor em 10–14 dias: ↑volume plasmático, suor mais precoce e diluído, ↓perda de sódio, e ↓FC + ↓temperatura central para a mesma carga. O suor mais diluído poupa sódio, o que ajuda a prevenir tanto cãibras quanto desequilíbrios eletrolíticos."], "parte": "Parte IV · Temas especiais"}, {"n": 12, "title": "Doping e recursosergogênicos", "subtitle": "Do suplemento baseado em evidência à substância proibida", "pdf": "Modulo-12-doping-ergogenicos.pdf", "sections": ["Taxonomia dos recursos ergogênicos", "Suplementos com boa evidência (grupo A)", "Esteroides anabolizantes androgênicos", "Doping do transporte de O₂: EPO e sangue", "Outros agentes proibidos", "O sistema antidoping (WADA/AMA)", "Risco-benefício e papel do médico"], "pontos": ["Ergogênico ≠ proibido. A categoria (nutricional, farmacológica…) descreve o mecanismo; a legalidade é definida separadamente pela Lista de Proibições da WADA/AMA. Cafeína e esteroide são ambos ergogênicos — só um é doping.", "EAA constam da classe S1 (agentes anabólicos) da Lista e são banidos o tempo todo. A detecção usa a razão testosterona/epitestosterona e o passaporte biológico do atleta, que rastreia variações longitudinais em vez de um único corte.", "Alguns agentes são proibidos apenas em competição (ex.: estimulantes, muitos glicocorticoides), outros em todos os momentos (EAA, EPO, GH, SARMs, diuréticos). Saber a coluna correta da Lista é questão clássica de prova."], "parte": "Parte IV · Temas especiais"}, {"n": 13, "title": "Lesões musculo-esqueléticas no esporte", "subtitle": "Panorama: mecanismo, cicatrização e retorno ao esporte", "pdf": "Modulo-13-lesoes-musculoesqueleticas.pdf", "sections": ["Classificação: aguda × sobrecarga", "Fases da cicatrização tecidual", "De RICE a PEACE & LOVE", "Lesões por região corporal", "Fraturas por estresse e RED-S", "Carga e treino neuromuscular", "Retorno ao esporte e roteiro de prova"], "pontos": ["O gelo e os AINEs têm papel controverso: por reduzirem a inflamação — que é parte necessária da cicatrização — o consenso atual recomenda evitar seu uso rotineiro/excessivo nas fases iniciais. Analgesia pontual é aceitável; supressão prolongada, não.", "A entorse de tornozelo em inversão (ligamento talofibular anterior) é a lesão aguda mais comum do esporte. A lesão de LCA tem incidência 2–8× maior em mulheres — atribuída a fatores anatômicos, hormonais e, sobretudo, neuromusculares (o alvo dos programas de prevenção).", "Programas neuromusculares (FIFA 11+) são prevenção primária baseada em evidência, especialmente contra lesão de LCA em mulheres. O treino não deve ser \"carga zero\" — a carga adequada fortalece o tecido; o problema é a carga mal dosada (rápida demais)."], "parte": "Parte IV · Temas especiais"}, {"n": 14, "title": "Concussão e emergênciasno esporte", "subtitle": "Reconhecer, estabilizar e retornar com segurança", "pdf": "Modulo-14-concussao-emergencias.pdf", "sections": ["Concussão: a cascata neurometabólica", "Reconhecimento em campo e SCAT", "Manejo e retorno gradual", "Complicações da concussão", "Emergências cardiovasculares", "Emergências ambientais e metabólicas", "Medicina de eventos e o PAE", "Síntese e roteiro de prova"], "pontos": ["Concussão é diagnóstico clínico: a neuroimagem serve para excluir lesão estrutural grave (hematoma), não para confirmar a SRC. Perda de consciência não é obrigatória nem indica gravidade proporcional.", "O SCAT é ferramenta de apoio, não substitui o julgamento clínico e perde sensibilidade poucos dias após o trauma. Uma pontuação \"normal\" não libera o atleta se a suspeita clínica persiste. Sem retorno ao jogo no mesmo dia — regra sem exceção no esporte competitivo.", "No commotio cordis, o coração é estruturalmente normal — o ritmo é fibrilação ventricular deflagrada pelo timing do impacto sobre a onda T. O determinante da sobrevida é o tempo até a desfibrilação, o que justifica o DEA acessível em instalações esportivas (rastreio pré-participação: M4).", "Um PAE só é útil se for escrito, específico do local e ensaiado periodicamente. O tempo até o DEA e até o transporte é o que o plano existe para encurtar — a preparação do M4 aplicada ao dia do evento."], "parte": "Parte IV · Temas especiais"}, {"n": 15, "title": "Arritmiascardíacas", "subtitle": "Um método visual para reconhecer e classificar", "pdf": "Modulo-15-arritmias-cardiacas.pdf", "sections": ["O método de leitura em 5 perguntas", "Sinusal normal e variantes do atleta", "Taquiarritmias supraventriculares", "Fibrilação atrial em detalhe", "Taquiarritmias ventriculares", "Bradiarritmias e bloqueios AV", "Arritmias e exercício no atleta", "Síntese e o roteiro dos 5 passos"], "pontos": ["A ordem é fixa e não muda: QRS? → rápido/lento → regular/irregular → estreito/largo → P? Quem decora a sequência classifica qualquer traçado sem depender de memória fotográfica de padrões.", "A regra do vago no atleta: bradicardia sinusal, arritmia sinusal respiratória, BAV 1º grau e Mobitz I são benignos e reversíveis com o esforço. Se o \"bloqueio\" some ao acelerar a FC, é vagal, não doença de condução.", "Taquicardia estreita e regular a ~150 = pense em flutter 2:1 até provar o contrário (as ondas F escondidas no QRS/T). WPW = PR curto + onda delta; risco de FA pré-excitada degenerar em FV no atleta.", "FA = irregularmente irregular, sem onda P. É a assinatura que dispensa qualquer outra pista. O risco a lembrar é o tromboembólico (CHA₂DS₂-VASc); a curiosidade esportiva é a associação com endurance de longa data.", "QRS largo + taquicardia = trate como TV até prova em contrário. Errar para o lado da TV protege o paciente; assumir \"TSV com aberrância\" numa TV real pode ser fatal.", "Mobitz II e BAVT = marcapasso; Mobitz I costuma ser vagal/benigno. A distinção decisiva é se o PR alonga antes de bloquear (Wenckebach) ou cai sem aviso (Mobitz II). No atleta, o bloqueio benigno some com o esforço."], "parte": "Parte IV · Temas especiais"}, {"n": 16, "title": "Programa dereabilitação cardíaca", "subtitle": "Fases, componentes e prescrição segura", "pdf": "Modulo-16-reabilitacao-cardiaca.pdf", "sections": ["Definição, evidência e classe I", "Indicações e contraindicações", "As quatro fases da RC", "Componentes centrais", "Estratificação de risco", "Prescrição de exercício na RC", "Segurança e emergências", "Modalidades, desfechos e síntese"], "pontos": ["A RC é recomendação classe I e reduz a mortalidade cardiovascular em ~20–25% e as reinternações. Ainda assim é subutilizada — encaminhamento automático na alta é a intervenção que mais melhora o acesso.", "A Fase II = ambulatorial supervisionada com telemetria/ECG, ~12 semanas (24–36 sessões) — é o núcleo do programa, onde ocorre a maior parte do treino estruturado e do controle de fatores de risco.", "Havendo isquemia induzida, treine com FC ~10 bpm abaixo do limiar isquêmico (e sempre abaixo do limiar anginoso). No pós-IAM inicial, FC de repouso + 20–30 bpm e Borg 11–14 são balizas práticas."], "parte": "Parte IV · Temas especiais"}]</script>
+<script id="data-flashcards" type="application/json">[{"mod": 1, "title": "Sistemas energéticose bioenergética", "text": "Os três sistemas não se ligam e desligam em sequência — atuam simultaneamente. O que muda com a intensidade e a duração é a contribuição relativa de cada um."}, {"mod": 1, "title": "Sistemas energéticose bioenergética", "text": "R (RER) na boca ≈ QR (quociente respiratório) tecidual em estado estável. R ≈ 0,70 = oxidação de gordura; R ≈ 1,00 = carboidrato; R > 1,10–1,15 indica esforço intenso com tamponamento do lactato (CO₂ \"extra\")."}, {"mod": 1, "title": "Sistemas energéticose bioenergética", "text": "O tamponamento do lactato pelo bicarbonato produz CO₂ extra. Esse é o elo que liga a bioquímica muscular à ventilação — e a razão de o limiar anaeróbio ser detectável de forma não invasiva (V-slope, equivalentes ventilatórios — M6)."}, {"mod": 2, "title": "Respostas agudasao exercício", "text": "O volume sistólico atinge platô em ~40–50% do V̇O₂máx no não-treinado (perto de 120 bpm). Acima disso, o aumento do débito cardíaco depende essencialmente da FC — por isso a FC é um marcador tão útil da intensidade relativa."}, {"mod": 2, "title": "Respostas agudasao exercício", "text": "A queda da PAS ao esforço (resposta hipotensiva ao exercício progressivo) é um sinal de alerta maior na ergometria — sugere falha em elevar o débito cardíaco e é critério clássico de interrupção. Contraste com a resposta normal: PAS sobe, PAD estável, pressão de pulso alargada."}, {"mod": 2, "title": "Respostas agudasao exercício", "text": "Pulso de O₂ = V̇O₂ / FC. Como equivale a VS × C(a-v̄)O₂ e a extração satura no esforço, ele serve de proxy do volume sistólico. Platô precoce ou valor baixo = suspeita de limitação cardíaca (VS insuficiente)."}, {"mod": 2, "title": "Respostas agudasao exercício", "text": "No indivíduo saudável, o débito cardíaco (fator central) é o principal limitante do V̇O₂máx — não a ventilação nem o músculo. O recrutamento de fibras obedece ao princípio do tamanho: I → IIa → IIx com o aumento da intensidade."}, {"mod": 3, "title": "Adaptações ao treinamentoe coração de atleta", "text": "Guarde o par especificidade ↔ reversibilidade: a especificidade explica por que endurance e força produzem corações morfologicamente distintos; a reversibilidade é o que permite desmascarar uma cardiomiopatia — a hipertrofia patológica não regride com o destreinamento."}, {"mod": 3, "title": "Adaptações ao treinamentoe coração de atleta", "text": "Central vs periférico na equação de Fick — V̇O₂ = DC × dif. a-vO₂. Adaptações centrais elevam o DC (via VS); adaptações periféricas elevam a dif. a-vO₂ (mitocôndria, capilar, enzima). A transição de fibras segue o sentido IIx → IIa."}, {"mod": 3, "title": "Adaptações ao treinamentoe coração de atleta", "text": "Três números para decorar: parede do VE ≤ 12 mm (fisiológico), 13–15 mm (zona cinzenta) e > 15 mm (favorece cardiomiopatia). VEDD ≥ 60 mm pode ser normal em atleta de endurance. O selo do fisiológico é função sistólica e diastólica normais."}, {"mod": 4, "title": "Avaliação pré-participaçãoe morte súbita no esporte", "text": "Nenhum protocolo de APP tem sensibilidade de 100% — condições como anomalias coronarianas podem escapar de história, exame e até do ECG. A APP reduz, mas não elimina, o risco; por isso a prevenção terciária (DEA + RCP no local) é parte indissociável da estratégia."}, {"mod": 4, "title": "Avaliação pré-participaçãoe morte súbita no esporte", "text": "A voltagem isolada de HVE é adaptação e, sozinha, não investiga. Já a inversão de onda T (especialmente ínfero-lateral), o infra de ST, a onda Q patológica e a onda épsilon são bandeiras de cardiomiopatia (CMH/DAVD) e obrigam investigação."}, {"mod": 4, "title": "Avaliação pré-participaçãoe morte súbita no esporte", "text": "Decore o discriminador: síncope DURANTE o esforço é sinal de alarme cardíaco até prova em contrário; síncope após o esforço, na recuperação, costuma ser vasovagal. O sopro da CMH aumenta com Valsalva/ortostatismo (o oposto dos sopros orgânicos que dependem de pré-carga)."}, {"mod": 5, "title": "Teste ergométrico", "text": "Ergometria sem gases; ergoespirometria (M6) com gases. Na ergometria o V̇O₂ é estimado a partir da carga/velocidade/inclinação; no TECP é medido diretamente na boca."}, {"mod": 5, "title": "Teste ergométrico", "text": "Na esteira o V̇O₂ pico é maior; no ciclo a carga é direta (watts) e o registro é mais limpo. A escolha depende do objetivo: funcionalidade e maior sensibilidade isquêmica favorecem a esteira; segurança e precisão de carga favorecem o ciclo."}, {"mod": 5, "title": "Teste ergométrico", "text": "Mnemônico das absolutas: pense em instabilidade aguda — coronária (IAM recente, angina instável), elétrica (arritmia instável), obstrutiva (estenose aórtica grave sintomática), vascular (TEP/TVP), inflamatória (mio/pericardite) e de bomba (ICC descompensada)."}, {"mod": 5, "title": "Teste ergométrico", "text": "Bayes na prática: solicite ergometria para diagnóstico sobretudo na probabilidade intermediária. Em probabilidade muito baixa, um positivo tende a ser falso; em muito alta, encaminhe direto à investigação — o teste acrescenta pouco."}, {"mod": 6, "title": "Ergoespirometria", "text": "No indivíduo saudável, o fator limitante do V̇O₂máx é o débito cardíaco (volume sistólico), não a ventilação. Guarde a equação de Fick: ela organiza todo o diagnóstico diferencial da Parte III."}, {"mod": 6, "title": "Ergoespirometria", "text": "Os três domínios (abaixo do LV1 → moderado/base aeróbia; entre LV1 e LV2 → pesado/limiar; acima do LV2 → severo/HIIT) orientam o treino. Atletas treinados deslocam ambos os limiares para percentuais mais altos do V̇O₂máx — adaptação muitas vezes mais determinante de desempenho que o próprio V̇O₂máx."}, {"mod": 7, "title": "Prescriçãode exercício", "text": "O Volume é produto, não variável independente: V = F × I × T. Pode-se aumentar a dose por qualquer via — mais dias, mais forte ou mais tempo — mas a Intensidade é a única que muda o domínio metabólico do esforço."}, {"mod": 7, "title": "Prescriçãode exercício", "text": "A relação-chave: %V̇O₂R ≈ %FCR. Como o V̇O₂ e a FC de reserva variam de forma quase linear e proporcional, um percentual da reserva de O₂ corresponde ao mesmo percentual da reserva de FC — o que torna a %V̇O₂R mais precisa que a %V̇O₂máx para prescrever."}, {"mod": 7, "title": "Prescriçãode exercício", "text": "Ancorar a intensidade em domínios (LV1/LV2) é mais fisiológico que percentuais fixos porque dois atletas a \"75% da FCmáx\" podem estar em domínios diferentes. Os limiares individualizam a dose ao metabolismo real, não à média populacional."}, {"mod": 7, "title": "Prescriçãode exercício", "text": "A relação é inversa: quanto maior a carga (%1RM), menos repetições são possíveis. Força usa carga alta / poucas reps / intervalo longo; resistência usa carga baixa / muitas reps / intervalo curto. A potência é o caso especial — carga submáxima movida em alta velocidade."}, {"mod": 8, "title": "Performance, periodizaçãoe treinamento", "text": "Entre atletas de elite o V̇O₂máx satura e discrimina pouco; o que separa o campeão passa a ser o limiar (fração sustentável) e a economia. Por isso a avaliação de performance nunca se resume ao V̇O₂máx isolado."}, {"mod": 8, "title": "Performance, periodizaçãoe treinamento", "text": "No taper reduz-se o volume (tipicamente 40–60%) mas mantém-se a intensidade. Cortar a intensidade destreina; cortar o volume dissipa fadiga e revela a supercompensação no dia da prova."}, {"mod": 8, "title": "Performance, periodizaçãoe treinamento", "text": "A zona 2 é definida abaixo do LV1 (limiar aeróbio): esforço no qual se conversa confortavelmente e o lactato permanece próximo do basal. É esse controle da intensidade que permite acumular grande volume sem fadiga excessiva."}, {"mod": 9, "title": "Populações especiais", "text": "Diferença por sexo no V̇O₂máx é quantitativa (menor massa muscular, menor hemoglobina), não qualitativa. As respostas adaptativas ao treino são semelhantes — mulheres treinam pelos mesmos princípios do M7."}, {"mod": 9, "title": "Populações especiais", "text": "Tríade clássica = baixa disponibilidade de energia → disfunção menstrual → baixa DMO. RED-S é o mesmo gatilho energético com repercussão em múltiplos sistemas e válido para ambos os sexos."}, {"mod": 9, "title": "Populações especiais", "text": "Crianças têm termorregulação menos eficiente (maior superfície/massa, menor sudorese). E a maturação obedece à idade biológica, não à cronológica — decisivo ao classificar e avaliar jovens atletas."}, {"mod": 9, "title": "Populações especiais", "text": "Apofisites (Osgood-Schlatter no joelho, Sever no calcâneo) são lesões de sobrecarga na apófise imatura. A especialização precoce aumenta sobrecarga, burnout e abandono — sem ganho de desempenho a longo prazo."}, {"mod": 10, "title": "Exercício na doença crônicae reabilitação cardíaca", "text": "Myers J et al. (NEJM 2002): a capacidade de exercício é o preditor mais forte de mortalidade entre homens encaminhados para teste de esforço; cada 1 MET a mais reduz o risco em cerca de 12%. Valores de referência: estudo FRIEND."}, {"mod": 10, "title": "Exercício na doença crônicae reabilitação cardíaca", "text": "Fase I = intra-hospitalar; Fase II = ambulatorial supervisionada e monitorizada; Fases III/IV = manutenção comunitária/domiciliar. A reabilitação cardíaca reduz mortalidade e reinternações — é intervenção de classe I."}, {"mod": 10, "title": "Exercício na doença crônicae reabilitação cardíaca", "text": "Na IC, o V̇O₂ de pico e o VE/VCO₂ slope são os dois marcadores prognósticos do TECP. Decore a régua de Weber e o corte de transplante: V̇O₂ pico <14 (<12 se betabloqueado)."}, {"mod": 10, "title": "Exercício na doença crônicae reabilitação cardíaca", "text": "Exercício aeróbio reduz a PA em ~5–7 mmHg. No resistido, oriente expiração na fase de esforço e evite Valsalva. Queda da sistólica ao esforço progressivo é sinal de alarme (disfunção ventricular/isquemia)."}, {"mod": 11, "title": "Ambiente e performance", "text": "A evaporação é a via dominante de perda de calor durante o exercício em ambiente quente — mas só funciona se o suor evapora. Suor que escorre não resfria. Por isso a umidade relativa alta, e não só a temperatura, define o risco térmico."}, {"mod": 11, "title": "Ambiente e performance", "text": "Existem dois erros simétricos: beber de menos (desidratação, ↓volume plasmático) e beber de mais (hiponatremia por diluição). A reposição correta é individualizada pela taxa de sudorese — não uma meta fixa de litros, e nunca hiperidratação preventiva."}, {"mod": 11, "title": "Ambiente e performance", "text": "Assinatura da aclimatação ao calor em 10–14 dias: ↑volume plasmático, suor mais precoce e diluído, ↓perda de sódio, e ↓FC + ↓temperatura central para a mesma carga. O suor mais diluído poupa sódio, o que ajuda a prevenir tanto cãibras quanto desequilíbrios eletrolíticos."}, {"mod": 12, "title": "Doping e recursosergogênicos", "text": "Ergogênico ≠ proibido. A categoria (nutricional, farmacológica…) descreve o mecanismo; a legalidade é definida separadamente pela Lista de Proibições da WADA/AMA. Cafeína e esteroide são ambos ergogênicos — só um é doping."}, {"mod": 12, "title": "Doping e recursosergogênicos", "text": "EAA constam da classe S1 (agentes anabólicos) da Lista e são banidos o tempo todo. A detecção usa a razão testosterona/epitestosterona e o passaporte biológico do atleta, que rastreia variações longitudinais em vez de um único corte."}, {"mod": 12, "title": "Doping e recursosergogênicos", "text": "Alguns agentes são proibidos apenas em competição (ex.: estimulantes, muitos glicocorticoides), outros em todos os momentos (EAA, EPO, GH, SARMs, diuréticos). Saber a coluna correta da Lista é questão clássica de prova."}, {"mod": 13, "title": "Lesões musculo-esqueléticas no esporte", "text": "O gelo e os AINEs têm papel controverso: por reduzirem a inflamação — que é parte necessária da cicatrização — o consenso atual recomenda evitar seu uso rotineiro/excessivo nas fases iniciais. Analgesia pontual é aceitável; supressão prolongada, não."}, {"mod": 13, "title": "Lesões musculo-esqueléticas no esporte", "text": "A entorse de tornozelo em inversão (ligamento talofibular anterior) é a lesão aguda mais comum do esporte. A lesão de LCA tem incidência 2–8× maior em mulheres — atribuída a fatores anatômicos, hormonais e, sobretudo, neuromusculares (o alvo dos programas de prevenção)."}, {"mod": 13, "title": "Lesões musculo-esqueléticas no esporte", "text": "Programas neuromusculares (FIFA 11+) são prevenção primária baseada em evidência, especialmente contra lesão de LCA em mulheres. O treino não deve ser \"carga zero\" — a carga adequada fortalece o tecido; o problema é a carga mal dosada (rápida demais)."}, {"mod": 14, "title": "Concussão e emergênciasno esporte", "text": "Concussão é diagnóstico clínico: a neuroimagem serve para excluir lesão estrutural grave (hematoma), não para confirmar a SRC. Perda de consciência não é obrigatória nem indica gravidade proporcional."}, {"mod": 14, "title": "Concussão e emergênciasno esporte", "text": "O SCAT é ferramenta de apoio, não substitui o julgamento clínico e perde sensibilidade poucos dias após o trauma. Uma pontuação \"normal\" não libera o atleta se a suspeita clínica persiste. Sem retorno ao jogo no mesmo dia — regra sem exceção no esporte competitivo."}, {"mod": 14, "title": "Concussão e emergênciasno esporte", "text": "No commotio cordis, o coração é estruturalmente normal — o ritmo é fibrilação ventricular deflagrada pelo timing do impacto sobre a onda T. O determinante da sobrevida é o tempo até a desfibrilação, o que justifica o DEA acessível em instalações esportivas (rastreio pré-participação: M4)."}, {"mod": 14, "title": "Concussão e emergênciasno esporte", "text": "Um PAE só é útil se for escrito, específico do local e ensaiado periodicamente. O tempo até o DEA e até o transporte é o que o plano existe para encurtar — a preparação do M4 aplicada ao dia do evento."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "A ordem é fixa e não muda: QRS? → rápido/lento → regular/irregular → estreito/largo → P? Quem decora a sequência classifica qualquer traçado sem depender de memória fotográfica de padrões."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "A regra do vago no atleta: bradicardia sinusal, arritmia sinusal respiratória, BAV 1º grau e Mobitz I são benignos e reversíveis com o esforço. Se o \"bloqueio\" some ao acelerar a FC, é vagal, não doença de condução."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "Taquicardia estreita e regular a ~150 = pense em flutter 2:1 até provar o contrário (as ondas F escondidas no QRS/T). WPW = PR curto + onda delta; risco de FA pré-excitada degenerar em FV no atleta."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "FA = irregularmente irregular, sem onda P. É a assinatura que dispensa qualquer outra pista. O risco a lembrar é o tromboembólico (CHA₂DS₂-VASc); a curiosidade esportiva é a associação com endurance de longa data."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "QRS largo + taquicardia = trate como TV até prova em contrário. Errar para o lado da TV protege o paciente; assumir \"TSV com aberrância\" numa TV real pode ser fatal."}, {"mod": 15, "title": "Arritmiascardíacas", "text": "Mobitz II e BAVT = marcapasso; Mobitz I costuma ser vagal/benigno. A distinção decisiva é se o PR alonga antes de bloquear (Wenckebach) ou cai sem aviso (Mobitz II). No atleta, o bloqueio benigno some com o esforço."}, {"mod": 16, "title": "Programa dereabilitação cardíaca", "text": "A RC é recomendação classe I e reduz a mortalidade cardiovascular em ~20–25% e as reinternações. Ainda assim é subutilizada — encaminhamento automático na alta é a intervenção que mais melhora o acesso."}, {"mod": 16, "title": "Programa dereabilitação cardíaca", "text": "A Fase II = ambulatorial supervisionada com telemetria/ECG, ~12 semanas (24–36 sessões) — é o núcleo do programa, onde ocorre a maior parte do treino estruturado e do controle de fatores de risco."}, {"mod": 16, "title": "Programa dereabilitação cardíaca", "text": "Havendo isquemia induzida, treine com FC ~10 bpm abaixo do limiar isquêmico (e sempre abaixo do limiar anginoso). No pós-IAM inicial, FC de repouso + 20–30 bpm e Borg 11–14 são balizas práticas."}]</script>
+<script id="data-quiz" type="application/json">[{"mod": 1, "q": "Qual sistema energético tem a maior potência, porém a menor capacidade?", "opts": ["Oxidativo", "Glicolítico", "Fosfagênio (ATP-CP)", "Beta-oxidação"], "correct": 2, "exp": "O sistema fosfagênio (ATP-CP) fornece ATP quase instantaneamente, mas a reserva se esgota em ~10 s."}, {"mod": 1, "q": "O cruzamento (crossover) entre a via anaeróbia e a aeróbia como fontes dominantes de ATP ocorre por volta de:", "opts": ["10 segundos", "1–2 minutos", "10 minutos", "30 minutos"], "correct": 1, "exp": "Acima de 1–2 min de esforço contínuo, o metabolismo aeróbio passa a fornecer a maior fração do ATP."}, {"mod": 1, "q": "1 MET corresponde a um consumo de oxigênio de:", "opts": ["1,0 mL·kg⁻¹·min⁻¹", "3,5 mL·kg⁻¹·min⁻¹", "10 mL·kg⁻¹·min⁻¹", "35 mL·kg⁻¹·min⁻¹"], "correct": 1, "exp": "1 MET = 3,5 mL O₂·kg⁻¹·min⁻¹, a taxa metabólica de repouso de referência."}, {"mod": 1, "q": "O tamponamento do lactato pelo bicarbonato produz, como subproduto:", "opts": ["Piruvato", "CO₂ adicional (não metabólico)", "ATP extra", "Glicogênio"], "correct": 1, "exp": "HLa + NaHCO₃ → NaLa + H₂CO₃ → H₂O + CO₂ — esse CO₂ extra é o elo com a detecção ventilatória do limiar."}, {"mod": 1, "q": "O EPOC (excesso de consumo de O₂ pós-exercício) reflete principalmente:", "opts": ["O déficit de O₂ do início do exercício", "A energia gasta para restaurar a homeostase após o esforço", "A produção de ATP durante o pico do exercício", "A ventilação de repouso"], "correct": 1, "exp": "Após cessar o esforço, o V̇O₂ permanece elevado para repor fosfagênios, remover lactato e restaurar a homeostase — o EPOC."}, {"mod": 2, "q": "Segundo a equação de Fick, o V̇O₂ é o produto de:", "opts": ["FC × Pressão arterial", "Débito cardíaco × diferença arteriovenosa de O₂", "Ventilação × FC", "Volume sistólico × FC máxima"], "correct": 1, "exp": "V̇O₂ = DC × C(a-v̄)O₂ = (FC × VS) × C(a-v̄)O₂ — a equação organiza todo o raciocínio central × periférico."}, {"mod": 2, "q": "No indivíduo saudável não treinado, o volume sistólico atinge um platô em torno de:", "opts": ["10–20% do V̇O₂máx", "40–50% do V̇O₂máx", "90–100% do V̇O₂máx", "Não atinge platô"], "correct": 1, "exp": "O VS sobe e tende a platô por volta de 40–50% do V̇O₂máx; depois disso, o aumento do débito cardíaco depende sobretudo da FC."}, {"mod": 2, "q": "No exercício máximo, a diferença arteriovenosa de O₂ (dif. a-vO₂) tipicamente:", "opts": ["Cai para próximo de zero", "Permanece igual à do repouso", "Sobe de ~5 para 15–17 mL/dL", "Só se altera em atletas"], "correct": 2, "exp": "A maior extração periférica de O₂ pelos tecidos amplia a diferença arteriovenosa de ~5 mL/dL no repouso para 15–17 mL/dL no máximo."}, {"mod": 2, "q": "No indivíduo saudável, o principal fator LIMITANTE do V̇O₂máx é, em geral:", "opts": ["A capacidade ventilatória (V̇E)", "O débito cardíaco (fator central)", "A saturação de O₂ arterial", "A frequência respiratória"], "correct": 1, "exp": "No saudável, a ventilação tem grande reserva; o limitante central é o débito cardíaco (via volume sistólico)."}, {"mod": 2, "q": "A relação VD/VT (espaço morto/volume corrente) durante o exercício incremental normal:", "opts": ["Aumenta progressivamente", "Cai (de ~0,30 em repouso para <0,20 no pico)", "Permanece constante", "Só se altera em doença pulmonar"], "correct": 1, "exp": "O aumento do volume corrente com espaço morto relativamente constante faz a razão VD/VT cair no exercício normal."}, {"mod": 3, "q": "O treinamento de endurance tende a produzir no ventrículo esquerdo, predominantemente, hipertrofia do tipo:", "opts": ["Concêntrica (espessamento parietal)", "Excêntrica (dilatação por sobrecarga de volume)", "Nenhuma alteração estrutural", "Apenas hipertrofia do átrio direito"], "correct": 1, "exp": "O endurance impõe sobrecarga de volume, gerando dilatação com hipertrofia excêntrica; o treino de força tende à hipertrofia concêntrica (sobrecarga de pressão)."}, {"mod": 3, "q": "Qual achado eletrocardiográfico é considerado uma variante BENIGNA relacionada ao treinamento no atleta?", "opts": ["Inversão de onda T anterolateral", "Onda Q patológica", "Bradicardia sinusal", "Bloqueio de ramo esquerdo"], "correct": 2, "exp": "Bradicardia sinusal, repolarização precoce, critérios isolados de voltagem de HVE e BRD incompleto são achados fisiológicos comuns em atletas."}, {"mod": 3, "q": "Um achado que sugere cardiomiopatia (e não coração de atleta fisiológico) é:", "opts": ["Regressão do espessamento parietal com o destreinamento", "Ausência de história familiar de morte súbita", "Disfunção diastólica associada à hipertrofia", "V̇O₂máx muito elevado"], "correct": 2, "exp": "Disfunção diastólica, parede >15 mm e história familiar de morte súbita apontam para doença; a reversibilidade com destreinamento favorece fisiológico."}, {"mod": 3, "q": "Na zona cinzenta de espessura parietal do ventrículo esquerdo do atleta, valores entre 13–15 mm exigem:", "opts": ["Serem sempre considerados normais sem investigação", "Investigação adicional para diferenciar de cardiomiopatia hipertrófica", "Suspensão definitiva do esporte", "Nenhuma conduta, pois são sempre benignos"], "correct": 1, "exp": "A faixa de 13–15 mm é a 'zona cinzenta' que exige avaliação complementar (destreinamento, história familiar, função diastólica) para diferenciar fisiológico de patológico."}, {"mod": 4, "q": "Em atletas com menos de 35 anos, a principal causa de morte súbita cardíaca é, em geral:", "opts": ["Doença arterial coronariana", "Cardiomiopatia hipertrófica e anomalias congênitas de coronária", "Hipertensão arterial não controlada", "Fibrilação atrial isolada"], "correct": 1, "exp": "Abaixo de 35 anos predominam causas estruturais/elétricas (CMH, anomalias coronárias, DAVD, canalopatias); acima de 35, a DAC é dominante."}, {"mod": 4, "q": "Qual sintoma, quando ocorre AO ESFORÇO, é considerado uma bandeira vermelha na avaliação pré-participação?", "opts": ["Fadiga muscular leve após o treino", "Síncope ou pré-síncope", "Sede aumentada", "Sudorese normal"], "correct": 1, "exp": "Síncope/pré-síncope desencadeada pelo esforço é sinal de alarme que exige investigação cardiovascular completa antes da liberação."}, {"mod": 4, "q": "O modelo de triagem que inclui ECG de 12 derivações obrigatório para todos os atletas é mais associado a qual abordagem?", "opts": ["Modelo americano (AHA) clássico", "Modelo europeu/italiano (protocolo de Corrado)", "Nenhum modelo utiliza ECG", "Modelo apenas com exame físico"], "correct": 1, "exp": "O protocolo italiano (Corrado et al.) incorpora o ECG à triagem e mostrou redução de morte súbita em atletas no estudo do Vêneto."}, {"mod": 4, "q": "Na cadeia de sobrevivência de uma parada cardíaca súbita em campo, o elo mais determinante para a sobrevida é:", "opts": ["Transporte rápido ao hospital", "RCP tardia", "Desfibrilação precoce (DEA)", "Administração de oxigênio suplementar"], "correct": 2, "exp": "A desfibrilação precoce é o elo mais associado à sobrevida — cada minuto de atraso reduz significativamente as chances de sucesso."}, {"mod": 5, "q": "Qual protocolo é classicamente indicado para pacientes com insuficiência cardíaca e baixa capacidade funcional?", "opts": ["Protocolo de Bruce", "Protocolo de Ellestad", "Protocolo de Naughton", "Protocolo de Balke em alta velocidade"], "correct": 2, "exp": "O protocolo de Naughton usa incrementos pequenos (~1 MET/estágio), adequado para pacientes com limitações importantes, incluindo ICC."}, {"mod": 5, "q": "O infradesnivelamento de ST mais específico para isquemia miocárdica é o do tipo:", "opts": ["Ascendente (upsloping)", "Horizontal ou descendente", "Apenas em derivação aVR", "Qualquer variação de até 0,5 mm"], "correct": 1, "exp": "O infra horizontal ou descendente ≥1 mm é o padrão mais específico para isquemia; o ascendente tem menor especificidade."}, {"mod": 5, "q": "No Escore de Duke, qual variável NÃO entra diretamente na fórmula (tempo − 5×infra ST − 4×índice de angina)?", "opts": ["Tempo de exercício em minutos", "Magnitude do infradesnivelamento do ST", "Índice de angina (0, 1 ou 2)", "Idade do paciente"], "correct": 3, "exp": "O Escore de Duke usa tempo de exercício, magnitude do infra de ST e índice de angina — a idade não entra na fórmula (embora entre nos escores de probabilidade pré-teste)."}, {"mod": 5, "q": "No Score de Morise, uma pontuação total acima de 15 indica probabilidade pré-teste de DAC:", "opts": ["Baixa", "Intermediária", "Alta", "O escore não estratifica probabilidade"], "correct": 2, "exp": "Morise: 0–8 pontos = baixa, 9–15 = intermediária, >15 = alta probabilidade de doença arterial coronariana."}, {"mod": 5, "q": "Segundo o teorema de Bayes aplicado à ergometria, o valor diagnóstico de um teste positivo depende, sobretudo, de:", "opts": ["Apenas da sensibilidade do teste", "Da probabilidade pré-teste do paciente", "Do protocolo utilizado", "Da idade do examinador"], "correct": 1, "exp": "Um mesmo resultado tem valor preditivo muito diferente conforme a probabilidade pré-teste (prevalência) na população/indivíduo testado."}, {"mod": 6, "q": "No método do V-slope, a quebra de inclinação que identifica o limiar anaeróbio (LV1) ocorre no gráfico de:", "opts": ["V̇E versus tempo", "V̇CO₂ versus V̇O₂", "FC versus carga", "PetO₂ versus PetCO₂"], "correct": 1, "exp": "O V-slope plota V̇CO₂ contra V̇O₂; a mudança de inclinação de ~1 para >1 marca o limiar anaeróbio (LV1)."}, {"mod": 6, "q": "O ponto de compensação respiratória (LV2/PCR) é reconhecido, entre outros sinais, por:", "opts": ["Queda do V̇E/V̇O₂ isoladamente", "Aumento do V̇E/V̇CO₂ após período estável (nadir)", "Estabilização do RER em 0,80", "Queda da FC"], "correct": 1, "exp": "No LV2, a hiperventilação compensatória da acidose faz o equivalente ventilatório de CO₂ (V̇E/V̇CO₂) subir a partir de seu nadir."}, {"mod": 6, "q": "Um RER (R = V̇CO₂/V̇O₂) acima de aproximadamente 1,10–1,15 no pico do teste sugere:", "opts": ["Esforço submáximo", "Esforço de intensidade máxima/muito alta", "Erro de calibração do equipamento", "Predomínio de oxidação de gordura"], "correct": 1, "exp": "R elevado no pico (>1,10–1,15) é um dos critérios de esforço máximo, refletindo grande produção de CO₂ pelo tamponamento do lactato."}, {"mod": 7, "q": "Na escala de Borg clássica (6–20), a estimativa da FC esperada em um jovem saudável é obtida:", "opts": ["Multiplicando o valor de Borg por 10", "Dividindo o valor de Borg por 2", "Somando 100 ao valor de Borg", "Não há relação entre Borg e FC"], "correct": 0, "exp": "A regra prática é Borg (6–20) × 10 ≈ FC esperada em jovem saudável (ex.: Borg 13 ≈ 130 bpm) — aproximação que não vale para idosos ou uso de β-bloqueador."}, {"mod": 7, "q": "Um esforço de intensidade MODERADA corresponde, na escala de Borg 6–20, aproximadamente a:", "opts": ["6–8", "11–12", "17–18", "19–20"], "correct": 1, "exp": "Intensidade leve a moderada (abaixo do LV1) situa-se em torno de Borg 11–12; atividade vigorosa recomendada gira em torno de 14–17."}, {"mod": 7, "q": "A escala de Borg é especialmente útil na prescrição de exercício quando o paciente usa:", "opts": ["Estatina", "Betabloqueador (a FC deixa de ser confiável)", "Vitamina D", "Anti-inflamatório"], "correct": 1, "exp": "Sob betabloqueio, a resposta cronotrópica é atenuada e a FC-alvo perde precisão; a percepção subjetiva de esforço permanece válida."}, {"mod": 7, "q": "A relação entre %V̇O₂ de reserva (%V̇O₂R) e %FC de reserva (%FCR) é descrita como:", "opts": ["Inversamente proporcional", "Aproximadamente equivalente (%V̇O₂R ≈ %FCR)", "Sem qualquer relação", "Válida apenas em atletas de elite"], "correct": 1, "exp": "Por variarem de forma quase linear e proporcional, %V̇O₂R e %FCR são consideradas equivalentes — tornando a %V̇O₂R mais precisa que %V̇O₂máx para prescrever."}, {"mod": 7, "q": "O domínio de intensidade situado ENTRE o LV1 e o LV2 (PCR) é chamado de domínio:", "opts": ["Moderado", "Pesado", "Severo", "Extremo"], "correct": 1, "exp": "Moderado = abaixo do LV1; Pesado = entre LV1 e LV2; Severo = acima do LV2 — uma ancoragem mais fisiológica que percentuais fixos."}, {"mod": 8, "q": "Os três principais determinantes fisiológicos da performance de endurance são:", "opts": ["Força máxima, flexibilidade e equilíbrio", "V̇O₂máx, limiar anaeróbio/ventilatório e economia de movimento", "Frequência cardíaca de repouso, peso corporal e altura", "Apenas o V̇O₂máx isolado"], "correct": 1, "exp": "V̇O₂máx (teto aeróbio), limiar (fração sustentável) e economia de movimento juntos predizem melhor a performance que o V̇O₂máx isolado."}, {"mod": 8, "q": "O modelo de treino \"polarizado\" propõe uma distribuição aproximada de intensidade de:", "opts": ["50% baixa / 50% alta intensidade", "80% baixa / 20% alta intensidade", "20% baixa / 80% alta intensidade", "100% em zona de limiar"], "correct": 1, "exp": "O treino polarizado concentra ~80% do volume em baixa intensidade e ~20% em alta intensidade, evitando o excesso de treino em zona de limiar."}, {"mod": 8, "q": "Overreaching NÃO-funcional, se não corrigido, pode evoluir para:", "opts": ["Supercompensação acelerada", "Síndrome do overtraining", "Aumento imediato do V̇O₂máx", "Nenhuma consequência relevante"], "correct": 1, "exp": "O overreaching não-funcional prolongado, sem recuperação adequada, é a via de entrada para a síndrome do overtraining."}, {"mod": 9, "q": "A tríade da mulher atleta / RED-S tem como elemento inicial (gatilho) da cascata:", "opts": ["A disfunção menstrual isolada", "A baixa disponibilidade energética", "A baixa densidade mineral óssea", "O uso de anticoncepcional"], "correct": 1, "exp": "A cascata começa pela baixa disponibilidade energética relativa, que leva à disfunção menstrual e, depois, ao comprometimento da saúde óssea."}, {"mod": 9, "q": "Em crianças pré-púberes, os ganhos de força com treinamento resistido ocorrem predominantemente por:", "opts": ["Hipertrofia muscular intensa", "Adaptação neural (antes de haver grande hipertrofia)", "Aumento da testosterona", "Não há ganho de força possível nessa faixa etária"], "correct": 1, "exp": "Antes da puberdade, o ganho de força vem principalmente de adaptações neurais (recrutamento/coordenação), não de hipertrofia muscular significativa."}, {"mod": 9, "q": "O declínio do V̇O₂máx relacionado à idade no atleta master é, em relação ao sedentário:", "opts": ["Igual, o treinamento não influencia", "Atenuado pelo treinamento contínuo", "Mais acentuado nos treinados", "Inexistente em atletas"], "correct": 1, "exp": "Embora o V̇O₂máx caia ~8–10% por década com o envelhecimento, o treinamento contínuo atenua essa queda em relação ao sedentarismo."}, {"mod": 9, "q": "Fraturas por estresse em atletas jovens do sexo feminino devem levantar suspeita de:", "opts": ["Excesso de vitamina C", "RED-S / baixa disponibilidade energética", "Alergia alimentar", "Hipertireoidismo isolado"], "correct": 1, "exp": "Fraturas por estresse recorrentes em atletas jovens, especialmente mulheres, são bandeira para investigar RED-S/tríade da mulher atleta."}, {"mod": 10, "q": "Segundo Myers et al. (NEJM, 2002), cada 1 MET adicional de capacidade funcional associa-se a uma redução de mortalidade de aproximadamente:", "opts": ["1%", "12%", "50%", "Não há associação"], "correct": 1, "exp": "O estudo mostrou que cada MET adicional de capacidade aeróbica reduz o risco de mortalidade em cerca de 12%, reforçando o V̇O₂ como sinal vital."}, {"mod": 10, "q": "Na classificação de Weber para insuficiência cardíaca, um V̇O₂ de pico menor que 10 mL·kg⁻¹·min⁻¹ corresponde à classe:", "opts": ["A (melhor prognóstico)", "B", "C", "D (pior prognóstico)"], "correct": 3, "exp": "Weber D (V̇O₂ pico <10 mL·kg⁻¹·min⁻¹) indica prognóstico mais grave, próximo aos limiares usados para considerar transplante."}, {"mod": 10, "q": "Um V̇O₂ de pico abaixo de aproximadamente 14 mL·kg⁻¹·min⁻¹ (ou <12 sob betabloqueador) na insuficiência cardíaca é um limiar clássico para considerar:", "opts": ["Alta hospitalar sem seguimento", "Avaliação para transplante cardíaco", "Suspensão de toda medicação", "Liberação para esportes de alto rendimento"], "correct": 1, "exp": "Esse valor de V̇O₂ de pico é historicamente usado como um dos critérios para encaminhar à avaliação de transplante cardíaco."}, {"mod": 11, "q": "No espectro de doenças pelo calor, a condição definida como emergência médica com temperatura central >40°C e disfunção do SNC é:", "opts": ["Cãibra de calor", "Exaustão pelo calor", "Intermação (heat stroke)", "Desidratação leve"], "correct": 2, "exp": "A intermação é a forma grave e emergencial, exigindo resfriamento imediato (idealmente por imersão em água gelada) antes mesmo do transporte."}, {"mod": 11, "q": "Na hiponatremia associada ao exercício, a causa mais comum é:", "opts": ["Perda excessiva de sódio pelo suor apenas", "Ingestão excessiva de água livre além das perdas", "Insuficiência renal aguda", "Uso de bicarbonato de sódio"], "correct": 1, "exp": "A hiponatremia associada ao exercício geralmente decorre de hiperidratação com água livre, não apenas da perda de sódio pelo suor."}, {"mod": 11, "q": "A estratégia de treinamento em altitude conhecida como \"live high, train low\" busca:", "opts": ["Treinar sempre em baixa altitude e nunca dormir em altitude", "Obter estímulo hipóxico (dormir/viver em altitude) mantendo a qualidade do treino em baixa altitude", "Viver e treinar sempre no nível do mar", "Evitar completamente a exposição à altitude"], "correct": 1, "exp": "A estratégia combina o estímulo hematológico da exposição à altitude com a manutenção da intensidade/qualidade do treino em altitudes mais baixas."}, {"mod": 12, "q": "Entre os suplementos com boa evidência científica (grupo A) para desempenho, a creatina é mais associada a ganhos de:", "opts": ["Endurance de longa duração isoladamente", "Força e potência / massa magra", "Perda de peso", "Função cognitiva apenas"], "correct": 1, "exp": "A creatina tem evidência robusta para ganhos de força, potência e massa magra, sobretudo em exercícios de alta intensidade e curta duração."}, {"mod": 12, "q": "O doping com eritropoetina (EPO) ou doping sanguíneo tem como principal mecanismo:", "opts": ["Aumentar a força muscular direta", "Aumentar a massa eritrocitária e, assim, o V̇O₂máx", "Bloquear receptores beta-adrenérgicos", "Reduzir a frequência cardíaca de repouso"], "correct": 1, "exp": "EPO e doping sanguíneo aumentam a massa de hemácias, elevando a capacidade de transporte de O₂ e o V̇O₂máx — com risco trombótico associado."}, {"mod": 12, "q": "A Isenção de Uso Terapêutico (TUE/IUT) no sistema antidoping da WADA permite:", "opts": ["Uso irrestrito de qualquer substância proibida", "Uso justificado de uma substância da lista de proibições por necessidade médica documentada", "Isenção de todos os testes antidoping", "Uso de substâncias proibidas apenas fora de competição, sem documentação"], "correct": 1, "exp": "A TUE permite, mediante documentação e aprovação, o uso terapêutico justificado de uma substância normalmente proibida."}, {"mod": 13, "q": "A sigla atual que substituiu o antigo protocolo RICE no manejo agudo de lesões de tecidos moles é:", "opts": ["ABCDE", "POLICE / PEACE & LOVE", "SOAP", "FITT-VP"], "correct": 1, "exp": "O manejo evoluiu de RICE para POLICE e, mais recentemente, para PEACE & LOVE, com menor ênfase em repouso absoluto e gelo/anti-inflamatórios indiscriminados."}, {"mod": 13, "q": "A fase de cicatrização tecidual que ocorre nas primeiras ~72 horas após uma lesão aguda é a fase:", "opts": ["Inflamatória", "Proliferativa/reparo", "Remodelamento/maturação", "Não há fases distintas"], "correct": 0, "exp": "A fase inflamatória inicial (0–~72h) precede a proliferativa (dias a semanas) e o remodelamento (semanas a meses)."}, {"mod": 13, "q": "Fraturas por estresse recorrentes, sobretudo em atletas jovens do sexo feminino, devem levantar suspeita de qual condição sistêmica?", "opts": ["Hipertireoidismo", "RED-S / baixa disponibilidade energética", "Diabetes tipo 1", "Anemia falciforme"], "correct": 1, "exp": "Assim como no M9, fraturas por estresse recorrentes são bandeira de alerta para RED-S/tríade da mulher atleta."}, {"mod": 14, "q": "A regra de ouro no manejo imediato de uma suspeita de concussão relacionada ao esporte é:", "opts": ["Retornar ao jogo se os sintomas melhorarem em 10 minutos", "Na dúvida, retirar do jogo — sem retorno no mesmo dia", "Aplicar gelo e liberar imediatamente", "Só afastar se houver perda de consciência"], "correct": 1, "exp": "\"Na dúvida, tire de jogo\": nenhum atleta com suspeita de concussão deve retornar ao jogo no mesmo dia, mesmo sem perda de consciência."}, {"mod": 14, "q": "O retorno gradual ao esporte (return-to-sport) após concussão é estruturado, classicamente, em etapas com duração mínima de:", "opts": ["1 hora cada etapa", "24 horas cada etapa, sem sintomas para progredir", "1 semana fixa, independente de sintomas", "Não há etapas, o retorno é imediato"], "correct": 1, "exp": "O protocolo clássico usa ~6 etapas progressivas, cada uma com duração mínima de 24 horas e ausência de sintomas para avançar."}, {"mod": 14, "q": "A commotio cordis é uma causa de parada cardíaca associada a:", "opts": ["Uso crônico de anabolizantes", "Impacto precordial em janela vulnerável do ciclo cardíaco", "Desidratação grave", "Hipoglicemia induzida pelo exercício"], "correct": 1, "exp": "Um impacto no precórdio, coincidindo com uma janela vulnerável da repolarização, pode desencadear fibrilação ventricular mesmo sem lesão estrutural."}, {"mod": 14, "q": "Na emergência de intermação (heat stroke) em campo, a conduta prioritária é:", "opts": ["Transportar imediatamente ao hospital antes de qualquer intervenção", "Resfriar o atleta (ex.: imersão em água gelada) antes ou durante o transporte", "Administrar líquidos por via oral apenas", "Aguardar a queda espontânea da temperatura"], "correct": 1, "exp": "\"Resfriar antes de transportar\" é o princípio central — o resfriamento imediato reduz drasticamente a mortalidade da intermação."}, {"mod": 15, "q": "No método de leitura sistemática de arritmias, após avaliar frequência e regularidade, o próximo passo fundamental é observar:", "opts": ["A cor da pele do paciente", "A largura do QRS (estreito ou largo)", "O peso corporal", "A pressão arterial isolada"], "correct": 1, "exp": "QRS estreito (≤120 ms) sugere origem supraventricular; QRS largo (>120 ms) sugere origem ventricular ou aberrância de condução."}, {"mod": 15, "q": "A fibrilação atrial é classicamente descrita, no ritmo, como:", "opts": ["Regular, com onda P normal", "Irregularmente irregular, sem onda P identificável", "Regular, com PR progressivamente maior", "Sempre associada a QRS largo"], "correct": 1, "exp": "FA = ritmo irregularmente irregular, sem ondas P organizadas — é a arritmia sustentada mais comum na prática clínica."}, {"mod": 15, "q": "No flutter atrial típico, as ondas atriais (\"ondas F\") em \"dente de serra\" costumam apresentar frequência atrial próxima de:", "opts": ["100/min", "150/min", "300/min", "500/min"], "correct": 2, "exp": "O flutter atrial típico gira em torno de 300/min, frequentemente conduzido ao ventrículo numa relação 2:1 (resultando em ~150 bpm)."}, {"mod": 15, "q": "Qual bloqueio atrioventricular é classicamente considerado BENIGNO quando ocorre durante o sono em atletas bem treinados?", "opts": ["Mobitz II", "BAV total (3º grau)", "Mobitz I (Wenckebach)", "Nenhum bloqueio AV é considerado benigno"], "correct": 2, "exp": "Mobitz I (Wenckebach) noturno, por alto tônus vagal, é um achado comum e benigno em atletas — diferente de Mobitz II e BAVT, que nunca são \"de atleta\"."}, {"mod": 15, "q": "Diante de uma taquicardia com QRS largo, a conduta prudente frente à incerteza diagnóstica é:", "opts": ["Assumir que é sempre supraventricular com aberrância", "Tratar como taquicardia ventricular até prova em contrário", "Ignorar até haver sintomas", "Solicitar apenas exames laboratoriais de rotina"], "correct": 1, "exp": "Por segurança, toda taquicardia de QRS largo deve ser tratada como TV até que se prove o contrário, dado o risco de deterioração hemodinâmica."}, {"mod": 15, "q": "Um achado eletrocardiográfico que, mesmo com FC alta, some ao se acelerar ainda mais a frequência cardíaca (ex.: esforço), sugere:", "opts": ["Bloqueio de origem patológica fixa", "Fenômeno de origem vagal, provavelmente benigno", "Infarto agudo do miocárdio", "Síndrome de Wolff-Parkinson-White obrigatoriamente"], "correct": 1, "exp": "Achados que desaparecem com o aumento do tônus simpático (esforço) são tipicamente vagais e benignos; os que pioram com o esforço são suspeitos."}, {"mod": 16, "q": "A fase da reabilitação cardíaca considerada o \"núcleo\" do programa, ambulatorial e monitorizada por ECG/telemetria, é a:", "opts": ["Fase I", "Fase II", "Fase III", "Fase IV"], "correct": 1, "exp": "A Fase II é ambulatorial supervisionada, com telemetria, geralmente ao longo de ~12 semanas — o coração do programa de reabilitação."}, {"mod": 16, "q": "Segundo diretrizes atuais, a reabilitação cardíaca supervisionada é recomendação de classe:", "opts": ["Classe III (contraindicada)", "Classe I (fortemente recomendada)", "Apenas experimental", "Só indicada em idosos"], "correct": 1, "exp": "A reabilitação cardíaca é recomendação classe I, com evidência de redução de mortalidade cardiovascular e de reinternações."}, {"mod": 16, "q": "Na estratificação de risco da reabilitação cardíaca, eventos cardiovasculares maiores durante o exercício supervisionado são:", "opts": ["Extremamente frequentes (>10% das sessões)", "Raros (da ordem de 1 evento por dezenas de milhares de horas-paciente)", "Impossíveis de ocorrer", "Restritos apenas à Fase I"], "correct": 1, "exp": "A segurança do exercício supervisionado é alta: eventos maiores são raros, da ordem de 1 por 50.000–120.000 pacientes-hora de exercício."}, {"mod": 16, "q": "Entre os componentes centrais (modelo AACVPR) da reabilitação cardíaca, além do treino de exercício, inclui-se:", "opts": ["Apenas orientação nutricional isolada", "Manejo psicossocial, controle lipídico, cessação do tabagismo, entre outros", "Somente controle de peso", "Nenhum componente além do exercício"], "correct": 1, "exp": "O modelo é multidisciplinar: treino de exercício, manejo nutricional, controle de peso/lipídico/pressórico, diabetes, tabagismo, psicossocial e vocacional."}]</script>
+
+<script>
+const MODULES = JSON.parse(document.getElementById('data-modules').textContent);
+const FLASHCARDS_ALL = JSON.parse(document.getElementById('data-flashcards').textContent);
+const QUIZ_ALL = JSON.parse(document.getElementById('data-quiz').textContent);
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('.tab').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+  });
+});
+
+/* ---------- module map ---------- */
+(function(){
+  const partes = {};
+  MODULES.forEach(m=>{ (partes[m.parte] ||= []).push(m); });
+  const root = document.getElementById('module-map');
+  Object.keys(partes).forEach(parteName=>{
+    const label = document.createElement('div');
+    label.className = 'parte-label';
+    label.textContent = parteName;
+    root.appendChild(label);
+    const grid = document.createElement('div');
+    grid.className = 'map-grid';
+    partes[parteName].forEach(m=>{
+      const card = document.createElement('div');
+      card.className = 'mcard';
+      card.innerHTML = `<div class="num">${String(m.n).padStart(2,'0')}</div><div class="t">${m.title.replace(/\n/g,' ')}</div><div class="s">${m.sections.length} seções · ${m.pontos.length} pontos</div>`;
+      card.addEventListener('click', ()=> toggleDetail(m, card));
+      grid.appendChild(card);
+    });
+    root.appendChild(grid);
+    const detailHolder = document.createElement('div');
+    detailHolder.id = 'detail-holder-'+parteName.replace(/\W+/g,'');
+    root.appendChild(detailHolder);
+  });
+
+  let openCard = null, openDetail = null;
+  function toggleDetail(m, card){
+    if(openDetail){ openDetail.remove(); if(openCard) openCard.classList.remove('open'); }
+    if(openCard === card){ openCard=null; openDetail=null; return; }
+    const d = document.createElement('div');
+    d.className = 'detail show';
+    let secHtml = m.sections.length ? '<ul>'+m.sections.map(s=>`<li>${s}</li>`).join('')+'</ul>' : '';
+    let pontosHtml = m.pontos.length ? '<div class="pontos">'+m.pontos.map(p=>`<div class="pcard"><span class="pk">Ponto de prova</span>${p}</div>`).join('')+'</div>' : '';
+    d.innerHTML = `<h3>Módulo ${m.n} — ${m.title.replace(/\n/g,' ')}</h3>
+      <div class="dsub">${m.subtitle||''}</div>
+      ${secHtml}${pontosHtml}
+      <a class="pdflink" href="${m.pdf}" target="_blank" rel="noopener">Abrir PDF do módulo →</a>`;
+    card.insertAdjacentElement('afterend', d);
+    card.classList.add('open');
+    openCard = card; openDetail = d;
+  }
+})();
+
+/* ---------- arrhythmia flowchart ---------- */
+(function(){
+  const TREE = {
+    start: {
+      q: "Há atividade elétrica organizada (existe complexo QRS reconhecível)?",
+      opts: [
+        {label:"Sim, há QRS organizado", next:"rate"},
+        {label:"Não — traçado caótico / sem pulso", leaf:{color:"red", title:"Assistolia / AESP", text:"Ausência de atividade elétrica organizada ou atividade sem pulso — é uma EMERGÊNCIA. Iniciar RCP imediatamente e seguir o algoritmo de parada cardiorrespiratória (M14)."}}
+      ]
+    },
+    rate: {
+      q: "A frequência é rápida (>100/min), normal (60–100) ou lenta (<60)?",
+      opts: [
+        {label:"Rápida (>100/min)", next:"tachy_qrs"},
+        {label:"Normal (60–100/min)", leaf:{color:"green", title:"Ritmo dentro da faixa normal", text:"Frequência entre 60–100/min com QRS organizado sugere ritmo sinusal normal. Avalie o contexto clínico e a morfologia da onda P para confirmar."}},
+        {label:"Lenta (<60/min)", next:"brady_pr"}
+      ]
+    },
+    tachy_qrs: {
+      q: "O QRS é estreito (≤120 ms) ou largo (>120 ms)?",
+      opts: [
+        {label:"Estreito (≤120 ms) — origem supraventricular", next:"tachy_narrow"},
+        {label:"Largo (>120 ms) — origem ventricular ou aberrância", next:"tachy_wide"}
+      ]
+    },
+    tachy_narrow: {
+      q: "O ritmo é regular ou irregular? Há onda P organizada?",
+      opts: [
+        {label:"Regular, com onda P normal antes de cada QRS", leaf:{color:"green", title:"Taquicardia sinusal", text:"Regular, com onda P normal precedendo cada QRS — geralmente resposta fisiológica (febre, dor, ansiedade, esforço, hipovolemia). Tratar a causa de base."}},
+        {label:"Regular, início/fim súbitos, P ausente/retrógrada", leaf:{color:"blue", title:"TSV paroxística (TRNAV/TRAV)", text:"Taquicardia regular de início e término súbitos, com P ausente ou retrógrada — reentrada nodal ou por via acessória. Investigar e considerar manobras vagais/tratamento específico."}},
+        {label:"Regular, ondas F em \"dente de serra\" (~300/min)", leaf:{color:"blue", title:"Flutter atrial", text:"Ondas F organizadas em serrilhado a ~300/min, frequentemente conduzidas 2:1 (~150 bpm ventricular). Investigar risco tromboembólico e considerar controle de frequência/ritmo."}},
+        {label:"Irregularmente irregular, sem onda P", leaf:{color:"red", title:"Fibrilação atrial", text:"Ritmo irregularmente irregular, sem ondas P organizadas — a taquiarritmia sustentada mais comum. Avaliar risco tromboembólico (CHA₂DS₂-VASc) e considerar anticoagulação, controle de frequência/ritmo."}}
+      ]
+    },
+    tachy_wide: {
+      q: "Como se comporta a morfologia do QRS ao longo do traçado?",
+      opts: [
+        {label:"QRS uniforme, regular", leaf:{color:"red", title:"Taquicardia ventricular monomórfica", text:"QRS largo, uniforme e regular — tratar como TV até prova em contrário. Risco de instabilidade hemodinâmica; buscar dissociação AV, batimentos de captura/fusão como critérios adicionais."}},
+        {label:"QRS mudando de amplitude, \"torcendo\" em torno da linha de base", leaf:{color:"red", title:"Torsades de Pointes", text:"Morfologia oscilante característica, associada a QT longo. Corrigir eletrólitos (magnésio!), suspender fármacos que prolongam QT, considerar marcapasso se bradicardia associada."}},
+        {label:"Caótico, sem padrão identificável", leaf:{color:"red", title:"Fibrilação ventricular", text:"Ritmo caótico, sem QRS organizado — parada cardiorrespiratória. EMERGÊNCIA MÁXIMA: desfibrilação imediata e RCP (cadeia de sobrevivência, M14)."}}
+      ]
+    },
+    brady_pr: {
+      q: "Como se comporta o intervalo PR / a relação P:QRS?",
+      opts: [
+        {label:"PR fixo e normal, apenas a FC está baixa", leaf:{color:"green", title:"Bradicardia sinusal", text:"PR normal e constante, apenas FC <60. Comum e benigna em atletas treinados (alto tônus vagal) — costuma normalizar com esforço/atropina."}},
+        {label:"PR alonga progressivamente até um QRS \"faltar\"", leaf:{color:"green", title:"BAV Mobitz I (Wenckebach)", text:"Alongamento progressivo do PR até um batimento bloqueado. Frequentemente vagal e noturno em atletas — benigno, desaparece ao acelerar a FC. Mobitz II e BAVT NUNCA são \"de atleta\"."}},
+        {label:"PR fixo, mas QRS \"falta\" subitamente, sem alongamento prévio", leaf:{color:"red", title:"BAV Mobitz II", text:"Bloqueio súbito sem alongamento prévio do PR — mais grave, risco de progressão para BAV total. Geralmente indica avaliação para marcapasso."}},
+        {label:"Ondas P e QRS totalmente dissociados (sem relação)", leaf:{color:"red", title:"BAV total (3º grau)", text:"Dissociação atrioventricular completa — ritmo de escape ventricular ou juncional mantém a FC. Indicação de marcapasso na maioria dos casos."}}
+      ]
+    }
+  };
+  let path = ["start"];
+  const stage = document.getElementById('arr-stage');
+  const crumb = document.getElementById('arr-breadcrumb');
+  function render(){
+    const key = path[path.length-1];
+    const node = TREE[key];
+    crumb.innerHTML = path.map((k,i)=> i===path.length-1 ? `<b>passo ${i+1}</b>` : `passo ${i+1}`).join(' → ');
+    if(node.leaf){
+      // shouldn't happen; leaves rendered inline below
+    }
+    let html = `<p class="q-text">${node.q}</p><div class="opt-grid">`;
+    node.opts.forEach((o,idx)=>{
+      html += `<button class="opt-btn" data-idx="${idx}">${o.label}</button>`;
+    });
+    html += `</div><div id="arr-leaf"></div>`;
+    stage.innerHTML = html;
+    stage.querySelectorAll('.opt-btn').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const o = node.opts[+btn.dataset.idx];
+        if(o.leaf){
+          document.getElementById('arr-leaf').innerHTML = `<div class="leaf ${o.leaf.color}"><span class="lk">Diagnóstico</span><h4>${o.leaf.title}</h4><p>${o.leaf.text}</p></div>`;
+          stage.querySelectorAll('.opt-btn').forEach(b=>b.disabled=true);
+        } else {
+          path.push(o.next);
+          render();
+        }
+      });
+    });
+  }
+  document.getElementById('arr-back').addEventListener('click', ()=>{
+    if(path.length>1){ path.pop(); render(); }
+  });
+  document.getElementById('arr-restart').addEventListener('click', ()=>{
+    path = ["start"]; render();
+  });
+  render();
+})();
+
+/* ---------- intensity domains ---------- */
+(function(){
+  const DOMAINS = {
+    moderado: {title:"Domínio moderado", range:"Abaixo do LV1 (limiar anaeróbio/ventilatório 1)", fcr:"~40–55% FCR / V̇O₂R", borg:"Borg 11–12 (CR10 ≈ 3)", note:"Consegue conversar confortavelmente. Base da resistência aeróbia e da recuperação ativa."},
+    pesado: {title:"Domínio pesado", range:"Entre o LV1 e o LV2 (ponto de compensação respiratória)", fcr:"~55–85% FCR / V̇O₂R", borg:"Borg 13–16 (CR10 ≈ 4–7)", note:"Fala torna-se difícil. Zona de treino de limiar/tempo — sustentável por período limitado."},
+    severo: {title:"Domínio severo", range:"Acima do LV2/PCR", fcr:">85% FCR / V̇O₂R", borg:"Borg 17–20 (CR10 ≈ 8–10)", note:"Ofegante, fala impossível. Zona de VO₂máx/capacidade anaeróbica — sustentável por poucos minutos."}
+  };
+  const pills = document.querySelectorAll('#domain-pills .pill');
+  const content = document.getElementById('domain-content');
+  function show(key){
+    pills.forEach(p=>p.dataset.active = (p.dataset.domain===key)?"1":"0");
+    const d = DOMAINS[key];
+    content.innerHTML = `<div class="domain-card show">
+      <strong style="font-family:var(--serif);font-size:16px;color:var(--ink)">${d.title}</strong>
+      <p style="font-size:13px;margin:8px 0 0;color:var(--bodycard)"><strong>Âncora:</strong> ${d.range}</p>
+      <p style="font-size:13px;margin:4px 0 0;color:var(--bodycard)"><strong>Faixa:</strong> ${d.fcr}</p>
+      <p style="font-size:13px;margin:4px 0 0;color:var(--bodycard)"><strong>Percepção:</strong> ${d.borg}</p>
+      <p style="font-size:13px;margin:8px 0 0;color:var(--soft);font-style:italic">${d.note}</p>
+    </div>`;
+  }
+  pills.forEach(p=> p.addEventListener('click', ()=> show(p.dataset.domain)));
+  show('moderado');
+})();
+
+/* ---------- flashcards ---------- */
+(function(){
+  const filterSel = document.getElementById('fc-filter');
+  filterSel.innerHTML = `<option value="all">Todos os módulos (${FLASHCARDS_ALL.length})</option>` +
+    MODULES.map(m=>`<option value="${m.n}">Módulo ${m.n} — ${m.title.replace(/\n/g,' ').slice(0,34)}</option>`).join('');
+
+  let deck = [], idx = 0, known = 0, seen = 0, requeued = [];
+  const stage = document.getElementById('fc-stage');
+  const counter = document.getElementById('fc-counter');
+
+  function buildDeck(){
+    const f = filterSel.value;
+    const src = f==='all' ? FLASHCARDS_ALL : FLASHCARDS_ALL.filter(c=>String(c.mod)===f);
+    deck = src.slice();
+    idx = 0; known = 0; seen = 0; requeued = [];
+    render();
+  }
+  function shuffle(){
+    for(let i=deck.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [deck[i],deck[j]]=[deck[j],deck[i]]; }
+    idx = 0; render();
+  }
+  function render(){
+    if(idx >= deck.length){
+      if(requeued.length){ deck = requeued; requeued = []; idx = 0; }
+      else {
+        stage.innerHTML = `<div class="fc-done">Revisão concluída · ${known}/${seen} marcados como "sabia" 🎓</div>`;
+        counter.textContent = `${seen}/${seen} revisados`;
+        return;
+      }
+    }
+    const c = deck[idx];
+    counter.textContent = `Cartão ${idx+1} de ${deck.length}${requeued.length? ' (+'+requeued.length+' para revisar)':''}`;
+    stage.innerHTML = `
+      <div style="width:100%">
+      <div class="flashcard" id="fc-card">
+        <div class="fc-inner">
+          <div class="fc-face front"><div class="fc-mod">Módulo ${c.mod} · ${c.title.replace(/\n/g,' ').slice(0,40)}</div><div class="fc-prompt">Ponto de prova<br>toque para revelar</div></div>
+          <div class="fc-face back"><div class="fc-mod">Resposta</div><div class="fc-text">${c.text}</div></div>
+        </div>
+      </div>
+      <div class="fc-actions">
+        <button class="fc-btn dont" id="fc-dont">Não sabia</button>
+        <button class="fc-btn know" id="fc-know">Sabia</button>
+      </div>
+      </div>`;
+    const card = document.getElementById('fc-card');
+    card.addEventListener('click', ()=> card.classList.toggle('flipped'));
+    document.getElementById('fc-know').addEventListener('click', (e)=>{ e.stopPropagation(); seen++; known++; idx++; render(); });
+    document.getElementById('fc-dont').addEventListener('click', (e)=>{ e.stopPropagation(); seen++; requeued.push(c); idx++; render(); });
+  }
+  filterSel.addEventListener('change', buildDeck);
+  document.getElementById('fc-shuffle').addEventListener('click', shuffle);
+  buildDeck();
+})();
+
+/* ---------- quiz ---------- */
+(function(){
+  const filterSel = document.getElementById('qz-filter');
+  filterSel.innerHTML = `<option value="all">Todos os módulos (${QUIZ_ALL.length})</option>` +
+    MODULES.map(m=>`<option value="${m.n}">Módulo ${m.n} — ${m.title.replace(/\n/g,' ').slice(0,34)}</option>`).join('');
+
+  let deck = [], idx = 0, correct = 0;
+  const stage = document.getElementById('qz-stage');
+  const scoreBadge = document.getElementById('qz-score');
+
+  function buildDeck(){
+    const f = filterSel.value;
+    let src = f==='all' ? QUIZ_ALL.slice() : QUIZ_ALL.filter(q=>String(q.mod)===f);
+    for(let i=src.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [src[i],src[j]]=[src[j],src[i]]; }
+    deck = src; idx = 0; correct = 0;
+    render();
+  }
+  function modTitle(n){ const m = MODULES.find(x=>x.n===n); return m ? m.title.replace(/\n/g,' ') : ''; }
+  function render(){
+    scoreBadge.textContent = `Pontuação: ${correct}/${idx}`;
+    if(idx >= deck.length){
+      const pct = deck.length ? Math.round(100*correct/deck.length) : 0;
+      stage.innerHTML = `<div class="qz-done"><p class="score">${correct}/${deck.length}</p><p>${pct}% de acerto — clique em "reiniciar" para tentar de novo.</p></div>`;
+      return;
+    }
+    const q = deck[idx];
+    stage.innerHTML = `<div class="qz-box">
+      <div class="qz-mod">Módulo ${q.mod} · ${modTitle(q.mod)}</div>
+      <p class="qz-q">${q.q}</p>
+      ${q.opts.map((o,i)=>`<button class="qz-opt" data-idx="${i}">${o}</button>`).join('')}
+      <div class="qz-exp" id="qz-exp"><b>Explicação:</b> ${q.exp}</div>
+      <div class="qz-next"><button class="mini-btn" id="qz-next" style="display:none">Próxima →</button></div>
+    </div>`;
+    const btns = stage.querySelectorAll('.qz-opt');
+    btns.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        btns.forEach(b=>b.classList.add('disabled'));
+        btns.forEach(b=>b.disabled = true);
+        const chosen = +btn.dataset.idx;
+        if(chosen === q.correct){ btn.classList.add('correct'); correct++; }
+        else { btn.classList.add('wrong'); btns[q.correct].classList.add('correct'); }
+        document.getElementById('qz-exp').classList.add('show');
+        document.getElementById('qz-next').style.display = 'inline-block';
+        scoreBadge.textContent = `Pontuação: ${correct}/${idx+1}`;
+      });
+    });
+    document.getElementById('qz-next').addEventListener('click', ()=>{ idx++; render(); });
+  }
+  filterSel.addEventListener('change', buildDeck);
+  document.getElementById('qz-restart').addEventListener('click', buildDeck);
+  buildDeck();
+})();
+</script>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Clinical Sports Medicine · Brukner &amp; Khan · Capítulo 8 de 18</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Tórax, coluna lombar<br>e glúteo</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Da dor torácica à lombalgia e à dor glútea do atleta</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Três regiões que compartilham uma lógica: a dor local frequentemente é <strong style="font-weight:600">referida</strong> de outra estrutura, e o exame precisa varrer o segmento acima e abaixo. Resumo dos <strong style="font-weight:600">capítulos 20, 21 e 22</strong> de Brukner &amp; Khan — parede torácica e coluna torácica, lombalgia, e dor glútea/sacroilíaca. Em todas, o eixo é o mesmo: <strong style="font-weight:600">avaliar → ranquear o diferencial → tratar</strong>, sem perder o que "não pode passar".</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">20</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Tórax</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Coluna torácica e parede torácica — dor referida, costela, costocondrite, o que descartar.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">21</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Lombar</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Lombalgia mecânica, disco, espondilólise da <em>pars</em> e bandeiras vermelhas.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">22</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Glúteo</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Dor referida, sacroilíaca, piriforme, tendinopatia isquiotibial e bursa.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este capítulo se encaixa · o eixo axial</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A coluna torácica é a origem oculta de muita <strong style="font-weight:600">dor de parede torácica</strong> no jovem; a coluna lombar e a sacroilíaca são a origem oculta de muita <strong style="font-weight:600">dor glútea</strong>. O fio condutor da regra do livro: <strong style="font-weight:600">Comum / Menos comum / Não pode passar</strong>. Cartões vermelhos assinalam os diagnósticos que não podem ser perdidos — cardíaco, pneumotórax, víscera, cauda equina, infecção e tumor.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Coluna torácica: avaliar o segmento</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Dor torácica: o diferencial no atleta</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Costela, costocondrite e SC</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Lombalgia: perspectiva clínica</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Disco, radiculopatia e bandeiras</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Espondilólise: fratura da <em>pars</em></span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Dor glútea: fontes referidas e locais</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Síntese e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte B · Problemas regionais</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O eixo axial e o glúteo</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tórax · avaliação</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Coluna torácica: avaliar o segmento</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A região torácica exige um índice de suspeição alto pela <strong style="font-weight:600">proximidade entre os órgãos internos e os elementos estruturais</strong> da coluna. Sintomas na cintura escapular podem originar-se da junção cervicotorácica; sintomas em nádega, quadril ou virilha podem ter origem torácica baixa. Os distúrbios das articulações intervertebrais — disco, articulações costais e zigapofisárias — são a <strong style="font-weight:600">causa mais comum de dor</strong> nesta região.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exame avalia amplitude e mobilidade de <strong style="font-weight:600">cada segmento intervertebral</strong> e a palpação dos tecidos paravertebrais e periescapulares, incluindo a cervical baixa e a lombar alta. Testes especiais: <strong style="font-weight:600">springing das costelas</strong> junto às articulações costotransversárias, inspiração máxima, tosse/espirro e testes de tensão neural. O achado típico é <strong style="font-weight:600">hipomobilidade</strong> de um ou mais segmentos com dor local sobre os processos espinhosos, articulações zigapofisárias, processos transversos ou músculos paravertebrais.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="segmento torácico e parede torácica com articulações costais">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Segmento torácico — articulações que geram dor de parede</text>
+        <!-- vertebral body -->
+        <rect x="230" y="120" width="120" height="80" rx="8" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="290" y="155" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#1c1c1a">corpo</text>
+        <text x="290" y="173" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">vertebral</text>
+        <!-- disc -->
+        <rect x="230" y="200" width="120" height="16" rx="4" fill="#c0872e" opacity="0.5" stroke="#8a5a1e" stroke-width="1"/>
+        <text x="380" y="212" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">disco intervertebral</text>
+        <!-- spinous process -->
+        <polygon points="230,150 150,168 150,180 230,178" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="146" y="150" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">processo espinhoso</text>
+        <!-- zygapophyseal joint -->
+        <circle cx="230" cy="118" r="9" fill="#fff" stroke="#c25646" stroke-width="1.6"/>
+        <text x="196" y="104" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">zigapofisária</text>
+        <!-- transverse process to rib -->
+        <line x1="350" y1="140" x2="430" y2="128" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <text x="392" y="118" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">proc. transverso</text>
+        <!-- costotransverse joint -->
+        <circle cx="430" cy="128" r="8" fill="#fff" stroke="#4e8a6b" stroke-width="1.6"/>
+        <text x="446" y="126" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#4e8a6b">costotransversária (CTJ)</text>
+        <!-- costovertebral joint -->
+        <circle cx="358" cy="160" r="7" fill="#fff" stroke="#3b5bdb" stroke-width="1.6"/>
+        <text x="446" y="164" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#3b5bdb">costovertebral (CVJ)</text>
+        <!-- rib -->
+        <path d="M430,128 Q520,150 540,240 Q548,290 500,300" fill="none" stroke="#1c1c1a" stroke-width="2.6"/>
+        <text x="540" y="270" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">costela</text>
+        <path d="M358,160 Q300,250 340,300" fill="none" stroke="#6e6e68" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <text x="300" y="300" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">→ junção costocondral / esterno</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A CTJ é a articulação costal mais acessível à palpação e mobilização; a CVJ fixa-se à margem lateral do corpo vertebral.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O tratamento visa <strong style="font-weight:600">restaurar mobilidade</strong> por mobilização/manipulação, com terapia de tecidos moles para os músculos paravertebrais e periescapulares e <strong style="font-weight:600">agulhamento seco</strong> dos pontos-gatilho paraespinhais. A <strong style="font-weight:600">doença de Scheuermann</strong> é a causa mais comum de dor torácica no adolescente — cifose acentuada por irregularidades das placas terminais em quatro ou mais corpos. A radiografia de rotina raramente ajuda; imagem só se houver dor noturna, perda de peso ou padrão atípico não responsivo.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">causa mais comum de dor torácica no atleta com menos de 35 anos é dor referida da coluna torácica</strong> — com ou sem dor torácica associada. Todo paciente com dor de parede torácica anterior ou lateral exige exame minucioso da coluna torácica.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tórax · diferencial</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor torácica: o diferencial no atleta</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A dor torácica no atleta é, na maioria, <strong style="font-weight:600">musculoesquelética</strong>. Mas no atleta maduro deve-se sempre considerar a <strong style="font-weight:600">origem cardíaca</strong> — sobretudo com palpitações, dispneia ou história familiar. Outras causas: úlcera péptica, refluxo, infecção respiratória e malignidade. Distinguir dor cardíaca de dor referida da coluna pode ser difícil: ambas podem ser unilaterais e relacionadas ao exercício.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Característica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Referida da coluna torácica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Isquemia miocárdica</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Idade</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Qualquer, sobretudo 20–40 anos</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Mais velho; risco cresce com a idade</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Tipo de dor</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Surda, em peso, às vezes aguda; início e fim súbitos, ligada a atividade/postura</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Constritiva, "punho cerrado", às vezes em queimação; início e fim graduais</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Agravo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Inspiração profunda, movimento/postura do tórax, curvar-se, rotação do tronco</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Exercício, esforço, refeições fartas, frio, estresse, emoção</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Alívio</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Coluna ereta, deitar, pressão firme sobre as costas</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Repouso; trinitrato de glicerila (GTN)</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · dor torácica</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Causas cardíacas</strong> — dor constritiva, palpitações, dispneia, sudorese, fatores de risco; ECG/EKG, ECG de esforço, ecocardiograma.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Pneumotórax</strong> (e, raro, hemopneumotórax) — após trauma costal; radiografia de tórax obrigatória, exame respiratório sempre.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Embolia pulmonar</strong> e trauma maior de parede torácica — emergência médica.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Víscera</strong> — úlcera péptica e refluxo; considerar fígado, baço e rim sob costela fraturada. Examinar o abdome.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Tórax · parede</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Costela, costocondrite e articulação SC</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O <strong style="font-weight:600">trauma de costela</strong> no esporte de contato varia de contusão a fratura. A dor piora à inspiração profunda e à tosse, com dor local sobre uma ou mais costelas. As quatro costelas superiores raramente fraturam (protegidas) e as duas inferiores também (não fixas ao esterno). O tratamento é <strong style="font-weight:600">sintomático</strong> — analgesia e estímulo à respiração profunda para evitar colapso pulmonar; a costela dói e é sensível por pelo menos três semanas. Retorno ao esporte quando a dor cede; acolchoamento protetor no contato.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="parede torácica anterior com articulação esternoclavicular costocondral e sítios de fratura por estresse">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Parede torácica anterior — sítios de dor</text>
+        <!-- sternum -->
+        <rect x="290" y="60" width="40" height="150" rx="6" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="310" y="230" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">esterno</text>
+        <!-- clavicles -->
+        <line x1="290" y1="70" x2="200" y2="52" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <line x1="330" y1="70" x2="420" y2="52" stroke="#1c1c1a" stroke-width="6" stroke-linecap="round"/>
+        <text x="150" y="50" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">clavícula</text>
+        <!-- SC joint -->
+        <circle cx="288" cy="72" r="8" fill="#fff" stroke="#c25646" stroke-width="1.8"/>
+        <text x="270" y="96" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">art. SC</text>
+        <text x="270" y="108" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">post. = perigosa</text>
+        <!-- ribs left -->
+        <path d="M290,95 Q210,110 175,175" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <path d="M290,120 Q205,140 165,210" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <path d="M290,145 Q205,170 170,240" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <!-- ribs right -->
+        <path d="M330,95 Q410,110 445,175" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <path d="M330,120 Q415,140 455,210" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <path d="M330,145 Q415,170 450,240" fill="none" stroke="#1c1c1a" stroke-width="2.4"/>
+        <!-- costochondral junction markers -->
+        <circle cx="290" cy="95" r="5" fill="#c0872e"/>
+        <circle cx="290" cy="120" r="5" fill="#c0872e"/>
+        <circle cx="330" cy="120" r="5" fill="#c0872e"/>
+        <text x="290" y="270" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#8a5a1e">junção costocondral</text>
+        <text x="290" y="284" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#8a5a1e">costocondrite (Tietze)</text>
+        <!-- stress fracture rower (4-5 rib anterolateral, left) -->
+        <circle cx="205" cy="140" r="6" fill="none" stroke="#3b5bdb" stroke-width="2"/>
+        <text x="120" y="140" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#3b5bdb">fratura por</text>
+        <text x="120" y="153" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#3b5bdb">estresse</text>
+        <text x="120" y="167" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">4ª–5ª · remo</text>
+        <!-- first rib stress (baseball) right upper -->
+        <circle cx="360" cy="90" r="6" fill="none" stroke="#3b5bdb" stroke-width="2"/>
+        <text x="480" y="88" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#3b5bdb">1ª costela · arremesso</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Fratura por estresse da 1ª costela (arremessador) cicatriza mal; anterolateral da 4ª–5ª (remador) por tração do serrátil anterior.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">costocondrite</strong> ocorre nas articulações planas entre esterno e costelas — dor e sensibilidade à atividade localizadas na junção costocondral (também chamada síndrome de Tietze). Tratamento: AINE, fisioterapia local e mobilização; injeção de corticosteroide em casos refratários. A <strong style="font-weight:600">articulação esternoclavicular (SC)</strong> é a de menor estabilidade óssea do corpo; luxações anteriores são mais comuns, mas as <strong style="font-weight:600">posteriores são perigosas</strong> pela proximidade de estruturas vitais (subclávios, traqueia, esôfago, mediastino) — redução fechada sob anestesia geral o mais cedo possível.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">fratura por estresse de costela</strong> resulta de tração muscular excessiva: 1ª costela no arremessador de beisebol (cicatriza mal) e 4ª–5ª anterolateral no remador (serrátil anterior). Muita "distensão intercostal" é, na verdade, <strong style="font-weight:600">dor referida da coluna torácica</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lombar · visão clínica</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lombalgia: perspectiva clínica</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A lombalgia atinge até <strong style="font-weight:600">85% da população</strong> em algum momento; 90% melhoram em três meses, mas quase 50% terão pelo menos uma recorrência. Como no pescoço, muitas vezes <strong style="font-weight:600">não é possível um diagnóstico anatômico preciso</strong> — o que não impede o manejo. As técnicas de provocação mostram que <strong style="font-weight:600">disco intervertebral e articulações apofisárias</strong> são as causas mais comuns; menos de 10% dos pacientes têm diagnóstico definitivo (fratura, radiculopatia). O restante é agrupado como lombalgia <strong style="font-weight:600">"somática"</strong>.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Distinguir clinicamente disco de articulação apofisária: <strong style="font-weight:600">flexão</strong> agrava a lesão discal (dor central); <strong style="font-weight:600">extensão</strong> agrava a apofisária (dor unilateral) — mas o guia não é confiável e as duas coexistem. O achado dominante é <strong style="font-weight:600">hipomobilidade</strong> segmentar. Há forte evidência de que <strong style="font-weight:600">multífido lombar</strong> e <strong style="font-weight:600">transverso do abdome</strong> têm função prejudicada na lombalgia — base da reabilitação por estabilidade central.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 400" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="algoritmo de avaliação da lombalgia com triagem de bandeiras vermelhas">
+        <defs><marker id="al" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.5"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Lombalgia — triar as bandeiras antes de tratar como mecânica</text>
+        <!-- top box -->
+        <rect x="200" y="30" width="220" height="42" rx="6" fill="#1c1c1a"/>
+        <text x="310" y="50" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#fafaf8">Dor lombar — história + exame</text>
+        <text x="310" y="65" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c9c6bd">amplitude · hipomobilidade · neuro</text>
+        <line x1="310" y1="72" x2="310" y2="92" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#al)"/>
+        <!-- red flag decision -->
+        <polygon points="310,96 430,140 310,184 190,140" fill="#fbefec" stroke="#c25646" stroke-width="1.6"/>
+        <text x="310" y="136" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">Bandeira</text>
+        <text x="310" y="151" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">vermelha?</text>
+        <!-- yes branch -->
+        <line x1="430" y1="140" x2="500" y2="140" stroke="#c25646" stroke-width="1.6" marker-end="url(#al)"/>
+        <text x="465" y="132" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#c25646">SIM</text>
+        <rect x="500" y="108" width="110" height="64" rx="6" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="555" y="128" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#c25646">Investigar</text>
+        <text x="555" y="143" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">Rx · TC · RM</text>
+        <text x="555" y="156" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">cintilo · exames</text>
+        <text x="555" y="168" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">encaminhar</text>
+        <!-- no branch -->
+        <line x1="310" y1="184" x2="310" y2="210" stroke="#4e8a6b" stroke-width="1.6" marker-end="url(#al)"/>
+        <text x="322" y="200" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">NÃO</text>
+        <rect x="150" y="214" width="320" height="50" rx="6" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1.2"/>
+        <text x="310" y="234" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#3f7355">Lombalgia mecânica (disco/apofisária)</text>
+        <text x="310" y="252" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">investigação geralmente NÃO necessária</text>
+        <line x1="310" y1="264" x2="310" y2="286" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#al)"/>
+        <!-- treatment box -->
+        <rect x="120" y="290" width="380" height="72" rx="6" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="310" y="310" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#1c1c1a">Tratar a disfunção encontrada</text>
+        <text x="150" y="328" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">• mobilização/manipulação (segmentos hipomóveis)</text>
+        <text x="150" y="342" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">• tecidos moles · agulhamento seco · mobilização neural</text>
+        <text x="150" y="356" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">• estabilidade central + corrigir fatores predisponentes</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A investigação por imagem só se justifica com bandeira vermelha ou lombalgia que não responde ao tratamento.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar · manejo</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Na dor <strong style="font-weight:600">aguda grave</strong>: posição de conforto, repouso no leito por <strong style="font-weight:600">no máximo 48 h</strong> (mais é prejudicial), exercício na direção que não agrava.</li>
+        <li style="margin-bottom:6px">Se a flexão agrava → <strong style="font-weight:600">exercícios de extensão</strong>; interromper se surgirem sintomas periféricos. Se a extensão agrava → flexão/rotação.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">AINE</strong> só para alívio de curto prazo; sem uso prolongado. Manipulação contraindicada com espasmo muscular marcado.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lombar · disco e bandeiras</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Disco, radiculopatia e bandeiras vermelhas</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">compressão radicular aguda</strong> resulta de prolapso discal — o núcleo pulposo é extrudido por um defeito no ânulo fibroso para o canal, irritando a raiz. Ocorre tipicamente entre 20 e 50 anos, mais em homens; o <strong style="font-weight:600">disco L5–S1 é o mais prolapsado</strong>, seguido de L4–L5. Dor radicular = dor cortante em faixa estreita com formigamento, dormência e fraqueza; agravada por sentar, curvar, tossir e espirrar, aliviada ao deitar. O <strong style="font-weight:600">SLR (elevação da perna estendida)</strong> costuma estar limitado (&lt;30° nos casos graves) e o paciente pode ter uma inclinação protetora.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Tratamento agudo: repouso em posição de conforto, analgesia/AINE, exercícios de extensão precoces (cessar se aumentarem sintomas periféricos). <strong style="font-weight:600">Manipulação é contraindicada</strong> com sinais neurológicos agudos. Injeção epidural transforaminal se não houver melhora. <strong style="font-weight:600">Cirurgia</strong> se os sinais neurológicos persistem/pioram — e <strong style="font-weight:600">cirurgia de emergência se houver sintomas vesicais ou intestinais</strong>.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Menos comum</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#c25646;font-weight:500">Não pode passar</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Disco intervertebral</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Prolapso discal</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Malignidade (primária/metastática)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Articulação apofisária</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Espondilolistese · instabilidade</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Mieloma múltiplo · osteoma osteoide</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Fratura por estresse da <em>pars</em> (espondilólise)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Estenose do canal · fratura por compressão</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Infecção · osteoporose grave</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Sacroilíaca · pontos-gatilho gluteais</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Patologia do quadril · fibromialgia</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Reumatológica · GI · genitourinária</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · sintomas de alerta</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Síndrome da cauda equina</strong> — disfunção vesical ou intestinal: cirurgia de emergência.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sintomas medulares</strong> — dificuldade para andar, tropeçar em objetos.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sintomas sistêmicos</strong> — perda de peso, mal-estar; <strong style="font-weight:600">dor noturna</strong>.</li>
+        <li style="margin-bottom:0">Déficit sensitivo/motor progressivo — exame neurológico sempre que a dor ultrapassa a prega glútea.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Lombar · atleta jovem</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Espondilólise: a fratura por estresse da <em>pars</em></h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A <strong style="font-weight:600">espondilólise</strong> — fratura por estresse da <em>pars interarticularis</em> — é a lesão-chave da lombar no <strong style="font-weight:600">atleta jovem</strong>. Ocorre em esportes com episódios repetidos de <strong style="font-weight:600">hiperextensão ± rotação</strong>: ginástica, arremesso rápido no críquete, tênis, remo, dança, levantamento, saltos e arremessos. A fratura costuma ser <strong style="font-weight:600">contralateral</strong> ao lado que executa a atividade (fratura à esquerda no tenista destro). Antes considerada congênita, é hoje entendida como <strong style="font-weight:600">lesão adquirida por sobrecarga</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="pars interarticularis e a fratura por estresse da espondilolise progredindo para espondilolistese">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A pars interarticularis — o elo que fratura</text>
+        <!-- vertebra outline (Scotty dog view) -->
+        <ellipse cx="150" cy="150" rx="70" ry="90" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.4"/>
+        <text x="150" y="255" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">vértebra (oblíqua 45°)</text>
+        <!-- superior articular process = ear -->
+        <ellipse cx="150" cy="78" rx="18" ry="26" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="150" y="52" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">proc. art. sup. (orelha)</text>
+        <!-- transverse process = nose -->
+        <ellipse cx="82" cy="150" rx="26" ry="15" fill="#fff" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="60" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">focinho</text>
+        <!-- pars = neck of the dog -->
+        <rect x="138" y="118" width="24" height="26" rx="4" fill="#c25646" opacity="0.85"/>
+        <!-- fracture line -->
+        <line x1="136" y1="131" x2="164" y2="131" stroke="#1c1c1a" stroke-width="2" stroke-dasharray="3 2"/>
+        <text x="212" y="120" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#c25646">pars interarticularis</text>
+        <text x="212" y="135" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">"coleira do cão Scotty"</text>
+        <text x="212" y="150" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#2e2e2b">= fratura por estresse</text>
+        <!-- stages -->
+        <text x="350" y="185" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#1c1c1a">Estágios do defeito:</text>
+        <rect x="350" y="195" width="80" height="30" rx="4" fill="#eef4ef" stroke="#d8e6dc"/>
+        <text x="390" y="214" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#3f7355">precoce</text>
+        <rect x="440" y="195" width="80" height="30" rx="4" fill="#faf3e3" stroke="#e8dcc0"/>
+        <text x="480" y="214" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#8a5a1e">progressivo</text>
+        <rect x="530" y="195" width="80" height="30" rx="4" fill="#fbefec" stroke="#f0d9d3"/>
+        <text x="570" y="214" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9.5" fill="#c25646">terminal</text>
+        <text x="350" y="245" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">união radiográfica: quase sempre no precoce,</text>
+        <text x="350" y="257" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">~metade no progressivo, quase nenhum (esclerótico) no terminal</text>
+        <!-- listhesis note -->
+        <text x="350" y="280" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#3b5bdb">defeitos bilaterais → espondilolistese (L5 sobre S1)</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O "cão Scotty" com coleira na oblíqua 45° é o defeito da pars; SPECT + TC confirmam a fratura ativa quando o Rx é normal.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Quadro: <strong style="font-weight:600">lombalgia unilateral</strong>, às vezes com dor somática na nádega, <strong style="font-weight:600">agravada pela extensão</strong> — dor à extensão em pé sobre a perna afetada. Rx pode não mostrar a fratura recente; suspeita clínica com Rx normal pede <strong style="font-weight:600">cintilografia óssea ou, de preferência, SPECT</strong>, depois <strong style="font-weight:600">TC de gantry reverso</strong> para imagem e acompanhamento. O que determina a consolidação é o <strong style="font-weight:600">estágio e o sítio</strong>, não o tipo de tratamento — daí a importância do diagnóstico precoce. Defeito unilateral e em L4 consolidam melhor.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Tratar com <strong style="font-weight:600">repouso da atividade agressora</strong>, alongar isquiotibiais/glúteos e fortalecer abdominais e extensores dorsais assim que indolor. A <strong style="font-weight:600">espondilolistese</strong> associa-se a defeitos bilaterais (frequentemente da infância, com predisposição familiar); listeses por estresse raramente escorregam. Graus I–II tratam-se de forma conservadora; III–IV evitam esporte de alta velocidade/contato.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Glúteo · diferencial</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Dor glútea: fontes referidas e locais</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A dor glútea é, com frequência, <strong style="font-weight:600">referida da coluna lombar ou da sacroilíaca</strong> — disco, apofisária, espondilólise/listese, ou a própria SIJ. O <strong style="font-weight:600">slump test</strong> que reproduz a dor glútea e alivia com a extensão cervical indica tensão neural. A <strong style="font-weight:600">SIJ</strong> é gerador de dor bem estabelecido, mas de diagnóstico controverso: nenhum teste isolado é sensível e específico e só se confirma por bloqueio anestésico — prevalência de ~15% na lombalgia (maior em remadores de elite). Clinicamente: dor abaixo de L5, difícil subir escadas e rolar na cama, com dor sobre SIJ e ligamentos sacrotuberoso/sacroespinhoso.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 340" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa da dor glutea com fontes referidas e locais">
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa da dor glútea — referida (acima) × local (na nádega)</text>
+        <!-- pelvis schematic -->
+        <path d="M250,60 L370,60 L400,150 Q310,200 220,150 Z" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.3"/>
+        <text x="310" y="52" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">pelve / sacro (posterior)</text>
+        <!-- SIJ -->
+        <line x1="270" y1="70" x2="278" y2="140" stroke="#3b5bdb" stroke-width="3"/>
+        <line x1="350" y1="70" x2="342" y2="140" stroke="#3b5bdb" stroke-width="3"/>
+        <text x="410" y="95" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#3b5bdb">sacroilíaca (SIJ)</text>
+        <!-- ischial tuberosity -->
+        <circle cx="250" cy="175" r="8" fill="#c25646"/>
+        <circle cx="370" cy="175" r="8" fill="#c25646"/>
+        <text x="150" y="200" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#c25646">tuberosidade isquiática</text>
+        <text x="150" y="213" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">tendinopatia isquiotibial · bursa</text>
+        <!-- piriformis / greater trochanter -->
+        <path d="M280,155 Q340,175 400,165" fill="none" stroke="#c0872e" stroke-width="3"/>
+        <circle cx="410" cy="165" r="7" fill="#c0872e"/>
+        <text x="430" y="160" font-family="'DM Sans',sans-serif" font-size="10.5" fill="#8a5a1e">piriforme → gr. trocânter</text>
+        <!-- referred sources column -->
+        <rect x="30" y="55" width="90" height="60" rx="6" fill="#edf0fc" stroke="#d3dcf7"/>
+        <text x="75" y="78" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" font-weight="600" fill="#3b5bdb">Referida de</text>
+        <text x="75" y="94" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">lombar · SIJ</text>
+        <text x="75" y="106" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#2e2e2b">pontos-gatilho</text>
+        <line x1="120" y1="90" x2="215" y2="110" stroke="#3b5bdb" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <!-- trigger point sites -->
+        <circle cx="300" cy="120" r="4" fill="#4e8a6b"/>
+        <circle cx="320" cy="135" r="4" fill="#4e8a6b"/>
+        <text x="500" y="215" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">gatilhos: glúteo médio,</text>
+        <text x="500" y="227" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">piriforme, quadrado lombar</text>
+        <!-- sciatic nerve -->
+        <path d="M320,150 Q320,240 300,320" fill="none" stroke="#1c1c1a" stroke-width="2" stroke-dasharray="2 3"/>
+        <text x="245" y="300" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#1c1c1a">n. isquiático (≈10% cruza o piriforme)</text>
+        <text x="500" y="300" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">dor local × dor irradiada à coxa/perna</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Glúteo médio, piriforme e quadrado lombar são os pontos-gatilho que mais referem à nádega; o nervo isquiático explica os sintomas neurológicos.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Causas <strong style="font-weight:600">locais</strong>: a <strong style="font-weight:600">tendinopatia da origem isquiotibial</strong> (tuberosidade isquiática) é comum em velocistas — dor ao sentar e ao correr, com dor à contração resistida e ao alongamento; nos casos crônicos, aderências fibrosas podem irritar o isquiático ("síndrome dos isquiotibiais"). A <strong style="font-weight:600">bursite isquioglútea</strong> é quase indistinguível clinicamente da tendinopatia — pista: a fricção profunda não alivia. As <strong style="font-weight:600">condições do piriforme</strong> incluem o ponto-gatilho miofascial, o impacto do isquiático (má nomeada "síndrome do piriforme") e a distensão do piriforme — dor glútea profunda agravada por sentar, subir escadas e agachar; a rotação interna passiva está reduzida.</p>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Não pode passar · dor glútea</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Fratura por estresse do sacro</strong> — corredoras de fundo, associada a osteopenia por distúrbio menstrual/alimentar; confirmar por cintilografia/RM.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sacroiliíte de espondiloartropatia</strong> (ex.: espondilite anquilosante) — a dor glútea pode ser o sintoma de apresentação.</li>
+        <li style="margin-bottom:0">Rastreio sistêmico: hemograma (leucocitose → infecção) e VHS (elevada em condição inflamatória).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Síntese e roteiro de prova</h3></div>
+    </header>
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Dor de parede torácica no jovem &lt;35 anos</strong> = referida da coluna torácica até prova em contrário; examinar sempre a torácica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Tórax — não pode passar:</strong> cardíaco, pneumotórax (após trauma costal), embolia pulmonar e víscera (fígado/baço/rim).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Lombalgia mecânica:</strong> disco e apofisária dominam; imagem só com bandeira vermelha ou falta de resposta. Repouso ≤48 h.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Espondilólise = pars</strong> no jovem em hiperextensão; SPECT+TC confirmam; consolidação depende do estágio, não do tratamento.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Lombar — não pode passar:</strong> cauda equina (cirurgia de emergência), infecção, tumor, fratura.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Dor glútea:</strong> primeiro referida (lombar/SIJ); local = piriforme, tendinopatia isquiotibial, bursa isquioglútea. Descartar fratura de sacro.</span></li>
+    </ol>
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo capítulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Descendo da nádega para a frente da articulação, o <strong style="font-weight:600">BK-9</strong> aborda a <strong style="font-weight:600">dor aguda de quadril e virilha</strong> (cap. 23) — estiramentos de adutor e iliopsoas, lesões do labrum e do quadril, e o que não pode passar na região inguinal.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 20 (Coluna torácica e dor de parede torácica).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 21 (Lombalgia — com Joel Press).</li>
+      <li style="margin-bottom:8px">Brukner P, Khan K. <em>Clinical Sports Medicine.</em> 3ª ed. McGraw-Hill; cap. 22 (Dor glútea).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Ortopedia no Esporte · Resumo de Brukner &amp; Khan · Capítulo 8 — Tórax, coluna lombar e glúteo</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+</body>
+</html>

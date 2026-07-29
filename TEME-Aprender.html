@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparatório TEME 2026 · Revisão condensada</title>
+<style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--paper:#f6f6f4;--cream:#fafaf8;--card:#fff;--ink:#1c1c1a;--body:#2e2e2b;--soft:#57564e;--mono:#6e6e68;--hair:#e7e6e2;--gold:#c0872e;--green:#4e8a6b;--red:#c25646;--blue:#3b5bdb;--serif:'Satoshi','DM Sans',sans-serif;--sans:'DM Sans',sans-serif;--jb:'IBM Plex Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 26px 90px}
+.switch{display:flex;gap:0;border-bottom:2px solid var(--ink);margin-top:0;position:sticky;top:0;background:var(--paper);z-index:10;padding-top:16px}
+.switch a{font-family:var(--jb);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-2px}
+.switch a.on{color:var(--ink);border-bottom-color:var(--gold);font-weight:500}
+.switch a:hover{color:var(--ink)}
+.hero{margin:34px 0 0}
+.eyebrow{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6.5vw,64px);line-height:1.02;letter-spacing:-.02em;margin:12px 0 0;color:var(--ink)}
+.sub{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--soft);margin:14px 0 0;line-height:1.25}
+.lede{font-size:15px;line-height:1.68;color:var(--soft);margin:20px 0 0;max-width:50em}
+.callout{margin:22px 0 0;padding:16px 18px;background:#fbf3e4;border:1px solid #efe0c4;border-left:3px solid var(--gold)}
+.callout .k{font-family:var(--jb);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8a5a1e}
+.callout p{font-size:13.5px;line-height:1.6;color:var(--body);margin:6px 0 0;max-width:52em}
+.stats{display:flex;gap:26px;margin:28px 0 4px;flex-wrap:wrap}
+.stat .n{font-family:var(--serif);font-size:30px;color:var(--ink);line-height:1}
+.stat .l{font-family:var(--jb);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.sec-h{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono);margin:44px 0 4px;padding-top:16px;border-top:2px solid var(--ink)}
+.sec-lead{font-size:14px;color:var(--soft);margin:0 0 16px;line-height:1.6;max-width:48em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:11px}
+.mod{display:flex;gap:13px;background:var(--card);border:1px solid var(--hair);padding:14px 16px;text-decoration:none;color:inherit;transition:.15s;align-items:flex-start}
+.mod:hover{border-color:var(--gold);border-top:2.5px solid var(--gold)}
+.mnum{font-family:var(--serif);font-size:28px;color:rgba(120,119,110,.3);line-height:.9;flex:none;width:38px}
+.mt{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink);line-height:1.22}
+.ms{font-family:var(--serif);font-style:italic;font-size:12px;color:var(--soft);margin-top:3px;line-height:1.3}
+.mmeta{font-family:var(--jb);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+.tag{display:inline-block;font-family:var(--jb);font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;margin-top:6px}
+.tag.corr{color:var(--red);background:#fbefec;border:1px solid #f0d9d3}
+.tag.fiel{color:var(--green);background:#eef4ef;border:1px solid #d8e6dc}
+footer{margin-top:52px;padding-top:18px;border-top:2px solid var(--ink);font-family:var(--jb);font-size:9.5px;color:#9a9a93;letter-spacing:.04em;line-height:1.8}
+</style><style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.switch-toggle{display:none!important}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .switch,.gswitch{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-top:8px!important;padding-bottom:0!important}
+ .switch::-webkit-scrollbar,.gswitch::-webkit-scrollbar{display:none;height:0}
+ .switch>a,.gswitch>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important;width:auto!important;border-top:0!important;padding:10px 12px!important;margin:0!important}
+ .switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head><body>
+<div class="wrap">
+  <nav class="switch"><button class="switch-toggle" type="button" aria-label="menu" onclick="this.closest('.switch').classList.toggle('open')"><span class="bars"></span><span class="sw-label">Menu</span></button>
+    <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+    <a href="Ortopedia-Aprender.html">Ortopedia · Brukner &amp; Khan</a>
+    <a href="PHSLS-Interativo.html">PHSLS &middot; Emerg&ecirc;ncias</a>
+    <a href="PHSLS-Roteiros.html">Roteiros da Pr&aacute;tica</a>
+    <a class="on" href="TEME-Aprender.html">Preparatório TEME 2026</a>
+    <a href="TEME-Simulado.html">Simulado</a>
+    <a href="TEME-Provas.html">Provas Comentadas</a>
+  </nav>
+
+  <div class="hero">
+    <div class="eyebrow">Revisão condensada · Curso Franz (SBME) enriquecido · Prova de título 2026</div>
+    <h1>Preparatório TEME 2026</h1>
+    <p class="sub">As aulas do curso do Prof. Franz, condensadas e cruzadas com o nosso material — para revisar rápido perto da prova</p>
+    <p class="lede">Cada aula do curso preparatório virou uma <strong style="color:var(--body)">revisão densa de 2–3 páginas</strong>: tabelas, mantras e "números que caem", sem os parágrafos longos. Verificamos cada número contra McArdle, Wasserman, Ellestad e Brukner &amp; Khan — as mesmas fontes do curso completo. Onde o material do Franz diverge do que já validamos, a divergência está <strong style="color:var(--body)">marcada em destaque</strong>.</p>
+    <div class="callout">
+      <div class="k">Como usar</div>
+      <p>Esta é a camada de <strong>revisão rápida</strong>. Para o aprofundamento (fisiologia, figuras, ECG, cascata isquêmica), use as abas <strong>Cardiopulmonar</strong> e <strong>Ortopedia</strong> — cada revisão aponta o módulo correspondente do curso completo. As caixas douradas com ⚠ marcam onde o material do Franz erra ou simplifica demais.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">22</div><div class="l">Documentos</div></div>
+      <div class="stat"><div class="n">9</div><div class="l">Correções / ressalvas</div></div>
+      <div class="stat"><div class="n">73</div><div class="l">Páginas totais</div></div>
+    </div>
+  </div>
+
+  <div class="sec-h">01 · Fundamentos e fisiologia</div>
+  <p class="sec-lead">A base do exame: homeostase, vias energéticas, RED-S, avaliação física/motora e ergoespirometria.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-Aula01.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">01</div><div><div class="mt">Fundamentos clínicos e fisiológicos</div><div class="ms">Da homeostase à morte súbita</div><div class="mmeta">PDF · 5 pág ↓</div><span class="tag corr">1 correção · septo</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula02.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">02</div><div><div class="mt">Fisiologia do exercício &amp; RED-S</div><div class="ms">Vias energéticas, lactato, suplementação</div><div class="mmeta">PDF · 4 pág ↓</div><span class="tag corr">2 correções</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula03.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">03</div><div><div class="mt">Avaliação física e motora</div><div class="ms">Sistemas energéticos, FMS, potência</div><div class="mmeta">PDF · 4 pág ↓</div><span class="tag corr">2 correções</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula05.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">05</div><div><div class="mt">Ergoespirometria e adaptações CV</div><div class="ms">QR, débito cardíaco, V̇O₂máx, limiares</div><div class="mmeta">PDF · 4 pág ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  </div>
+
+  <div class="sec-h">02 · Avaliação e risco cardiovascular</div>
+  <p class="sec-lead">Da pré-participação à prescrição no coronariopata.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-Aula04.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">04</div><div><div class="mt">Avaliação pré-participação e risco CV</div><div class="ms">Contraindicações, DEA, limiar anaeróbio</div><div class="mmeta">PDF · 4 pág ↓</div><span class="tag corr">1 correção · septo</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula06.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">06</div><div><div class="mt">Doença arterial coronariana</div><div class="ms">Exercício × stent, limiar de isquemia</div><div class="mmeta">PDF · 4 pág ↓</div><span class="tag fiel">aula fiel</span></div></a>
+    <a class="mod" href="TEME-Revisao-ECGAnormal.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">ECG anormal no atleta — zona cinzenta</div><div class="ms">Quando investigar × liberar: BRE, TWI, PVC, Brugada, QTc (consenso EAPC/ESC 2025)</div><div class="mmeta">PDF · 6 pág ↓</div><span class="tag fiel">artigo · figuras</span></div></a>
+    <a class="mod" href="ECG-Atleta-Criterios.html" target="_blank" rel="noopener"><div class="mnum">📈</div><div><div class="mt">ECG do Atleta · Critérios Internacionais</div><div class="ms">Normal / Borderline / Anormal (Drezner 2017) — traçados reais + números de corte + armadilhas</div><span class="tag fiel">traçados reais</span></div></a>     <a class="mod" href="ECG-Dicionario.html" target="_blank" rel="noopener">
+      <div class="mnum">🫀</div><div><div class="mt">Dicionário de ECG — traçados</div><div class="ms">19 padrões desenhados: P-QRS-T, BRE, TWI, Brugada, QT longo, WPW, ST, Osborn, FA, TV</div><div class="mmeta">referência visual ↗</div><span class="tag fiel">traçados</span></div></a>
+  </div>
+
+  <div class="sec-h">03 · Emergências e trauma</div>
+  <p class="sec-lead">Morte súbita, emergências no esporte e concussão.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-Aula07.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">07</div><div><div class="mt">Morte súbita em atletas</div><div class="ms">Síndromes arritmogênicas, diagnóstico diferencial</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag corr">1 ressalva · %</span></div></a>
+    <a class="mod" href="TEME-Revisao-MorteSubitaBR.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Morte súbita — Posicionamento COPAMEDE/SBMEE</div><div class="ms">O documento oficial brasileiro: APP, ECG, cadeia de sobrevivência, DEA, regra dos 3 min</div><div class="mmeta">PDF · 6 pág ↓</div><span class="tag fiel">posicionamento BR</span></div></a>
+    <a class="mod" href="TEME-Revisao-Screening.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Rastreamento & plano de emergência</div><div class="ms">Screening cardíaco + EAP: história/exame vs ECG, DEA ≤3 min (Baggish 2025)</div><div class="mmeta">PDF · 6 pág ↓</div><span class="tag fiel">consenso 2025</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula08.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">08</div><div><div class="mt">Emergências e urgências no esporte</div><div class="ms">Parada, calor, rabdomiólise, hiponatremia</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag fiel">aula fiel</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula10.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">10</div><div><div class="mt">Concussão no esporte</div><div class="ms">Amsterdam 2022/2023, SCAT6, retorno em 6 passos</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag fiel">aula fiel</span></div></a>
+  </div>
+
+  <div class="sec-h">04 · Mentoria e integração — avaliação do atleta</div>
+  <p class="sec-lead">Como "estadiar" o atleta, monitorar por marcadores e evitar a queda de rendimento.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-UPS.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Under Performance Syndrome</div><div class="ms">Estresse × adaptação, RED-S, CK/lactato/VFC, recuperação</div><div class="mmeta">PDF · 6 pág ↓</div><span class="tag fiel">aula fiel</span></div></a>
+    <a class="mod" href="TEME-Revisao-Aula11.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">11</div><div><div class="mt">Bioquímica aplicada e integração</div><div class="ms">CPK/troponina/ferritina no contexto, timing, recuperação</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag fiel">tópico novo</span></div></a>
+  </div>
+
+  <div class="sec-h">05 · Professores convidados e temas complementares</div>
+  <p class="sec-lead">Tópicos que você ainda não tinha — criados a partir dos resumos do colega, no nosso padrão e cruzados com os livros.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-CardioEsporte.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Cardiologia do esporte (Dr. Nabil)</div><div class="ms">Coração de atleta, zona cinzenta, síncope</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag corr">1 nota · septo</span></div></a>
+    <a class="mod" href="TEME-Revisao-Doping.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Doping no esporte (Dr. Solera)</div><div class="ms">Código WADA, classes, TUE, responsabilidade estrita</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag fiel">tópico novo</span></div></a>
+    <a class="mod" href="TEME-Revisao-Ergogenicos.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Ergogênicos e suplementação</div><div class="ms">Creatina, cafeína, beta-alanina, hidratação, RED-S</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag corr">1 correção</span></div></a>
+    <a class="mod" href="TEME-Revisao-Semiologia.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Semiologia ortopédica (Dr. Daniel)</div><div class="ms">Testes de tornozelo, joelho, ombro e coluna</div><div class="mmeta">PDF · 3 pág ↓</div><span class="tag fiel">tópico novo</span></div></a>
+  </div>
+
+  <div class="sec-h">06 · Guia estratégico e treino</div>
+  <p class="sec-lead">O mapa do que mais cai e o banco de questões para autoteste.</p>
+  <div class="grid">
+    <a class="mod" href="TEME-Revisao-Analise.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">O que mais cai na prova (2022–2024)</div><div class="ms">Frequência dos temas, prioridades 2025, índice do material</div><div class="mmeta">PDF · 6 pág ↓</div><span class="tag fiel">estratégico</span></div></a>
+    <a class="mod" href="TEME-Revisao-PontosDeOuro.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Pontos de Ouro (o que saber de cor)</div><div class="ms">Destilado dos comentários: os fatos/números/condutas que ele manda decorar — véspera</div><div class="mmeta">PDF · 22 pág ↓</div><span class="tag corr">decoreba</span></div></a>
+    <a class="mod" href="TEME-Revisao-Perolas.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Pérolas das Provas (comentários 2022–2024)</div><div class="ms">Os 291 comentários do Prof. Franz, quase na íntegra, reunidos por tema</div><div class="mmeta">PDF ↓</div><span class="tag fiel">comentários</span></div></a>
+    <a class="mod" href="TEME-Revisao-Questoes.clareza.html" target="_blank" rel="noopener">
+      <div class="mnum">★</div><div><div class="mt">Banco de questões (70 simuladas)</div><div class="ms">Gabarito comentado, por tema — autoteste (PDF)</div><div class="mmeta">PDF · 14 pág ↓</div><span class="tag fiel">prática</span></div></a>
+    <a class="mod" href="TEME-Simulado.html">
+      <div class="mnum">▶</div><div><div class="mt">Simulado interativo</div><div class="ms">Responda, corrija a cada 10 e revise questão por questão</div><div class="mmeta">App · fazer prova ↗</div><span class="tag fiel">interativo</span></div></a>
+  </div>
+
+  <footer>
+    Preparatório TEME 2026 · Revisão condensada das aulas do Prof. Franz (SBME), enriquecida e verificada · 22 documentos · 70 questões · 291 comentários de prova (2022–2024) · Letter retrato<br>
+    Ferramenta de estudo — não substitui as aulas originais, diretrizes, protocolos institucionais nem julgamento clínico. As correções marcam divergências entre o material do curso e as fontes de referência.<br>
+    Sistema de design Paulo Guimarães · Playfair Display · Inter · JetBrains Mono
+  </footer>
+</div>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/keynav.js" defer></script>
+  <script src="/palacio.js" defer></script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch");if(!nav)return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body></html>

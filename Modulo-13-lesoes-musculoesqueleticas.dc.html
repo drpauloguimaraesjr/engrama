@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 13 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Lesões musculo-<br>esqueléticas no esporte</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Panorama: mecanismo, cicatrização e retorno ao esporte</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O lado ortopédico da Medicina do Esporte: como as lesões acontecem (trauma agudo × sobrecarga repetitiva), como o tecido cicatriza em fases, como manejar a fase aguda e como devolver o atleta ao esporte com segurança. Este módulo vai além das fontes cardiopulmonares do curso — apoia-se em <strong style="font-weight:600">diretrizes e consensos gerais de medicina esportiva</strong> (BJSM, PEACE &amp; LOVE, FIFA 11+) e nos princípios consolidados de reabilitação musculoesquelética.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">2</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Mecanismos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Agudo/traumático × sobrecarga/<em>overuse</em> — dois modos de falha do tecido.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">3</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Fases</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Inflamação, reparo e remodelamento — o relógio biológico da reabilitação.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Meta</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Retorno ao esporte (RTP) — por função, não só por calendário.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A lesão é o outro polo da especialidade — enquanto os módulos cardiopulmonares tratam da <strong style="font-weight:600">performance</strong>, aqui tratamos da <strong style="font-weight:600">integridade do aparelho locomotor</strong>. Conecta-se diretamente com a <strong style="font-weight:600">prevenção</strong> (M4: programas neuromusculares e controle de carga), com a <strong style="font-weight:600">tríade/RED-S</strong> (M9: baixa disponibilidade de energia e fratura por estresse) e desemboca no <strong style="font-weight:600">retorno ao esporte</strong> (M14). Sigla-chave: <strong style="font-weight:600">RTP</strong> = <em>return to play/sport</em>.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Classificação: aguda × sobrecarga</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Fases da cicatrização tecidual</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Manejo agudo: de RICE a PEACE &amp; LOVE</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Lesões por região corporal</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Fraturas por estresse e RED-S</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Prevenção: carga e neuromuscular</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Retorno ao esporte e roteiro de prova</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">Do mecanismo ao retorno ao esporte</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Taxonomia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Classificação: aguda × sobrecarga</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Toda lesão esportiva nasce de um desequilíbrio entre a <strong style="font-weight:600">carga aplicada</strong> e a <strong style="font-weight:600">capacidade do tecido</strong> de suportá-la. A diferença está em <em>como</em> esse desequilíbrio ocorre. Nas lesões <strong style="font-weight:600">agudas (traumáticas)</strong>, uma força única excede o limite do tecido de uma só vez: <strong style="font-weight:600">entorse ligamentar</strong>, <strong style="font-weight:600">estiramento/ruptura muscular</strong>, <strong style="font-weight:600">fratura</strong>, <strong style="font-weight:600">luxação</strong> e <strong style="font-weight:600">contusão</strong>. Nas lesões por <strong style="font-weight:600">sobrecarga (<em>overuse</em>)</strong>, microtraumas repetidos superam a capacidade de reparo antes que ele se complete: <strong style="font-weight:600">tendinopatia</strong>, <strong style="font-weight:600">fratura por estresse</strong>, <strong style="font-weight:600">apofisite</strong> (no atleta em crescimento) e a <strong style="font-weight:600">síndrome do estresse tibial medial</strong> ("canelite").</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Entorses (lesão ligamentar) e estiramentos (lesão músculo-tendínea) são graduados por gravidade em <strong style="font-weight:600">graus I, II e III</strong>: de fibras estiradas com estabilidade preservada (I), passando por ruptura parcial com alguma perda de função (II), até a <strong style="font-weight:600">ruptura completa</strong> com instabilidade ou perda de força (III).</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa das lesões esportivas divididas em agudas e por sobrecarga">
+        <defs>
+          <marker id="m1r" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#c25646" stroke-width="1.4"/></marker>
+          <marker id="m1g" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.4"/></marker>
+        </defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Dois modos de falha do tecido — carga × capacidade</text>
+        <!-- root -->
+        <rect x="238" y="30" width="144" height="42" fill="#1c1c1a"/>
+        <text x="310" y="50" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fafaf8">Lesão esportiva</text>
+        <text x="310" y="65" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">carga &gt; capacidade</text>
+        <!-- branches -->
+        <path d="M270,72 C210,92 165,96 150,110" fill="none" stroke="#c25646" stroke-width="1.6" marker-end="url(#m1r)"/>
+        <path d="M350,72 C410,92 455,96 470,110" fill="none" stroke="#3b5bdb" stroke-width="1.6" marker-end="url(#m1g)"/>
+        <!-- left head: aguda -->
+        <rect x="40" y="112" width="220" height="40" fill="#fbefec" stroke="#c25646" stroke-width="1.3"/>
+        <text x="150" y="130" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="13" font-weight="600" fill="#c25646">Aguda / traumática</text>
+        <text x="150" y="145" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#a06158">força única excede o limite</text>
+        <!-- right head: sobrecarga -->
+        <rect x="360" y="112" width="220" height="40" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="470" y="130" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="13" font-weight="600" fill="#3b5bdb">Sobrecarga / overuse</text>
+        <text x="470" y="145" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#5c728c">microtrauma repetido</text>
+        <!-- left examples -->
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <rect x="40" y="166" width="220" height="20" fill="#fff" stroke="#f0d9d3" stroke-width="1"/><text x="50" y="180">Entorse ligamentar (graus I–III)</text>
+          <rect x="40" y="190" width="220" height="20" fill="#fff" stroke="#f0d9d3" stroke-width="1"/><text x="50" y="204">Estiramento / ruptura muscular</text>
+          <rect x="40" y="214" width="220" height="20" fill="#fff" stroke="#f0d9d3" stroke-width="1"/><text x="50" y="228">Fratura</text>
+          <rect x="40" y="238" width="220" height="20" fill="#fff" stroke="#f0d9d3" stroke-width="1"/><text x="50" y="252">Luxação</text>
+          <rect x="40" y="262" width="220" height="20" fill="#fff" stroke="#f0d9d3" stroke-width="1"/><text x="50" y="276">Contusão</text>
+        </g>
+        <!-- right examples -->
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <rect x="360" y="166" width="220" height="20" fill="#fff" stroke="#d3dcf7" stroke-width="1"/><text x="370" y="180">Tendinopatia (aquileu, patelar…)</text>
+          <rect x="360" y="190" width="220" height="20" fill="#fff" stroke="#d3dcf7" stroke-width="1"/><text x="370" y="204">Fratura por estresse</text>
+          <rect x="360" y="214" width="220" height="20" fill="#fff" stroke="#d3dcf7" stroke-width="1"/><text x="370" y="228">Apofisite (atleta em crescimento)</text>
+          <rect x="360" y="238" width="220" height="20" fill="#fff" stroke="#d3dcf7" stroke-width="1"/><text x="370" y="252">Síndrome do estresse tibial medial</text>
+          <rect x="360" y="262" width="220" height="20" fill="#fff" stroke="#d3dcf7" stroke-width="1"/><text x="370" y="276">Bursite / síndromes de atrito</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O mecanismo (única força × microtrauma repetido) define a categoria — e orienta o tratamento.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Entorse</strong> é lesão de <em>ligamento</em>; <strong style="font-weight:600">estiramento</strong> é lesão de <em>músculo/tendão</em> — não confunda os termos na prova.</li>
+        <li style="margin-bottom:6px">Grau <strong style="font-weight:600">I</strong> = estiramento de fibras, sem instabilidade; grau <strong style="font-weight:600">II</strong> = ruptura parcial; grau <strong style="font-weight:600">III</strong> = ruptura completa.</li>
+        <li style="margin-bottom:0">Lesões de sobrecarga têm início <strong style="font-weight:600">insidioso</strong> e forte ligação com erros de treino (progressão rápida demais).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Biologia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fases da cicatrização tecidual</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O tecido lesionado cicatriza em três fases sobrepostas, e é esse relógio biológico que dita o ritmo da reabilitação. A fase <strong style="font-weight:600">inflamatória</strong> (0–~72 h) recruta células de defesa e limpa os detritos — dor, edema, calor e rubor são normais e úteis. A fase <strong style="font-weight:600">proliferativa / de reparo</strong> (dias a semanas) deposita colágeno tipo III e um tecido de granulação ainda frágil. A fase de <strong style="font-weight:600">remodelamento / maturação</strong> (semanas a meses) reorganiza e alinha as fibras ao longo das linhas de força, convertendo colágeno III em I e recuperando resistência.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo das tres fases de cicatrizacao tecidual">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Linha do tempo da cicatrização — três fases sobrepostas</text>
+        <!-- baseline axis -->
+        <line x1="52" y1="196" x2="600" y2="196" stroke="#e7e6e2" stroke-width="1"/>
+        <text x="326" y="234" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Tempo desde a lesão (escala logarítmica aproximada)</text>
+        <!-- time ticks -->
+        <text x="90" y="212" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">0 h</text>
+        <text x="220" y="212" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">72 h</text>
+        <text x="390" y="212" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">semanas</text>
+        <text x="560" y="212" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">meses</text>
+        <!-- phase overlapping curves (activity of each phase over time) -->
+        <!-- inflammatory: peaks early, fades -->
+        <path d="M60,190 C90,60 130,60 170,110 C210,160 250,188 300,192" fill="none" stroke="#c25646" stroke-width="2.4"/>
+        <!-- proliferative: mid -->
+        <path d="M120,192 C180,150 230,70 290,72 C350,74 400,150 450,188" fill="none" stroke="#c0872e" stroke-width="2.4"/>
+        <!-- remodeling: late, long -->
+        <path d="M300,192 C360,180 400,110 450,92 C510,72 560,74 596,80" fill="none" stroke="#4e8a6b" stroke-width="2.4"/>
+        <!-- phase bands beneath -->
+        <rect x="60" y="60" width="1" height="0" fill="none"/>
+        <!-- labels -->
+        <rect x="60" y="30" width="150" height="18" fill="#fbefec" stroke="#f0d9d3" stroke-width="1"/>
+        <text x="68" y="43" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Inflamatória · 0–72 h</text>
+        <rect x="222" y="30" width="168" height="18" fill="#faf1dc" stroke="#e7d4a4" stroke-width="1"/>
+        <text x="230" y="43" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#8a5a1e">Proliferativa · dias–semanas</text>
+        <rect x="402" y="30" width="180" height="18" fill="#eef4ef" stroke="#d8e6dc" stroke-width="1"/>
+        <text x="410" y="43" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">Remodelamento · semanas–meses</text>
+        <!-- caption of what happens -->
+        <text x="105" y="180" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">edema · limpeza</text>
+        <text x="290" y="112" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#8a5a1e">colágeno III · granulação</text>
+        <text x="520" y="110" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#4e8a6b">colágeno I · alinhamento</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">As fases se sobrepõem; a carga da reabilitação deve seguir — nunca ultrapassar — a maturidade do tecido.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A inflamação inicial é <strong style="font-weight:600">necessária</strong> — bloqueá-la agressivamente pode atrasar o reparo.</li>
+        <li style="margin-bottom:6px">O tecido novo (fase proliferativa) é <strong style="font-weight:600">frágil</strong>: carga cedo demais rompe o reparo.</li>
+        <li style="margin-bottom:0">A resistência plena só volta no <strong style="font-weight:600">remodelamento</strong>, que pode durar meses — daí RTP guiado por função, não por dias.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Manejo agudo</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">De RICE a PEACE &amp; LOVE</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O manejo agudo de lesões de partes moles evoluiu à medida que a biologia da cicatrização foi mais bem compreendida. O clássico <strong style="font-weight:600">RICE</strong> (repouso, gelo, compressão, elevação) virou <strong style="font-weight:600">POLICE</strong> — que substituiu o repouso absoluto pela <strong style="font-weight:600">carga ótima</strong> (<em>optimal loading</em>) — e, por fim, o consenso <strong style="font-weight:600">PEACE &amp; LOVE</strong> (Dubois &amp; Esculier, 2019), que abrange tanto as primeiras horas quanto os dias seguintes e destaca fatores antes ignorados, como educação e otimismo.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Letra</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Significado</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conteúdo</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#c25646;font-weight:600">P · E · A · C · E</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Primeiros dias</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">P</strong>roteção · <strong style="font-weight:600">E</strong>levação · evitar <strong style="font-weight:600">A</strong>nti-inflamatórios (e gelo em excesso) · <strong style="font-weight:600">C</strong>ompressão · <strong style="font-weight:600">E</strong>ducação.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#4e8a6b;font-weight:600">L · O · V · E</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Dias seguintes</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">L</strong>oad (carga ótima) · <strong style="font-weight:600">O</strong>timismo · <strong style="font-weight:600">V</strong>ascularização (exercício aeróbio) · <strong style="font-weight:600">E</strong>xercício.</td></tr>
+        <tr><td style="padding:7px 10px;color:#6e6e68;font-weight:600">RICE → POLICE</td><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">O que mudou</td><td style="padding:7px 10px;color:#2e2e2b">O repouso absoluto deu lugar à <strong style="font-weight:600">carga ótima</strong> precoce e progressiva.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 150" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="evolucao dos acronimos de manejo agudo RICE POLICE PEACE and LOVE">
+        <defs><marker id="m3" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A evolução do manejo agudo — repouso deu lugar a carga e educação</text>
+        <!-- RICE -->
+        <rect x="20" y="46" width="150" height="60" fill="#fafaf8" stroke="#6e6e68" stroke-width="1.2"/>
+        <text x="95" y="72" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="17" font-weight="600" fill="#6e6e68">RICE</text>
+        <text x="95" y="92" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#9a9a93">repouso · gelo</text>
+        <!-- POLICE -->
+        <rect x="235" y="46" width="150" height="60" fill="#fafaf8" stroke="#c0872e" stroke-width="1.2"/>
+        <text x="310" y="72" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="17" font-weight="600" fill="#8a5a1e">POLICE</text>
+        <text x="310" y="92" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#8a5a1e">+ carga ótima</text>
+        <!-- PEACE & LOVE -->
+        <rect x="450" y="46" width="150" height="60" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="1.2"/>
+        <text x="525" y="70" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="14" font-weight="600" fill="#fafaf8">PEACE &amp; LOVE</text>
+        <text x="525" y="90" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c9c6bd">+ educação · otimismo</text>
+        <!-- arrows -->
+        <line x1="170" y1="76" x2="233" y2="76" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m3)"/>
+        <line x1="385" y1="76" x2="448" y2="76" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m3)"/>
+        <text x="326" y="132" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10.5" font-style="italic" fill="#57564e">2019 — Dubois &amp; Esculier: cobre primeiros dias (PEACE) e a recuperação subsequente (LOVE).</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O gelo e os AINEs, antes centrais, hoje têm papel controverso — podem atenuar a inflamação útil ao reparo.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">O <strong style="font-weight:600">gelo e os AINEs</strong> têm papel <strong style="font-weight:600">controverso</strong>: por reduzirem a inflamação — que é parte necessária da cicatrização — o consenso atual recomenda <strong style="font-weight:600">evitar seu uso rotineiro/excessivo</strong> nas fases iniciais. Analgesia pontual é aceitável; supressão prolongada, não.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Topografia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Lesões por região corporal</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Certas lesões concentram-se em regiões específicas por causa da demanda mecânica do esporte. No <strong style="font-weight:600">ombro</strong>: síndrome do impacto, instabilidade e lesão do <strong style="font-weight:600">manguito rotador</strong> (esportes com movimento acima da cabeça). No <strong style="font-weight:600">joelho</strong>: lesão do <strong style="font-weight:600">LCA</strong> (ligamento cruzado anterior) — com <strong style="font-weight:600">risco marcadamente maior em mulheres</strong> —, síndrome patelofemoral e lesões de menisco. No <strong style="font-weight:600">tornozelo</strong>: a <strong style="font-weight:600">entorse em inversão</strong> é a lesão aguda mais comum do esporte. No <strong style="font-weight:600">músculo</strong>: o estiramento de <strong style="font-weight:600">isquiotibiais</strong>. E as <strong style="font-weight:600">tendinopatias</strong> aquileia e patelar, típicas de corrida e saltos.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 320" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa corporal das lesoes esportivas mais comuns por regiao">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Mapa corporal — lesões de alta prevalência por região</text>
+        <!-- simplified body silhouette centered -->
+        <g stroke="#1c1c1a" stroke-width="1.3" fill="#fafaf8">
+          <circle cx="310" cy="52" r="18"/>
+          <rect x="292" y="70" width="36" height="14" rx="4"/>
+          <path d="M285,84 L335,84 L342,170 L278,170 Z"/>
+          <!-- arms -->
+          <path d="M285,90 L258,150 L268,152 L292,96 Z"/>
+          <path d="M335,90 L362,150 L352,152 L328,96 Z"/>
+          <!-- legs -->
+          <path d="M285,170 L282,268 L296,268 L305,172 Z"/>
+          <path d="M335,170 L338,268 L324,268 L315,172 Z"/>
+          <!-- feet -->
+          <path d="M282,268 L276,284 L300,284 L296,268 Z"/>
+          <path d="M338,268 L344,284 L320,284 L324,268 Z"/>
+        </g>
+        <!-- markers -->
+        <circle cx="288" cy="92" r="4" fill="#c25646"/>
+        <circle cx="332" cy="92" r="4" fill="#c25646"/>
+        <circle cx="300" cy="180" r="4" fill="#c25646"/>
+        <circle cx="320" cy="180" r="4" fill="#c25646"/>
+        <circle cx="290" cy="230" r="4" fill="#3b5bdb"/>
+        <circle cx="330" cy="230" r="4" fill="#3b5bdb"/>
+        <circle cx="296" cy="272" r="4" fill="#3b5bdb"/>
+        <circle cx="324" cy="272" r="4" fill="#3b5bdb"/>
+        <!-- left callouts -->
+        <g font-family="'DM Sans',sans-serif" font-size="11">
+          <line x1="288" y1="92" x2="180" y2="92" stroke="#c25646" stroke-width="1"/>
+          <text x="176" y="88" text-anchor="end" font-weight="600" fill="#c25646">Ombro</text>
+          <text x="176" y="102" text-anchor="end" font-size="9" fill="#6e6e68" font-family="'IBM Plex Mono',monospace">impacto · manguito · instabilidade</text>
+          <line x1="300" y1="180" x2="180" y2="180" stroke="#c25646" stroke-width="1"/>
+          <text x="176" y="176" text-anchor="end" font-weight="600" fill="#c25646">Joelho</text>
+          <text x="176" y="190" text-anchor="end" font-size="9" fill="#6e6e68" font-family="'IBM Plex Mono',monospace">LCA (♀ risco↑) · patelofemoral · menisco</text>
+          <line x1="290" y1="230" x2="180" y2="252" stroke="#3b5bdb" stroke-width="1"/>
+          <text x="176" y="248" text-anchor="end" font-weight="600" fill="#3b5bdb">Coxa posterior</text>
+          <text x="176" y="262" text-anchor="end" font-size="9" fill="#6e6e68" font-family="'IBM Plex Mono',monospace">estiramento de isquiotibiais</text>
+        </g>
+        <!-- right callouts -->
+        <g font-family="'DM Sans',sans-serif" font-size="11">
+          <line x1="332" y1="92" x2="440" y2="120" stroke="#c25646" stroke-width="1"/>
+          <text x="446" y="116" font-weight="600" fill="#c25646">Tendinopatias</text>
+          <text x="446" y="130" font-size="9" fill="#6e6e68" font-family="'IBM Plex Mono',monospace">patelar · aquileia (corrida/salto)</text>
+          <line x1="324" y1="272" x2="440" y2="252" stroke="#3b5bdb" stroke-width="1"/>
+          <text x="446" y="248" font-weight="600" fill="#3b5bdb">Tornozelo</text>
+          <text x="446" y="262" font-size="9" fill="#6e6e68" font-family="'IBM Plex Mono',monospace">entorse em inversão — a + comum</text>
+        </g>
+        <!-- legend -->
+        <circle cx="30" cy="304" r="4" fill="#c25646"/><text x="40" y="308" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">predomínio agudo</text>
+        <circle cx="200" cy="304" r="4" fill="#3b5bdb"/><text x="210" y="308" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">agudo + sobrecarga</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A entorse de tornozelo em inversão lidera em frequência; o LCA lidera em gravidade e afastamento.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">entorse de tornozelo em inversão</strong> (ligamento talofibular anterior) é a lesão aguda <strong style="font-weight:600">mais comum</strong> do esporte. A lesão de <strong style="font-weight:600">LCA</strong> tem incidência <strong style="font-weight:600">2–8× maior em mulheres</strong> — atribuída a fatores anatômicos, hormonais e, sobretudo, <strong style="font-weight:600">neuromusculares</strong> (o alvo dos programas de prevenção).</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Osso</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Fraturas por estresse e RED-S</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A fratura por estresse é o exemplo mais claro de lesão por sobrecarga no osso: quando a carga repetitiva supera cronicamente a capacidade de <strong style="font-weight:600">remodelamento ósseo</strong>, a microlesão se acumula mais rápido do que o osso consegue reparar. Os locais de risco típicos são a <strong style="font-weight:600">tíbia</strong> e os <strong style="font-weight:600">metatarsos</strong>; o <strong style="font-weight:600">colo do fêmur</strong> é sítio de <strong style="font-weight:600">alto risco</strong> — pode evoluir para fratura completa e exige atenção imediata.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Há um elo importante com a <strong style="font-weight:600">RED-S</strong> (síndrome da deficiência relativa de energia no esporte) e a <strong style="font-weight:600">baixa disponibilidade de energia</strong>: aporte calórico insuficiente compromete a saúde óssea e multiplica o risco de fratura por estresse — conexão detalhada no <strong style="font-weight:600">M9</strong> (tríade da atleta / RED-S).</p>
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">Fratura por estresse = carga repetitiva &gt; reparo ósseo &nbsp;·&nbsp; risco ↑ com baixa disponibilidade de energia (RED-S)</div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Locais de <strong style="font-weight:600">baixo risco</strong> (tíbia diafisária, metatarsos): manejo conservador, redução de carga.</li>
+        <li style="margin-bottom:6px">Local de <strong style="font-weight:600">alto risco</strong> (<strong style="font-weight:600">colo do fêmur</strong>): baixo limiar para imagem e encaminhamento — risco de deslocamento.</li>
+        <li style="margin-bottom:0">Fratura por estresse em atleta magra/amenorreica → investigar <strong style="font-weight:600">RED-S</strong> e disponibilidade energética (M9).</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Prevenção</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Carga e treino neuromuscular</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A prevenção ataca as duas alavancas do modelo carga × capacidade. Os <strong style="font-weight:600">programas neuromusculares</strong> — como o <strong style="font-weight:600">FIFA 11+</strong> — melhoram a capacidade do tecido e o controle motor (força, equilíbrio, mecânica de aterrissagem) e reduzem comprovadamente lesões de joelho e tornozelo, com forte efeito sobre o LCA. Do lado da carga, o <strong style="font-weight:600">controle da carga de treino</strong> pela <strong style="font-weight:600">razão carga aguda:crônica</strong> (ACWR) sinaliza quando o aumento é rápido demais, além de progressão gradual e correção biomecânica.</p>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">ACWR = carga aguda (7 dias) ÷ carga crônica (~28 dias) &nbsp;·&nbsp; "sweet spot" ≈ 0,8–1,3</div>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">FIFA 11+</strong>: aquecimento estruturado com corrida, força, pliometria e equilíbrio — reduz lesões em ~30–50%.</li>
+        <li style="margin-bottom:6px">ACWR muito <strong style="font-weight:600">alto</strong> (picos de carga) eleva o risco; a solução é progredir a carga de forma <strong style="font-weight:600">gradual</strong>.</li>
+        <li style="margin-bottom:0">Base crônica <strong style="font-weight:600">robusta</strong> protege — atleta bem condicionado tolera mais carga aguda com segurança.</li>
+      </ul>
+    </aside>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Programas neuromusculares (<strong style="font-weight:600">FIFA 11+</strong>) são <strong style="font-weight:600">prevenção primária</strong> baseada em evidência, especialmente contra lesão de <strong style="font-weight:600">LCA</strong> em mulheres. O treino não deve ser "carga zero" — a <strong style="font-weight:600">carga adequada</strong> fortalece o tecido; o problema é a carga <strong style="font-weight:600">mal dosada</strong> (rápida demais).</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">RTP · Síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Retorno ao esporte e roteiro de prova</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O retorno ao esporte (<strong style="font-weight:600">RTP</strong>) moderno é guiado por <strong style="font-weight:600">critérios de função</strong> — não apenas pelo tempo decorrido. Progride-se por estágios (repouso relativo → reabilitação → retorno ao treino → competição), avançando somente quando <strong style="font-weight:600">amplitude, força, controle e testes funcionais</strong> específicos do esporte forem satisfeitos, sem dor nem apreensão. Ao longo do caminho, <strong style="font-weight:600">bandeiras vermelhas</strong> exigem interromper e reavaliar.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 180" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="continuum de retorno ao esporte em quatro estagios">
+        <defs><marker id="m7" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#4e8a6b" stroke-width="1.6"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Continuum de retorno ao esporte — avanço por critério, não por calendário</text>
+        <!-- track -->
+        <line x1="40" y1="70" x2="588" y2="70" stroke="#d8e6dc" stroke-width="6"/>
+        <!-- stages -->
+        <g font-family="'DM Sans',sans-serif">
+          <circle cx="80" cy="70" r="10" fill="#c25646"/><text x="80" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#fff">1</text>
+          <text x="80" y="102" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Repouso relativo</text>
+          <text x="80" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">proteção · controle da dor</text>
+          <circle cx="245" cy="70" r="10" fill="#c0872e"/><text x="245" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#fff">2</text>
+          <text x="245" y="102" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Reabilitação</text>
+          <text x="245" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">ADM · força · controle</text>
+          <circle cx="410" cy="70" r="10" fill="#4e8a6b"/><text x="410" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#fff">3</text>
+          <text x="410" y="102" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Retorno ao treino</text>
+          <text x="410" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">gesto esportivo · testes funcionais</text>
+          <circle cx="560" cy="70" r="10" fill="#3b5bdb"/><text x="560" y="74" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#fff">4</text>
+          <text x="560" y="102" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Competição</text>
+          <text x="560" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">performance plena</text>
+        </g>
+        <!-- criterion gates -->
+        <line x1="160" y1="52" x2="160" y2="88" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="325" y1="52" x2="325" y2="88" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#m7)"/>
+        <line x1="485" y1="52" x2="485" y2="88" stroke="#4e8a6b" stroke-width="1.4" marker-end="url(#m7)"/>
+        <text x="326" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#4e8a6b">cada seta = critério atingido (função, não tempo) · dor e apreensão barram o avanço</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Só se avança de estágio quando os critérios funcionais são cumpridos — retroceder é parte do processo.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Bandeiras vermelhas — parar e reavaliar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Dor noturna</strong> ou dor progressiva em repouso.</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Sinais neurológicos</strong> (parestesia, déficit motor, perda de reflexos).</li>
+        <li style="margin-bottom:6px"><strong style="font-weight:600">Deformidade</strong> evidente ou instabilidade grosseira.</li>
+        <li style="margin-bottom:0"><strong style="font-weight:600">Incapacidade de descarga de peso</strong> / apoio no membro.</li>
+      </ul>
+    </aside>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Aguda × sobrecarga:</strong> força única (entorse, ruptura, fratura, luxação, contusão) × microtrauma repetido (tendinopatia, fratura por estresse, apofisite, MTSS).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Cicatrização:</strong> inflamatória (0–72 h) → proliferativa (dias–semanas) → remodelamento (semanas–meses). A reabilitação segue o tecido.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Manejo agudo:</strong> RICE → POLICE → <strong style="font-weight:600">PEACE &amp; LOVE</strong>; gelo/AINE com papel controverso.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Regiões:</strong> tornozelo em inversão (+ comum); LCA (♀ risco↑, + grave); ombro, patelofemoral, menisco, isquiotibiais, tendinopatias.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Fratura por estresse:</strong> tíbia/metatarsos (baixo risco), colo do fêmur (alto risco); liga-se a RED-S (M9).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Prevenção:</strong> FIFA 11+ (neuromuscular) + controle de carga (ACWR 0,8–1,3) + progressão gradual.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">RTP:</strong> por função e critérios, não por tempo; bandeiras vermelhas = dor noturna, sinais neurológicos, deformidade, sem descarga de peso.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Estabelecido o panorama da lesão e da reabilitação, o <strong style="font-weight:600">M14</strong> fecha o curso aprofundando o <strong style="font-weight:600">retorno ao esporte</strong> — critérios objetivos, testes de prontidão, prevenção de recidiva e a decisão compartilhada de liberação do atleta.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.6;color:#6e6e68;margin:0 0 12px;font-style:italic">Este módulo trata de conteúdo ortopédico que extrapola as fontes cardiopulmonares do curso; apoia-se em diretrizes e consensos gerais de medicina esportiva.</p>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE &amp; LOVE. <em>British Journal of Sports Medicine (BJSM).</em> 2019;53(2):72-73.</li>
+      <li style="margin-bottom:8px">Bleakley C, Glasgow P, MacAuley D. PRICE needs updating, should we call the POLICE? <em>BJSM.</em> 2012;46(4):220-221.</li>
+      <li style="margin-bottom:8px">Bizzini M, Dvorak J. FIFA 11+: an effective programme to prevent football injuries in various player groups worldwide — a narrative review. <em>BJSM.</em> 2015;49(9):577-579.</li>
+      <li style="margin-bottom:8px">Gabbett TJ. The training—injury prevention paradox: should athletes be training smarter <em>and</em> harder? <em>BJSM.</em> 2016;50(5):273-280. (razão carga aguda:crônica.)</li>
+      <li style="margin-bottom:8px">Ardern CL, et al. 2016 Consensus statement on return to sport (First World Congress in Sports Physical Therapy, Bern). <em>BJSM.</em> 2016;50(14):853-864.</li>
+      <li style="margin-bottom:8px">Diretrizes e consensos gerais de medicina esportiva e princípios consolidados de reabilitação musculoesquelética (BJSM; ACSM).</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 13 — Lesões musculoesqueléticas no esporte</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

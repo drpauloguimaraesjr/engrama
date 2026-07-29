@@ -1,0 +1,272 @@
+[
+  {
+    "fonte": "TEME 2025 · Q2",
+    "area": "Populações especiais & clínica",
+    "gab": "B",
+    "inferido": true,
+    "stem": "Segundo instituições como a Organização Mundial de Saúde, a combinação de exercícios resistidos e aeróbicos é indicada para o idoso. Com relação a exercícios para essa população, analise as frases a seguir:\nI — Além deles, exercícios de equilíbrio também devem ser realizados nos idosos com risco de quedas.\nII — Exercícios aeróbicos de intensidade moderada são, de forma geral, mais seguros para idosos, quando comparados àqueles de intensidade vigorosa.\nIII — Exercícios resistidos não progressivos são mais eficientes do que exercícios de potência, quando se pretende melhorar o desempenho funcional.\nConsiderando as frases acima, assinale a alternativa CORRETA:",
+    "opts": {
+      "A": "Apenas I está correta",
+      "B": "Apenas II está correta",
+      "C": "Apenas I e II estão corretas",
+      "D": "Apenas I e III estão corretas",
+      "E": "Todas estão corretas"
+    },
+    "com": "Franz: apenas a II está correta. Na lógica da banca, a I estaria errada porque o idoso COM risco de queda precisa primeiro FORTALECER (segurança), não treinar equilíbrio diretamente; a III é errada porque potência (força × velocidade) é importante no idoso, superior ao resistido não progressivo. Ponto polêmico discutido em aula."
+  },
+  {
+    "fonte": "TEME 2025 · Q26",
+    "area": "Fisiologia do exercício",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Uma adulta saudável de 35 anos, iniciante em musculação, procura orientação para este tipo de exercício. Segundo diretrizes de instituições, como o American College of Sports Medicine (ACSM), qual das alternativas apresenta recomendações básicas mais adequadas de prescrição para condicionamento de cada um dos seus principais grupos musculares?",
+    "opts": {
+      "A": "Série de 15 a 20 repetições, a 50-60% de 1 repetição máxima (RM), pelo menos 2 dias por semana",
+      "B": "Série de 8 a 12 repetições, a 60-70% de 1 repetição máxima (RM), pelo menos 2 dias por semana",
+      "C": "Série de 4 a 8 repetições, a 80-90% de 1 repetição máxima (RM), pelo menos 1 dia por semana",
+      "D": "Série com repetições até a falha, a 30% de 1 repetição máxima (RM), pelo menos 3 dias por semana",
+      "E": "Série de 6 a 8 repetições, a 50-60% de 1 repetição máxima (RM), pelo menos 3 dias por semana"
+    },
+    "com": "Franz: gabarito B. Para iniciante, 8-12 repetições a 60-70% de 1RM, 2x/semana, é o estímulo adequado. 15-20 repetições = resistência muscular; 4-8 a 80-90% = força/hipertrofia máxima (avançado)."
+  },
+  {
+    "fonte": "TEME 2025 · Q28",
+    "area": "Populações especiais & clínica",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Mulher pós-menopausa com osteoporose sem fraturas. Das alternativas a seguir, qual apresenta o tipo de exercício mais eficaz e indicado para o seu quadro ósseo?",
+    "opts": {
+      "A": "Hidroginástica",
+      "B": "Pedalar em bicicleta ergométrica",
+      "C": "Caminhada leve",
+      "D": "Treino de força",
+      "E": "Pilates"
+    },
+    "com": "Franz: gabarito D (treino de força/contra-resistência). O metabolismo ósseo precisa de carga (weight-bearing) e do efeito piezoelétrico, que estimula o osteoblasto. Hidroginástica e bicicleta não têm impacto/carga gravitacional."
+  },
+  {
+    "fonte": "TEME 2025 · Q76",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "E",
+    "inferido": false,
+    "stem": "São causas principais de morte súbita em atletas com menos de 35 anos:",
+    "opts": {
+      "A": "Doença coronariana aterosclerótica",
+      "B": "Cardiomiopatia hipertrófica",
+      "C": "Origem anômala de coronárias",
+      "D": "As alternativas a e b estão corretas",
+      "E": "As alternativas b e c estão corretas"
+    },
+    "com": "Franz: gabarito E (b e c). O plural \"principais\" abre o leque: cardiomiopatia hipertrófica + origem anômala de coronárias. A doença coronariana aterosclerótica é causa em >35 anos. Pegadinha singular × plural: se fosse \"a PRINCIPAL causa\", seria só cardiomiopatia hipertrófica."
+  },
+  {
+    "fonte": "TEME 2025 · Q78",
+    "area": "Emergências & trauma",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Um atleta termina uma prova de maratona em 5 horas e trinta minutos. A temperatura ambiente era de 18°C e a umidade relativa não estava elevada. O atleta tinha se pesado antes da prova e foi possível fazer a pesagem após a prova também. Peso antes da prova 78 kg e após a prova 80,5 kg. Após cruzar a linha de chegada começa a passar mal e procura por atendimento médico. À avaliação inicial, este atleta apresenta-se confuso, com temperatura central (retal) de 38,5°C. Baseado nestes dados, qual seria sua primeira hipótese diagnóstica neste caso?",
+    "opts": {
+      "A": "Hipoglicemia",
+      "B": "Hipertermia",
+      "C": "Hipotermia",
+      "D": "Hiponatremia",
+      "E": "Hipernatremia"
+    },
+    "com": "Franz: gabarito D (hiponatremia dilucional). O ganho de peso durante a maratona indica hiper-hidratação → hiponatremia dilucional → edema cerebral/confusão. WBGT baixo (18°C, umidade baixa) e temperatura retal de apenas 38,5°C excluem heat stroke. Conduta na hiponatremia grave: salina hipertônica com cautela e correção lenta (risco de mielinólise pontina) — terapia intensiva."
+  },
+  {
+    "fonte": "TEME 2025 · Q80",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Em qual das condições a seguir, a prática de esportes competitivos é sempre contraindicada?",
+    "opts": {
+      "A": "Miocardiopatia hipertrófica",
+      "B": "Fibrilação atrial",
+      "C": "Ponte miocárdica",
+      "D": "Cardiopatia arritmogênica",
+      "E": "Todas as alternativas acima"
+    },
+    "com": "Franz: gabarito D. A contraindicação absoluta ao esporte competitivo é a patologia que favorece arritmia maligna (cardiomiopatia/cardiopatia arritmogênica). As demais devem ser individualizadas. Trata-se de esporte competitivo, não de atividade de wellness."
+  },
+  {
+    "fonte": "TEME 2025 · Q84",
+    "area": "Populações especiais & clínica",
+    "gab": "B",
+    "inferido": false,
+    "stem": "Em relação ao número de passos diários e mortalidade cardiovascular podemos afirmar que:",
+    "opts": {
+      "A": "O mínimo de passos necessário para redução de risco cardiovascular é 10.000/dia",
+      "B": "Há uma clara relação dose-efeito",
+      "C": "É necessário que a intensidade seja vigorosa para que os benefícios sejam evidenciados",
+      "D": "Passos realizados no período matinal são mais eficientes",
+      "E": "As alternativas b) e c) estão corretas"
+    },
+    "com": "Franz: gabarito B. Há clara relação dose-resposta (quanto mais, melhor) e o sedentário que começa a andar já reduz o risco. 10.000 passos é meta ideal, não o mínimo; não precisa ser vigoroso (C errada, por isso E também errada) nem matinal."
+  },
+  {
+    "fonte": "TEME 2025 · Q87",
+    "area": "Morte súbita & ECG do atleta",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Em relação às causas de morte súbita em atletas jovens, levantamentos de necrópsias mostraram uma elevada ocorrência de necrópsias sem alterações estruturais identificadas. Isto sugere quais etiologias que possam possivelmente estar relacionadas a estes casos?",
+    "opts": {
+      "A": "Canalopatias",
+      "B": "Síndrome de Marfan",
+      "C": "Síndrome de Brugada",
+      "D": "a) e c) estão corretas",
+      "E": "a) e b) estão corretas"
+    },
+    "com": "Franz: gabarito D (canalopatias + síndrome de Brugada). Coração estruturalmente normal na necrópsia aponta para causas elétricas: canalopatias (QT longo) e Brugada. A síndrome de Marfan altera a estrutura vascular (camada média, aneurismas), portanto não corresponde a coração normal."
+  },
+  {
+    "fonte": "TEME 2025 · Q91",
+    "area": "Populações especiais & clínica",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Em que estágios de uma neoplasia os exercícios físicos podem ser benéficos?",
+    "opts": {
+      "A": "Na prevenção primária, antes de se instalar o quadro",
+      "B": "Durante o tratamento",
+      "C": "Na reabilitação pós-tratamento",
+      "D": "Todas as anteriores estão corretas",
+      "E": "Nenhuma das anteriores está correta"
+    },
+    "com": "Franz: gabarito D (todas). O exercício é benéfico na prevenção primária (evidência sólida para mama e cólon), durante o tratamento (ameniza efeitos colaterais da quimioterapia) e na reabilitação pós-tratamento."
+  },
+  {
+    "fonte": "TEME 2025 · Q94",
+    "area": "Populações especiais & clínica",
+    "gab": "D",
+    "inferido": false,
+    "stem": "Segundo a OMS, qual é o mínimo necessário de atividade física recomendado para crianças e adolescentes?",
+    "opts": {
+      "A": "150 a 300 minutos semanais de atividades aeróbicas de moderada intensidade",
+      "B": "75 minutos diários de musculação",
+      "C": "10.000 passos diários",
+      "D": "Uma hora diária de atividades físicas",
+      "E": "Nenhuma das anteriores"
+    },
+    "com": "Franz: gabarito D. Crianças e adolescentes = 60 minutos por dia de atividade física, com atividade vigorosa pelo menos 3x/semana e musculação como parte desses 60 minutos, ≥3x/semana. A faixa de 150 a 300 minutos semanais é recomendação para adultos."
+  },
+  {
+    "fonte": "TEME 2025 · Q95",
+    "area": "Populações especiais & clínica",
+    "gab": "E",
+    "inferido": false,
+    "stem": "Qual destas modalidades é proibida de ser realizada por crianças e adolescentes?",
+    "opts": {
+      "A": "Musculação",
+      "B": "Natação",
+      "C": "Futebol",
+      "D": "Curling",
+      "E": "Nenhuma das anteriores"
+    },
+    "com": "Franz: gabarito E (nenhuma). A musculação faz parte da recomendação para crianças e adolescentes (≥3x/semana, dentro dos 60 minutos diários), desde que bem orientada. Nenhuma das modalidades é proibida."
+  },
+  {
+    "fonte": "TEME 2025 · Q99",
+    "area": "Populações especiais & clínica",
+    "gab": "A",
+    "inferido": true,
+    "stem": "Na prescrição de exercícios físicos para indivíduo adulto, abaixo de 65 anos, instituições como o American College of Sports Medicine (ACSM) preconizam, como recomendações básicas:",
+    "opts": {
+      "A": "Para treinamento aeróbio com intensidade moderada, faixa de 150 a 300 minutos por semana",
+      "B": "Faixa de 150 a 300 minutos por semana, de atividade moderada, podendo ser de treinamento aeróbio e/ou de força muscular",
+      "C": "Para treinamento aeróbio com intensidade vigorosa, pelo menos 20 minutos por sessão e 3 vezes por semana, ou seja, mínimo de 60 minutos por semana",
+      "D": "Não são recomendadas combinações durante a semana, de sessões moderadas e vigorosas",
+      "E": "Todas as alternativas anteriores são erradas"
+    },
+    "com": "Franz (prescrição para adulto): aeróbio de intensidade moderada de 150 (a 300) minutos por semana, ou 75 minutos de alta intensidade, somados a treino de força 2x/semana. A alternativa que traduz isso é a A. Franz não cravou a letra desta questão numerada; gabarito inferido do comentário sobre prescrição."
+  },
+  {
+    "fonte": "TEME 2025 · Q100",
+    "area": "Populações especiais & clínica",
+    "gab": "B",
+    "inferido": true,
+    "stem": "Na prescrição de Treinamento Resistido (TR) e de Flexibilidade (TF) para adultos, abaixo de 65 anos, as recomendações básicas feitas por entidades, tais como o ACSM, são as abaixo citadas, EXCETO:",
+    "opts": {
+      "A": "No TR, 8 a 10 exercícios envolvendo os principais grupos musculares",
+      "B": "No TR, séries de 5 a 8 repetições de cada exercício",
+      "C": "No TR, frequência de 2 vezes/semana",
+      "D": "No TF, 2 a 4 repetições de cada exercício para os principais grupos músculo-tendinosos",
+      "E": "No TF, frequência de 2 vezes/semana"
+    },
+    "com": "Franz: a recomendação de força é de 8 a 12 repetições por exercício (não \"5 a 8\"), 8 a 10 exercícios dos principais grupos musculares, 2x/semana; flexibilidade com 2 a 4 repetições, 2x/semana. Logo a alternativa incorreta (EXCETO) é a B. Gabarito inferido do comentário sobre prescrição (Franz não numerou a questão)."
+  },
+  {
+    "fonte": "TEME 2024 · Q7",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": false,
+    "stem": "Maria, uma senhora de 70 anos, recentemente aposentada, sem comorbidades, decidiu melhorar sua saúde e qualidade de vida através da prática regular de exercícios físicos. Ela procura orientação sobre como implementar um programa de exercícios seguro e eficaz, que atenda às suas necessidades. Com base em diretrizes de prescrição, como do ACSM, qual das seguintes opções de programa de exercícios seria mais recomendada?",
+    "opts": {
+      "A": "Focar exclusivamente em exercícios aeróbios de alta intensidade.",
+      "B": "Treinamento de força intensivo todos os dias.",
+      "C": "Combinação de atividades aeróbias (150 min/sem), treinamento de força, flexibilidade e equilíbrio.",
+      "D": "Somente ioga e Pilates, sem aeróbios ou força.",
+      "E": "Caminhadas e alongamentos sem plano estruturado."
+    },
+    "com": "Franz: gabarito C. Para a idosa, o programa deve ser multicomponente: aeróbio (150 min/sem) + força + flexibilidade + equilíbrio. Programa completo e seguro conforme o ACSM."
+  },
+  {
+    "fonte": "TEME 2024 · Q51",
+    "area": "Populações especiais & clínica",
+    "gab": "E",
+    "inferido": false,
+    "stem": "Analise as frases abaixo sobre os diferentes papéis do exercício físico e assinale a alternativa correta:\nI. Visando emagrecimento, exercícios de baixa intensidade são mais eficientes do que os de alta intensidade.\nII. Na menopausa, o exercício físico é eficaz para anular a perda óssea por deficiência estrogênica.\nIII. A hidroginástica é um dos principais tipos de exercício físico utilizados na prevenção e, em especial, no tratamento da osteoporose.",
+    "opts": {
+      "A": "Todas as frases estão corretas",
+      "B": "Todas as frases estão incorretas",
+      "C": "Apenas I e II estão corretas",
+      "D": "Apenas II e III estão corretas",
+      "E": "Apenas I e III estão corretas"
+    },
+    "com": "Franz: gabarito E — atenção, a leitura correta é que TODAS as três frases estão incorretas (o Franz enfatiza \"nenhuma correta\"). No emagrecimento, a alta intensidade gasta mais calorias; na menopausa o exercício não neutraliza/anula a perda óssea estrogênica; a hidroginástica não tem carga gravitacional, não sendo o principal recurso para osteoporose. Cuidado: a IA costuma errar respondendo \"I e II corretas\"."
+  },
+  {
+    "fonte": "TEME 2024 · Neoplasias malignas",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": false,
+    "stem": "Sobre a relação, cada vez mais estudada, entre prática regular de atividade física e neoplasias malignas, são verdadeiras as frases, EXCETO:",
+    "opts": {
+      "A": "Observa-se que o sedentarismo é considerado fator de risco para incidência de diversos cânceres",
+      "B": "A prescrição de exercícios físicos para pessoas em tratamento de câncer segue os mesmos princípios da prescrição em pessoas saudáveis, devendo-se levar em conta sua condição física e clínica atual para a determinação adequada da frequência, intensidade, duração e tipo do exercício a ser ministrado",
+      "C": "Há evidências muito sólidas do efeito do exercício na prevenção das neoplasias malignas hematológicas, de próstata e de ovário",
+      "D": "Há a constatação de que a obesidade é fator de risco para diferentes neoplasias malignas",
+      "E": "Em pacientes submetidos a tratamento com quimioterapia, a prática de atividade física pode levar a melhores escores de qualidade de vida"
+    },
+    "com": "Franz: gabarito C (a EXCETO/falsa). Não há evidência sólida do efeito preventivo do exercício em neoplasias hematológicas, de próstata e de ovário. A evidência realmente sólida é para câncer de mama e de cólon."
+  },
+  {
+    "fonte": "TEME 2023 · Q39",
+    "area": "Populações especiais & clínica",
+    "gab": "A",
+    "inferido": false,
+    "stem": "As diretrizes atuais recomendam o exercício físico como parte do tratamento de pacientes com Diabetes tipo 2 e pré-diabetes. Quais são os efeitos da atividade física regular nessa população?",
+    "opts": {
+      "A": "Redução do risco cardiovascular, aumento da sensibilidade à insulina e controle glicêmico.",
+      "B": "Exclusivamente aumento de força e melhora da composição corporal.",
+      "C": "Aumento do colesterol LDL, com controle glicêmico apenas em longo prazo.",
+      "D": "Redução do colesterol HDL e aumento da produção de insulina.",
+      "E": "Nenhuma das alternativas está correta."
+    },
+    "com": "Franz: gabarito A. O exercício reduz o risco cardiovascular, aumenta a sensibilidade à insulina e melhora o controle glicêmico, muitas vezes sem alteração considerável da composição corporal. Não aumenta o LDL nem reduz o HDL."
+  },
+  {
+    "fonte": "TEME 2023 · Q40",
+    "area": "Populações especiais & clínica",
+    "gab": "C",
+    "inferido": false,
+    "stem": "Sobre os efeitos do exercício físico na síndrome metabólica, assinale a alternativa correta:",
+    "opts": {
+      "A": "Exercício físico reduz unicamente a pressão arterial.",
+      "B": "Apenas o treinamento aeróbico reduz os fatores de risco da síndrome metabólica.",
+      "C": "O exercício físico promove a melhora da sensibilidade à insulina, redução da gordura visceral e melhora dos marcadores inflamatórios.",
+      "D": "Exercício físico agrava o controle glicêmico por aumentar o consumo de glicose.",
+      "E": "Não há impacto da atividade física na síndrome metabólica."
+    },
+    "com": "Franz: gabarito C. O melhor exercício é o que é feito; melhora a sensibilidade insulínica, reduz a gordura visceral, melhora os marcadores inflamatórios e o perfil lipídico (sobretudo baixa os triglicerídeos). Critérios NCEP-ATP III: circunferência abdominal aumentada, HDL <40 (homens)/<50 (mulheres), triglicerídeos ≥150, PA ≥130/85; ≥3 = síndrome."
+  }
+]

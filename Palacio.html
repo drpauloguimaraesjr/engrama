@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Palácio da Memória · Mapa completo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--paper:#f6f6f4;--cream:#fafaf8;--card:#fff;--ink:#1c1c1a;--body:#2e2e2b;--soft:#57564e;--mono:#6e6e68;--hair:#e7e6e2;--gold:#c0872e;--green:#4e8a6b;--red:#c25646;--blue:#3b5bdb;--serif:'Playfair Display',serif;--sans:'Inter',sans-serif;--jb:'JetBrains Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans)}
+a{color:var(--gold)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px 140px}
+.topnav{display:flex;gap:0;flex-wrap:wrap;border-bottom:2px solid var(--ink);margin:0 0 20px;position:sticky;top:0;background:var(--paper);z-index:40;padding-top:14px}
+.topnav a{font-family:var(--jb);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 14px;border-bottom:2px solid transparent;margin-bottom:-2px}
+.topnav a:hover{color:var(--ink)}.topnav a.here{color:var(--ink);border-bottom-color:var(--gold)}
+.eyebrow{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono);margin-top:6px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,5vw,50px);line-height:1.04;letter-spacing:-.01em;margin:12px 0 0;color:var(--ink)}
+.sub{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--soft);margin:10px 0 0}
+/* barra de ferramentas */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0 6px;position:sticky;top:50px;background:var(--paper);z-index:30;padding:8px 0;border-bottom:1px solid var(--hair)}
+.tools input[type=search]{flex:1;min-width:220px;font-family:var(--sans);font-size:14px;padding:10px 14px;border:1px solid var(--hair);border-radius:8px;background:#fff}
+.tools input[type=search]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 2px rgba(192,135,46,.14)}
+.chk{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--soft);cursor:pointer;user-select:none;white-space:nowrap}
+.chk input{accent-color:var(--gold);width:16px;height:16px}
+.count{font-family:var(--jb);font-size:11px;color:var(--mono);white-space:nowrap}
+.count b{color:var(--gold)}
+.btn{font-family:var(--sans);font-size:13px;font-weight:600;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:8px;padding:9px 16px;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#000}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.ghost:hover{background:var(--cream)}
+/* ala */
+.ala{margin:30px 0 0}
+.ala-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:10px 0 12px;border-bottom:2px solid var(--ala,#c0872e)}
+.ala-h .an{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--ink)}
+.ala-h .af{font-family:var(--jb);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--ala,#c0872e);padding:3px 9px;border-radius:99px}
+.ala-h .ag{font-size:12.5px;color:var(--soft);margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:10px;margin:14px 0 0}
+.andar-lab{grid-column:1/-1;font-family:var(--jb);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mono);margin:8px 0 0}
+/* cômodo card */
+.cc{position:relative;background:var(--card);border:1px solid var(--hair);border-left:3px solid var(--ala,#c0872e);border-radius:8px;padding:13px 14px;cursor:pointer;transition:.14s;min-height:112px;display:flex;flex-direction:column}
+.cc:hover{border-color:var(--ala,#c0872e);transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.07)}
+.cc .ord{position:absolute;top:9px;right:11px;font-family:var(--serif);font-size:19px;color:rgba(120,119,110,.28);line-height:1}
+.cc .ic{font-size:22px;line-height:1}
+.cc .nm{font-weight:700;font-size:15px;color:var(--ink);margin:5px 0 1px;line-height:1.15;padding-right:24px}
+.cc .mo{font-size:11.5px;color:var(--soft);line-height:1.25}
+.cc .mn{font-family:var(--jb);font-size:10.5px;color:var(--mono);margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc .tag{margin-top:auto;display:inline-flex;align-items:center;gap:5px;font-family:var(--jb);font-size:10px;padding-top:9px}
+.cc .tag.has{color:var(--ala,#c0872e);font-weight:600}
+.cc .tag.no{color:#b9b6ad}
+.cc.dim{opacity:.34}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(20,20,18,.4);opacity:0;pointer-events:none;transition:.2s;z-index:60}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:50%;left:50%;width:min(560px,94vw);max-height:88vh;background:var(--paper);z-index:70;
+  transform:translate(-50%,-50%) scale(.96);opacity:0;pointer-events:none;transition:transform .2s cubic-bezier(.4,0,.2,1),opacity .2s;
+  box-shadow:0 24px 70px rgba(0,0,0,.32);display:flex;flex-direction:column;border-radius:14px;overflow:hidden}
+.drawer.on{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.dr-top{border-radius:14px 14px 0 0}
+.dr-top{padding:18px 22px;color:#fff;background:var(--ala,#c0872e)}
+.dr-top .dt-trilha{font-family:var(--jb);font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.dr-top .dt-nome{font-family:var(--serif);font-weight:600;font-size:27px;margin:6px 0 0;display:flex;align-items:center;gap:10px}
+.dr-top .dt-mod{font-size:13px;opacity:.92;margin-top:4px}
+.dr-x{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.2);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:17px;cursor:pointer;line-height:1}
+.dr-x:hover{background:rgba(255,255,255,.34)}
+.dr-body{padding:20px 22px;overflow-y:auto;flex:1}
+.dr-img{font-style:italic;font-family:var(--serif);font-size:16px;color:var(--soft);line-height:1.4;margin:0 0 16px}
+.dr-mn{background:var(--ink);color:#fff;border-radius:8px;padding:12px 14px;margin:0 0 20px}
+.dr-mn .k{font-family:var(--jb);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#f2d69a;display:block;margin-bottom:5px}
+.dr-mn .v{font-size:13.5px;line-height:1.5}
+.dr-sec{font-family:var(--jb);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mono);margin:0 0 10px;padding-top:14px;border-top:1px solid var(--hair)}
+.hist{border:1px solid var(--hair);border-left:3px solid var(--ala,#c0872e);border-radius:6px;padding:11px 13px;margin:0 0 9px;background:#fff}
+.hist .lug{font-family:var(--jb);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ala,#c0872e);margin-bottom:4px}
+.hist .tx{font-size:14px;line-height:1.5;color:var(--body);white-space:pre-wrap}
+.hist.prov{border-left-style:dashed;background:#fffdf6}
+.hist.prov .tx{color:#9a8f78;font-style:italic}
+.vazio{font-size:13px;color:var(--soft);line-height:1.5;background:var(--cream);border:1px dashed var(--hair);border-radius:6px;padding:12px 13px}
+.dr-go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;font-weight:600;text-decoration:none;color:#fff;background:var(--ala,#c0872e);padding:11px 18px;border-radius:8px}
+/* walk bar */
+.walk{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:none;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:99px;padding:8px 10px;box-shadow:0 8px 26px rgba(0,0,0,.28)}
+.walk.on{display:flex}
+.walk button{background:#333;border:none;color:#fff;width:38px;height:38px;border-radius:50%;font-size:17px;cursor:pointer}
+.walk button:hover{background:#4a4a44}
+.walk .wl{font-size:13px;min-width:150px;text-align:center;line-height:1.2}
+.walk .wl b{font-family:var(--jb);font-size:11px;color:#f2d69a;display:block}
+.walk .wx{background:none;width:auto;height:auto;font-size:12px;color:#bdbcb4;padding:0 6px}
+@media print{.tools,.walk,.topnav,.drawer,.scrim{display:none!important}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+</style><style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .topnav{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;align-items:stretch}
+ .topnav::-webkit-scrollbar{display:none;height:0}
+ .topnav>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important}
+ .topnav>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head><body>
+<div class="wrap">
+<nav class="topnav">
+  <a href="index.html">Central</a>
+  <a href="Cerebro.html">&#129504; C&eacute;rebro</a>
+  <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+  <a href="Ortopedia-Aprender.html">Ortopedia</a>
+  <a href="PHSLS-Interativo.html">PHSLS</a>
+  <a href="PHSLS-Roteiros.html">Roteiros</a>
+  <a href="TEME-Aprender.html">Preparatório TEME</a>
+  <a href="Palacio.html" class="here">Palácio</a>
+  <a href="Arquivos.html">Arquivos</a>
+</nav>
+
+<div class="eyebrow">Mapa completo · método de loci · 5 alas · 59 cômodos</div>
+<h1>O Palácio da Memória</h1>
+<p class="sub">Percorra o palácio inteiro. Cada cômodo mostra a regra da banca e as histórias que <em>você</em> escreveu nos campos da imaginação.</p>
+
+<div class="tools">
+  <input type="search" id="busca" placeholder="Buscar cômodo, regra ou sua história…" autocomplete="off">
+  <label class="chk"><input type="checkbox" id="soMinhas"> só com a minha história</label>
+  <span class="count" id="cnt">…</span>
+  <button class="btn" id="walkBtn">▶ Percorrer 1→59</button>
+</div>
+
+<div id="mapa"></div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<div class="walk" id="walk">
+  <button id="wPrev" title="Anterior">‹</button>
+  <div class="wl" id="wLab"><b>—</b><span>—</span></div>
+  <button id="wNext" title="Próximo">›</button>
+  <button class="wx" id="wStop" title="Sair do percurso">sair</button>
+</div>
+
+<script>
+(function(){
+  var MAPA=null, IDX={}, LUG=[], LISTA=[];
+  var elMapa=document.getElementById("mapa");
+
+  function numDoRef(ref){ var m=/^(?:M|BK|PHSLS-)0*(\d+)$/.exec(ref); return m?parseInt(m[1],10):null; }
+  function esc(s){ return (s||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function lugarNome(i){ if(!LUG.length) return ""; var l=LUG[i%LUG.length]; var v=Math.floor(i/LUG.length)+1;
+    return l.nome + (l.gancho?" ("+l.gancho+")":"") + (v>1?" · "+v+"ª volta":""); }
+
+  // ——— lê as histórias que o usuário escreveu (mesmas chaves do palacio.js) ———
+  function historias(ala, c){
+    var out=[], guia=(ala.guia||"").toLowerCase(), num=numDoRef(c.ref);
+    try{
+      if(ala.id==="motor"||ala.id==="corpo"){
+        var pref="pal-lig::"+guia+"::"+num+"::";
+        for(var k in localStorage){ if(k.indexOf(pref)===0){
+          var i=parseInt(k.slice(pref.length),10); var t=localStorage.getItem(k);
+          if(t&&t.trim()) out.push({idx:i, lug:lugarNome(i), tx:t});
+        }}
+        out.sort(function(a,b){return a.idx-b.idx;});
+      } else if(ala.id==="patio"){
+        var k2="pal-ligmod::"+guia+"::"+(num-1); var t2=localStorage.getItem(k2);
+        if(t2&&t2.trim()) out.push({lug:"", tx:t2});
+      } else if(ala.id==="biblioteca"){
+        var k3="pal-ligpag::"+(c.pagina||"").toLowerCase(); var t3=localStorage.getItem(k3);
+        if(t3&&t3.trim()) out.push({lug:"", tx:t3});
+      }
+    }catch(e){}
+    return out;
+  }
+  function irComodo(ala, c){
+    if(c.pagina) return c.pagina;
+    var n=numDoRef(c.ref);
+    return (ala.guia||"") + (n?"#p-"+n:"");
+  }
+
+  function comodosDe(ala){
+    if(ala.comodos) return ala.comodos.map(function(c){return {c:c,andar:null};});
+    var r=[]; (ala.andares||[]).forEach(function(an){ (an.comodos||[]).forEach(function(c){ r.push({c:c,andar:an.nome||an.andar||""}); }); });
+    return r;
+  }
+
+  function render(){
+    LISTA=[]; var html="";
+    MAPA.alas.forEach(function(ala){
+      var cor=ala.cor||"#c0872e";
+      html+='<section class="ala" style="--ala:'+cor+'">';
+      html+='<div class="ala-h"><span class="an">'+esc(ala.nome)+'</span>'+
+            '<span class="af">'+esc(ala.frente||ala.id)+'</span>'+
+            (ala.guia?'<a class="ag" href="'+ala.guia+'">abrir o guia →</a>':'')+'</div>';
+      html+='<div class="grid">';
+      var lastAndar=null;
+      comodosDe(ala).forEach(function(o){
+        var c=o.c;
+        if(o.andar && o.andar!==lastAndar){ html+='<div class="andar-lab">'+esc(o.andar)+'</div>'; lastAndar=o.andar; }
+        var hs=historias(ala,c);
+        var rec={ala:ala,c:c,andar:o.andar,cor:cor,hs:hs,ordem:c.ordem};
+        LISTA.push(rec);
+        var tag = hs.length ? '<span class="tag has">✍️ '+hs.length+' hist'+(hs.length>1?"órias":"ória")+'</span>'
+                            : '<span class="tag no">○ sem história</span>';
+        html+='<div class="cc" data-ord="'+c.ordem+'" style="--ala:'+cor+'">'+
+              '<span class="ord">'+c.ordem+'</span>'+
+              '<span class="ic">'+(c.icone||"")+'</span>'+
+              '<div class="nm">'+esc(c.comodo)+'</div>'+
+              '<div class="mo">'+esc(c.modulo||"")+'</div>'+
+              (c.mnemonica?'<div class="mn">'+esc(c.mnemonica)+'</div>':'')+
+              tag+'</div>';
+      });
+      html+='</div></section>';
+    });
+    elMapa.innerHTML=html;
+    elMapa.querySelectorAll(".cc").forEach(function(el){
+      el.onclick=function(){ abre(parseInt(el.getAttribute("data-ord"),10)); };
+    });
+    atualizaContador();
+  }
+
+  function atualizaContador(){
+    var comHist=LISTA.filter(function(r){return r.hs.length;}).length;
+    var totalHist=LISTA.reduce(function(a,r){return a+r.hs.length;},0);
+    document.getElementById("cnt").innerHTML='<b>'+comHist+'</b>/'+LISTA.length+' cômodos · <b>'+totalHist+'</b> histórias suas';
+  }
+
+  // ——— drawer ———
+  var drawer=document.getElementById("drawer"), scrim=document.getElementById("scrim");
+  function recPorOrdem(ord){ return LISTA.filter(function(r){return r.ordem===ord;})[0]; }
+  function abre(ord){
+    var r=recPorOrdem(ord); if(!r) return;
+    var c=r.c, hs=r.hs;
+    var histHtml="";
+    if(hs.length){
+      hs.forEach(function(h){
+        histHtml+='<div class="hist"><div class="lug">'+(h.lug?esc(h.lug):"sua ligação")+'</div><div class="tx">'+esc(h.tx)+'</div></div>';
+      });
+    } else if(c.historia){
+      histHtml='<div class="hist prov"><div class="lug">sugestão provisória</div><div class="tx">'+esc(c.historia)+'</div></div>'+
+               '<div class="vazio" style="margin-top:9px">Você ainda não escreveu a sua cena aqui. Abra o guia e preencha o campo da imaginação — ela aparece neste mapa automaticamente.</div>';
+    } else {
+      histHtml='<div class="vazio">Você ainda não escreveu nenhuma história neste cômodo. Abra o guia, entre numa lição e escreva no campo <b>✍️ Sua ligação</b> — ela aparece aqui.</div>';
+    }
+    drawer.style.setProperty("--ala", r.cor);
+    drawer.innerHTML=
+      '<div class="dr-top" style="--ala:'+r.cor+'"><button class="dr-x" id="drx">✕</button>'+
+      '<div class="dt-trilha">'+esc(r.ala.nome)+(r.andar?" › "+esc(r.andar):"")+' · cômodo '+c.ordem+'/59</div>'+
+      '<div class="dt-nome"><span>'+(c.icone||"")+'</span><span>'+esc(c.comodo)+'</span></div>'+
+      '<div class="dt-mod">'+esc(c.modulo||"")+'</div></div>'+
+      '<div class="dr-body">'+
+      (c.imagem?'<p class="dr-img">'+esc(c.imagem)+'</p>':'')+
+      (c.mnemonica?'<div class="dr-mn"><span class="k">A regra deste cômodo</span><span class="v">'+esc(c.mnemonica)+'</span></div>':'')+
+      '<div class="dr-sec">Suas histórias</div>'+histHtml+
+      '<a class="dr-go" href="'+irComodo(r.ala,c)+'">Abrir no guia para escrever/editar →</a>'+
+      '</div>';
+    drawer.querySelector("#drx").onclick=fecha;
+    drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden","false");
+  }
+  function fecha(){ drawer.classList.remove("on"); scrim.classList.remove("on"); drawer.setAttribute("aria-hidden","true"); }
+  scrim.onclick=fecha;
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") fecha(); });
+
+  // ——— busca + filtro ———
+  var busca=document.getElementById("busca"), soMinhas=document.getElementById("soMinhas");
+  function aplicaFiltro(){
+    var q=(busca.value||"").toLowerCase().trim(), so=soMinhas.checked;
+    elMapa.querySelectorAll(".cc").forEach(function(el){
+      var r=recPorOrdem(parseInt(el.getAttribute("data-ord"),10));
+      var texto=(r.c.comodo+" "+(r.c.modulo||"")+" "+(r.c.mnemonica||"")+" "+r.hs.map(function(h){return h.tx;}).join(" ")).toLowerCase();
+      var ok=(!q||texto.indexOf(q)>=0)&&(!so||r.hs.length>0);
+      el.classList.toggle("dim",!ok); el.style.display=ok?"":"none";
+    });
+    // esconde ala vazia
+    elMapa.querySelectorAll(".ala").forEach(function(sec){
+      var vis=sec.querySelectorAll(".cc:not([style*='display: none'])").length;
+      sec.style.display=vis?"":"none";
+    });
+  }
+  busca.oninput=aplicaFiltro; soMinhas.onchange=aplicaFiltro;
+
+  // ——— percorrer 1→59 ———
+  var walk=document.getElementById("walk"), wLab=document.getElementById("wLab"), passo=1, andando=false;
+  function mostraPasso(){
+    var r=recPorOrdem(passo); if(!r) return;
+    wLab.innerHTML='<b>cômodo '+passo+'/59</b><span>'+(r.c.icone||"")+' '+esc(r.c.comodo)+'</span>';
+    var card=elMapa.querySelector('.cc[data-ord="'+passo+'"]');
+    if(card){ card.scrollIntoView({behavior:"smooth",block:"center"}); }
+    abre(passo);
+  }
+  document.getElementById("walkBtn").onclick=function(){ andando=true; walk.classList.add("on"); passo=1; mostraPasso(); };
+  document.getElementById("wPrev").onclick=function(){ if(passo>1){passo--;mostraPasso();} };
+  document.getElementById("wNext").onclick=function(){ if(passo<LISTA.length){passo++;mostraPasso();} };
+  document.getElementById("wStop").onclick=function(){ andando=false; walk.classList.remove("on"); fecha(); };
+
+  // re-renderiza quando a sincronização traz histórias de outro aparelho
+  window.addEventListener("palsync:updated", function(){ if(MAPA){ var q=busca.value, s=soMinhas.checked; render(); busca.value=q; soMinhas.checked=s; aplicaFiltro(); } });
+
+  // ——— carrega ———
+  fetch("/palacio.json").then(function(r){return r.json();}).then(function(d){
+    MAPA=d; LUG=d.lugares||[];
+    (d.alas||[]).forEach(function(a){ comodosDe(a).forEach(function(o){ IDX[o.c.ref]={ala:a,c:o.c,andar:o.andar}; }); });
+    render();
+  }).catch(function(e){ elMapa.innerHTML='<p style="color:#c25646">Não consegui carregar o palácio.json.</p>'; });
+})();
+</script>
+<script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch,.topnav");if(!nav)return;if(nav.querySelector(".sw-arrow"))return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body></html>

@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 16 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Programa de<br>reabilitação cardíaca</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Fases, componentes e prescrição segura</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">Módulo de fechamento do curso: a reabilitação cardíaca (RC) é a intervenção <strong style="font-weight:600">multidisciplinar e supervisionada</strong> de recomendação classe I que reduz mortalidade cardiovascular, reinternações e melhora capacidade funcional e qualidade de vida. Aqui reunimos as quatro fases, os componentes centrais do modelo AACVPR/AHA, a estratificação de risco e a prescrição segura do exercício. Construído a partir da Diretriz Brasileira de Reabilitação Cardiovascular (SBC), das diretrizes AACVPR e AHA/ACC, de Ellestad e de Wasserman.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">4</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Fases</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Intra-hospitalar, ambulatorial supervisionada, transição e manutenção.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">~22%</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Mortalidade</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Redução da mortalidade cardiovascular (~20–25%) — recomendação classe I.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">11</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Componentes</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Núcleos centrais AACVPR/AHA — exercício, fatores de risco e psicossocial.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #3b5bdb;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">Este módulo <strong style="font-weight:600">aprofunda</strong> o que o <strong style="font-weight:600">M10</strong> (exercício na doença crônica) introduziu, agora de forma categórica e aplicada ao paciente cardíaco. Usa a <strong style="font-weight:600">avaliação</strong> (M4–M6), os princípios de <strong style="font-weight:600">prescrição</strong> (M7) e o <strong style="font-weight:600">V̇O₂/limiares</strong> da bioenergética e do TECP (M1–M2, M6). Símbolos: FE = fração de ejeção; ICFEr = insuficiência cardíaca com FE reduzida; MET = equivalente metabólico; TECP = teste de exercício cardiopulmonar; RPE = percepção subjetiva de esforço (Borg).</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Definição, evidência e classe I</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Indicações e contraindicações</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>As quatro fases da RC</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Componentes centrais (AACVPR/AHA)</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Estratificação de risco</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Prescrição de exercício na RC</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Segurança e emergências</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Modalidades, desfechos e síntese</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#3b5bdb;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O programa de reabilitação cardíaca</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Fundamento</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Definição, evidência e classe I</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A reabilitação cardíaca é uma intervenção <strong style="font-weight:600">multidisciplinar e supervisionada</strong> que combina treino de exercício estruturado, educação, controle de fatores de risco e apoio psicossocial em pacientes com doença cardiovascular. Não é apenas "fazer exercício": é um programa integrado, prescrito e monitorizado, conduzido por uma equipe de médico, enfermeiro, fisioterapeuta/educador físico, nutricionista e psicólogo.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A evidência é robusta o suficiente para sustentar <strong style="font-weight:600">recomendação classe I</strong> nas principais diretrizes. Metanálises mostram redução da <strong style="font-weight:600">mortalidade cardiovascular em torno de 20–25%</strong> e de reinternações, além de ganho de <strong style="font-weight:600">capacidade funcional</strong>, melhora da <strong style="font-weight:600">qualidade de vida</strong> e melhor controle dos fatores de risco. Apesar disso, a RC é <strong style="font-weight:600">amplamente subutilizada</strong>: as taxas de encaminhamento e de adesão permanecem baixas. O <strong style="font-weight:600">encaminhamento automático</strong> na alta hospitalar é a estratégia mais eficaz para ampliar o acesso.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A RC é <strong style="font-weight:600">recomendação classe I</strong> e reduz a <strong style="font-weight:600">mortalidade cardiovascular em ~20–25%</strong> e as reinternações. Ainda assim é subutilizada — <strong style="font-weight:600">encaminhamento automático</strong> na alta é a intervenção que mais melhora o acesso.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Elegibilidade</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Indicações e contraindicações</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O leque de indicações se ampliou muito além do clássico pós-infarto. Hoje a RC é indicada para praticamente todo o espectro de doença cardiovascular estável, incluindo a <strong style="font-weight:600">insuficiência cardíaca crônica</strong> — sobretudo a <strong style="font-weight:600">ICFEr</strong>, onde o benefício sobre capacidade funcional e qualidade de vida é bem documentado.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mapa das indicações e das contraindicações da reabilitação cardíaca">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Quem entra na RC — indicações × contraindicações/adiamento</text>
+        <!-- INDICAÇÕES column (blue/green) -->
+        <rect x="14" y="30" width="386" height="258" fill="#edf0fc" stroke="#d3dcf7" stroke-width="1.2"/>
+        <text x="26" y="50" font-family="'DM Sans',sans-serif" font-size="12.5" font-weight="600" fill="#3b5bdb">Indicações (classe I)</text>
+        <g font-family="'DM Sans',sans-serif" font-size="11" fill="#2e2e2b">
+          <circle cx="30" cy="70" r="2.4" fill="#4e8a6b"/><text x="40" y="74">Pós-infarto / síndrome coronariana aguda</text>
+          <circle cx="30" cy="90" r="2.4" fill="#4e8a6b"/><text x="40" y="94">Pós-angioplastia (ICP)</text>
+          <circle cx="30" cy="110" r="2.4" fill="#4e8a6b"/><text x="40" y="114">Pós-revascularização miocárdica (CRM)</text>
+          <circle cx="30" cy="130" r="2.4" fill="#4e8a6b"/><text x="40" y="134">Pós-cirurgia valvar</text>
+          <circle cx="30" cy="150" r="2.4" fill="#4e8a6b"/><text x="40" y="154">Angina estável</text>
+          <circle cx="30" cy="170" r="2.4" fill="#4e8a6b"/><text x="40" y="174" font-weight="600" fill="#3b5bdb">Insuficiência cardíaca crônica (ICFEr)</text>
+          <circle cx="30" cy="190" r="2.4" fill="#4e8a6b"/><text x="40" y="194">Pós-transplante cardíaco</text>
+          <circle cx="30" cy="210" r="2.4" fill="#4e8a6b"/><text x="40" y="214">Doença arterial periférica (claudicação)</text>
+          <circle cx="30" cy="230" r="2.4" fill="#4e8a6b"/><text x="40" y="234">Portadores de dispositivos (marca-passo/CDI)*</text>
+        </g>
+        <text x="26" y="262" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">*com ajustes de FC-alvo e limites do dispositivo</text>
+        <!-- CONTRAINDICAÇÕES column (red) -->
+        <rect x="410" y="30" width="196" height="258" fill="#fbefec" stroke="#f0d9d3" stroke-width="1.2"/>
+        <text x="422" y="50" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#c25646">Adiar / contraindicar</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <path d="M420,66 l6,6 M426,66 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="74">Angina instável</text>
+          <path d="M420,86 l6,6 M426,86 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="94">IC descompensada</text>
+          <path d="M420,106 l6,6 M426,106 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="114">Arritmia não controlada</text>
+          <path d="M420,126 l6,6 M426,126 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="130">Estenose aórtica grave</text>
+          <text x="432" y="142">sintomática</text>
+          <path d="M420,158 l6,6 M426,158 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="166">HAS não controlada</text>
+          <text x="432" y="178">(&gt;180/110 mmHg)</text>
+          <path d="M420,194 l6,6 M426,194 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="202">Miocardite / pericardite</text>
+          <text x="432" y="214">aguda</text>
+          <path d="M420,230 l6,6 M426,230 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="238">TEP recente</text>
+          <path d="M420,250 l6,6 M426,250 l-6,6" stroke="#c25646" stroke-width="1.4"/><text x="432" y="258">Condição não cardíaca</text>
+          <text x="432" y="270">que impeça exercício</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A maioria das contraindicações é temporária: estabilizado o quadro, o paciente é reencaminhado à RC.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">As contraindicações à direita são, em geral, <strong style="font-weight:600">de adiamento</strong>: refletem instabilidade clínica aguda, não a exclusão definitiva do paciente.</li>
+        <li style="margin-bottom:6px">Estabilizados (por exemplo, IC compensada ou HAS controlada), esses pacientes <strong style="font-weight:600">devem</strong> ser reencaminhados.</li>
+        <li style="margin-bottom:0">Portadores de CDI/marca-passo participam com <strong style="font-weight:600">ajustes</strong>: FC-alvo abaixo da zona de terapia do dispositivo.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Estrutura</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">As quatro fases da RC</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O programa é organizado em <strong style="font-weight:600">quatro fases</strong> que acompanham o paciente do leito hospitalar à autonomia vitalícia. A intensidade e a supervisão evoluem em sentidos opostos: a intensidade tolerada <strong style="font-weight:600">sobe</strong> enquanto a monitorização <strong style="font-weight:600">diminui</strong>. O coração do programa é a <strong style="font-weight:600">Fase II</strong>, ambulatorial e supervisionada.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="linha do tempo das quatro fases da reabilitação cardíaca com METs e duração">
+        <defs><marker id="mtl" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Linha do tempo — intensidade sobe, supervisão desce</text>
+        <!-- timeline arrow -->
+        <line x1="30" y1="210" x2="590" y2="210" stroke="#3b5bdb" stroke-width="1.6" marker-end="url(#mtl)"/>
+        <text x="300" y="234" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">tempo → alta hospitalar · programa ambulatorial · vida em comunidade</text>
+        <!-- Phase I -->
+        <rect x="30" y="42" width="130" height="150" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+        <text x="95" y="62" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#3b5bdb">Fase I</text>
+        <text x="95" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">intra-hospitalar</text>
+        <line x1="42" y1="86" x2="148" y2="86" stroke="#d3dcf7" stroke-width="1"/>
+        <text x="95" y="103" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Mobilização precoce</text>
+        <text x="95" y="119" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Educação · risco</text>
+        <text x="95" y="146" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="600" fill="#1c1c1a">~1–4 METs</text>
+        <text x="95" y="166" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">dias · até a alta</text>
+        <circle cx="95" cy="210" r="4" fill="#3b5bdb"/>
+        <!-- Phase II (highlighted) -->
+        <rect x="170" y="34" width="140" height="158" fill="#3b5bdb" stroke="#1f3550" stroke-width="1.3"/>
+        <text x="240" y="54" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#fff">Fase II</text>
+        <text x="240" y="70" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#cdd9e6">ambulatorial · núcleo</text>
+        <line x1="182" y1="78" x2="298" y2="78" stroke="#5f7994" stroke-width="1"/>
+        <text x="240" y="95" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#fff">Telemetria / ECG</text>
+        <text x="240" y="111" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#fff">Treino progressivo</text>
+        <text x="240" y="127" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#fff">Fatores de risco</text>
+        <text x="240" y="152" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="600" fill="#fff">~12 semanas</text>
+        <text x="240" y="170" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#cdd9e6">24–36 sessões</text>
+        <circle cx="240" cy="210" r="4.6" fill="#3b5bdb" stroke="#fff" stroke-width="1.4"/>
+        <!-- Phase III -->
+        <rect x="320" y="42" width="130" height="150" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="385" y="62" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#4e8a6b">Fase III</text>
+        <text x="385" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">transição</text>
+        <line x1="332" y1="86" x2="438" y2="86" stroke="#d8e6dc" stroke-width="1"/>
+        <text x="385" y="105" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Supervisão</text>
+        <text x="385" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">reduzida</text>
+        <text x="385" y="146" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10.5" font-weight="600" fill="#1c1c1a">rumo à</text>
+        <text x="385" y="164" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10.5" font-weight="600" fill="#1c1c1a">autonomia</text>
+        <circle cx="385" cy="210" r="4" fill="#4e8a6b"/>
+        <!-- Phase IV -->
+        <rect x="460" y="42" width="130" height="150" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+        <text x="525" y="62" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="16" font-weight="600" fill="#4e8a6b">Fase IV</text>
+        <text x="525" y="78" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#57564e">manutenção</text>
+        <line x1="472" y1="86" x2="578" y2="86" stroke="#d8e6dc" stroke-width="1"/>
+        <text x="525" y="105" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">Comunitária /</text>
+        <text x="525" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2e2e2b">domiciliar</text>
+        <text x="525" y="146" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="600" fill="#1c1c1a">vitalícia</text>
+        <text x="525" y="166" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">autônoma</text>
+        <circle cx="525" cy="210" r="4" fill="#4e8a6b"/>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Fase II (azul-escuro) é o núcleo supervisionado; Fases III–IV transferem o controle ao paciente.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Fase</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cenário / supervisão</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Foco</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Duração / carga</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Fase I<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">intra-hospitalar</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Enfermaria/UTI, supervisão total</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Mobilização precoce, educação, avaliação de risco antes da alta.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Dias, até a alta. Atividades de <strong style="font-weight:600">~1–4 METs</strong>.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Fase II<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">ambulatorial · núcleo</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Monitorização por ECG/telemetria</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Treino estruturado e progressivo, educação, controle de fatores de risco.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">~12 semanas (24–36 sessões)</strong>.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Fase III<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">transição</span></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Supervisão reduzida</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Transição à autonomia; consolidação de hábitos e da autoprescrição.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Meses; contato intermitente.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Fase IV<br><span style="font-weight:400;color:#6e6e68;font-family:'IBM Plex Mono',monospace;font-size:10px">manutenção</span></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Comunitária / domiciliar, autônoma</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Manutenção do condicionamento e dos fatores de risco por toda a vida.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">Vitalícia</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">A <strong style="font-weight:600">Fase II</strong> = ambulatorial supervisionada com <strong style="font-weight:600">telemetria/ECG</strong>, ~12 semanas (24–36 sessões) — é o <strong style="font-weight:600">núcleo do programa</strong>, onde ocorre a maior parte do treino estruturado e do controle de fatores de risco.</p>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Modelo AACVPR/AHA</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Componentes centrais</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O modelo AACVPR/AHA descreve a RC como um <strong style="font-weight:600">conjunto integrado de componentes centrais</strong> — o treino de exercício é apenas um deles. Cada componente é avaliado, tratado e reavaliado ao longo do programa. É este caráter <strong style="font-weight:600">multifatorial</strong> que explica a redução de mortalidade: não basta condicionar; é preciso controlar lipídios, pressão, diabetes, tabagismo, peso e o estado psicossocial.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 340" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="roda dos onze componentes centrais da reabilitação cardíaca ao redor do paciente">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Os 11 componentes centrais — orbitando o paciente</text>
+        <!-- spokes -->
+        <g stroke="#d3dcf7" stroke-width="1">
+          <line x1="310" y1="180" x2="310" y2="66"/>
+          <line x1="310" y1="180" x2="418" y2="94"/>
+          <line x1="310" y1="180" x2="486" y2="150"/>
+          <line x1="310" y1="180" x2="486" y2="210"/>
+          <line x1="310" y1="180" x2="418" y2="266"/>
+          <line x1="310" y1="180" x2="310" y2="294"/>
+          <line x1="310" y1="180" x2="202" y2="266"/>
+          <line x1="310" y1="180" x2="134" y2="210"/>
+          <line x1="310" y1="180" x2="134" y2="150"/>
+          <line x1="310" y1="180" x2="202" y2="94"/>
+        </g>
+        <!-- extra spoke for 11th (exercise, emphasized) at top-left mid -->
+        <line x1="310" y1="180" x2="118" y2="180" stroke="#c0872e" stroke-width="1.4"/>
+        <!-- core -->
+        <circle cx="310" cy="180" r="42" fill="#3b5bdb" stroke="#1f3550" stroke-width="1.4"/>
+        <text x="310" y="176" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#fff">Paciente</text>
+        <text x="310" y="194" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#cdd9e6">avaliação inicial</text>
+        <!-- component nodes -->
+        <g font-family="'DM Sans',sans-serif" font-size="9.5" fill="#2e2e2b" text-anchor="middle">
+          <!-- 1 exercise (gold, emphasized), left -->
+          <rect x="16" y="166" width="98" height="30" rx="3" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+          <text x="65" y="180" font-size="10" font-weight="600" fill="#fff">Treino de</text>
+          <text x="65" y="191" font-size="10" font-weight="600" fill="#fff">exercício</text>
+          <!-- top -->
+          <rect x="266" y="40" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="310" y="57">Aconselhamento AF</text>
+          <!-- top-right -->
+          <rect x="380" y="76" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="424" y="93">Nutrição</text>
+          <!-- right upper -->
+          <rect x="452" y="136" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="496" y="153">Controle de peso</text>
+          <!-- right lower -->
+          <rect x="452" y="196" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="496" y="213">Lipídios</text>
+          <!-- bottom-right -->
+          <rect x="380" y="256" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="424" y="273">Pressão arterial</text>
+          <!-- bottom -->
+          <rect x="266" y="294" width="88" height="26" rx="3" fill="#eef4ef" stroke="#d8e6dc"/><text x="310" y="311">Diabetes</text>
+          <!-- bottom-left -->
+          <rect x="152" y="256" width="98" height="26" rx="3" fill="#fbefec" stroke="#f0d9d3"/><text x="201" y="273" fill="#c25646">Cessação tabagismo</text>
+          <!-- left lower -->
+          <rect x="86" y="196" width="88" height="26" rx="3" fill="#edf0fc" stroke="#d3dcf7"/><text x="130" y="213">Psicossocial</text>
+          <!-- left upper (above exercise) -->
+          <rect x="86" y="136" width="88" height="26" rx="3" fill="#edf0fc" stroke="#d3dcf7"/><text x="130" y="149">Vocacional /</text>
+          <text x="130" y="159" font-size="9">retorno ao trabalho</text>
+          <!-- top-left -->
+          <rect x="152" y="76" width="98" height="26" rx="3" fill="#edf0fc" stroke="#d3dcf7"/><text x="201" y="93">Avaliação do paciente</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O treino de exercício (ouro) é um entre onze componentes — a RC é sempre multifatorial.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Os 11 componentes: avaliação do paciente; aconselhamento de AF; <strong style="font-weight:600">treino de exercício</strong>; nutrição; peso; lipídios; pressão arterial; diabetes; <strong style="font-weight:600">cessação do tabagismo</strong>; psicossocial; vocacional.</li>
+        <li style="margin-bottom:6px">O componente <strong style="font-weight:600">psicossocial</strong> inclui rastreio ativo de <strong style="font-weight:600">depressão e ansiedade</strong>, comuns e subdiagnosticadas no pós-evento.</li>
+        <li style="margin-bottom:0">O benefício de mortalidade decorre da <strong style="font-weight:600">soma</strong> dos componentes, não do exercício isolado.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Segurança prévia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Estratificação de risco</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Antes de prescrever, estratifica-se o risco de <strong style="font-weight:600">eventos cardiovasculares durante o exercício</strong>. O sistema AACVPR classifica o paciente em <strong style="font-weight:600">baixo, moderado ou alto risco</strong> a partir da função ventricular (FE), da presença de isquemia ou arritmia induzida pelo esforço, da capacidade funcional (METs) e da resposta hemodinâmica. O nível de risco define <strong style="font-weight:600">quanta supervisão e monitorização</strong> o paciente precisa.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="três faixas de estratificação de risco baixo moderado e alto com critérios">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Estratificação AACVPR — três faixas de risco</text>
+        <!-- BAIXO -->
+        <rect x="14" y="30" width="196" height="200" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.4"/>
+        <rect x="14" y="30" width="196" height="30" fill="#4e8a6b"/>
+        <text x="112" y="50" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#fff">Baixo risco</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="26" y="82" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">FE</text><text x="26" y="96">Preservada (&gt; 50%)</text>
+          <text x="26" y="120" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">ISQUEMIA/ARRITMIA</text><text x="26" y="134">Ausente ao esforço</text>
+          <text x="26" y="158" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">CAPACIDADE</text><text x="26" y="172">&gt; 7 METs</text>
+          <text x="26" y="196" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#4e8a6b">HEMODINÂMICA</text><text x="26" y="210">Resposta normal, sem</text>
+          <text x="26" y="223">complicações</text>
+        </g>
+        <!-- MODERADO -->
+        <rect x="216" y="30" width="196" height="200" fill="#fafaf8" stroke="#c0872e" stroke-width="1.4"/>
+        <rect x="216" y="30" width="196" height="30" fill="#c0872e"/>
+        <text x="314" y="50" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#fff">Moderado</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="228" y="82" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">FE</text><text x="228" y="96">40–49%</text>
+          <text x="228" y="120" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">ISQUEMIA/ARRITMIA</text><text x="228" y="134">Sinais discretos a</text>
+          <text x="228" y="147">esforço moderado-alto</text>
+          <text x="228" y="171" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">CAPACIDADE</text><text x="228" y="185">5–7 METs</text>
+          <text x="228" y="209" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">HEMODINÂMICA</text><text x="228" y="223">Resposta intermediária</text>
+        </g>
+        <!-- ALTO -->
+        <rect x="418" y="30" width="188" height="200" fill="#fbefec" stroke="#c25646" stroke-width="1.4"/>
+        <rect x="418" y="30" width="188" height="30" fill="#c25646"/>
+        <text x="512" y="50" text-anchor="middle" font-family="'Satoshi','DM Sans',sans-serif" font-size="15" font-weight="600" fill="#fff">Alto risco</text>
+        <g font-family="'DM Sans',sans-serif" font-size="10.5" fill="#2e2e2b">
+          <text x="430" y="82" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">FE</text><text x="430" y="96">Reduzida (&lt; 40%)</text>
+          <text x="430" y="120" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">ISQUEMIA/ARRITMIA</text><text x="430" y="134">Isquemia ou arritmia</text>
+          <text x="430" y="147">complexa induzida</text>
+          <text x="430" y="171" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">CAPACIDADE</text><text x="430" y="185">&lt; 5 METs</text>
+          <text x="430" y="209" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c25646">HEMODINÂMICA</text><text x="430" y="223">Anormal / complicações</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Quanto maior o risco, mais intensa a monitorização (telemetria) e mais lenta a progressão.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Estrato</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">FE / isquemia-arritmia</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Capacidade</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Supervisão / telemetria</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#4e8a6b;font-weight:600">Baixo</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">FE preservada; sem isquemia ou arritmia induzida.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">&gt; 7 METs</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Mínima; telemetria pode ser dispensada precocemente.</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#c0872e;font-weight:600">Moderado</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">FE 40–49%; sinais discretos a esforço moderado-alto.</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">5–7 METs</strong></td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Supervisão e telemetria nas primeiras sessões.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;vertical-align:top;color:#c25646;font-weight:600">Alto</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">FE reduzida (&lt; 40%); isquemia/arritmia complexa induzida.</td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b"><strong style="font-weight:600">&lt; 5 METs</strong></td>
+          <td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Supervisão intensiva com telemetria prolongada; progressão lenta.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Prescrição</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Prescrição de exercício na RC</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A prescrição segue os princípios do <strong style="font-weight:600">M7</strong> (FITT), mas com balizas de segurança específicas do paciente cardíaco. A intensidade é ancorada na <strong style="font-weight:600">FC-alvo</strong> — no pós-IAM inicial, um método simples é <strong style="font-weight:600">FC de repouso + 20–30 bpm</strong>; alternativamente usa-se a <strong style="font-weight:600">% da FC de reserva</strong> ou os limiares do TECP. Quando há isquemia, mantém-se a FC de treino <strong style="font-weight:600">~10 bpm abaixo do limiar isquêmico</strong> e sempre abaixo do limiar anginoso. A percepção de esforço (<strong style="font-weight:600">RPE de Borg 11–14</strong>) é usada em paralelo.</p>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">FC-alvo (pós-IAM inicial) = FC<sub>repouso</sub> + 20–30 bpm &nbsp;·&nbsp; ou FC<sub>alvo</sub> = FC<sub>rep</sub> + %(FC<sub>pico</sub> − FC<sub>rep</sub>) &nbsp;·&nbsp; se isquemia: manter ≤ (FC<sub>limiar isquêmico</sub> − 10 bpm)</div>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fluxograma da prescrição de exercício na reabilitação cardíaca">
+        <defs><marker id="mfx" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#3b5bdb" stroke-width="1.5"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Do exame à sessão — o fluxo da prescrição</text>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- 1 avaliar -->
+          <rect x="14" y="40" width="108" height="52" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+          <text x="68" y="62" text-anchor="middle" font-size="11.5" font-weight="600" fill="#3b5bdb">Avaliar</text>
+          <text x="68" y="77" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">clínica · TECP</text>
+          <!-- 2 estratificar -->
+          <rect x="142" y="40" width="108" height="52" fill="#edf0fc" stroke="#3b5bdb" stroke-width="1.3"/>
+          <text x="196" y="60" text-anchor="middle" font-size="11.5" font-weight="600" fill="#3b5bdb">Estratificar</text>
+          <text x="196" y="74" text-anchor="middle" font-size="11.5" font-weight="600" fill="#3b5bdb">risco</text>
+          <text x="196" y="86" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">baixo/mod/alto</text>
+          <!-- 3 intensidade -->
+          <rect x="270" y="40" width="120" height="52" fill="#fafaf8" stroke="#c0872e" stroke-width="1.3"/>
+          <text x="330" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1c1a">Definir intensidade</text>
+          <text x="330" y="72" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">FC-alvo · RPE 11–14</text>
+          <text x="330" y="84" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c25646">&lt; limiar isquêmico −10</text>
+          <!-- 4 aerobio + resistido -->
+          <rect x="410" y="40" width="196" height="52" fill="#eef4ef" stroke="#4e8a6b" stroke-width="1.3"/>
+          <text x="508" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">Aeróbio + resistido</text>
+          <text x="508" y="72" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">aeróbio 3–5×/sem, 20–60 min</text>
+          <text x="508" y="84" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#57564e">resistido após ~5 sem</text>
+          <!-- arrows row 1 -->
+          <line x1="122" y1="66" x2="140" y2="66" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mfx)"/>
+          <line x1="250" y1="66" x2="268" y2="66" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mfx)"/>
+          <line x1="390" y1="66" x2="408" y2="66" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mfx)"/>
+          <!-- aquecimento/desaquecimento band -->
+          <rect x="14" y="118" width="592" height="34" fill="#fff" stroke="#e7e6e2" stroke-width="1.1"/>
+          <text x="310" y="133" text-anchor="middle" font-size="11" fill="#2e2e2b">Toda sessão: <tspan font-weight="600">aquecimento</tspan> → condicionamento → <tspan font-weight="600">desaquecimento</tspan> (obrigatórios)</text>
+          <text x="310" y="146" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">cargas leves-moderadas · grandes grupos musculares</text>
+          <!-- 5 progredir / monitorar loop -->
+          <rect x="200" y="178" width="220" height="48" fill="#fafaf8" stroke="#c0872e" stroke-width="1.3"/>
+          <text x="310" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Progredir e monitorar</text>
+          <text x="310" y="213" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#6e6e68">reavaliar sintomas, FC, PA, ECG · ajustar carga</text>
+          <line x1="508" y1="92" x2="508" y2="118" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mfx)"/>
+          <line x1="310" y1="152" x2="310" y2="176" stroke="#3b5bdb" stroke-width="1.4" marker-end="url(#mfx)"/>
+          <!-- feedback loop arrow back to intensity -->
+          <path d="M200,202 C120,202 120,92 268,80" fill="none" stroke="#c0872e" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#mfx)"/>
+          <text x="120" y="150" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#c0872e">reajuste</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O ciclo é iterativo: a progressão realimenta a definição de intensidade a cada reavaliação.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">FITT na RC:</strong> componente <strong style="font-weight:600">aeróbio 3–5×/semana, 20–60 min</strong> por sessão; o <strong style="font-weight:600">treino resistido</strong> é introduzido após a estabilização clínica (tipicamente <strong style="font-weight:600">~5 semanas</strong> pós-evento), com cargas leves-moderadas e grandes grupos musculares. Aquecimento e desaquecimento são <strong style="font-weight:600">obrigatórios</strong> — protegem o miocárdio das transições bruscas. O <strong style="font-weight:600">TECP/ergoespirometria</strong> individualiza a prescrição: o <strong style="font-weight:600">V̇O₂ pico</strong> e o <strong style="font-weight:600">VE/VCO₂ slope</strong> têm valor prognóstico (link M6/M10), sobretudo na insuficiência cardíaca.</p>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Havendo isquemia induzida, treine com FC <strong style="font-weight:600">~10 bpm abaixo do limiar isquêmico</strong> (e sempre abaixo do limiar anginoso). No pós-IAM inicial, <strong style="font-weight:600">FC de repouso + 20–30 bpm</strong> e <strong style="font-weight:600">Borg 11–14</strong> são balizas práticas.</p>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Segurança</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Segurança e emergências</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O exercício supervisionado na RC é <strong style="font-weight:600">notavelmente seguro</strong>. Os eventos cardiovasculares maiores são <strong style="font-weight:600">raros</strong> — da ordem de <strong style="font-weight:600">1 evento por 50.000 a 120.000 pacientes-hora</strong> de exercício supervisionado. Essa segurança depende de estrutura: telemetria conforme o risco, <strong style="font-weight:600">DEA (desfibrilador) e plano de emergência obrigatórios</strong>, e equipe treinada em suporte de vida.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cada sessão observa <strong style="font-weight:600">critérios de interrupção</strong> e <strong style="font-weight:600">sinais de alerta</strong> que exigem parar o esforço e reavaliar.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Sinal de alerta / critério de interrupção</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Conduta</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Angina / desconforto torácico</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Interromper; reavaliar; ECG. Rever limiar anginoso.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Dispneia desproporcional / tontura / síncope</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Parar imediatamente; monitorizar; investigar.</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Queda da PA sistólica com o esforço</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Sinal de disfunção de VE / isquemia — interromper.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Arritmia complexa / infra ou supra de ST</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Interromper; telemetria; avaliação médica.</td></tr>
+        <tr><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Parada cardiorrespiratória</td><td style="padding:7px 10px;color:#2e2e2b"><strong style="font-weight:600">Acionar plano de emergência · DEA · suporte avançado.</strong></td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#eef4ef;border:1px solid #d8e6dc;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#4e8a6b;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A raridade dos eventos (~<strong style="font-weight:600">1 por 50.000–120.000 pacientes-hora</strong>) é resultado da <strong style="font-weight:600">estratificação prévia</strong> e da supervisão.</li>
+        <li style="margin-bottom:6px">DEA e plano de emergência não são opcionais: são pré-requisitos do programa.</li>
+        <li style="margin-bottom:0">A <strong style="font-weight:600">queda</strong> da PA sistólica durante o esforço é um dos sinais mais preocupantes — nunca ignorar.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Modalidades · síntese</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Modalidades, desfechos e síntese</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A RC pode ser <strong style="font-weight:600">centro-baseada</strong> (presencial) ou <strong style="font-weight:600">domiciliar/híbrida</strong>. A <strong style="font-weight:600">tele-reabilitação</strong> tem evidência crescente e amplia o acesso, atacando a principal barreira do modelo — a subutilização. O modelo presencial oferece supervisão direta e telemetria; o domiciliar/híbrido oferece conveniência, menor custo de deslocamento e melhor adesão de longo prazo, ao custo de menor monitorização instantânea. A escolha depende do risco e do perfil do paciente.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.8px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Modelo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Prós</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Contras</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#1c1c1a;font-weight:600">Centro-baseada</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Supervisão direta, telemetria, equipe multidisciplinar no local.</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;vertical-align:top;color:#2e2e2b">Barreiras de acesso, deslocamento e agenda; menor adesão de longo prazo.</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;vertical-align:top;color:#1c1c1a;font-weight:600">Domiciliar / híbrida (tele-RC)</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Amplia acesso, conveniência, boa adesão; evidência crescente.</td><td style="padding:7px 10px;vertical-align:top;color:#2e2e2b">Menor monitorização instantânea; requer seleção por risco (preferir baixo-moderado).</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px"><strong style="font-weight:600">Desfechos:</strong> redução de <strong style="font-weight:600">mortalidade</strong> e de <strong style="font-weight:600">reinternações</strong>, ganho de <strong style="font-weight:600">capacidade funcional</strong> (V̇O₂ pico), melhora da <strong style="font-weight:600">qualidade de vida</strong> e <strong style="font-weight:600">custo-efetividade</strong> favorável. As barreiras — encaminhamento, transporte, custo, adesão — continuam sendo o principal alvo de melhoria dos programas.</p>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Classe I:</strong> RC multidisciplinar e supervisionada reduz mortalidade CV ~20–25% — mas é subutilizada.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Indicações amplas:</strong> pós-IAM/ICP/CRM, valvar, angina estável, ICFEr, transplante, DAP, dispositivos. Contraindicações são, em geral, de adiamento.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Quatro fases:</strong> I intra-hospitalar (~1–4 METs) → <strong style="font-weight:600">II ambulatorial/telemetria (24–36 sessões, o núcleo)</strong> → III transição → IV manutenção vitalícia.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">11 componentes centrais</strong> (AACVPR/AHA): o exercício é só um; o benefício vem da soma, incluindo rastreio psicossocial.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Estratifique</strong> (baixo/mod/alto por FE, isquemia/arritmia, METs, hemodinâmica) → define supervisão e telemetria.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Prescreva</strong> por FC-alvo (rep + 20–30 bpm / %FCR / limiares TECP), Borg 11–14, ~10 bpm abaixo do limiar isquêmico; aeróbio 3–5×/sem + resistido após ~5 sem.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">07</span><span><strong style="font-weight:600">Segurança:</strong> eventos raros (~1/50.000–120.000 pac-hora); DEA e plano de emergência obrigatórios; tele-RC amplia acesso.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #3b5bdb;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:6px">Gancho de fecho · fim do curso</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Este módulo fecha o curso convertendo a fisiologia (M1–M2), a avaliação (M4–M6) e a prescrição (M7) em um <strong style="font-weight:600">programa clínico completo</strong>. O paciente cardíaco reabilitado é a síntese aplicada de tudo o que se estudou: da bioenergética do ATP à FC-alvo de treino — agora a serviço de <strong style="font-weight:600">reduzir mortalidade e devolver função e autonomia</strong>.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Sociedade Brasileira de Cardiologia (SBC). <em>Diretriz Brasileira de Reabilitação Cardiovascular.</em> Arq Bras Cardiol, 2020. (Fases, indicações e prescrição.)</li>
+      <li style="margin-bottom:8px">American Association of Cardiovascular and Pulmonary Rehabilitation (AACVPR). <em>Guidelines for Cardiac Rehabilitation Programs.</em> 6ª ed. Human Kinetics, 2021. (Componentes centrais e estratificação de risco.)</li>
+      <li style="margin-bottom:8px">Balady GJ, et al. (AHA/ACC/AACVPR). Core components of cardiac rehabilitation/secondary prevention programs. <em>Circulation.</em> 2007;115(20):2675-2682.</li>
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003. (Aplicações na ICC e no pós-IAM.)</li>
+      <li style="margin-bottom:8px">Wasserman K, Hansen JE, Sue DY, et al. <em>Principles of Exercise Testing and Interpretation.</em> 5ª ed. Lippincott Williams &amp; Wilkins, 2012. (TECP: V̇O₂ pico e VE/VCO₂ slope.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 16 — Programa de reabilitação cardíaca</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

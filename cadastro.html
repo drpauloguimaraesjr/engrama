@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Acesso · Medicina do Esporte</title>
+<style>
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--line:#e7e6e2;--card:#fff;--red:#c2453a;
+--sans:'Satoshi',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;
+  display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+.box{width:100%;max-width:440px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:30px;font-weight:900;margin:6px 0 6px;letter-spacing:-.02em}
+.sub{color:var(--soft);font-size:14.5px;margin:0 0 22px}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+label{display:block;font-size:12px;font-weight:700;color:var(--soft);margin:0 0 5px;letter-spacing:.02em}
+input{width:100%;font-family:var(--sans);font-size:15px;padding:11px 13px;border:1px solid var(--line);
+  border-radius:9px;background:#fcfcfb;color:var(--ink);outline:none;margin-bottom:14px}
+input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(192,135,46,.13);background:#fff}
+button{width:100%;font-family:var(--sans);font-size:15px;font-weight:700;padding:12px;border:0;border-radius:9px;
+  background:var(--ink);color:#fff;cursor:pointer}
+button:hover{background:#000}
+.err{background:#fbeeec;border:1px solid #eecfc9;color:#8a3a2e;border-radius:9px;padding:9px 12px;
+  font-size:13px;margin-bottom:16px;display:none}
+.err.on{display:block}
+.priv{font-size:11.5px;color:#8b8a82;margin-top:14px;line-height:1.5}
+.dono{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.dono summary{font-family:var(--mono);font-size:11.5px;color:#a7a69f;cursor:pointer;list-style:none}
+.dono summary::-webkit-details-marker{display:none}
+.dono summary:hover{color:var(--soft)}
+.dono .in{margin-top:12px}
+.foot{text-align:center;font-family:var(--mono);font-size:10.5px;color:#a7a69f;margin-top:18px}
+</style></head><body>
+<div class="box">
+  <div class="eyebrow">Medicina do Esporte &middot; acervo pessoal</div>
+  <h1>Antes de entrar</h1>
+  <p class="sub">Este &eacute; um acervo de estudo particular. Para acessar, identifique-se &mdash; assim eu sei quem est&aacute; usando o material.</p>
+
+  <div class="err" id="err"></div>
+
+  <form method="POST" action="/api/acesso">
+    <label for="nome">Nome completo</label>
+    <input id="nome" name="nome" type="text" required minlength="3" autocomplete="name" placeholder="Seu nome">
+
+    <label for="email">E-mail</label>
+    <input id="email" name="email" type="email" required autocomplete="email" placeholder="voce@exemplo.com">
+
+    <label for="telefone">Telefone</label>
+    <input id="telefone" name="telefone" type="tel" required autocomplete="tel" placeholder="(00) 00000-0000">
+
+    <button type="submit">Entrar no acervo</button>
+
+    <p class="priv">Ao entrar, voc&ecirc; concorda que seu nome, e-mail e telefone fiquem registrados para controle de acesso deste acervo pessoal. Os dados n&atilde;o s&atilde;o compartilhados nem usados para outro fim.</p>
+
+    <details class="dono">
+      <summary>&#128273; sou o dono &mdash; entrar com PIN</summary>
+      <div class="in">
+        <label for="pin">PIN</label>
+        <input id="pin" name="pin" type="password" autocomplete="current-password" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;">
+      </div>
+    </details>
+  </form>
+
+  <div class="foot">Dr. Paulo Guimar&atilde;es &middot; material de estudo pessoal</div>
+</div>
+<script>
+(function(){
+  var e=new URLSearchParams(location.search).get('e'), box=document.getElementById('err');
+  var msg={pin:'PIN incorreto.',dados:'Confira os dados: nome completo, e-mail válido e telefone com DDD.'};
+  if(e&&msg[e]){ box.textContent=msg[e]; box.className='err on'; if(e==='pin'){ var d=document.querySelector('.dono'); if(d) d.open=true; } }
+  // máscara simples de telefone
+  var t=document.getElementById('telefone');
+  t.addEventListener('input',function(){
+    var v=t.value.replace(/\D/g,'').slice(0,11);
+    if(v.length>10) t.value=v.replace(/(\d{2})(\d{5})(\d{0,4})/,'($1) $2-$3');
+    else if(v.length>6) t.value=v.replace(/(\d{2})(\d{4})(\d{0,4})/,'($1) $2-$3');
+    else if(v.length>2) t.value=v.replace(/(\d{2})(\d{0,5})/,'($1) $2');
+    else t.value=v;
+  });
+})();
+</script>
+</body></html>

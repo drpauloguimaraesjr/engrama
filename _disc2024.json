@@ -1,0 +1,422 @@
+[
+ {
+  "n": 1,
+  "area": "Doping & AUT",
+  "aberta": true,
+  "stem": "Você atende no seu consultório um atleta do Tiro com Arco de 48 anos, de nível nacional, que está entre os cinco melhores do Brasil. É hipertenso e diabético tipo I + portador de asma brônquica, com história de Síndrome Coronariana Aguda há 8 meses, pela qual foi submetido a Angioplastia Coronariana de ACDA. Ecodopplercardiograma recente mostra hipocinesia de parede anterior, com Fração de Ejeção de 35%. Pergunta-se: a) Para quais substâncias deverá ser solicitada uma AUT? b) Qual justificativa você daria para cada uma dessas substâncias? c) Atendendo ao Padrão Internacional para concessão de uma AUT, alguma das substâncias proibidas deverá ser substituída? Por quê?",
+  "stemHtml": "<p>Você atende no seu consultório um atleta do Tiro com Arco de 48 anos, de nível nacional, que está entre os cinco melhores do Brasil. É hipertenso e diabético tipo I + portador de asma brônquica, com história de Síndrome Coronariana Aguda há 8 meses, pela qual foi submetido a Angioplastia Coronariana de ACDA. Ecodopplercardiograma recente mostra hipocinesia de parede anterior, com Fração de Ejeção de 35%.</p><p>Pergunta-se:<br>a) Para quais substâncias deverá ser solicitada uma AUT?<br>b) Qual justificativa você daria para cada uma dessas substâncias?<br>c) Atendendo ao Padrão Internacional para concessão de uma AUT, alguma das substâncias proibidas deverá ser substituída? Por quê?</p>",
+  "resposta": "<p><b>a)</b> Bisoprolol; Espironolactona; Indapamida; Insulinas (0,4)</p><p><b>b)</b> Bisoprolol: pós-IAM e ICFER – redução de mortalidade; Espironolactona – ICFER – redução de mortalidade; Insulinas – não há alternativa terapêutica para DM-I (0,4)</p><p><b>c)</b> Indapamida como anti-hipertensivo pode ser substituída por outra classe terapêutica, p.ex., bloqueador de cálcio (0,2) Cada substância permitida que seja respondida como proibida, reduz 0,1.</p>",
+  "introHtml": "<p>Você atende no seu consultório um atleta do Tiro com Arco de 48 anos, de nível nacional, que está entre os cinco melhores do Brasil. É hipertenso e diabético tipo I + portador de asma brônquica, com história de Síndrome Coronariana Aguda há 8 meses, pela qual foi submetido a Angioplastia Coronariana de ACDA. Ecodopplercardiograma recente mostra hipocinesia de parede anterior, com Fração de Ejeção de 35%. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Para quais substâncias deverá ser solicitada uma AUT?",
+    "r": "<p>Bisoprolol; Espironolactona; Indapamida; Insulinas (0,4)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual justificativa você daria para cada uma dessas substâncias?",
+    "r": "<p>Bisoprolol: pós-IAM e ICFER – redução de mortalidade; Espironolactona – ICFER – redução de mortalidade; Insulinas – não há alternativa terapêutica para DM-I (0,4)</p>"
+   },
+   {
+    "l": "c",
+    "t": "Atendendo ao Padrão Internacional para concessão de uma AUT, alguma das substâncias proibidas deverá ser substituída? Por quê?",
+    "r": "<p>Indapamida como anti-hipertensivo pode ser substituída por outra classe terapêutica, p.ex., bloqueador de cálcio (0,2) Cada substância permitida que seja respondida como proibida, reduz 0,1.</p>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "Ortopedia · entorse/fratura tornozelo",
+  "aberta": true,
+  "stem": "JPBO, masculino, 27 anos, jogador de futebol, apresentou uma entorse de tornozelo direito em supinação e rotação externa há 2 horas durante o treino. Deu entrada direto no seu consultório com: Edema ++/4 e equimose no tornozelo, lateral e medialmente; Dor local intensa na topografia dos maléolos medial e lateral; dor limitante durante a flexão plantar e dorsal do tornozelo; incapacidade de suportar o próprio peso. Pergunta-se: a) É necessário algum exame complementar para auxiliar na avaliação diagnóstica antes de seguir com o tratamento definitivo? b) Considerando que o exame demonstrou somente uma fratura no maléolo lateral com traço espiral que se estende de 2cm até 6cm (de distal para proximal), com um desvio dos fragmentos de aproximadamente 4mm, sem encurtamento aparente. Qual a conduta? c) Em quanto tempo o paciente estará liberado para o retorno esportivo?",
+  "stemHtml": "<p>JPBO, masculino, 27 anos, jogador de futebol, apresentou uma entorse de tornozelo direito em supinação e rotação externa há 2 horas durante o treino. Deu entrada direto no seu consultório com: Edema ++/4 e equimose no tornozelo, lateral e medialmente; Dor local intensa na topografia dos maléolos medial e lateral; dor limitante durante a flexão plantar e dorsal do tornozelo; incapacidade de suportar o próprio peso. Pergunta-se:<br>a) É necessário algum exame complementar para auxiliar na avaliação diagnóstica antes de seguir com o tratamento definitivo?<br>b) Considerando que o exame demonstrou somente uma fratura no maléolo lateral com traço espiral que se estende de 2cm até 6cm (de distal para proximal), com um desvio dos fragmentos de aproximadamente 4mm, sem encurtamento aparente. Qual a conduta?<br>c) Em quanto tempo o paciente estará liberado para o retorno esportivo?</p>",
+  "resposta": "<p><b>a)</b> Radiografias de Tornozelos AP / Perfil (mandatória) – não está errado adicional do pé (para base do 5º, meta ou do joelho para fíbula proximal., mas terá que ser justificada com queixa clínica). Está menos correto (mas não errado) USG de tornozelo – para estar correto é necessário que o candidato tenha feito antes a radiografia e que deixe claro que não é a primeira escolha, mas pode ajudar na identificação das lesões ligamentares). Está errado RM (fase aguda) ou TC (desnecessário). (0,4) Cabe aqui lembrar que a base para o pedido de RX está nos critérios de Otawa.</p><p><b>b)</b> Osteossíntese e provável reparo ligamentar. (Mais importante do que a técnica cirúrgica é importante que o candidato traga a avaliação da sidesmose). Adicional à resposta O teste é feito normalmente per-operatório. É descrito o teste da translação da fíbula, mas ele não deve ser feito em caso de fratura, nem em um caso agudo, ou sem anestesia. Mais importante é o conceito de que caso lesionada a sindesmose existe a técnica para a utilização do parafuso trans-sindesmoidal (que pode ou não ser retirado posteriormente) – tratamento conservador está errado (0,3)</p><p><b>c)</b> Não é possível determinar o tempo antes do procedimento cirúrgico. O tempo sem carga e a possível necessidade de um segundo procedimento impedem o médico em dizer com certeza esse tempo. É esperado que o tempo sem carga total seja entre 4 – 6 semanas. O retorno dependerá do ganho de força, equilíbrio e amplitude articular. Mais do que o tempo, os marcos devem ser estabelecidos e alcançados. (0,3)</p>",
+  "introHtml": "<p>JPBO, masculino, 27 anos, jogador de futebol, apresentou uma entorse de tornozelo direito em supinação e rotação externa há 2 horas durante o treino. Deu entrada direto no seu consultório com: Edema ++/4 e equimose no tornozelo, lateral e medialmente; Dor local intensa na topografia dos maléolos medial e lateral; dor limitante durante a flexão plantar e dorsal do tornozelo; incapacidade de suportar o próprio peso. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "É necessário algum exame complementar para auxiliar na avaliação diagnóstica antes de seguir com o tratamento definitivo?",
+    "r": "<p>Radiografias de Tornozelos AP / Perfil (mandatória) – não está errado adicional do pé (para base do 5º, meta ou do joelho para fíbula proximal., mas terá que ser justificada com queixa clínica). Está menos correto (mas não errado) USG de tornozelo – para estar correto é necessário que o candidato tenha feito antes a radiografia e que deixe claro que não é a primeira escolha, mas pode ajudar na identificação das lesões ligamentares). Está errado RM (fase aguda) ou TC (desnecessário). (0,4) Cabe aqui lembrar que a base para o pedido de RX está nos critérios de Otawa.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Considerando que o exame demonstrou somente uma fratura no maléolo lateral com traço espiral que se estende de 2cm até 6cm (de distal para proximal), com um desvio dos fragmentos de aproximadamente 4mm, sem encurtamento aparente. Qual a conduta?",
+    "r": "<p>Osteossíntese e provável reparo ligamentar. (Mais importante do que a técnica cirúrgica é importante que o candidato traga a avaliação da sidesmose). Adicional à resposta O teste é feito normalmente per-operatório. É descrito o teste da translação da fíbula, mas ele não deve ser feito em caso de fratura, nem em um caso agudo, ou sem anestesia. Mais importante é o conceito de que caso lesionada a sindesmose existe a técnica para a utilização do parafuso trans-sindesmoidal (que pode ou não ser retirado posteriormente) – tratamento conservador está errado (0,3)</p>"
+   },
+   {
+    "l": "c",
+    "t": "Em quanto tempo o paciente estará liberado para o retorno esportivo?",
+    "r": "<p>Não é possível determinar o tempo antes do procedimento cirúrgico. O tempo sem carga e a possível necessidade de um segundo procedimento impedem o médico em dizer com certeza esse tempo. É esperado que o tempo sem carga total seja entre 4 – 6 semanas. O retorno dependerá do ganho de força, equilíbrio e amplitude articular. Mais do que o tempo, os marcos devem ser estabelecidos e alcançados. (0,3)</p>"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Ortopedia · ombro (SLAP/bíceps)",
+  "aberta": true,
+  "stem": "MDCP, uma atleta de 25 anos que pratica polo aquático, apresenta-se à consulta médica relatando dor no ombro direito. História compalvel com luxação e recolocação gleno-umeral ocorrida previamente, sem auxílio médico, durante uma partida. Ela descreve uma dor persistente, que se intensifica durante os movimentos de abdução e rotação externa do membro. A avaliação física identifica dor significativa à palpação no sulco bicipital e resultado positivo no teste de Speed. Testes para avaliar a instabilidade anterior e posterior do ombro foram negativos. Pergunta-se: a) Quais exames devem ser solicitados para a atleta? b) Qual ou quais as lesões possíveis nesta atleta? c) Caso o achado do exame fisico fosse o teste de Jobe positivo? qual seria a estrutura anatômica mais provavelmente lesionada?",
+  "stemHtml": "<p>MDCP, uma atleta de 25 anos que pratica polo aquático, apresenta-se à consulta médica relatando dor no ombro direito. História compalvel com luxação e recolocação gleno-umeral ocorrida previamente, sem auxílio médico, durante uma partida. Ela descreve uma dor persistente, que se intensifica durante os movimentos de abdução e rotação externa do membro. A avaliação física identifica dor significativa à palpação no sulco bicipital e resultado positivo no teste de Speed. Testes para avaliar a instabilidade anterior e posterior do ombro foram negativos. Pergunta-se:<br>a) Quais exames devem ser solicitados para a atleta?<br>b) Qual ou quais as lesões possíveis nesta atleta?<br>c) Caso o achado do exame fisico fosse o teste de Jobe positivo? qual seria a estrutura anatômica mais provavelmente lesionada?</p>",
+  "resposta": "<p><b>a)</b> RX – AP, Perfil verdadeiro e axilar (avaliação de possível fratura durante a luxação e recolocação – Hill-Sachs) USG – avaliação do manguito e demais partes moles (pode ser uma resposta se o EF do candidato justificar a necessidade inicial de USG e que migrará para RM) RM – avaliará lesão óssea, cartilaginosa e musculo-tendínea) – nesse caso indicado suspeira diagnóstica lesão tendão da cabeça longa do bíceps isolada ou SLAP (0,4)</p><p><b>b)</b> Resposta - Lesão do tendão da cabeça longa do bíceps com ou sem SLAP. É possível que tenha lesão de Hill Sachs, Lesão de manguito, impacto (subcromial e acromioclavicular). Para validar estas possibilidades é necessário que o candidato tenha coerência entre o EF e os exames complementares (0,4) Aceitar parcialmente (50%) se o candidato só falar lesão do manguito.</p><p><b>c)</b> Resposta - Tendão do supraespinhal (aceitar manguito rotador). (0,2)</p>",
+  "introHtml": "<p>MDCP, uma atleta de 25 anos que pratica polo aquático, apresenta-se à consulta médica relatando dor no ombro direito. História compalvel com luxação e recolocação gleno-umeral ocorrida previamente, sem auxílio médico, durante uma partida. Ela descreve uma dor persistente, que se intensifica durante os movimentos de abdução e rotação externa do membro. A avaliação física identifica dor significativa à palpação no sulco bicipital e resultado positivo no teste de Speed. Testes para avaliar a instabilidade anterior e posterior do ombro foram negativos. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais exames devem ser solicitados para a atleta?",
+    "r": "<p>RX – AP, Perfil verdadeiro e axilar (avaliação de possível fratura durante a luxação e recolocação – Hill-Sachs) USG – avaliação do manguito e demais partes moles (pode ser uma resposta se o EF do candidato justificar a necessidade inicial de USG e que migrará para RM) RM – avaliará lesão óssea, cartilaginosa e musculo-tendínea) – nesse caso indicado suspeira diagnóstica lesão tendão da cabeça longa do bíceps isolada ou SLAP (0,4)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual ou quais as lesões possíveis nesta atleta?",
+    "r": "<p>Resposta - Lesão do tendão da cabeça longa do bíceps com ou sem SLAP. É possível que tenha lesão de Hill Sachs, Lesão de manguito, impacto (subcromial e acromioclavicular). Para validar estas possibilidades é necessário que o candidato tenha coerência entre o EF e os exames complementares (0,4) Aceitar parcialmente (50%) se o candidato só falar lesão do manguito.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Caso o achado do exame fisico fosse o teste de Jobe positivo? qual seria a estrutura anatômica mais provavelmente lesionada?",
+    "r": "<p>Resposta - Tendão do supraespinhal (aceitar manguito rotador). (0,2)</p>"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "area": "Ortopedia · LCA + menisco",
+  "aberta": true,
+  "stem": "RTNM, jogador de Rugby de 25 anos procura atendimento médico devido a dor e edema no joelho esquerdo após uma partida há +- 3horas. A dor teve início durante o jogo, quando ele torceu o corpo para pegar a bola e foi tackleado com o pé fixo, resultando em torção do seu corpo sobre o membro inferior. O episódio causou dor intensa e incapacidade de andar. Foi atendido no local pelo médico da ambulância que disse suspeitar de lesão do ligamento cruzado anterior (LCA) e do menisco medial. O paciente não seguiu o tratamento inicial recomendado pelo médico da ambulância, buscando a opinião de seu próprio médico. Pergunta-se: a) Descreva o seu exame físico do atleta com base nestas hipóteses diagnósticas. b) Quais os exames complementares que seriam pertinentes ao caso clínico. Justifique. c) Quais os tratamentos propostos para as possíveis lesões do paciente? d) Qual o tempo de retorno previsto após os respectivos tratamentos?",
+  "stemHtml": "<p>RTNM, jogador de Rugby de 25 anos procura atendimento médico devido a dor e edema no joelho esquerdo após uma partida há +- 3horas. A dor teve início durante o jogo, quando ele torceu o corpo para pegar a bola e foi tackleado com o pé fixo, resultando em torção do seu corpo sobre o membro inferior. O episódio causou dor intensa e incapacidade de andar. Foi atendido no local pelo médico da ambulância que disse suspeitar de lesão do ligamento cruzado anterior (LCA) e do menisco medial. O paciente não seguiu o tratamento inicial recomendado pelo médico da ambulância, buscando a opinião de seu próprio médico. Pergunta-se:<br>a) Descreva o seu exame físico do atleta com base nestas hipóteses diagnósticas.<br>b) Quais os exames complementares que seriam pertinentes ao caso clínico. Justifique.<br>c) Quais os tratamentos propostos para as possíveis lesões do paciente?<br>d) Qual o tempo de retorno previsto após os respectivos tratamentos?</p>",
+  "resposta": "<p>0,25 cada item):</p><p><b>a)</b> Inspeção: Observar qualquer edema, derrame articular, hematomas ou deformidades. Palpação: Palpar o joelho em busca de áreas de sensibilidade, especialmente sobre a linha articular, atenção para a região medial onde a lesão do menisco medial é mais comum. (0,25) Testes de Instabilidade do LCA: Teste de Lachman: O teste mais sensível para a lesão do LCA (tem que ser citado). Com o paciente deitado de costas e o joelho levemente flexionado, o médico segura a coxa com uma mão e a tíbia com a outra, puxando a tíbia anteriormente. Um aumento na translação anterior da tíbia em comparação com o joelho não lesionado sugere lesão do LCA. Teste de Gaveta Anterior: Com o paciente deitado e o joelho flexionado a 90 graus, o ortopedista senta-se no pé do paciente para estabilizá-lo e puxa a tíbia anteriormente. Um deslocamento excessivo da tíbia em relação ao fêmur indica lesão do LCA. (pode dar falso negativo na fase aguda – o fato tem que ser lembrado) Teste de Pivot Shift: Este teste avalia a instabilidade rotacional. O paciente é posicionado deitado, o joelho é estendido e o ortopedista aplica uma força de valgo e rotação interna ao mesmo tempo em que flexiona o joelho. Um “clunk” ou deslocamento da tíbia em relação ao fêmur é indicativo de lesão do LCA. (pode dar falso negativo na fase aguda – o fato tem que ser lembrado) Testes para Lesão Meniscal: Teste de McMurray: Com o paciente deitado e o joelho flexionado, o ortopedista segura o calcanhar e roda a perna enquanto estende o joelho. Um clique ou dor na linha articular medial sugere uma lesão do menisco medial. Pode dar falso positivo na fase aguda Teste de Apley: Com o paciente deitado de barriga para baixo e o joelho flexionado a 90 graus, o ortopedista aplica pressão axial enquanto roda a perna. Dor na rotação sugere lesão meniscal. Pode dar falso positivo, principalmente na fase aguda</p><p><b>b)</b> Ressonância Magnética (RM): É o exame de escolha para lesões ligamentares e meniscais. A RM fornece imagens detalhadas das estruturas internas do joelho, permitindo a visualização do LCA, meniscos, ligamentos colaterais, cartilagem e outros tecidos moles. É fundamental para confirmar a lesão do LCA e identificar qualquer lesão meniscal associada. É importante lembrar: Radiografia do Joelho: Embora menos específica para lesões ligamentares e meniscais, a radiografia é útil para excluir fraturas ou outras lesões ósseas que podem estar presentes após um trauma significativo. Considerando que é o primeiro atendimento (desconsiderando o atendimento feito no FOP) cabe, sim lembrar da radiografia. Não deve ser feita em detrimento da RM, mas vale considerar a ultrassonografia que pode ser utilizada como um complemento para avaliar derrames articulares e algumas lesões de tecidos moles, embora não seja tão detalhada quanto a RM para estruturas internas como ligamentos e meniscos.</p><p><b>c)</b> Lesão do LCA completa: Tratamento Cirúrgico: Reconstrução do LCA com enxerto (aceitar qualquer tipo de enxerto como resposta). Tratamento Conservador para a lesão completa não é indicado para o paciente em questão. Lesão Meniscal: Tratamento Conservador: Pode ser considerado para lesões algumas lesões, principalmente as degenerativas. Neste caso o tratamento seria com fisioterapia e controle da dor. Tratamento Cirúrgico: Artroscopia para meniscectomia parcial ou sutura meniscal, dependendo da localização e tipo de lesão. As lesões na zona vermelha (mais vascularizada) têm maior potencial de cicatrização com sutura.</p><p><b>d)</b> O tempo de retorno ao esporte depende do tipo e extensão das lesões e do tratamento escolhido: Lesão do LCA: Tratamento Cirúrgico: O tempo médio de retorno aos esportes pode variar entre 6 a 12 meses (maioria dos autores cita 9 – 12 meses), com um programa de reabilitação progressivo para recuperar força, estabilidade e função. (não aceitar se retorno for menor do que 6 meses. Lesão Meniscal: Tratamento Conservador: Pode variar de algumas semanas a 3 meses, dependendo da redução da dor e do edema, além da recuperação funcional. Tratamento Cirúrgico: Após uma meniscectomia parcial, o retorno ao esporte pode ocorrer em 4 a 6 semanas. Após uma sutura meniscal, o tempo de retorno é geralmente de 3 a 6 meses, devido à necessidade de proteção para cicatrização. É importante deixar claro que os tempos não se somam. Sendo considerado o mais lento como o tempo final do tratamento.</p>",
+  "introHtml": "<p>RTNM, jogador de Rugby de 25 anos procura atendimento médico devido a dor e edema no joelho esquerdo após uma partida há +- 3horas. A dor teve início durante o jogo, quando ele torceu o corpo para pegar a bola e foi tackleado com o pé fixo, resultando em torção do seu corpo sobre o membro inferior. O episódio causou dor intensa e incapacidade de andar. Foi atendido no local pelo médico da ambulância que disse suspeitar de lesão do ligamento cruzado anterior (LCA) e do menisco medial. O paciente não seguiu o tratamento inicial recomendado pelo médico da ambulância, buscando a opinião de seu próprio médico. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Descreva o seu exame físico do atleta com base nestas hipóteses diagnósticas.",
+    "r": "<p>Inspeção: Observar qualquer edema, derrame articular, hematomas ou deformidades. Palpação: Palpar o joelho em busca de áreas de sensibilidade, especialmente sobre a linha articular, atenção para a região medial onde a lesão do menisco medial é mais comum. (0,25) Testes de Instabilidade do LCA: Teste de Lachman: O teste mais sensível para a lesão do LCA (tem que ser citado). Com o paciente deitado de costas e o joelho levemente flexionado, o médico segura a coxa com uma mão e a tíbia com a outra, puxando a tíbia anteriormente. Um aumento na translação anterior da tíbia em comparação com o joelho não lesionado sugere lesão do LCA. Teste de Gaveta Anterior: Com o paciente deitado e o joelho flexionado a 90 graus, o ortopedista senta-se no pé do paciente para estabilizá-lo e puxa a tíbia anteriormente. Um deslocamento excessivo da tíbia em relação ao fêmur indica lesão do LCA. (pode dar falso negativo na fase aguda – o fato tem que ser lembrado) Teste de Pivot Shift: Este teste avalia a instabilidade rotacional. O paciente é posicionado deitado, o joelho é estendido e o ortopedista aplica uma força de valgo e rotação interna ao mesmo tempo em que flexiona o joelho. Um “clunk” ou deslocamento da tíbia em relação ao fêmur é indicativo de lesão do LCA. (pode dar falso negativo na fase aguda – o fato tem que ser lembrado) Testes para Lesão Meniscal: Teste de McMurray: Com o paciente deitado e o joelho flexionado, o ortopedista segura o calcanhar e roda a perna enquanto estende o joelho. Um clique ou dor na linha articular medial sugere uma lesão do menisco medial. Pode dar falso positivo na fase aguda Teste de Apley: Com o paciente deitado de barriga para baixo e o joelho flexionado a 90 graus, o ortopedista aplica pressão axial enquanto roda a perna. Dor na rotação sugere lesão meniscal. Pode dar falso positivo, principalmente na fase aguda</p>"
+   },
+   {
+    "l": "b",
+    "t": "Quais os exames complementares que seriam pertinentes ao caso clínico. Justifique.",
+    "r": "<p>Ressonância Magnética (RM): É o exame de escolha para lesões ligamentares e meniscais. A RM fornece imagens detalhadas das estruturas internas do joelho, permitindo a visualização do LCA, meniscos, ligamentos colaterais, cartilagem e outros tecidos moles. É fundamental para confirmar a lesão do LCA e identificar qualquer lesão meniscal associada. É importante lembrar: Radiografia do Joelho: Embora menos específica para lesões ligamentares e meniscais, a radiografia é útil para excluir fraturas ou outras lesões ósseas que podem estar presentes após um trauma significativo. Considerando que é o primeiro atendimento (desconsiderando o atendimento feito no FOP) cabe, sim lembrar da radiografia. Não deve ser feita em detrimento da RM, mas vale considerar a ultrassonografia que pode ser utilizada como um complemento para avaliar derrames articulares e algumas lesões de tecidos moles, embora não seja tão detalhada quanto a RM para estruturas internas como ligamentos e meniscos.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Quais os tratamentos propostos para as possíveis lesões do paciente?",
+    "r": "<p>Lesão do LCA completa: Tratamento Cirúrgico: Reconstrução do LCA com enxerto (aceitar qualquer tipo de enxerto como resposta). Tratamento Conservador para a lesão completa não é indicado para o paciente em questão. Lesão Meniscal: Tratamento Conservador: Pode ser considerado para lesões algumas lesões, principalmente as degenerativas. Neste caso o tratamento seria com fisioterapia e controle da dor. Tratamento Cirúrgico: Artroscopia para meniscectomia parcial ou sutura meniscal, dependendo da localização e tipo de lesão. As lesões na zona vermelha (mais vascularizada) têm maior potencial de cicatrização com sutura.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Qual o tempo de retorno previsto após os respectivos tratamentos?",
+    "r": "<p>O tempo de retorno ao esporte depende do tipo e extensão das lesões e do tratamento escolhido: Lesão do LCA: Tratamento Cirúrgico: O tempo médio de retorno aos esportes pode variar entre 6 a 12 meses (maioria dos autores cita 9 – 12 meses), com um programa de reabilitação progressivo para recuperar força, estabilidade e função. (não aceitar se retorno for menor do que 6 meses. Lesão Meniscal: Tratamento Conservador: Pode variar de algumas semanas a 3 meses, dependendo da redução da dor e do edema, além da recuperação funcional. Tratamento Cirúrgico: Após uma meniscectomia parcial, o retorno ao esporte pode ocorrer em 4 a 6 semanas. Após uma sutura meniscal, o tempo de retorno é geralmente de 3 a 6 meses, devido à necessidade de proteção para cicatrização. É importante deixar claro que os tempos não se somam. Sendo considerado o mais lento como o tempo final do tratamento.</p>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Ergoespirometria · prognóstico/limiares",
+  "aberta": true,
+  "stem": "Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 12,7 ml/kg/min Reserva respiratória: 61,7% Pergunta-se: a) Este teste pode ser considerado máximo? Justifique. b) A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique. c) Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)? Qual seria sua prescrição de exercício para este paciente? d) Há setas de cor verde e vermelha nos gráficos abaixo. O que representam ou identificam estas setas? Resposta: (0,2 cada item) a) Teste máximo. Justificativa R no pico do esforço 1,10. (0,2) b) Limitação do esforço de natureza circulatória (VO2 abaixo de 85% do previsto, reserva respiratória normal e VO2 no LV1 abaixo de 40% do VO2 máximo previsto) (0,2) c) Parâmetro de mau prognóstico VE/VCO2 elevado (acima de 35, classe ventilatória IV de Arena). (0,2) Prescrição de exercício: recomendação mínima da OMS (150 min/semana de exercício leve a moderado + 2 sessões semanais de treino de força). Aumento progressivo de intensidade e volume com a melhora da aptidão CR. (0,2) d) Setas verdes – limiar anaeróbio ou primeiro limiar ventilatório. (0,1) Setas vermelhas – ponto de compensação respiratória ou segundo limiar ventilatório. (0,1)",
+  "stemHtml": "<p>Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício.</p><p>Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 12,7 ml/kg/min Reserva respiratória: 61,7% Pergunta-se:<br>a) Este teste pode ser considerado máximo? Justifique.<br>b) A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique.<br>c) Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)? Qual seria sua prescrição de exercício para este paciente?<br>d) Há setas de cor verde e vermelha nos gráficos abaixo. O que representam ou identificam estas setas?</p><p>Resposta: (0,2 cada item)<br>a) Teste máximo. Justificativa R no pico do esforço 1,10. (0,2)<br>b) Limitação do esforço de natureza circulatória (VO2 abaixo de 85% do previsto, reserva respiratória normal e VO2 no LV1 abaixo de 40% do VO2 máximo previsto) (0,2)<br>c) Parâmetro de mau prognóstico VE/VCO2 elevado (acima de 35, classe ventilatória IV de Arena). (0,2) Prescrição de exercício: recomendação mínima da OMS (150 min/semana de exercício leve a moderado + 2 sessões semanais de treino de força). Aumento progressivo de intensidade e volume com a melhora da aptidão CR. (0,2)<br>d) Setas verdes – limiar anaeróbio ou primeiro limiar ventilatório. (0,1) Setas vermelhas – ponto de compensação respiratória ou segundo limiar ventilatório. (0,1)</p>",
+  "resposta": "",
+  "introHtml": "<p>Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 12,7 ml/kg/min Reserva respiratória: 61,7% Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Este teste pode ser considerado máximo? Justifique.",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "A limitação ao esforço é de natureza circulatória ou ventilatória? Justifique.",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Há parâmetro(s) que possa(m) indicar mau prognóstico para esta paciente? Qual(is)? Qual seria sua prescrição de exercício para este paciente?",
+    "r": ""
+   },
+   {
+    "l": "d",
+    "t": "Há setas de cor verde e vermelha nos gráficos abaixo. O que representam ou identificam estas setas? Resposta: (0,2 cada item)",
+    "r": ""
+   },
+   {
+    "l": "a",
+    "t": "Teste máximo. Justificativa R no pico do esforço 1,10. (0,2)",
+    "r": ""
+   },
+   {
+    "l": "b",
+    "t": "Limitação do esforço de natureza circulatória (VO2 abaixo de 85% do previsto, reserva respiratória normal e VO2 no LV1 abaixo de 40% do VO2 máximo previsto) (0,2)",
+    "r": ""
+   },
+   {
+    "l": "c",
+    "t": "Parâmetro de mau prognóstico VE/VCO2 elevado (acima de 35, classe ventilatória IV de Arena). (0,2) Prescrição de exercício: recomendação mínima da OMS (150 min/semana de exercício leve a moderado + 2 sessões semanais de treino de força). Aumento progressivo de intensidade e volume com a melhora da aptidão CR. (0,2)",
+    "r": ""
+   },
+   {
+    "l": "d",
+    "t": "Setas verdes – limiar anaeróbio ou primeiro limiar ventilatório. (0,1) Setas vermelhas – ponto de compensação respiratória ou segundo limiar ventilatório. (0,1)",
+    "r": ""
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-9-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 9.7</b> (Cap. 9 · pp. 194–234) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> PetO₂/PetCO₂ vs tempo (setas verde/vermelha = LV1 e PCR) — painel B é um 47M com DAC<br><b>Legenda original do livro:</b> <i>Plot of PETO2 and PETCO2, and in four cases, the corresponding arterial values, as functions of time (1 minute between tick marks on x-axis) and work rate, for the same nine patients shown in</i>"
+   },
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> VE–VCO₂ slope 46 (muito elevado, classe IV)<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Ergoespirometria · insuficiência cardíaca",
+  "aberta": true,
+  "stem": "Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 9,7 ml/kg/min Reserva respiratória: 61,7% Para este indivíduo, pergunta-se: a) Qual seria o diagnóstico mais provável? b) Você recomendaria reabilitação cardíaca para este indivíduo? Em caso afirmativo, responda: c) Qual(is) o(s) tipo(s) de exercício que você utilizaria? d) Os dados obtidos no TECP poderiam auxiliar na prescrição individualizada deste programa de exercícios? e) Quais dados você utilizaria para otimizar e como seria esta prescrição?",
+  "stemHtml": "<p>Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício.</p><p>Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 9,7 ml/kg/min Reserva respiratória: 61,7% Para este indivíduo, pergunta-se:<br>a) Qual seria o diagnóstico mais provável?<br>b) Você recomendaria reabilitação cardíaca para este indivíduo? Em caso afirmativo, responda:<br>c) Qual(is) o(s) tipo(s) de exercício que você utilizaria?<br>d) Os dados obtidos no TECP poderiam auxiliar na prescrição individualizada deste programa de exercícios?<br>e) Quais dados você utilizaria para otimizar e como seria esta prescrição?</p>",
+  "resposta": "<p>0,2 cada item):</p><p><b>a)</b> Insuficiência cardíaca (limitação circulatória com ineficiência ventilatória)</p><p><b>b)</b> Sim, indicaria reabilitação</p><p><b>c)</b> Exercícios contra-resistidos duas a três vezes por semana, exercícios de fortalecimento de musculatura respiratória e exercícios aeróbios contínuos de moderada intensidade e também treinamento intervalado de alta intensidade</p><p><b>d)</b> Sim.</p><p><b>e)</b> Utilizar os dois limiares como referência e trabalhar o treino moderado contínuo em intensidades entre estes dois marcadores. Para o treino intervalado de alta intensidade fazer a fase de alta intensidade acima do segundo limiar e a fase de recuperação próxima do primeiro limiar</p>",
+  "introHtml": "<p>Paciente RSF, masculino, 67 anos, hipertenso em uso de atenolol 100 mg/dia, sedentário, técnico de informática. Procurou seu médico para fazer uma APP, pois está planejando retorno aos exercícios físicos e tem se sentido cansado para esforços do cotidiano. Foi solicitado um Teste Cardiopulmonar de Exercício. Dados obtidos: VO2 máximo: 20,2 ml/kg/min (previsto de 27,0) FC máxima: 106 bpm (prevista de 132) VE/VCO2 slope: 46,0 R (razão de troca respiratória) no pico de esforço: 1,10 VO2 no LVI: 9,7 ml/kg/min Reserva respiratória: 61,7% Para este indivíduo, pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual seria o diagnóstico mais provável?",
+    "r": "<p>Insuficiência cardíaca (limitação circulatória com ineficiência ventilatória)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Você recomendaria reabilitação cardíaca para este indivíduo? Em caso afirmativo, responda:",
+    "r": "<p>Sim, indicaria reabilitação</p>"
+   },
+   {
+    "l": "c",
+    "t": "Qual(is) o(s) tipo(s) de exercício que você utilizaria?",
+    "r": "<p>Exercícios contra-resistidos duas a três vezes por semana, exercícios de fortalecimento de musculatura respiratória e exercícios aeróbios contínuos de moderada intensidade e também treinamento intervalado de alta intensidade</p>"
+   },
+   {
+    "l": "d",
+    "t": "Os dados obtidos no TECP poderiam auxiliar na prescrição individualizada deste programa de exercícios?",
+    "r": "<p>Sim.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Quais dados você utilizaria para otimizar e como seria esta prescrição?",
+    "r": "<p>Utilizar os dois limiares como referência e trabalhar o treino moderado contínuo em intensidades entre estes dois marcadores. Para o treino intervalado de alta intensidade fazer a fase de alta intensidade acima do segundo limiar e a fase de recuperação próxima do primeiro limiar</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-7-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 7.7</b> (Cap. 7 · pp. 154–180) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> pulso de O₂ achatado (disfunção de VE)<br><b>Legenda original do livro:</b> <i>Values of V̇O2, heart rate, and O2 pulse for five individuals during incremental cycle ergometer tests. For clarity, the resting, unloaded pedaling, and recovery data are not shown. A: Isopleths for O2 pulse at 5, 10, 15, and 20 mL per beat. The three large solid circles are maximal exercise target values (each of which depends on each patient’s age, gender, size, activity level, and exercise mode) and are labeled A for patients 1 and 5, B for patients 2 and 3, and C for patient 4. The responses for patients 1 and 2 are normal.</i>"
+   },
+   {
+    "src": "img/wass-4-21.png",
+    "cap": "📖 Wasserman · <b>Fig. 4.21</b> (Cap. 4 · pp. 71–106) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> VE–VCO₂ slope 46 — ineficiência ventilatória<br><b>Legenda original do livro:</b> <i>Comparison of V̇E -versus-V̇CO2 slopes in three normal subjects (upper panels) and the V̇E /V̇CO 2 ratios as related to time in the same three studies (lower panels). Data points are shown every 0.5 minute during progressively increasing cycle ergometer exercise. The open symbols occur above the ventilatory compensation points (VCP) and are not used for calculation of the slopes (straight solid lines) and intercepts of VE versus V̇CO2. The V̇E/V̇CO 2 values (lower panels) reach a nearly constant nadir between the anaerobic threshold (AT) and VCP arrows.</i>"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "area": "ECG do atleta · 5 traçados",
+  "aberta": true,
+  "stem": "Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional. a) Triatleta feminina, asiática, de 45 anos. b) Remador masculino, caucasiano, de 22 anos. c) Jogadora de hóquei na grama feminina, afrodescendente, de 38 anos. d) Jogador de basquete, afrodescendente, de 31 anos. e) Jogador de badminton, caucasiano, de 19 anos.",
+  "stemHtml": "<p>Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional.<br>a) Triatleta feminina, asiática, de 45 anos.<br>b) Remador masculino, caucasiano, de 22 anos.<br>c) Jogadora de hóquei na grama feminina, afrodescendente, de 38 anos.<br>d) Jogador de basquete, afrodescendente, de 31 anos.<br>e) Jogador de badminton, caucasiano, de 19 anos.</p>",
+  "resposta": "<p>0,2 cada item):</p><p><b>a)</b> Extrassístole ventricular isolada com morfologia de bloqueio de ramo esquerdo, QRS positivo nas derivações inferiores (orientação do eixo para baixo) indicando origem de via de saída de ventrículo direito. Morfologia benigna. Não é necessária investigação adicional.</p><p><b>b)</b> Bradicardia sinusal, FC 38. Não é necessária investigação adicional.</p><p><b>c)</b> Pré-excitação ventricular (PR curto, onda delta). Necessário investigar.</p><p><b>d)</b> Supra-desnivelamento de segmento ST em domo associado a ondas T invertidas de V1 a V4. Em atletas afro-descendentes não é necessário investigar.</p><p><b>e)</b> Síndrome de Brugada tipo I, supra-desnivelamento de segmento ST com padrão descendente rápido em precordiais direitas, e em V3 padrão em “sela”. Necessária investigação adicional.</p>",
+  "introHtml": "<p>Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Triatleta feminina, asiática, de 45 anos.",
+    "r": "<p>Extrassístole ventricular isolada com morfologia de bloqueio de ramo esquerdo, QRS positivo nas derivações inferiores (orientação do eixo para baixo) indicando origem de via de saída de ventrículo direito. Morfologia benigna. Não é necessária investigação adicional.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Remador masculino, caucasiano, de 22 anos.",
+    "r": "<p>Bradicardia sinusal, FC 38. Não é necessária investigação adicional.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Jogadora de hóquei na grama feminina, afrodescendente, de 38 anos.",
+    "r": "<p>Pré-excitação ventricular (PR curto, onda delta). Necessário investigar.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Jogador de basquete, afrodescendente, de 31 anos.",
+    "r": "<p>Supra-desnivelamento de segmento ST em domo associado a ondas T invertidas de V1 a V4. Em atletas afro-descendentes não é necessário investigar.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Jogador de badminton, caucasiano, de 19 anos.",
+    "r": "<p>Síndrome de Brugada tipo I, supra-desnivelamento de segmento ST com padrão descendente rápido em precordiais direitas, e em V3 padrão em “sela”. Necessária investigação adicional.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/ecgreal-criterios-tabela.jpg",
+    "cap": "📋 Critérios Internacionais de ECG no atleta · <i>tabela de referência (Drezner, Sharma et al., BJSM 2017)</i>",
+    "capFull": ""
+   },
+   {
+    "src": "img/ecgreal-ev-vsvd.png",
+    "cap": "📈 ECG real de 12 derivações · <i>Petek, Drezner &amp; Churchill, Cardiol Clin 2023</i>",
+    "capFull": "<b>Achado:</b> EV de via de saída de VD: padrão de BRE, eixo inferior e transição precordial tardia — curso benigno · <i>Fig. 6 do artigo</i>"
+   },
+   "ecg_brady_sinusal",
+   "ecg_wpw",
+   {
+    "src": "img/ecgreal-repol-afro.png",
+    "cap": "📈 ECG real de 12 derivações · <i>Petek, Drezner &amp; Churchill, Cardiol Clin 2023</i>",
+    "capFull": "<b>Achado:</b> repolarização do atleta negro: elevação do ponto J + ST convexo e T invertida confinada a V1–V4 = NORMAL (TWI que passa de V5 é sempre anormal) · <i>Fig. 2 do artigo</i>"
+   },
+   {
+    "src": "img/ecg-brugada.jpg",
+    "cap": "📈 ECG real de 12 derivações · <i>Arq Bras Cardiol 2023;120(3)</i>",
+    "capFull": "<b>Achado:</b> <b>Brugada tipo I</b> — supra de ST ≥ 2 mm com padrão <i>coved</i> (em cúpula) descendente seguido de T invertida em V1–V2. <b>Sempre investigar.</b>"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "area": "Emergências · APH (XABCDE)",
+  "aberta": true,
+  "stem": "No Atendimento Pré-Hospitalar Esportivo, atletas que sofrem trauma são avaliados, conforme protocolo que estabelece as prioridades de atendimento. Etapas desse protocolo são representadas pelas letras A, B, C, D, E (que se relacionam com letras iniciais de palavras, em inglês, identificadoras de cada etapa). Com relação a esse atendimento, responda as seguintes questões: a) Descreva, sucintamente, o que a letra “A” representa, dentro do protocolo de atendimento. b) Descreva, sucintamente, o que a letra “B” representa, dentro do protocolo de atendimento. c) Descreva, sucintamente, o que a letra “C” representa, dentro do protocolo de atendimento. d) Descreva, sucintamente, o que a letra “D” representa, dentro do protocolo de atendimento. e) Descreva, sucintamente, o que a letra “E” representa, dentro do protocolo de atendimento. f) Na sequência de prioridade das etapas, representadas pelas 5 letras, citadas anteriormente, qual a ordem delas no atendimento? g) Em situações específicas de trauma, pode ser incorporada mais uma etapa de atendimento, com sua respectiva letra representativa. Qual é essa letra e o que significa dentro do protocolo? h) Quando essa etapa, mencionada na questão anterior, é incorporada ao protocolo, qual a sequência de etapas de prioridade de atendimento, representadas por suas respectivas letras?",
+  "stemHtml": "<p>No Atendimento Pré-Hospitalar Esportivo, atletas que sofrem trauma são avaliados, conforme protocolo que estabelece as prioridades de atendimento. Etapas desse protocolo são representadas pelas letras A, B, C, D, E (que se relacionam com letras iniciais de palavras, em inglês, identificadoras de cada etapa). Com relação a esse atendimento, responda as seguintes questões:<br>a) Descreva, sucintamente, o que a letra “A” representa, dentro do protocolo de atendimento.<br>b) Descreva, sucintamente, o que a letra “B” representa, dentro do protocolo de atendimento.<br>c) Descreva, sucintamente, o que a letra “C” representa, dentro do protocolo de atendimento.<br>d) Descreva, sucintamente, o que a letra “D” representa, dentro do protocolo de atendimento.<br>e) Descreva, sucintamente, o que a letra “E” representa, dentro do protocolo de atendimento.<br>f) Na sequência de prioridade das etapas, representadas pelas 5 letras, citadas anteriormente, qual a ordem delas no atendimento?<br>g) Em situações específicas de trauma, pode ser incorporada mais uma etapa de atendimento, com sua respectiva letra representativa. Qual é essa letra e o que significa dentro do protocolo?<br>h) Quando essa etapa, mencionada na questão anterior, é incorporada ao protocolo, qual a sequência de etapas de prioridade de atendimento, representadas por suas respectivas letras?</p>",
+  "resposta": "<p>0,125 cada item):</p><p><b>a)</b> A – Vias aéreas, com proteção da coluna cervical.</p><p><b>b)</b> B – Respiração e ventilação.</p><p><b>c)</b> C – Circulação, com controle da hemorragia.</p><p><b>d)</b> D – Incapacidade/disfunção/avaliação do estado neurológico.</p><p><b>e)</b> E – Exposição do paciente e controle do ambiente.</p><p><b>f)</b> A B C D E.</p><p><b>g)</b> Letra X. Significa exsanguinação/controle de hemorragia exsanguinante.</p><p><b>h)</b> X A B C D E.</p>",
+  "introHtml": "<p>No Atendimento Pré-Hospitalar Esportivo, atletas que sofrem trauma são avaliados, conforme protocolo que estabelece as prioridades de atendimento. Etapas desse protocolo são representadas pelas letras A, B, C, D, E (que se relacionam com letras iniciais de palavras, em inglês, identificadoras de cada etapa). Com relação a esse atendimento, responda as seguintes questões:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Descreva, sucintamente, o que a letra “A” representa, dentro do protocolo de atendimento.",
+    "r": "<p>A – Vias aéreas, com proteção da coluna cervical.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Descreva, sucintamente, o que a letra “B” representa, dentro do protocolo de atendimento.",
+    "r": "<p>B – Respiração e ventilação.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Descreva, sucintamente, o que a letra “C” representa, dentro do protocolo de atendimento.",
+    "r": "<p>C – Circulação, com controle da hemorragia.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Descreva, sucintamente, o que a letra “D” representa, dentro do protocolo de atendimento.",
+    "r": "<p>D – Incapacidade/disfunção/avaliação do estado neurológico.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Descreva, sucintamente, o que a letra “E” representa, dentro do protocolo de atendimento.",
+    "r": "<p>E – Exposição do paciente e controle do ambiente.</p>"
+   },
+   {
+    "l": "f",
+    "t": "Na sequência de prioridade das etapas, representadas pelas 5 letras, citadas anteriormente, qual a ordem delas no atendimento?",
+    "r": "<p>A B C D E.</p>"
+   },
+   {
+    "l": "g",
+    "t": "Em situações específicas de trauma, pode ser incorporada mais uma etapa de atendimento, com sua respectiva letra representativa. Qual é essa letra e o que significa dentro do protocolo?",
+    "r": "<p>Letra X. Significa exsanguinação/controle de hemorragia exsanguinante.</p>"
+   },
+   {
+    "l": "h",
+    "t": "Quando essa etapa, mencionada na questão anterior, é incorporada ao protocolo, qual a sequência de etapas de prioridade de atendimento, representadas por suas respectivas letras?",
+    "r": "<p>X A B C D E.</p>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Fisiologia · prescrição de intensidade",
+  "aberta": true,
+  "stem": "Um médico do esporte atendeu um paciente que estava treinando corrida de rua, por conta própria, e que queria orientação. Paciente não apresentava contraindicações à prática. O médico optou por escolher entre os métodos de prescrição de intensidade por percentual (%) relacionado à frequência cardíaca (FC) ou consumo de oxigênio (VO2). Responda as seguintes questões, relacionadas a essa situação: a) Quais são os 4 principais métodos de prescrição de intensidade de treino aeróbio por faixas percentuais, citados por diversos autores e instituições, como o Colégio Americano de Medicina Esportiva, que utilizam FC ou VO2? (exceto para %, FC e VO2, explicitar os métodos sem abreviações) b) Quais as equações gerais que representam cada um desses 4 métodos? (exceto para %, FC e VO2, explicitar as variáveis das fórmulas sem abreviações) c) Entre esses métodos, qual o médico deveria escolher, por ser aquele que poderia propiciar uma prescrição com certa individualização? JUSTIFIQUE. d) Entre esses métodos, há aqueles que utilizam valores percentuais semelhantes para determinar as faixas (muito leve; leve; moderada; vigorosa etc.) de prescrição de intensidade? Em caso positivo, quais são? e) Se sua resposta da questão anterior foi positiva, a semelhança existente nos percentuais e fórmulas de alguns métodos implica que, entre eles, a possibilidade de relativa individualização da prescrição de intensidade também é a mesma? JUSTIFIQUE.",
+  "stemHtml": "<p>Um médico do esporte atendeu um paciente que estava treinando corrida de rua, por conta própria, e que queria orientação. Paciente não apresentava contraindicações à prática. O médico optou por escolher entre os métodos de prescrição de intensidade por percentual (%) relacionado à frequência cardíaca (FC) ou consumo de oxigênio (VO2). Responda as seguintes questões, relacionadas a essa situação:</p><p>a) Quais são os 4 principais métodos de prescrição de intensidade de treino aeróbio por faixas percentuais, citados por diversos autores e instituições, como o Colégio Americano de Medicina Esportiva, que utilizam FC ou VO2? (exceto para %, FC e VO2, explicitar os métodos sem abreviações)<br>b) Quais as equações gerais que representam cada um desses 4 métodos? (exceto para %, FC e VO2, explicitar as variáveis das fórmulas sem abreviações)<br>c) Entre esses métodos, qual o médico deveria escolher, por ser aquele que poderia propiciar uma prescrição com certa individualização? JUSTIFIQUE.<br>d) Entre esses métodos, há aqueles que utilizam valores percentuais semelhantes para determinar as faixas (muito leve; leve; moderada; vigorosa etc.) de prescrição de intensidade? Em caso positivo, quais são?<br>e) Se sua resposta da questão anterior foi positiva, a semelhança existente nos percentuais e fórmulas de alguns métodos implica que, entre eles, a possibilidade de relativa individualização da prescrição de intensidade também é a mesma? JUSTIFIQUE.</p>",
+  "resposta": "<p>0,2 cada item):</p><p><b>a)</b> % de FC máxima; % de VO2 máximo; % de Reserva de FC (ou de FC de Reserva); % de Reserva de VO2 (ou de VO2 de Reserva).</p><p><b>b)</b> % x (FC máxima); % x (VO2 máximo); % x (FC máxima – FC repouso) + FC repouso; % x (VO2 máximo – VO2 repouso) + VO2 repouso.</p><p><b>c)</b> % de Reserva de FC (ou de FC de Reserva). Porque utiliza a FC de repouso individual, que pode ser diferente entre as pessoas, além dela poder alterar no mesmo indivíduo, sob influência do treinamento, trazendo valores de FC de treino diferentes nessas situações.</p><p><b>d)</b> Sim. % de Reserva de FC (ou de FC de Reserva) e % de Reserva de VO2 (ou de VO2 de Reserva).</p><p><b>e)</b> Não. Porque a relativa individualização se dá na equação de % de Reserva de FC (ou de FC de Reserva), pelo uso da FC de repouso individual, que pode trazer resultados diferentes para as pessoas e, com isso, alterar a FC de treino calculada, o que não ocorre na de % de Reserva de VO2 (ou de VO2 de Reserva), pois o VO2 de repouso utilizado é sempre o mesmo para todos (3,5 mL O2/min/kg – equivalente metabólico ou MET).</p>",
+  "introHtml": "<p>Um médico do esporte atendeu um paciente que estava treinando corrida de rua, por conta própria, e que queria orientação. Paciente não apresentava contraindicações à prática. O médico optou por escolher entre os métodos de prescrição de intensidade por percentual (%) relacionado à frequência cardíaca (FC) ou consumo de oxigênio (VO2). Responda as seguintes questões, relacionadas a essa situação:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são os 4 principais métodos de prescrição de intensidade de treino aeróbio por faixas percentuais, citados por diversos autores e instituições, como o Colégio Americano de Medicina Esportiva, que utilizam FC ou VO2? (exceto para %, FC e VO2, explicitar os métodos sem abreviações)",
+    "r": "<p>% de FC máxima; % de VO2 máximo; % de Reserva de FC (ou de FC de Reserva); % de Reserva de VO2 (ou de VO2 de Reserva).</p>"
+   },
+   {
+    "l": "b",
+    "t": "Quais as equações gerais que representam cada um desses 4 métodos? (exceto para %, FC e VO2, explicitar as variáveis das fórmulas sem abreviações)",
+    "r": "<p>% x (FC máxima); % x (VO2 máximo); % x (FC máxima – FC repouso) + FC repouso; % x (VO2 máximo – VO2 repouso) + VO2 repouso.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Entre esses métodos, qual o médico deveria escolher, por ser aquele que poderia propiciar uma prescrição com certa individualização? JUSTIFIQUE.",
+    "r": "<p>% de Reserva de FC (ou de FC de Reserva). Porque utiliza a FC de repouso individual, que pode ser diferente entre as pessoas, além dela poder alterar no mesmo indivíduo, sob influência do treinamento, trazendo valores de FC de treino diferentes nessas situações.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Entre esses métodos, há aqueles que utilizam valores percentuais semelhantes para determinar as faixas (muito leve; leve; moderada; vigorosa etc.) de prescrição de intensidade? Em caso positivo, quais são?",
+    "r": "<p>Sim. % de Reserva de FC (ou de FC de Reserva) e % de Reserva de VO2 (ou de VO2 de Reserva).</p>"
+   },
+   {
+    "l": "e",
+    "t": "Se sua resposta da questão anterior foi positiva, a semelhança existente nos percentuais e fórmulas de alguns métodos implica que, entre eles, a possibilidade de relativa individualização da prescrição de intensidade também é a mesma? JUSTIFIQUE.",
+    "r": "<p>Não. Porque a relativa individualização se dá na equação de % de Reserva de FC (ou de FC de Reserva), pelo uso da FC de repouso individual, que pode trazer resultados diferentes para as pessoas e, com isso, alterar a FC de treino calculada, o que não ocorre na de % de Reserva de VO2 (ou de VO2 de Reserva), pois o VO2 de repouso utilizado é sempre o mesmo para todos (3,5 mL O2/min/kg – equivalente metabólico ou MET).</p>"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Fisiologia · Fick/destreino/termorregulação",
+  "aberta": true,
+  "stem": "Considere uma corredora de maratona, para responder as questões a seguir: a) Numa interrupção de treino, durando 12 semanas, por lesão, houve redução gradativa de sua potência aeróbia (VO2 máximo). Se espera que essa queda, nas 2 semanas iniciais de afastamento, seja influenciada, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)? b) Posteriormente, se espera que a progressiva redução de sua potência aeróbia (VO2 máximo) tenda a ser influenciada, nas semanas seguintes, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)? c) De forma geral, em média, mulheres maratonistas tendem a ter VO2 máximo relativo (mLO2/min/kg) menor que homens maratonistas, de mesma idade. Liste 3 características fisiológicas da mulher que expliquem essa tendência. d) Em maratonas, com clima muito quente e umidade relativa do ar alta, de forma geral, se espera que mulheres tendam a ter certa vantagem em relação aos homens, envolvendo a produção de suor para controle de temperatura corporal. JUSTIFIQUE, sucintamente, essa afirmação. e) Em maratonas, com clima muito frio, comparando-se homens e mulheres, de forma geral: e1) Com referência à relação envolvendo superfície externa e peso corporais médios, quem tenderia a ter alguma vantagem? Justifique, suscintamente. e2) Qual característica da mulher traz maior vantagem no controle térmico corporal? JUSTIFIQUE, sucintamente.",
+  "stemHtml": "<p>Considere uma corredora de maratona, para responder as questões a seguir:</p><p>a) Numa interrupção de treino, durando 12 semanas, por lesão, houve redução gradativa de sua potência aeróbia (VO2 máximo). Se espera que essa queda, nas 2 semanas iniciais de afastamento, seja influenciada, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)?<br>b) Posteriormente, se espera que a progressiva redução de sua potência aeróbia (VO2 máximo) tenda a ser influenciada, nas semanas seguintes, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)?<br>c) De forma geral, em média, mulheres maratonistas tendem a ter VO2 máximo relativo (mLO2/min/kg) menor que homens maratonistas, de mesma idade. Liste 3 características fisiológicas da mulher que expliquem essa tendência.<br>d) Em maratonas, com clima muito quente e umidade relativa do ar alta, de forma geral, se espera que mulheres tendam a ter certa vantagem em relação aos homens, envolvendo a produção de suor para controle de temperatura corporal. JUSTIFIQUE, sucintamente, essa afirmação.<br>e) Em maratonas, com clima muito frio, comparando-se homens e mulheres, de forma geral:<br>e1) Com referência à relação envolvendo superfície externa e peso corporais médios, quem tenderia a ter alguma vantagem? Justifique, suscintamente.<br>e2) Qual característica da mulher traz maior vantagem no controle térmico corporal? JUSTIFIQUE, sucintamente.</p>",
+  "resposta": "<p><b>a)</b> Influenciada pela queda predominante do volume sistólico (com consequente queda do débito cardíaco). (0,2)</p><p><b>b)</b> Influenciada pela queda predominante da diferença arteriovenosa de oxigênio. (0,2)</p><p><b>c)</b> (Podem ser listadas) Maior % de gordura corporal/Menor % de massa magra/Menor % de massa muscular; Menor taxa de Hemoglobina/Maior dificuldade de incremento da diferença arteriovenosa de oxigênio; Menor volume cardíaco/Menor ventrículo esquerdo/Menor volume sistólico/Menor débito cardíaco; Menor volume pulmonar/Menor volume corrente/Menor VE. (0,2)</p><p><b>d)</b> A evaporação do suor, principal mecanismo de controle térmico nessa situação, está prejudicada pela alta umidade relativa, com essa sudorese sendo pouco efetiva para a perda de calor corporal. Como mulheres têm menor capacidade de produção de suor, acabam não tendo perda líquida desnecessária, com menor chance de desequilíbrios hidroeletrolíticos por essa causa. (0,2)</p><p><b>e1)</b> Os homens. Porque têm menor relação superfície corporal/massa corporal tendo proporcionalmente menor exposição ao ambiente e menor perda de calor para o meio externo). (0,1)</p><p><b>e2)</b> Maior taxa de gordura corporal e tecido subcutâneo, proporcionalmente aos homens, que funciona como importante isolante térmico. (0,1)</p>",
+  "introHtml": "<p>Considere uma corredora de maratona, para responder as questões a seguir:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Numa interrupção de treino, durando 12 semanas, por lesão, houve redução gradativa de sua potência aeróbia (VO2 máximo). Se espera que essa queda, nas 2 semanas iniciais de afastamento, seja influenciada, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)?",
+    "r": "<p>Influenciada pela queda predominante do volume sistólico (com consequente queda do débito cardíaco). (0,2)</p>"
+   },
+   {
+    "l": "b",
+    "t": "Posteriormente, se espera que a progressiva redução de sua potência aeróbia (VO2 máximo) tenda a ser influenciada, nas semanas seguintes, principalmente, por qual alteração em variável fisiológica componente da equação de VO2 (Fick)?",
+    "r": "<p>Influenciada pela queda predominante da diferença arteriovenosa de oxigênio. (0,2)</p>"
+   },
+   {
+    "l": "c",
+    "t": "De forma geral, em média, mulheres maratonistas tendem a ter VO2 máximo relativo (mLO2/min/kg) menor que homens maratonistas, de mesma idade. Liste 3 características fisiológicas da mulher que expliquem essa tendência.",
+    "r": "<p>(Podem ser listadas) Maior % de gordura corporal/Menor % de massa magra/Menor % de massa muscular; Menor taxa de Hemoglobina/Maior dificuldade de incremento da diferença arteriovenosa de oxigênio; Menor volume cardíaco/Menor ventrículo esquerdo/Menor volume sistólico/Menor débito cardíaco; Menor volume pulmonar/Menor volume corrente/Menor VE. (0,2)</p>"
+   },
+   {
+    "l": "d",
+    "t": "Em maratonas, com clima muito quente e umidade relativa do ar alta, de forma geral, se espera que mulheres tendam a ter certa vantagem em relação aos homens, envolvendo a produção de suor para controle de temperatura corporal. JUSTIFIQUE, sucintamente, essa afirmação.",
+    "r": "<p>A evaporação do suor, principal mecanismo de controle térmico nessa situação, está prejudicada pela alta umidade relativa, com essa sudorese sendo pouco efetiva para a perda de calor corporal. Como mulheres têm menor capacidade de produção de suor, acabam não tendo perda líquida desnecessária, com menor chance de desequilíbrios hidroeletrolíticos por essa causa. (0,2)</p>"
+   },
+   {
+    "l": "e",
+    "t": "Em maratonas, com clima muito frio, comparando-se homens e mulheres, de forma geral:",
+    "r": ""
+   },
+   {
+    "l": "e1",
+    "t": "Com referência à relação envolvendo superfície externa e peso corporais médios, quem tenderia a ter alguma vantagem? Justifique, suscintamente.",
+    "r": "<p>Os homens. Porque têm menor relação superfície corporal/massa corporal tendo proporcionalmente menor exposição ao ambiente e menor perda de calor para o meio externo). (0,1)</p>"
+   },
+   {
+    "l": "e2",
+    "t": "Qual característica da mulher traz maior vantagem no controle térmico corporal? JUSTIFIQUE, sucintamente.",
+    "r": "<p>Maior taxa de gordura corporal e tecido subcutâneo, proporcionalmente aos homens, que funciona como importante isolante térmico. (0,1)</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/mca-6-4.png",
+    "cap": "📖 McArdle · <b>Fig. 6.4</b> (p. 191)",
+    "capFull": "<b>O que a figura mostra:</b> consumo de O₂ e déficit de O₂: treinado × destreinado (cinética do VO₂)<br><b>Legenda original do livro:</b> <i>Oxygen uptake and oxygen deficit for trained and untrained individual during submaximum cycle ergometer exercise. Both individuals reach the same steadyrate V. O 2, but the trained person reaches it at a faster rate, reducing the oxygen deficit training-induced local adaptations that increase a muscle’s capacity to generate ATP aerobically. These adaptations for the trained person trigger an earlier onset of aerobic ATP production with less lactate formation.</i>"
+   }
+  ]
+ }
+]

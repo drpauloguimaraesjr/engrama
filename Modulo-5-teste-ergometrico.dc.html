@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");doc-page,x-dc,body{background:#f6f6f4}doc-page{--cl:1}</style>
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/tokens.css">
+  <script src="_ds/paulo-guimar-es-design-system-ea5893a0-e2df-41d8-a000-92ee43de5d04/_ds_bundle.js"></script>
+  <script src="doc-page.js"></script>
+  <script src="cpet-charts.js"></script>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    doc-page a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(181,138,18,.5)}
+    doc-page sup{font-size:.72em}
+  </style>
+</helmet>
+<x-import component-from-global-scope="doc-page" size="letter" margin="0.72in" hint-size="100%,100%">
+
+  <!-- ============ CAPA ============ -->
+  <section data-screen-label="Capa" style="padding:8px 0 4px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68">Medicina do Esporte · Curso ilustrado · Módulo 5 de 17</div>
+    <div style="height:2px;background:#1c1c1a;margin:18px 0 20px;width:100%"></div>
+    <h1 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:54px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1c1c1a">Teste ergométrico</h1>
+    <p style="font-family:'Satoshi','DM Sans',sans-serif;font-style:italic;font-size:23px;color:#57564e;margin:14px 0 0;line-height:1.25">Ergometria: protocolos, isquemia e probabilidade pré-teste</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#57564e;margin:22px 0 0;max-width:46em">O teste de esforço é a avaliação funcional mais difundida da cardiologia. A ergometria integra dados clínicos, hemodinâmicos, autonômicos, eletrocardiográficos e a capacidade funcional — <strong style="font-weight:600">sem</strong> análise de gases. Este módulo cobre modalidades, protocolos, critérios de interrupção, o diagnóstico de isquemia, a probabilidade pré-teste (Bayes) e os escores prognósticos. Construído a partir das Diretrizes de Ergometria (Meneghelo/SBC), Ellestad, Morise, Diamond-Forrester e Renata Castro.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:1px solid #e7e6e2">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">6</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Domínios</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Clínico, hemodinâmico, autonômico, elétrico, metabólico e funcional.</div>
+      </div>
+      <div style="padding:16px;border-right:1px solid #e7e6e2">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">8+</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Protocolos</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Bruce, Ellestad, Balke, Naughton, Weber e rampa — escolhidos pelo condicionamento.</div>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:32px;color:rgba(120,119,110,.34);line-height:1">1</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c0872e;margin:6px 0 3px">Teorema</div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:12.5px;color:#57564e;line-height:1.45">Bayes — o valor do teste depende da probabilidade pré-teste.</div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 0;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #1c1c1a;padding:14px 16px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:6px">Onde este módulo se encaixa · didática em espiral</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b;margin:0">A ergometria aplica a fisiologia do <strong style="font-weight:600">M2</strong> (resposta cardiopulmonar ao esforço) à clínica e precede a <strong style="font-weight:600">ergoespirometria (M6)</strong>. Distinção fundamental: <strong style="font-weight:600">ergometria</strong> é o teste de esforço com ECG, PA e avaliação clínica, <strong style="font-weight:600">sem análise de gases</strong>; a <strong style="font-weight:600">ergoespirometria (TECP)</strong> acrescenta as trocas gasosas (V̇O₂, V̇CO₂), permitindo medir limiares e V̇O₂máx diretamente. Aqui o V̇O₂ é <em>estimado</em> pela carga/METs.</p>
+    </div>
+  </section>
+
+  <!-- ============ SUMÁRIO ============ -->
+  <section data-screen-label="Sumário" style="margin-top:40px;break-before:page">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:14px">Sumário</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-family:'DM Sans',sans-serif;font-size:13px">
+      <a href="#s1" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">01</strong>Não é apenas ECG de esforço</span></a>
+      <a href="#s2" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">02</strong>Esteira vs cicloergômetro</span></a>
+      <a href="#s3" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">03</strong>Protocolos e sua indicação</span></a>
+      <a href="#s4" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">04</strong>Indicações e contraindicações</span></a>
+      <a href="#s5" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">05</strong>Critérios de interrupção</span></a>
+      <a href="#s6" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">06</strong>Isquemia: o segmento ST</span></a>
+      <a href="#s7" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">07</strong>Probabilidade pré-teste e Bayes</span></a>
+      <a href="#s8" style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eeede9"><span><strong style="color:#c0872e;font-family:'IBM Plex Mono',monospace;font-size:11px;margin-right:8px">08</strong>Prognóstico e qualidade do laudo</span></a>
+    </div>
+  </section>
+
+  <!-- ============ DIVISÓRIA PARTE ============ -->
+  <div style="margin:40px 0 0;padding:16px 0 10px;border-top:2px solid #1c1c1a;break-before:page">
+    <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:15px;color:#c0872e;letter-spacing:.02em">Parte única</div>
+    <h2 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:30px;margin:2px 0 0;color:#1c1c1a">O teste de esforço na prática</h2>
+  </div>
+
+  <!-- 01 -->
+  <section id="s1">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">01</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Conceito</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Não é apenas ECG de esforço</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O erro mais comum é reduzir a ergometria à análise do segmento ST. Na verdade, o teste avalia <strong style="font-weight:600">seis domínios simultâneos</strong>: os <strong style="font-weight:600">dados clínicos</strong> (sintomas, angina, dispneia), a resposta <strong style="font-weight:600">hemodinâmica</strong> (PA e FC ao esforço), o comportamento <strong style="font-weight:600">autonômico</strong> (reserva cronotrópica e recuperação da FC), os achados <strong style="font-weight:600">eletrocardiográficos</strong> (ST, arritmias, condução), os dados <strong style="font-weight:600">metabólicos</strong> (V̇O₂ estimado pela carga) e a <strong style="font-weight:600">capacidade funcional</strong> em METs.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Cada domínio carrega valor diagnóstico e prognóstico próprio. A capacidade funcional, por exemplo, é um dos <strong style="font-weight:600">preditores de mortalidade mais robustos</strong> que existem — superando, em muitos cenários, o próprio achado de infra de ST. Ler o teste como um todo é o que separa o laudo de especialista do laudo automático.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="seis domínios avaliados pela ergometria convergindo para o laudo">
+        <defs><marker id="m1" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="10" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A ergometria integra seis domínios — não só o ECG</text>
+        <g font-family="'DM Sans',sans-serif">
+          <rect x="10" y="34" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="85" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Clínico</text>
+          <rect x="10" y="76" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="85" y="97" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Hemodinâmico</text>
+          <rect x="10" y="118" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="85" y="139" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Autonômico</text>
+          <rect x="10" y="160" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="85" y="181" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Eletrocardiográfico</text>
+          <rect x="10" y="202" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="85" y="223" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Metabólico (V̇O₂ est.)</text>
+          <rect x="230" y="118" width="150" height="34" fill="#fff" stroke="#1c1c1a" stroke-width="1.1"/>
+          <text x="305" y="139" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1c1a">Capacidade funcional</text>
+          <rect x="446" y="100" width="164" height="70" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+          <text x="528" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Laudo</text>
+          <text x="528" y="148" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3e6c4">diagnóstico + prognóstico</text>
+          <line x1="160" y1="51" x2="228" y2="126" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#m1)"/>
+          <line x1="160" y1="93" x2="228" y2="130" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#m1)"/>
+          <line x1="160" y1="135" x2="228" y2="135" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#m1)"/>
+          <line x1="160" y1="177" x2="228" y2="140" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#m1)"/>
+          <line x1="160" y1="219" x2="228" y2="144" stroke="#6e6e68" stroke-width="1.2" marker-end="url(#m1)"/>
+          <line x1="380" y1="135" x2="444" y2="135" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m1)"/>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O laudo integra todos os domínios; o ECG é apenas um deles.</figcaption>
+    </figure>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Ergometria <strong style="font-weight:600">sem</strong> gases; ergoespirometria (M6) <strong style="font-weight:600">com</strong> gases. Na ergometria o V̇O₂ é <strong style="font-weight:600">estimado</strong> a partir da carga/velocidade/inclinação; no TECP é <strong style="font-weight:600">medido</strong> diretamente na boca.</p>
+    </aside>
+  </section>
+
+  <!-- 02 -->
+  <section id="s2">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">02</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Modalidades</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Esteira vs cicloergômetro</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As duas modalidades não são intercambiáveis. A <strong style="font-weight:600">esteira</strong> recruta mais massa muscular (marcha/corrida), atinge V̇O₂ pico cerca de <strong style="font-weight:600">10–20% maior</strong> e é mais funcional — reproduz melhor o esforço cotidiano. O <strong style="font-weight:600">cicloergômetro</strong> é mais seguro (paciente sentado), permite <strong style="font-weight:600">quantificar a carga diretamente em watts</strong>, oferece melhor qualidade de registro de ECG e PA e gera menos artefato de movimento.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Aspecto</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Esteira</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Cicloergômetro</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">V̇O₂ pico</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">~10–20% maior</strong> (mais massa muscular)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Menor</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Quantificação da carga</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Indireta (velocidade × inclinação → METs)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">Direta em watts</strong></td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Qualidade ECG / PA</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Mais artefato de movimento</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b"><strong style="font-weight:600">Melhor</strong> (tronco estável)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Segurança / funcionalidade</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Mais funcional; risco de queda</td>
+          <td style="padding:7px 10px;color:#2e2e2b"><strong style="font-weight:600">Mais segura</strong>; limitada por fadiga de quadríceps</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Na esteira o V̇O₂ pico é <strong style="font-weight:600">maior</strong>; no ciclo a <strong style="font-weight:600">carga é direta</strong> (watts) e o registro é mais limpo. A escolha depende do objetivo: funcionalidade e maior sensibilidade isquêmica favorecem a esteira; segurança e precisão de carga favorecem o ciclo.</p>
+    </aside>
+  </section>
+
+  <!-- 03 -->
+  <section id="s3">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">03</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Protocolos</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Protocolos e sua indicação</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A regra de ouro é <strong style="font-weight:600">casar o protocolo ao condicionamento</strong>: o esforço deve durar idealmente <strong style="font-weight:600">8–12 minutos</strong>. Protocolos com incrementos grandes (Bruce, Ellestad) servem a indivíduos condicionados; incrementos pequenos (Naughton, Balke) servem a baixa capacidade funcional. O protocolo em <strong style="font-weight:600">rampa</strong>, com incremento contínuo e personalizado pelo V̇O₂ estimado, é o mais fisiológico.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 300" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="comparação de protocolos como escadas de METs pelo tempo">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Carga (METs) × tempo — inclinação da escada = condicionamento exigido</text>
+        <line x1="52" y1="40" x2="52" y2="250" stroke="#e7e6e2" stroke-width="1"/>
+        <line x1="52" y1="250" x2="600" y2="250" stroke="#e7e6e2" stroke-width="1"/>
+        <text transform="translate(18,145) rotate(-90)" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">METs estimados</text>
+        <text x="326" y="288" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="#1c1c1a">Tempo (min)</text>
+        <!-- y ticks -->
+        <text x="46" y="54" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">15</text>
+        <text x="46" y="118" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">10</text>
+        <text x="46" y="184" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">5</text>
+        <text x="46" y="253" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68">0</text>
+        <!-- x ticks -->
+        <text x="145" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">3</text>
+        <text x="235" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">6</text>
+        <text x="326" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">9</text>
+        <text x="417" y="264" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">12</text>
+        <!-- BRUCE: steep staircase, ~3 METs/3 min, start 5 -->
+        <polyline points="52,185 145,185 145,145 235,145 235,105 326,105 326,66 417,66 417,50 508,50" fill="none" stroke="#c25646" stroke-width="2.4"/>
+        <text x="512" y="52" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c25646">Bruce</text>
+        <!-- BALKE: constant speed, +1% grade/min, gentle continuous rise -->
+        <polyline points="52,224 145,205 235,186 326,167 417,148 508,129 600,110" fill="none" stroke="#4e8a6b" stroke-width="2.4"/>
+        <text x="530" y="122" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#4e8a6b">Balke</text>
+        <!-- NAUGHTON: 1 MET/stage, shallow staircase -->
+        <polyline points="52,238 145,238 145,225 235,225 235,212 326,212 326,199 417,199 417,186 508,186 508,173 600,173" fill="none" stroke="#3b5bdb" stroke-width="2.2"/>
+        <text x="150" y="234" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#3b5bdb">Naughton</text>
+        <!-- RAMPA: smooth continuous line -->
+        <line x1="52" y1="230" x2="440" y2="60" stroke="#c0872e" stroke-width="2.6" stroke-dasharray="1 0"/>
+        <text x="360" y="90" font-family="'DM Sans',sans-serif" font-size="10.5" font-weight="600" fill="#c0872e">Rampa</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">Bruce sobe em degraus altos (condicionados); Naughton em degraus baixos (limitados); a rampa sobe suave e contínua.</figcaption>
+    </figure>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.3px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Protocolo</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Característica</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Indicação típica</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Bruce</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Escalonado; início ~5 METs, +~3 METs por estágio de 3 min</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Condicionados; diagnóstico padrão</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Bruce modificado / Sheffield</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Estágios iniciais mais leves (aquecimento adicional)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Pacientes limitados</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Ellestad</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Cargas altas já a partir do 3º estágio</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Jovens ativos / atletas</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Balke</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Velocidade constante (3,3 mph), +1% de inclinação/min</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Baixa capacidade funcional</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Naughton</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Incremento de ~1 MET por estágio</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Limitação importante, ICC, IAM recente</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Weber</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Cargas baixas e progressão lenta</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Insuficiência cardíaca</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Rampa</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Incremento contínuo, personalizado pelo V̇O₂ estimado, 8–12 min</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Mais fisiológico; ideal para TECP</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#edf0fc;border:1px solid #d3dcf7;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#3b5bdb;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Protocolo <strong style="font-weight:600">rápido demais</strong> para um paciente frágil encerra o teste por fadiga periférica antes de estressar o coração — subestima a isquemia.</li>
+        <li style="margin-bottom:6px">Protocolo <strong style="font-weight:600">lento demais</strong> para um atleta prolonga o teste sem atingir o esforço-alvo.</li>
+        <li style="margin-bottom:0">Alvo de duração: <strong style="font-weight:600">8–12 min</strong>. A rampa ajusta o incremento à capacidade estimada, aproximando-se desse alvo.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 04 -->
+  <section id="s4">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">04</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Segurança</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Indicações e contraindicações</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">As <strong style="font-weight:600">indicações</strong> incluem diagnóstico de DAC em probabilidade intermediária, avaliação prognóstica, estratificação pós-IAM/pós-revascularização, avaliação de arritmias ao esforço, aptidão para atividade física e prescrição de treino. Antes de indicar, é obrigatório afastar as <strong style="font-weight:600">contraindicações absolutas</strong> — situações em que o esforço pode ser fatal.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Absolutas (não realizar)</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Relativas (ponderar risco/benefício)</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">IAM recente (fase muito precoce)</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Lesão de tronco de coronária esquerda ou triarterial conhecida</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Angina instável</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">HAS grave (&gt; 200/110 mmHg) em repouso</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Arritmia instável / não controlada</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Hipertensão pulmonar significativa</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Estenose aórtica grave sintomática</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Cardiomiopatia hipertrófica (CMH)</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">TEP / TVP aguda</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b;vertical-align:top">Distúrbio hidroeletrolítico</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;color:#2e2e2b;vertical-align:top">Miocardite / pericardite aguda · ICC descompensada</td>
+          <td style="padding:7px 10px;color:#2e2e2b;vertical-align:top">Incapacidade física/mental de realizar o esforço</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Mnemônico das absolutas: pense em <strong style="font-weight:600">instabilidade aguda</strong> — coronária (IAM recente, angina instável), elétrica (arritmia instável), obstrutiva (estenose aórtica grave sintomática), vascular (TEP/TVP), inflamatória (mio/pericardite) e de bomba (ICC descompensada).</p>
+    </aside>
+  </section>
+
+  <!-- 05 -->
+  <section id="s5">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">05</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Segurança</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Critérios de interrupção</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O teste deve ser interrompido ao surgir sinal de risco — mesmo antes de atingir a FC-alvo. A <strong style="font-weight:600">queda paradoxal da PA sistólica</strong> com o aumento da carga é um dos sinais mais graves, sugerindo disfunção ventricular esquerda ou isquemia extensa.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Domínio</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Critério de interrupção</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Clínico</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Pedido do paciente / fadiga limitante · dor anginosa progressiva · sinais de má perfusão (palidez, cianose, tontura, ataxia)</td>
+        </tr>
+        <tr style="background:#fafaf8">
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Elétrico</td>
+          <td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Infra de ST <strong style="font-weight:600">≥ 2 mm</strong> · arritmia ventricular significativa · BAV de 2º ou 3º grau</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Hemodinâmico</td>
+          <td style="padding:7px 10px;color:#2e2e2b">Queda da PAS <strong style="font-weight:600">&gt; 10–20 mmHg</strong> com aumento de carga · PAS <strong style="font-weight:600">&gt; 250</strong> ou PAD <strong style="font-weight:600">&gt; 115 mmHg</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">A <strong style="font-weight:600">queda da PAS com aumento de carga</strong> (resposta hipotensora ao esforço) é sinal de alarme — sugere falência de bomba ou isquemia grave.</li>
+        <li style="margin-bottom:6px">Infra de ST <strong style="font-weight:600">≥ 2 mm</strong> interrompe; <strong style="font-weight:600">≥ 1 mm</strong> horizontal/descendente já é diagnóstico de isquemia (seção 06).</li>
+        <li style="margin-bottom:0">Nem toda interrupção é por isquemia: a maioria dos testes normais termina por <strong style="font-weight:600">fadiga</strong> ao atingir a FC-alvo.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 06 -->
+  <section id="s6">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">06</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Isquemia</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Isquemia: o segmento ST</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O critério eletrocardiográfico de isquemia é a <strong style="font-weight:600">infra de ST ≥ 1 mm, horizontal ou descendente</strong>, medida a <strong style="font-weight:600">60–80 ms do ponto J</strong>. A morfologia importa: o infra <strong style="font-weight:600">descendente</strong> é o mais específico, o <strong style="font-weight:600">horizontal</strong> é diagnóstico, e o <strong style="font-weight:600">ascendente</strong> (rápido) costuma ser inespecífico. O <strong style="font-weight:600">supra de ST</strong> ao esforço (fora de área de infarto prévio) indica isquemia transmural grave e é achado de alarme. Um quarto padrão merece atenção pelo lado oposto: o ST <strong style="font-weight:600">convexo</strong> — o chamado <strong style="font-weight:600">"hump sign"</strong> — pode parecer depressão isquêmica, mas é um achado classicamente associado a <strong style="font-weight:600">falso-positivo</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 236" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quatro tracados de ECG sobre grade de papel milimetrado mostrando morfologia P QRS ST T do infra de ST ascendente horizontal descendente e do hump sign convexo falso positivo">
+        <defs>
+          <pattern id="ekgFine" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#c25646" stroke-opacity="0.10" stroke-width="0.5"/></pattern>
+          <pattern id="ekgCoarse" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c25646" stroke-opacity="0.24" stroke-width="0.8"/></pattern>
+        </defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Morfologia do ST ao esforço — infra verdadeiro × hump sign (falso-positivo)</text>
+        <!-- four ECG-paper panels -->
+        <g>
+          <rect x="17" y="28" width="136" height="178" fill="#fff" stroke="#e7e6e2" stroke-width="1"/>
+          <rect x="17" y="28" width="136" height="178" fill="url(#ekgFine)"/>
+          <rect x="17" y="28" width="136" height="178" fill="url(#ekgCoarse)"/>
+          <rect x="167" y="28" width="136" height="178" fill="#fff" stroke="#e7e6e2" stroke-width="1"/>
+          <rect x="167" y="28" width="136" height="178" fill="url(#ekgFine)"/>
+          <rect x="167" y="28" width="136" height="178" fill="url(#ekgCoarse)"/>
+          <rect x="317" y="28" width="136" height="178" fill="#fff" stroke="#e7e6e2" stroke-width="1"/>
+          <rect x="317" y="28" width="136" height="178" fill="url(#ekgFine)"/>
+          <rect x="317" y="28" width="136" height="178" fill="url(#ekgCoarse)"/>
+          <rect x="467" y="28" width="136" height="178" fill="#fff" stroke="#c0872e" stroke-width="1.3"/>
+          <rect x="467" y="28" width="136" height="178" fill="url(#ekgFine)"/>
+          <rect x="467" y="28" width="136" height="178" fill="url(#ekgCoarse)"/>
+        </g>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- ascendente -->
+          <text x="85" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#4e8a6b">Ascendente</text>
+          <text x="85" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">inespecífico</text>
+          <line x1="20" y1="150" x2="150" y2="150" stroke="#6e6e68" stroke-width="1" stroke-dasharray="3 3"/>
+          <path d="M25,150 L33,150 Q39,143 45,150 L53,150 L57,155 L63,88 L71,164 C83,152 95,140 105,136 C117,134 129,142 145,150" fill="none" stroke="#1c1c1a" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="71" cy="164" r="2.6" fill="#c25646"/>
+          <text x="39" y="135" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#6e6e68">P</text>
+          <text x="67" y="80" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#6e6e68">QRS</text>
+          <text x="76" y="180" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#c25646">ponto J</text>
+          <text x="108" y="128" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="7" fill="#4e8a6b">T</text>
+
+          <!-- horizontal -->
+          <text x="235" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#c25646">Horizontal</text>
+          <text x="235" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">diagnóstico</text>
+          <line x1="170" y1="150" x2="300" y2="150" stroke="#6e6e68" stroke-width="1" stroke-dasharray="3 3"/>
+          <line x1="170" y1="164" x2="300" y2="164" stroke="#c25646" stroke-width="1" stroke-dasharray="3 3"/>
+          <path d="M175,150 L183,150 Q189,143 195,150 L203,150 L207,155 L213,88 L221,164 L267,164 C277,163 287,159 295,156" fill="none" stroke="#1c1c1a" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="221" cy="164" r="2.6" fill="#c25646"/>
+
+          <!-- descendente -->
+          <text x="385" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#c25646">Descendente</text>
+          <text x="385" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">mais específico</text>
+          <line x1="320" y1="150" x2="450" y2="150" stroke="#6e6e68" stroke-width="1" stroke-dasharray="3 3"/>
+          <path d="M325,150 L333,150 Q339,143 345,150 L353,150 L357,155 L363,88 L371,164 C389,170 409,180 425,185 C435,188 440,189 445,190" fill="none" stroke="#1c1c1a" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="371" cy="164" r="2.6" fill="#c25646"/>
+
+          <!-- convexo / hump sign -->
+          <text x="535" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#c0872e">Convexo</text>
+          <text x="535" y="215" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">hump sign ·</text>
+          <text x="535" y="226" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#c0872e">falso-positivo</text>
+          <line x1="470" y1="150" x2="600" y2="150" stroke="#6e6e68" stroke-width="1" stroke-dasharray="3 3"/>
+          <path d="M475,150 L483,150 Q489,143 495,150 L503,150 L507,155 L513,88 L521,164 C533,158 543,152 553,153 C563,154 571,160 579,163 L595,163" fill="none" stroke="#1c1c1a" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="521" cy="164" r="2.6" fill="#c25646"/>
+          <path d="M533,158 C543,152 553,153 563,154" fill="none" stroke="#c0872e" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O infra horizontal e o descendente são diagnósticos; o ascendente rápido é inespecífico; o formato convexo/arredondado (hump sign) é um clássico falso-positivo.</figcaption>
+    </figure>
+
+    <aside style="margin:0 0 16px;background:#fafaf8;border:1px solid #e7e6e2;border-left:2.5px solid #c0872e;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:8px">A fundo · o hump sign — por que o ST convexo engana</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">Lepeschkin descreveu que a <strong style="font-weight:600">onda Ta</strong> (repolarização atrial) somada à <strong style="font-weight:600">onda U</strong> sobreposta aos ajustes da linha de base tende a acentuar artificialmente a depressão da porção proximal do segmento ST — um efeito <strong style="font-weight:600">elétrico</strong>, não isquêmico.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">Pippin e colaboradores mostraram que, quando o ST assume esse formato <strong style="font-weight:600">convexo/arredondado</strong> — o <strong style="font-weight:600">"hump sign"</strong> — o achado é muito provavelmente <strong style="font-weight:600">falso-positivo</strong>.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.58;color:#2e2e2b;margin:0 0 8px">Na prática: um ST que parece deprimido mas tem <strong style="font-weight:600">contorno arredondado</strong> — em vez do horizontal reto ou do descendente progressivo — deve levantar a suspeita de <strong style="font-weight:600">artefato</strong> antes de isquemia.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.5;color:#6e6e68;margin:0">Fonte: Ellestad, <em>Stress Testing: Principles and Practice</em>.</p>
+    </aside>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">A isquemia não começa no ECG. A <strong style="font-weight:600">cascata isquêmica</strong> mostra a sequência temporal: a alteração de perfusão vem primeiro, seguida da disfunção metabólica, diastólica e sistólica; só então surge a alteração no ECG e, por último, a angina. Por isso o ECG de esforço é um marcador <strong style="font-weight:600">tardio</strong> — daí sua sensibilidade de apenas <strong style="font-weight:600">~68%</strong> e especificidade de <strong style="font-weight:600">~77%</strong> para DAC.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Acrescentar a análise de gases (TECP) melhora essa detecção. Comparado à <strong style="font-weight:600">cintilografia</strong> como referência, Belardinelli et al. mostraram que o <strong style="font-weight:600">ECG de esforço</strong> teve ~<strong style="font-weight:600">46%</strong> de sensibilidade e ~66% de especificidade, enquanto o <strong style="font-weight:600">TECP</strong> alcançou ~<strong style="font-weight:600">87%</strong> de sensibilidade e ~74% de especificidade — pela captação de sinais precoces da cascata (queda do pulso de O₂, achatamento do V̇O₂/carga) que antecedem o infra de ST.</p>
+    <aside style="margin:16px 0;background:#fbefec;border:1px solid #f0d9d3;border-top:2.5px solid #c25646;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Para <strong style="font-weight:600">detecção de isquemia</strong> vs. cintilografia (Belardinelli): ECG de esforço ~<strong style="font-weight:600">46%/66%</strong> (sens/esp) × TECP ~<strong style="font-weight:600">87%/74%</strong>. O TECP capta sinais precoces (pulso de O₂, V̇O₂/carga) que o ECG só revela tardiamente.</p>
+    </aside>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 250" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cascata isquêmica em pirâmide invertida da perfusão à angina">
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">A cascata isquêmica — o ECG é um evento tardio</text>
+        <!-- inverted pyramid: widest at top (perfusion) narrowing down -->
+        <g font-family="'DM Sans',sans-serif">
+          <!-- level 1 perfusion -->
+          <polygon points="60,34 560,34 528,64 92,64" fill="#c25646" opacity="0.9"/>
+          <text x="310" y="54" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">1 · Alteração da perfusão</text>
+          <!-- level 2 metabolic -->
+          <polygon points="92,68 528,68 500,98 120,98" fill="#c25646" opacity="0.74"/>
+          <text x="310" y="88" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">2 · Disfunção metabólica</text>
+          <!-- level 3 diastolic -->
+          <polygon points="120,102 500,102 472,132 148,132" fill="#c25646" opacity="0.58"/>
+          <text x="310" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">3 · Disfunção diastólica</text>
+          <!-- level 4 systolic -->
+          <polygon points="148,136 472,136 444,166 176,166" fill="#c25646" opacity="0.44"/>
+          <text x="310" y="156" text-anchor="middle" font-size="12" font-weight="600" fill="#3a1512">4 · Disfunção sistólica</text>
+          <!-- level 5 ECG -->
+          <polygon points="176,170 444,170 416,200 204,200" fill="#c25646" opacity="0.30"/>
+          <text x="310" y="190" text-anchor="middle" font-size="12" font-weight="600" fill="#3a1512">5 · Alterações no ECG (infra de ST)</text>
+          <!-- level 6 angina -->
+          <polygon points="204,204 416,204 388,234 232,234" fill="#c25646" opacity="0.18"/>
+          <text x="310" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="#3a1512">6 · Angina (sintoma)</text>
+        </g>
+        <text x="574" y="130" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#6e6e68" transform="rotate(90 574 130)">tempo →</text>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">A perfusão altera-se primeiro; o ECG (nível 5) e a angina (nível 6) são eventos tardios da cascata.</figcaption>
+    </figure>
+
+    <aside style="margin:12px 0 14px;background:#fbefec;border:1px solid #f0d9d3;padding:14px 16px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c25646;margin-bottom:9px">Como interpretar</div>
+      <ul style="margin:0;padding-left:17px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+        <li style="margin-bottom:6px">Meça o desnível a <strong style="font-weight:600">60–80 ms do ponto J</strong>, não no próprio ponto J.</li>
+        <li style="margin-bottom:6px">Como o ECG é evento <strong style="font-weight:600">tardio</strong>, um teste negativo <strong style="font-weight:600">não exclui</strong> DAC — especialmente em alta probabilidade pré-teste.</li>
+        <li style="margin-bottom:0">Sensibilidade <strong style="font-weight:600">~68%</strong> / especificidade <strong style="font-weight:600">~77%</strong>: desempenho moderado, muito dependente da população testada.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 07 -->
+  <section id="s7">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">07</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Bayes</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Probabilidade pré-teste e Bayes</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">O valor de um resultado depende da probabilidade <strong style="font-weight:600">antes</strong> do teste. Pelo <strong style="font-weight:600">teorema de Bayes</strong>, a probabilidade pós-teste é função da probabilidade pré-teste e do desempenho (sensibilidade/especificidade) do exame. Um teste positivo em quem tinha probabilidade pré-teste muito baixa gera sobretudo <strong style="font-weight:600">falsos-positivos</strong>; um negativo em quem tinha probabilidade muito alta não afasta a doença. A ergometria rende mais na <strong style="font-weight:600">faixa intermediária</strong>.</p>
+
+    <figure style="margin:16px 0;break-inside:avoid;background:#f6f6f4;border:1px solid #e7e6e2;padding:16px">
+      <svg viewBox="0 0 620 210" width="100%" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="teorema de Bayes probabilidade pré-teste resultado e pós-teste">
+        <defs><marker id="m7" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#6e6e68" stroke-width="1.4"/></marker></defs>
+        <text x="14" y="16" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing=".04em" fill="#1c1c1a">Bayes — o teste move a probabilidade, não a define</text>
+        <g font-family="'DM Sans',sans-serif">
+          <!-- pre-test box -->
+          <rect x="16" y="70" width="150" height="70" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="91" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Prob. pré-teste</text>
+          <text x="91" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">idade · sexo · tipo de dor</text>
+          <text x="91" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">Diamond-Forrester · Morise</text>
+          <!-- test box -->
+          <rect x="235" y="70" width="150" height="70" fill="#c0872e" stroke="#8a5a1e" stroke-width="1.2"/>
+          <text x="310" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Ergometria</text>
+          <text x="310" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3e6c4">Se ~68% · Esp ~77%</text>
+          <text x="310" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#f3e6c4">resultado + / −</text>
+          <!-- post-test box -->
+          <rect x="454" y="70" width="150" height="70" fill="#fafaf8" stroke="#1c1c1a" stroke-width="1.2"/>
+          <text x="529" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1c1a">Prob. pós-teste</text>
+          <text x="529" y="116" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">decisão clínica</text>
+          <text x="529" y="130" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#6e6e68">(seguir / investigar)</text>
+          <!-- arrows -->
+          <line x1="166" y1="105" x2="233" y2="105" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+          <line x1="385" y1="105" x2="452" y2="105" stroke="#6e6e68" stroke-width="1.4" marker-end="url(#m7)"/>
+          <text x="310" y="176" text-anchor="middle" font-size="11" font-style="italic" fill="#57564e">Maior ganho diagnóstico quando a probabilidade pré-teste é intermediária.</text>
+        </g>
+      </svg>
+      <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6e6e68;margin-top:8px;text-align:center">O resultado desloca a probabilidade pré-teste para a pós-teste — nunca parte do zero.</figcaption>
+    </figure>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Para estimar a probabilidade pré-teste usam-se ferramentas estruturadas: o clássico <strong style="font-weight:600">Diamond-Forrester</strong> (idade, sexo e tipo de dor torácica) e o <strong style="font-weight:600">Score de Morise</strong>, que soma pontos de fatores de risco e estratifica em baixa, intermediária e alta probabilidade.</p>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 8px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Variável (Score de Morise)</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Pontuação (contribuição)</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Idade e sexo</td><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Pontos crescentes com a idade; maior peso no sexo masculino</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tipo de angina</td><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Típica &gt; atípica &gt; não anginosa</td></tr>
+        <tr><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Diabetes melito</td><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Adiciona pontos</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Dislipidemia · HAS · tabagismo</td><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Cada fator soma pontos</td></tr>
+        <tr><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">História familiar de DAC · obesidade</td><td style="padding:6px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Adicionam pontos</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:6px 10px;color:#1c1c1a;font-weight:600">Estrógeno (status na mulher)</td><td style="padding:6px 10px;color:#2e2e2b">Modula o risco conforme o estado hormonal</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:8px 0 12px;break-inside:avoid">Morise: baixa 0–8 &nbsp;·&nbsp; intermediária 9–15 &nbsp;·&nbsp; alta &gt; 15</div>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Ponto de prova</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Bayes na prática: solicite ergometria para diagnóstico sobretudo na <strong style="font-weight:600">probabilidade intermediária</strong>. Em probabilidade muito baixa, um positivo tende a ser falso; em muito alta, encaminhe direto à investigação — o teste acrescenta pouco.</p>
+    </aside>
+  </section>
+
+  <!-- 08 -->
+  <section id="s8">
+    <header style="display:flex;gap:18px;align-items:flex-start;margin:30px 0 12px;padding-top:18px;border-top:1px solid #e7e6e2;break-after:avoid">
+      <div style="font-family:'Satoshi','DM Sans',sans-serif;font-size:40px;line-height:.85;color:rgba(120,119,110,.32);flex:none;width:52px">08</div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0872e;margin-bottom:3px">Prognóstico</div>
+      <h3 style="font-family:'Satoshi','DM Sans',sans-serif;font-weight:600;font-size:24px;line-height:1.1;margin:0;color:#1c1c1a">Prognóstico e qualidade do laudo</h3></div>
+    </header>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Além do diagnóstico, a ergometria estratifica risco. O <strong style="font-weight:600">Escore de Duke (treadmill score)</strong> combina tempo de exercício, magnitude do infra de ST e índice de angina numa única estimativa de risco. Somam-se a ele quatro marcadores prognósticos independentes: a <strong style="font-weight:600">capacidade funcional</strong> (o mais forte), a <strong style="font-weight:600">resposta cronotrópica</strong>, a <strong style="font-weight:600">recuperação da FC</strong> no primeiro minuto e a <strong style="font-weight:600">resposta da PA</strong> ao esforço.</p>
+
+    <div style="font-family:'IBM Plex Mono',monospace;background:#fafaf8;border:1px solid #e7e6e2;padding:12px 14px;font-size:13.5px;color:#1c1c1a;text-align:center;margin:12px 0;break-inside:avoid">Duke = tempo (min, Bruce) − (5 × infra de ST em mm) − (4 × índice de angina [0 / 1 / 2])</div>
+
+    <div style="break-inside:avoid">
+    <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-family:'DM Sans',sans-serif;font-size:12.5px">
+      <thead><tr>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Componente do Escore de Duke</th>
+        <th style="text-align:left;padding:7px 10px;border-bottom:1.5px solid #1c1c1a;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#6e6e68;font-weight:500">Definição</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Tempo de exercício</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Minutos no protocolo de Bruce (proxy de capacidade funcional)</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Infra de ST</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">Maior desnível em mm, com peso 5</td></tr>
+        <tr><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#1c1c1a;font-weight:600">Índice de angina</td><td style="padding:7px 10px;border-bottom:1px solid #eeede9;color:#2e2e2b">0 = sem angina · 1 = angina não limitante · 2 = angina limitante</td></tr>
+        <tr style="background:#fafaf8"><td style="padding:7px 10px;color:#1c1c1a;font-weight:600">Estratificação</td><td style="padding:7px 10px;color:#2e2e2b">Escore mais alto → menor risco; mais baixo (negativo) → alto risco</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="font-family:'DM Sans',sans-serif;font-size:14.5px;line-height:1.68;color:#2e2e2b;margin:0 0 12px">Um laudo de qualidade (na síntese de <strong style="font-weight:600">Renata Castro</strong>) explicita: protocolo usado, duração do teste, motivo de interrupção, tempo de recuperação, número de derivações monitoradas, a probabilidade pré-teste considerada e uma <strong style="font-weight:600">conclusão compromissada</strong> — não um relato vago.</p>
+
+    <ol style="margin:0 0 12px;padding:0;list-style:none;font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.5;color:#2e2e2b">
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">01</span><span><strong style="font-weight:600">Ergometria ≠ ECG de esforço</strong> — integra 6 domínios; sem gases (o TECP acrescenta gases no M6).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">02</span><span><strong style="font-weight:600">Esteira:</strong> V̇O₂ ~10–20% maior. <strong style="font-weight:600">Ciclo:</strong> carga direta em watts, melhor ECG/PA.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">03</span><span><strong style="font-weight:600">Protocolo ao condicionamento</strong>, alvo 8–12 min: Bruce (condicionados) → Naughton (limitados); rampa é a mais fisiológica.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">04</span><span><strong style="font-weight:600">Isquemia:</strong> infra ≥ 1 mm horizontal/descendente a 60–80 ms do J. ECG é evento tardio (cascata). Se ~68% / Esp ~77%.</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #eeede9"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">05</span><span><strong style="font-weight:600">Bayes:</strong> maior rendimento na probabilidade intermediária (Diamond-Forrester, Morise).</span></li>
+      <li style="display:flex;gap:14px;padding:9px 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#c0872e;flex:none;width:22px">06</span><span><strong style="font-weight:600">Prognóstico:</strong> Duke + capacidade funcional em METs (o mais forte) + resposta cronotrópica e recuperação da FC.</span></li>
+    </ol>
+
+    <aside style="margin:16px 0;background:#fafaf8;border:1px solid #e7e6e2;border-top:2.5px solid #c0872e;padding:13px 16px 14px;break-inside:avoid">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#c0872e;margin-bottom:6px">Gancho para o próximo módulo</div>
+      <p style="font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.6;color:#2e2e2b;margin:0">Estabelecida a ergometria com V̇O₂ <em>estimado</em>, o <strong style="font-weight:600">M6</strong> acrescenta a análise das trocas gasosas — a <strong style="font-weight:600">ergoespirometria (TECP)</strong>: V̇O₂ e V̇CO₂ medidos, V̇O₂máx real, limiares ventilatórios (V-slope, equivalentes) e o painel de nove gráficos de Wasserman.</p>
+    </aside>
+  </section>
+
+  <!-- ============ REFERÊNCIAS ============ -->
+  <section data-screen-label="Referências" style="margin-top:38px;padding-top:18px;border-top:2px solid #1c1c1a;break-inside:avoid">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6e6e68;margin-bottom:12px">Referências</div>
+    <ol style="margin:0;padding-left:20px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.6;color:#2e2e2b">
+      <li style="margin-bottom:8px">Meneghelo RS, Araújo CGS, Stein R, et al. <em>III Diretrizes da Sociedade Brasileira de Cardiologia sobre Teste Ergométrico.</em> Arq Bras Cardiol. 2010;95(5 supl.1):1-26.</li>
+      <li style="margin-bottom:8px">Sociedade Brasileira de Cardiologia. <em>Consenso Nacional de Ergometria.</em> (Normatização de indicações, protocolos e critérios de interrupção.)</li>
+      <li style="margin-bottom:8px">Morise AP, Jalisi F. Evaluation of pretest and exercise test scores to assess all-cause mortality in unselected patients presenting for exercise testing. <em>J Am Coll Cardiol.</em> 2003;42(5):842-850.</li>
+      <li style="margin-bottom:8px">Diamond GA, Forrester JS. Analysis of probability as an aid in the clinical diagnosis of coronary-artery disease. <em>N Engl J Med.</em> 1979;300(24):1350-1358.</li>
+      <li style="margin-bottom:8px">Ellestad MH. <em>Stress Testing: Principles and Practice.</em> 5ª ed. Oxford University Press, 2003.</li>
+      <li style="margin-bottom:8px">Castro RRT. <em>Curso Intensivo de Cardiologia do Esporte.</em> (Qualidade e estrutura do laudo ergométrico.)</li>
+    </ol>
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9a9a93;margin:16px 0 0;letter-spacing:.04em">Medicina do Esporte · Curso ilustrado · Módulo 5 — Teste ergométrico</p>
+  </section>
+
+</x-import>
+</x-dc>
+  <script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+  <script src="/ref-credit.js" defer></script>
+</body>
+</html>

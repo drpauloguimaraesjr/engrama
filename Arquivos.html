@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquivos · Como usar o Palácio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--paper:#f6f6f4;--cream:#fafaf8;--card:#fff;--ink:#1c1c1a;--body:#2e2e2b;--soft:#57564e;--mono:#6e6e68;--hair:#e7e6e2;--gold:#c0872e;--green:#4e8a6b;--red:#c25646;--blue:#3b5bdb;--serif:'Playfair Display',serif;--sans:'Inter',sans-serif;--jb:'JetBrains Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans)}
+body{max-width:860px;margin:0 auto;padding:0 24px 110px;line-height:1.62}
+a{color:var(--gold)}
+.topnav{display:flex;gap:0;flex-wrap:wrap;border-bottom:2px solid var(--ink);margin:0 0 30px;position:sticky;top:0;background:var(--paper);z-index:20;padding-top:14px}
+.topnav a{font-family:var(--jb);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 14px;border-bottom:2px solid transparent;margin-bottom:-2px}
+.topnav a:hover{color:var(--ink)}
+.topnav a.here{color:var(--ink);border-bottom-color:var(--gold)}
+.eyebrow{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono);margin-top:8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,6vw,52px);line-height:1.04;letter-spacing:-.01em;margin:14px 0 0;color:var(--ink)}
+.sub{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--soft);margin:12px 0 0;line-height:1.3}
+.lede{font-size:15px;color:var(--soft);margin:18px 0 0;max-width:52em}
+h2{font-family:var(--serif);font-weight:600;font-size:26px;color:var(--ink);margin:52px 0 6px;letter-spacing:-.01em}
+h3{font-family:var(--sans);font-weight:700;font-size:16px;color:var(--ink);margin:28px 0 6px}
+p{margin:12px 0}
+.sec-h{font-family:var(--jb);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mono);margin:56px 0 2px;padding-top:16px;border-top:2px solid var(--ink)}
+ul,ol{margin:12px 0;padding-left:22px}li{margin:7px 0}
+strong{color:var(--ink)}
+blockquote{margin:18px 0;padding:14px 20px;background:var(--cream);border-left:3px solid var(--gold);font-size:14.5px;color:var(--soft)}
+blockquote strong{color:var(--body)}
+code{font-family:var(--jb);font-size:.88em;background:#efeee9;padding:1px 5px;border-radius:3px}
+pre{background:var(--ink);color:#e7e6e2;font-family:var(--jb);font-size:12.5px;line-height:1.7;padding:20px 22px;overflow-x:auto;border-radius:4px;margin:18px 0}
+pre code{background:none;padding:0;color:inherit}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:13.5px}
+th,td{border:1px solid var(--hair);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--cream);font-family:var(--jb);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--mono)}
+td strong{color:var(--gold)}
+hr{border:0;border-top:1px solid var(--hair);margin:34px 0}
+.doccard{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--hair);padding:16px 18px;text-decoration:none;color:inherit;transition:.15s;margin:10px 0}
+.doccard:hover{border-color:var(--gold);border-left:3px solid var(--gold)}
+.doccard .ic{font-size:22px;flex:none}
+.doccard .t{font-weight:600;color:var(--ink);font-size:15px}
+.doccard .d{font-size:13px;color:var(--soft);margin-top:2px}
+footer{margin-top:60px;padding-top:18px;border-top:2px solid var(--ink);font-family:var(--jb);font-size:9.5px;color:#9a9a93;letter-spacing:.04em;line-height:1.8}
+
+/* ——— cartão do fluxo (A Portaria) ——— */
+.flow{margin:26px 0 8px;border:1px solid var(--hair);background:var(--card)}
+.flow-top{background:var(--ink);color:#fff;padding:18px 22px}
+.flow-top .k{font-family:var(--jb);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.flow-top h3{color:#fff;font-family:var(--serif);font-weight:600;font-size:23px;margin:6px 0 0}
+.flow-top p{margin:8px 0 0;font-size:13px;color:#cfcec8;max-width:44em}
+.flow-rule{font-family:var(--jb);font-size:12px;color:#f2d69a;margin-top:10px;background:#2a2a26;display:inline-block;padding:6px 10px;border-radius:3px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:0}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+.step{padding:20px 22px;border-top:1px solid var(--hair);border-right:1px solid var(--hair)}
+.step:nth-child(2n){border-right:0}
+.step .n{font-family:var(--serif);font-size:15px;color:var(--gold);font-weight:600}
+.step .tt{font-weight:700;color:var(--ink);font-size:15px;margin:4px 0 6px;display:flex;align-items:center;gap:8px}
+.step .tt .clock{font-family:var(--jb);font-size:10px;color:var(--mono);font-weight:400;letter-spacing:.04em}
+.step p{font-size:13.5px;color:var(--body);margin:6px 0 0;line-height:1.55}
+.step .prov{font-family:var(--jb);font-size:12px;color:#9a8f78;font-style:italic;background:#fffdf6;border:1px dashed #e3d9bf;padding:8px 10px;border-radius:3px;margin-top:8px;display:block}
+.step .mine{font-size:13px;color:var(--body);background:#f4efe6;border-left:3px solid var(--gold);padding:9px 11px;margin-top:8px;border-radius:2px}
+.flow-foot{padding:14px 22px;border-top:1px solid var(--hair);background:var(--cream);font-size:13px;color:var(--soft)}
+.flow-foot b{color:var(--ink)}
+.gesto{font-family:var(--jb);font-size:12.5px;color:var(--ink);margin-top:6px;letter-spacing:.01em}
+.gesto span{color:var(--gold)}
+</style><style id="sw-retratil">
+.switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
+.sw-arrow{display:none}
+@media(max-width:760px){
+ html,body{overflow-x:hidden!important;max-width:100vw}
+ .topnav{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;align-items:stretch}
+ .topnav::-webkit-scrollbar{display:none;height:0}
+ .topnav>a{display:inline-block!important;white-space:nowrap!important;flex:0 0 auto!important}
+ .topnav>a[href="TEME-Provas.html"]{order:-1;border-radius:7px;animation:swPulse 2.1s ease-in-out infinite}
+ @keyframes swPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,132,31,0)}50%{box-shadow:0 0 12px 1px rgba(179,132,31,.55)}}
+ .sw-arrow{display:flex;position:sticky;right:0;flex:0 0 auto;align-items:center;justify-content:flex-end;min-width:40px;padding:0 4px 0 22px;font:700 22px/1 system-ui,sans-serif;color:#b3841f;background:linear-gradient(90deg,rgba(246,244,239,0),rgba(246,244,239,.96) 55%);pointer-events:none;transition:opacity .2s;align-self:stretch}
+}
+</style></head><body>
+
+<nav class="topnav">
+  <a href="index.html">Central</a>
+  <a href="Cerebro.html">&#129504; C&eacute;rebro</a>
+  <a href="Medicina-do-Esporte-Aprender.html">Cardiopulmonar</a>
+  <a href="Ortopedia-Aprender.html">Ortopedia</a>
+  <a href="PHSLS-Interativo.html">PHSLS</a>
+  <a href="PHSLS-Roteiros.html">Roteiros</a>
+  <a href="TEME-Aprender.html">Preparatório TEME</a>
+  <a href="Palacio.html">Palácio</a>
+  <a href="Arquivos.html" class="here">Arquivos</a>
+</nav>
+
+<div class="eyebrow">Arquivos · leitura de descanso · fora da rotina de estudo</div>
+<h1>Como usar o Palácio</h1>
+<p class="sub">Um canto tranquilo do sistema — para ler de vez em quando, quando estiver parado.</p>
+<p class="lede">Dois documentos sobre o <em>método</em> (como transformar cada campo do palácio numa lembrança que gruda, e o guia completo de memorização) e, no fim, os atalhos gerais — inclusive o seu documento de véspera. Leia sem pressa.</p>
+
+<div class="doccard" href="#fluxo" onclick="location.hash='#fluxo'">
+  <div class="ic">🚪</div>
+  <div><div class="t">O fluxo, em 4 tempos — exemplo da Portaria</div><div class="d">O gesto que você repete em qualquer cômodo. Menos de 1 minuto por lição.</div></div>
+</div>
+<div class="doccard" href="#guia" onclick="location.hash='#guia'">
+  <div class="ic">📓</div>
+  <div><div class="t">Guia de Memorização — o Palácio da Medicina do Esporte</div><div class="d">Documento vivo: por que funciona, sequências, Sistema Major, retenção, plano para a prova.</div></div>
+</div>
+<div class="doccard" onclick="window.open('TEME-Revisao-PontosDeOuro.clareza.html','_blank')" style="cursor:pointer">
+  <div class="ic">🥇</div>
+  <div><div class="t">Pontos de Ouro — o que saber de cor (abre em nova aba)</div><div class="d">Destilado dos comentários das provas 2022–2024: os fatos, números e condutas que o Prof. Franz manda decorar. Documento de véspera.</div></div>
+</div>
+<div class="doccard" onclick="window.open('TEME-Revisao-Perolas.clareza.html','_blank')" style="cursor:pointer">
+  <div class="ic">📿</div>
+  <div><div class="t">Pérolas das Provas — comentários na íntegra (abre em nova aba)</div><div class="d">Os 291 comentários do Prof. Franz por tema, quase na íntegra. O irmão detalhado do Pontos de Ouro.</div></div>
+</div>
+<div class="doccard" onclick="window.open('ECG-Atleta-Criterios.html','_blank')" style="cursor:pointer"><div class="ic">📈</div><div><div class="t">ECG do Atleta · Critérios Internacionais (abre em nova aba)</div><div class="d">Normal · Borderline · Anormal pelo Drezner 2017, com traçados <b>reais</b> de 12 derivações, os números de corte e as armadilhas clássicas.</div></div></div><div class="doccard" onclick="window.open('ECG-Dicionario.html','_blank')" style="cursor:pointer">
+  <div class="ic">🫀</div>
+  <div><div class="t">Dicionário de ECG — traçados e estudo (abre em nova aba)</div><div class="d">24 padrões desenhados (P-QRS-T, BRE, TWI, Brugada, QT longo, WPW, supra/infra de ST, Osborn, FA, TV, HVE, flutter…) com o que ver e a pegadinha de prova.</div></div>
+</div>
+<div class="doccard" onclick="window.open('TEME-Revisao-CardioEssencial.clareza.html','_blank')" style="cursor:pointer">
+  <div class="ic">❤️</div>
+  <div><div class="t">Cardiopulmonar Essencial — tudo que cai (abre em nova aba)</div><div class="d">O "resumo do resumo" do primeiro livro: os 17 módulos (fisiologia, coração de atleta, morte súbita, ergometria/ergoespiro, prescrição, doping, emergências, arritmias, reab. cardíaca, nutrição) condensados, com "o que mais cai" por módulo + legenda de 112 siglas. 29 páginas.</div></div>
+</div>
+<div class="doccard" onclick="window.open('TEME-Revisao-OrtopediaEssencial.clareza.html','_blank')" style="cursor:pointer">
+  <div class="ic">🦴</div>
+  <div><div class="t">Ortopedia Essencial — tudo que cai (abre em nova aba)</div><div class="d">O "resumo do resumo": os 18 capítulos de ortopedia condensados por região, cobrindo as 54 questões de ortopedia já registradas. 25 páginas.</div></div>
+</div>
+<div class="doccard" onclick="window.open('Aula-Presencial-2026-Questoes.pdf','_blank')" style="cursor:pointer">
+  <div class="ic">📝</div>
+  <div><div class="t">Aula presencial 2026 — Questões do Franz (PDF)</div><div class="d">As 41 questões que o Prof. Franz discutiu na aula (provas 2020–2025), com gabarito comentado no final. Algumas de 2020/21 reconstruídas do áudio — confirmar com print.</div></div>
+</div>
+<div class="doccard" onclick="window.open('PHSLS-Roteiros-Pratica.pdf','_blank')" style="cursor:pointer">
+  <div class="ic">🚑</div>
+  <div><div class="t">PHSLS — Roteiros da Prova Prática (PDF)</div><div class="d">11 estações no formato XABCDE (desmaio sozinho, PCR, concussão, pneumotórax, golpe de calor, afogamento, hipotermia, anafilaxia, convulsão, fratura exposta, lesão medular) + referência de desfibrilação e "para decorar". O que dizer e fazer, com red flags e checklist. 25 páginas.</div></div>
+</div>
+<div class="doccard" onclick="window.open('Palacio-Textos.pdf','_blank')" style="cursor:pointer">
+  <div class="ic">🏛️</div>
+  <div><div class="t">Campos da Imaginação — TODOS os textos do Palácio (PDF)</div><div class="d">Seus 402 microtextos de memorização, do sistema inteiro (56 cômodos), organizados por Ala → Cômodo → móvel. 131 páginas. Para reler offline/impresso.</div></div>
+</div>
+
+<div class="sec-h" id="fluxo">O fluxo · início automático e espontâneo</div>
+<h2>O campo provisório é o trampolim — não o destino</h2>
+<p>A historinha que aparece cinza no campo não é para você decorar. Ela existe para <strong>matar a página em branco</strong>: já te entrega o <em>lugar</em> e o <em>fato</em> prontos. Seu trabalho é só o que a mente faz bem sozinha — <strong>exagerar</strong> e tornar a cena sua. Veja o gesto num cômodo real:</p>
+
+<div class="flow">
+  <div class="flow-top">
+    <div class="k">Exemplo · Ala do Motor › Térreo</div>
+    <h3>🚪 A Portaria — Avaliação Pré-Participação</h3>
+    <p>A regra que a banca cobra neste cômodo:</p>
+    <div class="flow-rule">14 = 7+3+4 · exame = S-F-M-PA · família = 3×50</div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="n">1º tempo</div>
+      <div class="tt">Você chega e lê a sugestão <span class="clock">~2 s</span></div>
+      <p>Não decore isto. A frase só te dá o <strong>móvel</strong> (a Mesa) e o <strong>fato</strong> (anamnese). O trabalho começa agora.</p>
+      <span class="prov">[sugestão — reescreva com a SUA imagem] A Mesa: aqui mora "Anamnese dirigida". Que cena absurda amarra isso ao lugar?</span>
+    </div>
+    <div class="step">
+      <div class="n">2º tempo</div>
+      <div class="tt">Você clica — a sugestão some — e "vê" a cena <span class="clock">~20 s</span></div>
+      <p>De olhos fechados, construa uma cena <strong>sua</strong>, absurda, na Portaria. Deixe a <em>propriedade do móvel</em> puxar o fato:</p>
+      <span class="mine">Na Portaria, o porteiro tem <b>14</b> tatuado na testa. Só me deixa entrar se eu apertar o interfone <b>7</b> vezes, ele conferir <b>3</b> documentos e fazer <b>4</b> perguntas. Aí grita a senha do dia — <b>"S-F-M-PA!"</b> — enquanto <b>três famílias de 50</b> empurram a catraca atrás de mim.</span>
+    </div>
+    <div class="step">
+      <div class="n">3º tempo</div>
+      <div class="tt">Você digita a SUA cena <span class="clock">~20 s</span></div>
+      <p>Escrever com as próprias palavras é o que gruda — é o <strong>efeito de geração</strong>: você lembra o dobro do que cria em relação ao que só lê. O sistema salva sozinho, por lição.</p>
+    </div>
+    <div class="step">
+      <div class="n">4º tempo</div>
+      <div class="tt">Amanhã você não relê — você <em>anda</em></div>
+      <p>Abra o radar, "entre" na Portaria e pergunte: <strong>o que estava na Mesa mesmo?</strong> A cena volta e o número, o exame e a família vêm de carona. Se não voltar, aí sim reabra o campo. <strong>Isso é recuperação ativa, não releitura.</strong></p>
+    </div>
+  </div>
+  <div class="flow-foot">
+    O mesmo gesto serve para qualquer um dos 59 cômodos:
+    <div class="gesto">ler a dica → <span>clicar (ela some)</span> → exagerar → escrever → no dia seguinte, <span>andar e recuperar</span>.</div>
+  </div>
+</div>
+
+<p style="font-size:14px;color:var(--soft);margin-top:18px">É por isso que o começo é "automático e espontâneo": o maior inimigo do método de loci é encarar o campo vazio e pensar <em>"e agora, que imagem eu invento?"</em>. A frase provisória tira esse atrito — a mente já parte de um lugar e um fato, e só precisa exagerar.</p>
+
+<div class="sec-h" id="guia">Guia completo de memorização</div>
+<blockquote>
+Manual pessoal do Dr. Paulo Guimarães para a prova de título (TEME).<br>
+Feito para acompanhar o Palácio da Memória construído no sistema (radar, selos, campo da imaginação).<br>
+<strong>Regra de ouro: você não decora fatos. Você lembra ONDE eles moram.</strong>
+</blockquote>
+
+<h2>1. Por que isso funciona</h2>
+<p>O "palácio da memória" (método de loci — <em>loci</em> = "lugares" em latim) é a técnica mais antiga e mais bem documentada da ciência da memória. Vem dos oradores gregos e romanos (a lenda de <strong>Simônides de Ceos</strong>, que identificou vítimas de um desabamento lembrando <strong>onde cada um estava sentado</strong>). É a técnica-padrão dos campeões mundiais de memória.</p>
+<p><strong>O princípio:</strong> a memória <strong>espacial</strong> (onde as coisas ficam) é muito mais forte e antiga que a memória <strong>verbal</strong> (listas soltas de fatos). Percorrer um lugar familiar ativa o <strong>hipocampo e o córtex entorrinal</strong> — as "células de lugar", um dos sistemas de memória mais robustos que temos. Você "engancha" a informação nova (frágil) numa estrutura espacial (resistente).</p>
+<p><strong>Três efeitos que reforçam, e que você já usa:</strong></p>
+<ul>
+<li><strong>Auto-referência</strong> — "o <strong>meu</strong> joelho", "<strong>me</strong> salvando". O que é codificado em relação a si mesmo gruda muito mais.</li>
+<li><strong>Bizarrice</strong> — o inesperado/absurdo é lembrado melhor que o plausível.</li>
+<li><strong>Geração</strong> — o que <strong>você</strong> cria vence o que leu pronto. Por isso as imagens têm que ser SUAS.</li>
+</ul>
+
+<h2>2. O método de loci em 4 passos</h2>
+<p><strong>A estrutura do nosso palácio (já montada no sistema):</strong></p>
+<ul>
+<li><strong>O palácio inteiro</strong> = o curso.</li>
+<li><strong>Cada ala</strong> = uma frente (Pátio/PHSLS · Ala do Motor/Cardiopulmonar · Galeria do Corpo/Ortopedia · Biblioteca/TEME · Salão de Provas).</li>
+<li><strong>Cada cômodo</strong> = um módulo (A Caldeira, A Portaria, O Cofre, A Dobradiça…).</li>
+<li><strong>Cada móvel</strong> = uma lição, sempre na <strong>mesma rota fixa</strong>: Porta → Capacho → Cabideiro → Corredor → Tapete → Mesa → Cadeira → Janela…</li>
+</ul>
+<p><strong>Os 4 passos:</strong></p>
+<ol>
+<li><strong>Escolha o lugar</strong> — já feito: o cômodo do módulo e o móvel da lição (o sistema mostra no selo e na faixa).</li>
+<li><strong>Transforme o fato numa imagem</strong> — concreta, com movimento e exagero.</li>
+<li><strong>Ancore a imagem no móvel</strong> — deixe a <strong>propriedade do móvel</strong> puxar o fato (mesa plana → placa epifisária; cadeira = sentar/descansar → joelho + burnout).</li>
+<li><strong>Percorra para recuperar</strong> — na hora de lembrar, <strong>entre no cômodo e olhe em volta</strong>. O fato vem atrás do lugar.</li>
+</ol>
+<blockquote><strong>Exemplo real (seu):</strong> A <strong>mesa</strong> do Solário é plana como uma <strong>placa epifisária</strong>. Debaixo dela, uma criança estuda e fica forte a cada página, mas o corpo não muda — <strong>neural, sem androgênio</strong>. Jogam um peso máximo em cima: a placa <strong>range mas não quebra</strong>, porque um treinador segura a borda (treino resistido supervisionado é seguro). Aos 13 ela sobe na mesa, fica em pé e <strong>incha</strong> (testosterona) — <strong>mas continua estudando em pé</strong> (o neural nunca sai de cena).</blockquote>
+
+<h2>3. Como memorizar SEQUÊNCIAS</h2>
+<p>O segredo é anticlimático: <strong>os campeões não memorizam a ordem — a ordem já vem do percurso.</strong> Uma sala não tem a janela antes da porta se você sempre entra pela porta.</p>
+<p>Duas ferramentas:</p>
+<ul>
+<li><strong>Rota fixa</strong> = a fonte de ordem. Para lembrar "as 3 lesões por sobrecarga", você não busca uma lista: você <strong>olha a cadeira do Solário</strong>. Nunca mude a ordem da rota.</li>
+<li><strong>Encadeamento</strong> = cada item <strong>interage</strong> com o próximo (não coloque itens lado a lado; faça um <strong>causar</strong> o outro). <em>"O parafuso solta <strong>e por isso</strong> a perna trinca."</em> <strong>O verbo é a cola.</strong> Lista de substantivos esquece; cadeia de ações não.</li>
+</ul>
+
+<h2>4. Como memorizar NÚMEROS — o Sistema Major</h2>
+<p>Número é o mais difícil de decorar porque é <strong>abstrato, sem imagem</strong>. O Sistema Major resolve convertendo cada <strong>dígito</strong> num <strong>som de consoante</strong>; as <strong>vogais entram de graça</strong> para formar palavras. (Você decora <strong>os sons</strong>, não os números.)</p>
+<table>
+<thead><tr><th>Dígito</th><th>Som(ns)</th><th>Dica para lembrar</th></tr></thead>
+<tbody>
+<tr><td><strong>0</strong></td><td>s, z</td><td>"<strong>z</strong>ero"</td></tr>
+<tr><td><strong>1</strong></td><td>t, d</td><td>"t" tem <strong>1</strong> traço vertical</td></tr>
+<tr><td><strong>2</strong></td><td>n</td><td>"n" tem <strong>2</strong> perninhas</td></tr>
+<tr><td><strong>3</strong></td><td>m</td><td>"m" tem <strong>3</strong> perninhas</td></tr>
+<tr><td><strong>4</strong></td><td>r</td><td>"quat<strong>r</strong>o" termina em R</td></tr>
+<tr><td><strong>5</strong></td><td>L</td><td>mão aberta = 5, L com o polegar</td></tr>
+<tr><td><strong>6</strong></td><td>ch, j, x, g(e/i)</td><td>use o som "ch/j"</td></tr>
+<tr><td><strong>7</strong></td><td>k, g(a/o), c(a/o)</td><td>dois setes formam um "<strong>K</strong>"</td></tr>
+<tr><td><strong>8</strong></td><td>f, v</td><td>"<strong>f</strong> cursivo" parece um 8</td></tr>
+<tr><td><strong>9</strong></td><td>p, b</td><td>"9" é um "<strong>p</strong>/b" espelhado</td></tr>
+</tbody>
+</table>
+<blockquote>Só contam as <strong>consoantes com som</strong>. Vogais (a,e,i,o,u) e h/w/y são "livres".</blockquote>
+<p><strong>Os números da SUA prova, já convertidos:</strong></p>
+<table>
+<thead><tr><th>Número</th><th>Sons</th><th>Palavra-imagem</th><th>Onde mora</th></tr></thead>
+<tbody>
+<tr><td><strong>15 mm</strong> (septo → CMH)</td><td>T · L</td><td><strong>TALA</strong></td><td><em>"septo com tala já é doença"</em> — A Forja</td></tr>
+<tr><td><strong>30</strong> kcal/kg (RED-S)</td><td>M · S</td><td><strong>MESA</strong></td><td><em>"embaixo da mesa a energia acaba"</em> — O Solário</td></tr>
+<tr><td><strong>84 %</strong> (fluxo p/ músculo)</td><td>F · R</td><td><strong>FERA</strong></td><td><em>"no máximo, a fera leva 84%"</em> — A Casa de Bombas</td></tr>
+<tr><td><strong>100</strong> mL / <strong>12</strong> h (WADA)</td><td>T-S-S · T-N</td><td><strong>DOSE / TÍNER</strong></td><td><em>"só 1 dose de tíner no cofre"</em> — O Cofre</td></tr>
+<tr><td><strong>150–300</strong> min/sem (ACSM)</td><td>150 = T-L-S</td><td><strong>TELÉS(cópio)</strong></td><td><em>"150 no telescópio da Enfermaria"</em></td></tr>
+<tr><td><strong>6–10</strong> g/kg/dia (carbo)</td><td>6 · 10 = CH · T-S</td><td><strong>CHÁ+TAÇA</strong></td><td><em>"na Cozinha, chá numa taça"</em></td></tr>
+<tr><td><strong>72 h</strong> (pico de CPK)</td><td>K · N</td><td><strong>CANO</strong></td><td><em>"a CPK escorre pelo cano por 72 h"</em> — Estante VIII</td></tr>
+</tbody>
+</table>
+<p><strong>Como usar:</strong> não decore a tabela toda hoje. Aprenda <strong>os 10 sons</strong> e converta <strong>só os ~30 números</strong> que a prova cobra. Coloque a palavra-imagem no campo da imaginação do cômodo certo.</p>
+<p><em>(Nível avançado, opcional: <strong>PAO</strong> — Pessoa-Ação-Objeto, onde cada par 00–99 vira uma cena. É canhão para a sua prova; só vale se você curtir o jogo.)</em></p>
+
+<h2>5. As 5 regras de uma imagem que gruda</h2>
+<ol>
+<li><strong>Movimento</strong> — cena parada esquece. O parafuso <strong>solta</strong>, a placa <strong>range</strong>.</li>
+<li><strong>Exagero</strong> — não "um jaleco com 14 bolsos": um jaleco <strong>transbordando</strong> de bolsos.</li>
+<li><strong>Multissensorial</strong> — cheiro, som, dor. O <em>som</em> do rangido vale mais que a foto.</li>
+<li><strong>Você dentro da cena</strong> — participando, não observando de fora.</li>
+<li><strong>Um lugar, um fato</strong> — não entulhe o móvel. Se sobrar, use o <strong>móvel seguinte</strong> (tem 24 por cômodo).</li>
+</ol>
+<p><strong>Ganchos que funcionam sempre:</strong></p>
+<ul>
+<li><strong>Epônimo → palavra escondida:</strong> Os<strong>good</strong> = "bom" joelho (em cima); Sever = <em>soil</em> = chão (embaixo, calcâneo → Aquiles). <em>"Procuro a palavra inglesa dentro do nome."</em></li>
+<li><strong>Propriedade do móvel → conceito:</strong> mesa plana → placa; cadeira (descansar) → repouso/burnout; parafuso da cadeira → apófise (inserção do tendão no osso).</li>
+</ul>
+
+<h2>6. Retenção — o que MANTÉM a informação lá</h2>
+<p><strong>Importante:</strong> o palácio é técnica de <strong>codificação</strong> (colocar dentro), não de <strong>retenção</strong> (manter lá). Sozinho, ele não impede o esquecimento. Duas ferramentas fazem isso — e você <strong>já as construiu no sistema</strong>:</p>
+<h3>A) Repetição espaçada</h3>
+<p>Revise em intervalos crescentes:</p>
+<blockquote><strong>1 dia → 3 dias → 7 → 14 → 30</strong></blockquote>
+<p>Revisar quando você está <em>quase</em> esquecendo vale por dez revisões seguidas. A dificuldade de lembrar <strong>é</strong> o que fortalece (contraintuitivo, mas é assim).</p>
+<h3>B) Prática de recuperação (efeito teste)</h3>
+<p><strong>Testar-se memoriza mais do que reler.</strong> Reler dá a <em>ilusão</em> de saber (o texto fica familiar). Fechar o olho e <strong>reconstruir a sala de cabeça</strong> é que grava.</p>
+<ul>
+<li><strong>Flashcards</strong> e <strong>Quiz Livre</strong> = recuperação.</li>
+<li><strong>Simulado</strong> e <strong>Provas Comentadas</strong> (correção lenta, questão a questão) = o formato ideal: recuperar → errar → receber a explicação na hora.</li>
+</ul>
+
+<h2>7. Estratégias extras</h2>
+<ul>
+<li><strong>Intercalar (interleaving):</strong> estudar A-B-C-A-B-C bate AAA-BBB-CCC. Parece pior no momento, rende mais no fim. → <strong>pule entre cômodos</strong> em vez de esgotar um.</li>
+<li><strong>"Onde estou?" antes de "o que é?":</strong> ao travar numa questão, <strong>não force o fato</strong> — pergunte em que cômodo ele mora. O lugar puxa o fato.</li>
+<li><strong>Ecos (dois caminhos até o mesmo fato):</strong> o mapa já tem — Cofre ↔ Estante do Convidado II (doping); Estufa ↔ Varanda (ambiente); Galeria do Corpo ↔ Estante de Semiologia; Cozinha ↔ A Copa. Use os dois caminhos.</li>
+<li><strong>Priorize pela estatística</strong> (provas 2022+2024): <strong>Fisiologia + Ortopedia + Emergências ≈ 46%</strong> da prova; <strong>Doping ≈ 11%</strong> e é o mais "decorável" — melhor custo-benefício do palácio.</li>
+</ul>
+
+<h2>8. Erros comuns</h2>
+<ul>
+<li>❌ <strong>Reler achando que está estudando.</strong> Familiaridade ≠ memória. Teste-se.</li>
+<li>❌ <strong>Entulhar um móvel</strong> com 5 fatos. Um lugar, um fato.</li>
+<li>❌ <strong>Imagem plausível e sem graça.</strong> Precisa de movimento e exagero.</li>
+<li>❌ <strong>Mudar a rota</strong> entre cômodos. A ordem fixa é a fonte da sequência.</li>
+<li>❌ <strong>Imagem minha, não sua.</strong> As minhas são andaime; as suas grudam.</li>
+<li>❌ <strong>Codificar e nunca revisar.</strong> Sem repetição espaçada, esvazia.</li>
+<li>❌ <strong>Gravar a imprecisão</strong> (ex.: "adulto = muscular"). O ganho inicial de força é <strong>sempre neural</strong>; a puberdade <strong>destrava</strong> a hipertrofia. A imagem tem que carregar a <strong>palavra técnica</strong> que estará na alternativa.</li>
+</ul>
+
+<h2>9. Plano de ação para a prova</h2>
+<ol>
+<li><strong>Não construa 350 imagens.</strong> Vá pela estatística: comece por <strong>A Portaria, O Cofre, A Caldeira, A Dobradiça</strong> e as salas mais cobradas.</li>
+<li><strong>Aprenda os 10 sons do Major</strong> e converta só os números da prova.</li>
+<li><strong>Escreva no campo da imaginação</strong> de cada cômodo — com as SUAS palavras.</li>
+<li><strong>Revise espaçado:</strong> 1 → 3 → 7 → 14 → 30 dias. Marque no calendário.</li>
+<li><strong>Feche o olho e percorra</strong> ao fim do dia. Onde travar = imagem fraca = reforce.</li>
+<li><strong>Rode Flashcards/Simulado</strong> para recuperação ativa, não releitura.</li>
+<li><strong>Na prova:</strong> calma, respire, leia a questão inteira; se travar, pergunte "<strong>em que cômodo isso mora?</strong>".</li>
+</ol>
+
+<h2>10. Cartão de bolso</h2>
+<pre><code>PALÁCIO — método de loci
+  Palácio = curso · Ala = frente · Cômodo = módulo · Móvel = lição
+  Rota fixa: Porta→Capacho→Cabideiro→Corredor→Tapete→Mesa→Cadeira→Janela…
+
+IMAGEM QUE GRUDA (5)
+  1 Movimento · 2 Exagero · 3 Multissensorial · 4 Você na cena · 5 Um lugar/um fato
+
+SEQUÊNCIA
+  A ordem vem da ROTA fixa · encadeie com VERBOS (um causa o outro)
+
+NÚMEROS — Sistema Major
+  0=s/z 1=t/d 2=n 3=m 4=r 5=l 6=ch/j 7=k/g 8=f/v 9=p/b
+  15=TALA · 30=MESA · 84=FERA
+
+RETENÇÃO (o palácio não faz sozinho)
+  Espaçar: 1→3→7→14→30 dias · Testar-se &gt; reler (Flashcards/Simulado)
+
+NA PROVA
+  Travou? "Onde isso mora?" — o lugar puxa o fato.</code></pre>
+
+<hr>
+<p style="font-size:13px;color:var(--mono);font-style:italic">Documento vivo. Peça atualização quando aprender uma técnica nova ou quando o palácio ganhar cômodos.</p>
+
+<footer>
+  Medicina do Esporte · Arquivos · leitura de descanso<br>
+  Guia de memorização &amp; fluxo do Palácio da Memória — material de método, não de conteúdo de prova.<br>
+  Sistema de design Paulo Guimarães · Playfair Display · Inter · JetBrains Mono
+</footer>
+<script src="/ask.js" defer></script>
+  <script src="/theme.js" defer></script>
+<script src="/logout.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/palsync.js" defer></script>
+<script src="/pomodoro.js" defer></script>
+<script src="/annotations.js" defer></script>
+<script>(function(){var nav=document.querySelector(".switch,.gswitch,.topnav");if(!nav)return;if(nav.querySelector(".sw-arrow"))return;var a=document.createElement("span");a.className="sw-arrow";a.setAttribute("aria-hidden","true");a.textContent="›";nav.appendChild(a);function u(){var e=nav.scrollLeft+nav.clientWidth>=nav.scrollWidth-4;a.style.opacity=e?"0":"1";}nav.addEventListener("scroll",u,{passive:true});window.addEventListener("resize",u);setTimeout(u,120);})();</script></body></html>

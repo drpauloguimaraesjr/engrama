@@ -1,0 +1,304 @@
+[
+ {
+  "n": 1,
+  "area": "Ergoespirometria · teste submáximo",
+  "aberta": true,
+  "stem": "Paciente OM, 67 anos, hipertenso em uso de telmisartana 80 mg/dia, sedentário, masculino, empresário. Procurou seu médico para fazer uma check-up pois está planejando retorno aos exercícios e quer saber sobre seu risco cardiovascular. Foi solicitado um Teste Cardiopulmonar de Exercício. Seguem: Curvas de PetO2 e Pet CO2 (anexo); Dados do referido TCPE VO2 no esforço máximo=23,9 ml/kg/min (previsto de 28,9-82% do previsto) FC máxima=135 bpm (prevista de 148) VE/VCO2 slope=29,0 R (razão de troca respiratória) no pico de esforço= 1,01 Reserva respiratória=41,7% Pergunta-se: Este teste pode ser considerado máximo? Justifique. Os dados do teste auxiliam na avaliação de risco/prognóstico do paciente? Justifique. Há setas de cores vermelha, azul, laranja e verde nas curvas de Pet CO2 (setas superiores) e de PetO2 (setas inferiores). Qual(is) setas indica(m) o limiar anaeróbico e o ponto de compensação respiratória, respectivamente?",
+  "stemHtml": "<p>Paciente OM, 67 anos, hipertenso em uso de telmisartana 80 mg/dia, sedentário, masculino, empresário. Procurou seu médico para fazer uma check-up pois está planejando retorno aos exercícios e quer saber sobre seu risco cardiovascular. Foi solicitado um Teste Cardiopulmonar de Exercício. Seguem: Curvas de PetO2 e Pet CO2 (anexo); Dados do referido TCPE</p><p>VO2 no esforço máximo=23,9 ml/kg/min (previsto de 28,9-82% do previsto) FC máxima=135 bpm (prevista de 148) VE/VCO2 slope=29,0 R (razão de troca respiratória) no pico de esforço= 1,01 Reserva respiratória=41,7%</p><p>Pergunta-se: Este teste pode ser considerado máximo? Justifique. Os dados do teste auxiliam na avaliação de risco/prognóstico do paciente? Justifique. Há setas de cores vermelha, azul, laranja e verde nas curvas de Pet CO2 (setas superiores) e de PetO2 (setas inferiores). Qual(is) setas indica(m) o limiar anaeróbico e o ponto de compensação respiratória, respectivamente?</p>",
+  "resposta": "<p>Teste sub-máximo. Justificativa R no pico do esforço menor que 1,10. Não é possível fazer análise de risco/prognóstico pois o esforço não foi máximo e, assim, o VO2 no pico do esforço está subestimado. Limiar anaeróbico: seta vermelha inferior. Ponto de compensação respiratória: seta laranja superior e inferior.</p>",
+  "figs": [
+   {
+    "src": "img/wass-9-7.png",
+    "cap": "📖 Wasserman · <b>Fig. 9.7</b> (Cap. 9 · pp. 194–234) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> PetO₂/PetCO₂ vs tempo — as setas de cor marcam LV1 (limiar anaeróbio) e PCR (compensação respiratória)<br><b>Legenda original do livro:</b> <i>Plot of PETO2 and PETCO2, and in four cases, the corresponding arterial values, as functions of time (1 minute between tick marks on x-axis) and work rate, for the same nine patients shown in</i>"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "area": "ECG do atleta · 5 traçados",
+  "aberta": true,
+  "stem": "Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional, baseando-se nas recomendações internacionais para interpretação de ECG em atletas de 2017. a) Triatleta feminina, caucasiana, de 15 anos. b) Ciclista masculino, asiático, de 42 anos. c) Jogador de basquete, masculino, afrodescendente, de 28 anos. d) Maratonista, caucasiano, de 37 anos. e) Tenista feminina, afro-descendente, de 26 anos.",
+  "stemHtml": "<p>Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional, baseando-se nas recomendações internacionais para interpretação de ECG em atletas de 2017.</p><p>a) Triatleta feminina, caucasiana, de 15 anos.<br>b) Ciclista masculino, asiático, de 42 anos.<br>c) Jogador de basquete, masculino, afrodescendente, de 28 anos.<br>d) Maratonista, caucasiano, de 37 anos.<br>e) Tenista feminina, afro-descendente, de 26 anos.</p>",
+  "resposta": "<p><b>a)</b> Síndrome de Brugada tipo I, supradesnivelamento de segmento ST com padrão descendente rápido em precordiais direitas. Necessária investigação adicional.</p><p><b>b)</b> Arritmias sinusal. Não é necessária investigação adicional.</p><p><b>c)</b> Extrassístoles ventriculares polimórficas, trigeminadas, mais de 2 no traçado de 10 segundos. Necessária investigação adicional.</p><p><b>d)</b> Intervalo QT longo (QT 0,48s e QTc 0,53s). Necessária investigação adicional.</p><p><b>e)</b> Bloqueio completo do ramo direito do feixe de His. Não é necessária investigação adicional.</p>",
+  "introHtml": "<p>Nos anexos você encontrará 5 traçados eletrocardiográficos. Nomine a(s) característica(s)/alteração(ões) encontrada(s) em cada um deles e, de acordo com as características do atleta, diga se é necessário ou não solicitar investigação adicional, baseando-se nas recomendações internacionais para interpretação de ECG em atletas de 2017.</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Triatleta feminina, caucasiana, de 15 anos.",
+    "r": "<p>Síndrome de Brugada tipo I, supradesnivelamento de segmento ST com padrão descendente rápido em precordiais direitas. Necessária investigação adicional.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Ciclista masculino, asiático, de 42 anos.",
+    "r": "<p>Arritmias sinusal. Não é necessária investigação adicional.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Jogador de basquete, masculino, afrodescendente, de 28 anos.",
+    "r": "<p>Extrassístoles ventriculares polimórficas, trigeminadas, mais de 2 no traçado de 10 segundos. Necessária investigação adicional.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Maratonista, caucasiano, de 37 anos.",
+    "r": "<p>Intervalo QT longo (QT 0,48s e QTc 0,53s). Necessária investigação adicional.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Tenista feminina, afro-descendente, de 26 anos.",
+    "r": "<p>Bloqueio completo do ramo direito do feixe de His. Não é necessária investigação adicional.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/ecgreal-criterios-tabela.jpg",
+    "cap": "📋 Critérios Internacionais de ECG no atleta · <i>tabela de referência (Drezner, Sharma et al., BJSM 2017)</i>",
+    "capFull": ""
+   },
+   {
+    "src": "img/ecg-brugada.jpg",
+    "cap": "📈 ECG real de 12 derivações · <i>Arq Bras Cardiol 2023;120(3)</i>",
+    "capFull": "<b>Achado:</b> <b>Brugada tipo I</b> — supra de ST ≥ 2 mm com padrão <i>coved</i> (em cúpula) descendente seguido de T invertida em V1–V2. <b>Sempre investigar.</b>"
+   },
+   "ecg_arritmia_sinusal",
+   "ecg_ev_polimorfica",
+   {
+    "src": "img/ecg-qt-longo.jpg",
+    "cap": "📈 Registro real · <i>teste de esforço/recuperação</i>",
+    "capFull": "<b>Achado:</b> <b>QT longo</b> — prolongamento do intervalo QT/QTc (T afastada do QRS), acentuado na recuperação. <b>Investigar.</b>"
+   },
+   {
+    "src": "img/ecgreal-brd.png",
+    "cap": "📈 ECG real de 12 derivações · <i>Petek, Drezner &amp; Churchill, Cardiol Clin 2023</i>",
+    "capFull": "<b>Achado:</b> bloqueio completo do ramo direito isolado — sem desvio de eixo ≥120°, considerado normal pelos Critérios Internacionais · <i>Fig. 4 do artigo</i>"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "area": "Reabilitação cardíaca · DAOP/claudicação",
+  "aberta": true,
+  "stem": "Paciente de 72 anos, com IAM de parede anterior há 15 anos lesão única em artéria descendente anterior, com exames sem viabilidade ou isquemia. Opção por tratamento clínico. Ecocardiograma com FE de 30% e acinesia anterior. Cintigrafia miocárdica com dipiridamol sem isquemia ou viabilidade. Ergoespirometria pré-Reabilitação Cardíaca: interrupção por dor em MMII, que melhorou logo após a interrupção do exame, VO2 14 ml/kg/min, VE/VCO2 slope 29, R=0,91, ECG de esforço normal, sem dor precordial e sem outros achados importantes. Qual a melhor estratégia de programação e controle da intensidade dos exercícios?",
+  "stemHtml": "<p>Paciente de 72 anos, com IAM de parede anterior há 15 anos lesão única em artéria descendente anterior, com exames sem viabilidade ou isquemia. Opção por tratamento clínico. Ecocardiograma com FE de 30% e acinesia anterior. Cintigrafia miocárdica com dipiridamol sem isquemia ou viabilidade. Ergoespirometria pré-Reabilitação Cardíaca: interrupção por dor em MMII, que melhorou logo após a interrupção do exame, VO2 14 ml/kg/min, VE/VCO2 slope 29, R=0,91, ECG de esforço normal, sem dor precordial e sem outros achados importantes. Qual a melhor estratégia de programação e controle da intensidade dos exercícios?</p>",
+  "resposta": "<p>Paciente portador de doença arterial obstrutiva periférica - claudicação intermitente. &gt; Atividade em esteira com dor fraca em membros inferiores. &gt; Alternar com atividade em bicicleta utilizando a escala de Borg com sensação de esforço moderado. &gt; Atividades de musculação com fortalecimento muscular. &gt; Exame de cintilografia com dipiridamol negativo dá segurança para performar acima da intensidade da ergoespirometria que foi limitado pela claudicação ao andar, sabendo que na bicicleta ele usa mais a musculatura proximal conseguindo chegar a intensidades maiores. &gt; Essa intervenção combinada permite melhorar o dia a dia das atividades que necessitem de caminhada, bem como maiores benefícios cardiovasculares com as intensidades maiores da bicicleta.</p>"
+ },
+ {
+  "n": 4,
+  "area": "Ortopedia · impacto femoroacetabular",
+  "aberta": true,
+  "stem": "Homem de 26 anos, jogador de futebol recreativo, relata dor na região inguinal direita há 8 meses, com piora durante corridas, chutes e ao permanecer sentado por períodos prolongados. Refere estalos no quadril e limitação de mobilidade. Ao exame físico, apresenta limitação da rotação interna do quadril e dor com o teste (vide a imagem). Radiografias mostram aumento do ângulo alfa (58º). Perguntas: a) Qual a hipótese diagnóstica mais provável? b) Qual o nome do teste demonstrado na figura? c) Quais são os três subtipos morfológicos? d) O aumento do ângulo alfa está relacionado a qual subtipo?",
+  "stemHtml": "<p>Homem de 26 anos, jogador de futebol recreativo, relata dor na região inguinal direita há 8 meses, com piora durante corridas, chutes e ao permanecer sentado por períodos prolongados. Refere estalos no quadril e limitação de mobilidade. Ao exame físico, apresenta limitação da rotação interna do quadril e dor com o teste (vide a imagem). Radiografias mostram aumento do ângulo alfa (58º). Perguntas:<br>a) Qual a hipótese diagnóstica mais provável?<br>b) Qual o nome do teste demonstrado na figura?<br>c) Quais são os três subtipos morfológicos?<br>d) O aumento do ângulo alfa está relacionado a qual subtipo?</p>",
+  "resposta": "<p><b>a)</b> Síndrome do impacto femoroacetabular (IFA).</p><p><b>b)</b> FADURI ou FADDIR.</p><p><b>c)</b> - Tipo Cam.</p><ul><li>Tipo Pincer.</li><li>Tipo Misto.</li></ul><p><b>d)</b> Tipo CAM.</p>",
+  "introHtml": "<p>Homem de 26 anos, jogador de futebol recreativo, relata dor na região inguinal direita há 8 meses, com piora durante corridas, chutes e ao permanecer sentado por períodos prolongados. Refere estalos no quadril e limitação de mobilidade. Ao exame físico, apresenta limitação da rotação interna do quadril e dor com o teste (vide a imagem). Radiografias mostram aumento do ângulo alfa (58º). Perguntas:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual a hipótese diagnóstica mais provável?",
+    "r": "<p>Síndrome do impacto femoroacetabular (IFA).</p>"
+   },
+   {
+    "l": "b",
+    "t": "Qual o nome do teste demonstrado na figura?",
+    "r": "<p>FADURI ou FADDIR.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Quais são os três subtipos morfológicos?",
+    "r": "<ul><li>Tipo Cam.</li><li>Tipo Pincer.</li><li>Tipo Misto.</li></ul>"
+   },
+   {
+    "l": "d",
+    "t": "O aumento do ângulo alfa está relacionado a qual subtipo?",
+    "r": "<p>Tipo CAM.</p>"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "area": "Ortopedia · entorse tornozelo (Ottawa)",
+  "aberta": true,
+  "stem": "Mulher de 29 anos, praticante de voleibol, torceu o tornozelo direito ao cair de um salto. Relata dor intensa, sensação de “rasgo”, edema de início rápido e dificuldade para caminhar. O médico estava à beira da quadra e observou o mecanismo do trauma, caracterizado por inversão, supinação e rotação interna do pé. Pergunta-se: a) Quais são os critérios clínicos utilizados para indicar a solicitação de radiografias em entorses de tornozelo? b) Qual é o ligamento mais comumente lesionado em entorses por mecanismo de inversão, supinação e rotação interna? c) Qual o teste físico utilizado para avaliar instabilidade tibiotalar?",
+  "stemHtml": "<p>Mulher de 29 anos, praticante de voleibol, torceu o tornozelo direito ao cair de um salto. Relata dor intensa, sensação de “rasgo”, edema de início rápido e dificuldade para caminhar. O médico estava à beira da quadra e observou o mecanismo do trauma, caracterizado por inversão, supinação e rotação interna do pé. Pergunta-se:<br>a) Quais são os critérios clínicos utilizados para indicar a solicitação de radiografias em entorses de tornozelo?<br>b) Qual é o ligamento mais comumente lesionado em entorses por mecanismo de inversão, supinação e rotação interna?<br>c) Qual o teste físico utilizado para avaliar instabilidade tibiotalar?</p>",
+  "resposta": "<p><b>a)</b> Critérios de Ottawa:</p><ul><li>Incapacidade de apoiar peso (4 passos) imediatamente após o trauma e no atendimento.</li><li>Dor à palpação nos maléolos lateral ou medial. (Aceita-se a resposta: Dor à palpação dos maléolos).</li><li>Dor na base do 5º metatarso ou no osso navicular.</li></ul><p><b>b)</b> Ligamento mais acometido:</p><ul><li>Ligamento talofibular anterior (LTFA).</li><li>Resposta aceitável: Ligamento calcaneofibular.</li></ul><p><b>c)</b> Teste para instabilidade tibiotalar:</p><ul><li>Teste da gaveta anterior do tornozelo.</li></ul>",
+  "introHtml": "<p>Mulher de 29 anos, praticante de voleibol, torceu o tornozelo direito ao cair de um salto. Relata dor intensa, sensação de “rasgo”, edema de início rápido e dificuldade para caminhar. O médico estava à beira da quadra e observou o mecanismo do trauma, caracterizado por inversão, supinação e rotação interna do pé. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Quais são os critérios clínicos utilizados para indicar a solicitação de radiografias em entorses de tornozelo?",
+    "r": "<p>Critérios de Ottawa:</p><ul><li>Incapacidade de apoiar peso (4 passos) imediatamente após o trauma e no atendimento.</li><li>Dor à palpação nos maléolos lateral ou medial. (Aceita-se a resposta: Dor à palpação dos maléolos).</li><li>Dor na base do 5º metatarso ou no osso navicular.</li></ul>"
+   },
+   {
+    "l": "b",
+    "t": "Qual é o ligamento mais comumente lesionado em entorses por mecanismo de inversão, supinação e rotação interna?",
+    "r": "<p>Ligamento mais acometido:</p><ul><li>Ligamento talofibular anterior (LTFA).</li><li>Resposta aceitável: Ligamento calcaneofibular.</li></ul>"
+   },
+   {
+    "l": "c",
+    "t": "Qual o teste físico utilizado para avaliar instabilidade tibiotalar?",
+    "r": "<p>Teste para instabilidade tibiotalar:</p><ul><li>Teste da gaveta anterior do tornozelo.</li></ul>"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "area": "Ortopedia · lesão meniscal (alça de balde)",
+  "aberta": true,
+  "stem": "Homem de 28 anos, jogador amador de futebol, relata dor no joelho direito após entorse em movimento de giro há uma semana. Refere dor intermitente, episódios de bloqueio articular e sensação de “travamento” ao estender o joelho. Apresenta leve derrame articular e dor à palpação da linha articular medial. Pergunta-se: a) Qual o diagnóstico mais provável? b) Cite dois testes clínicos utilizados para investigação dessa condição. c) Considerando o mecanismo de trauma e o quadro clínico, qual o tipo mais provável de lesão?",
+  "stemHtml": "<p>Homem de 28 anos, jogador amador de futebol, relata dor no joelho direito após entorse em movimento de giro há uma semana. Refere dor intermitente, episódios de bloqueio articular e sensação de “travamento” ao estender o joelho. Apresenta leve derrame articular e dor à palpação da linha articular medial. Pergunta-se:<br>a) Qual o diagnóstico mais provável?<br>b) Cite dois testes clínicos utilizados para investigação dessa condição.<br>c) Considerando o mecanismo de trauma e o quadro clínico, qual o tipo mais provável de lesão?</p>",
+  "resposta": "<p><b>a)</b> Lesão meniscal medial.</p><p><b>b)</b> Testes clínicos aceitáveis: McMurray: dor ou estalido à extensão com rotação da tíbia. Thessaly: dor na linha articular ao girar o corpo com o joelho flexionado. Apley : dor com compressão axial e rotação, em decúbito ventral. Palpação da linha articular: dor à palpação medial ou lateral. Bloqueio de extensão (sinal indireto de fragmento deslocado). Teste do salto (Duck Walk): dor na linha articular ao agachar. (Aceita-se qualquer combinação de, pelo menos, dois desses)</p><p><b>c)</b> Lesão do tipo alça de balde. Respostas aceitáveis: lesão longitudinal instável / lesão deslocada / menisco luxado/ menisco deslocado.</p>",
+  "introHtml": "<p>Homem de 28 anos, jogador amador de futebol, relata dor no joelho direito após entorse em movimento de giro há uma semana. Refere dor intermitente, episódios de bloqueio articular e sensação de “travamento” ao estender o joelho. Apresenta leve derrame articular e dor à palpação da linha articular medial. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Qual o diagnóstico mais provável?",
+    "r": "<p>Lesão meniscal medial.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Cite dois testes clínicos utilizados para investigação dessa condição.",
+    "r": "<p>Testes clínicos aceitáveis: McMurray: dor ou estalido à extensão com rotação da tíbia. Thessaly: dor na linha articular ao girar o corpo com o joelho flexionado. Apley : dor com compressão axial e rotação, em decúbito ventral. Palpação da linha articular: dor à palpação medial ou lateral. Bloqueio de extensão (sinal indireto de fragmento deslocado). Teste do salto (Duck Walk): dor na linha articular ao agachar. (Aceita-se qualquer combinação de, pelo menos, dois desses)</p>"
+   },
+   {
+    "l": "c",
+    "t": "Considerando o mecanismo de trauma e o quadro clínico, qual o tipo mais provável de lesão?",
+    "r": "<p>Lesão do tipo alça de balde. Respostas aceitáveis: lesão longitudinal instável / lesão deslocada / menisco luxado/ menisco deslocado.</p>"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "area": "Doping · lista WADA/AUT",
+  "aberta": true,
+  "stem": "Cabe à Agência Mundial Anti-Doping (WADA) a organização e atualização da Lista de Substâncias Proibidas, que é acatada e seguida por todo o mundo esportivo. Pergunta-se: a) Com qual periodicidade a Lista é atualizada? b) Cite os quatro Beta-2 Agonistas que são permitidos por via inalatória, nas doses terapêuticas usuais. c) Em que circunstâncias e por quais vias de administração os corticosteróides são proibidos? d) Cite cinco modalidades esportivas nas quais os Betabloqueadores são proibidos e) Comente pelo menos três dos quatro critérios do Padrão Internacional para concessão de uma Autorização para Uso Terapêutico",
+  "stemHtml": "<p>Cabe à Agência Mundial Anti-Doping (WADA) a organização e atualização da Lista de Substâncias Proibidas, que é acatada e seguida por todo o mundo esportivo. Pergunta-se:<br>a) Com qual periodicidade a Lista é atualizada?<br>b) Cite os quatro Beta-2 Agonistas que são permitidos por via inalatória, nas doses terapêuticas usuais.<br>c) Em que circunstâncias e por quais vias de administração os corticosteróides são proibidos?<br>d) Cite cinco modalidades esportivas nas quais os Betabloqueadores são proibidos<br>e) Comente pelo menos três dos quatro critérios do Padrão Internacional para concessão de uma Autorização para Uso Terapêutico</p>",
+  "resposta": "<p><b>a)</b> Anualmente.</p><p><b>b)</b> Salbutamol, formoterol, salmeterol e vilanterol.</p><p><b>c)</b> Somente em competição; por via oral, retal e qualquer via injetável.</p><p><b>d)</b> Tiro com arco, Tiro, Automobilismo, Bilhar, Dardo, Golfe, Mini-Golfe, Esportes subaquáticos.</p><p><b>e)</b> - O estado de saúde do Atleta sofreria uma piora clínica significativa caso a Substância e/ou Método Proibido deixassem de ser utilizados durante o tratamento de uma condição clínica aguda ou crônica. (Haver indicação clínica com base em evidências científicas).</p><ul><li>O uso terapêutico da Substância e/ou Método Proibido não produzirá melhora do desempenho além da que seria esperada com o retorno do Atleta à sua condição normal de saúde. (O objetivo é uso Terapêutico, não Supra-Terapêutico).</li><li>Não há nenhuma outra alternativa terapêutica razoável ao uso da Substância e/ou Método Proibido.</li><li>A necessidade do uso da Substância e/ou Método Proibido não é uma consequência, total ou parcialmente, do uso anterior (sem uma AUT) de uma substância ou método que fosse proibido à época do uso (O objetivo não é autorizar o tratamento de efeitos colaterais de outras substâncias proibidas, utilizadas sem uma AUT).</li></ul>",
+  "introHtml": "<p>Cabe à Agência Mundial Anti-Doping (WADA) a organização e atualização da Lista de Substâncias Proibidas, que é acatada e seguida por todo o mundo esportivo. Pergunta-se:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Com qual periodicidade a Lista é atualizada?",
+    "r": "<p>Anualmente.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Cite os quatro Beta-2 Agonistas que são permitidos por via inalatória, nas doses terapêuticas usuais.",
+    "r": "<p>Salbutamol, formoterol, salmeterol e vilanterol.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Em que circunstâncias e por quais vias de administração os corticosteróides são proibidos?",
+    "r": "<p>Somente em competição; por via oral, retal e qualquer via injetável.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Cite cinco modalidades esportivas nas quais os Betabloqueadores são proibidos",
+    "r": "<p>Tiro com arco, Tiro, Automobilismo, Bilhar, Dardo, Golfe, Mini-Golfe, Esportes subaquáticos.</p>"
+   },
+   {
+    "l": "e",
+    "t": "Comente pelo menos três dos quatro critérios do Padrão Internacional para concessão de uma Autorização para Uso Terapêutico",
+    "r": "<ul><li>O estado de saúde do Atleta sofreria uma piora clínica significativa caso a Substância e/ou Método Proibido deixassem de ser utilizados durante o tratamento de uma condição clínica aguda ou crônica. (Haver indicação clínica com base em evidências científicas).</li><li>O uso terapêutico da Substância e/ou Método Proibido não produzirá melhora do desempenho além da que seria esperada com o retorno do Atleta à sua condição normal de saúde. (O objetivo é uso Terapêutico, não Supra-Terapêutico).</li><li>Não há nenhuma outra alternativa terapêutica razoável ao uso da Substância e/ou Método Proibido.</li><li>A necessidade do uso da Substância e/ou Método Proibido não é uma consequência, total ou parcialmente, do uso anterior (sem uma AUT) de uma substância ou método que fosse proibido à época do uso (O objetivo não é autorizar o tratamento de efeitos colaterais de outras substâncias proibidas, utilizadas sem uma AUT).</li></ul>"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "area": "Emergências · APH/Glasgow/RCP",
+  "aberta": true,
+  "stem": "No Atendimento Pré-Hospitalar (APH) de urgência e emergência, em eventos esportivos, existem conceitos, recomendações e protocolos estabelecidos internacionalmente, para diferentes situações. Quanto a esse tipo de atendimento, responda as questões abaixo: a) Sobre os conceitos de Urgência e Emergência, defina as características de ambos com relação a risco de morte e tempo de resolução. b) Com base nas recomendações da 6ª Conferência Internacional de Concussão no Esporte (2022), qual é a conduta imediata a ser tomada ao se suspeitar de concussão num futebolista, durante uma partida? c) Jogador de basquete caído e imóvel na quadra, precisou de avaliação de seu estado de consciência pela Escala de Coma de Glasgow (ECG), apresentando: Abertura Ocular - Responde a comando de voz; Resposta Verbal - Palavras inapropriadas; Resposta Motora - Localiza estímulo doloroso. Qual o seu escore na ECG? d) Numa ressuscitação cardiopulmonar (RCP), as etapas de atendimento resumidamente representadas pelas letras A, B, C. Descreva, sucintamente, o que representa cada uma dessas letras e qual a sua sequência de execução numa RCP.",
+  "stemHtml": "<p>No Atendimento Pré-Hospitalar (APH) de urgência e emergência, em eventos esportivos, existem conceitos, recomendações e protocolos estabelecidos internacionalmente, para diferentes situações. Quanto a esse tipo de atendimento, responda as questões abaixo:<br>a) Sobre os conceitos de Urgência e Emergência, defina as características de ambos com relação a risco de morte e tempo de resolução.<br>b) Com base nas recomendações da 6ª Conferência Internacional de Concussão no Esporte (2022), qual é a conduta imediata a ser tomada ao se suspeitar de concussão num futebolista, durante uma partida?<br>c) Jogador de basquete caído e imóvel na quadra, precisou de avaliação de seu estado de consciência pela Escala de Coma de Glasgow (ECG), apresentando: Abertura Ocular<br>- Responde a comando de voz; Resposta Verbal - Palavras inapropriadas; Resposta Motora - Localiza estímulo doloroso. Qual o seu escore na ECG? d) Numa ressuscitação cardiopulmonar (RCP), as etapas de atendimento resumidamente representadas pelas letras A, B, C. Descreva, sucintamente, o que representa cada uma dessas letras e qual a sua sequência de execução numa RCP.</p>",
+  "resposta": "<p><b>a)</b> Urgência: Não há risco de morte iminente / Tempo de resolução longo, computado em horas ou dias. Emergência: Risco de morte iminente / Tempo de resolução curto, computado em minutos.</p><p><b>b)</b> Retirar imediatamente o atleta da partida.</p><p><b>c)</b> 11.</p><p><b>d)</b> R. A: Vias aéreas (ou “Abrir vias aéreas”); B: Ventilação (ou “Respiração”); C: Circulação (ou “Compressões torácicas”). Sequência: C-A-B.</p>",
+  "introHtml": "<p>No Atendimento Pré-Hospitalar (APH) de urgência e emergência, em eventos esportivos, existem conceitos, recomendações e protocolos estabelecidos internacionalmente, para diferentes situações. Quanto a esse tipo de atendimento, responda as questões abaixo:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Sobre os conceitos de Urgência e Emergência, defina as características de ambos com relação a risco de morte e tempo de resolução.",
+    "r": "<p>Urgência: Não há risco de morte iminente / Tempo de resolução longo, computado em horas ou dias. Emergência: Risco de morte iminente / Tempo de resolução curto, computado em minutos.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Com base nas recomendações da 6ª Conferência Internacional de Concussão no Esporte (2022), qual é a conduta imediata a ser tomada ao se suspeitar de concussão num futebolista, durante uma partida?",
+    "r": "<p>Retirar imediatamente o atleta da partida.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Jogador de basquete caído e imóvel na quadra, precisou de avaliação de seu estado de consciência pela Escala de Coma de Glasgow (ECG), apresentando: Abertura Ocular - Responde a comando de voz; Resposta Verbal - Palavras inapropriadas; Resposta Motora - Localiza estímulo doloroso. Qual o seu escore na ECG?",
+    "r": "<p>11.</p>"
+   },
+   {
+    "l": "d",
+    "t": "Numa ressuscitação cardiopulmonar (RCP), as etapas de atendimento resumidamente representadas pelas letras A, B, C. Descreva, sucintamente, o que representa cada uma dessas letras e qual a sua sequência de execução numa RCP.",
+    "r": "<p>R. A: Vias aéreas (ou “Abrir vias aéreas”); B: Ventilação (ou “Respiração”); C: Circulação (ou “Compressões torácicas”). Sequência: C-A-B.</p>"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "area": "Ergoespirometria · lactato/limiares",
+  "aberta": true,
+  "stem": "Em um Teste Cardiopulmonar de Exercício, em esteira rolante, um corredor de rua amador teve frequência cardíaca (FC) determinada como sendo de 150 bpm, para seu Limiar Ventilatório (LV) I, e de 165 bpm, para o LV II. Considere que, ao treinar nesse mesmo ergômetro, a velocidade onde há estabilização da FC em torno de 150 bpm é 10 km/h e, para 165 bpm, é 13 km/h. Para este corredor, nas velocidades abaixo, descreva, de forma geral, a tendência de comportamento esperado da curva de lactato sanguíneo (controlado por coleta seriada, a partir do repouso), durante treino contínuo em esteira, justificando também, objetivamente, em qual(is) delas se espera queda significativa de pH sanguíneo: a) 10 km/h. b) 11,5 km/h. c) 13 km/h. d) 14,5 km/h.",
+  "stemHtml": "<p>Em um Teste Cardiopulmonar de Exercício, em esteira rolante, um corredor de rua amador teve frequência cardíaca (FC) determinada como sendo de 150 bpm, para seu Limiar Ventilatório (LV) I, e de 165 bpm, para o LV II. Considere que, ao treinar nesse mesmo ergômetro, a velocidade onde há estabilização da FC em torno de 150 bpm é 10 km/h e, para 165 bpm, é 13 km/h. Para este corredor, nas velocidades abaixo, descreva, de forma geral, a tendência de comportamento esperado da curva de lactato sanguíneo (controlado por coleta seriada, a partir do repouso), durante treino contínuo em esteira, justificando também, objetivamente, em qual(is) delas se espera queda significativa de pH sanguíneo:<br>a) 10 km/h.<br>b) 11,5 km/h.<br>c) 13 km/h.<br>d) 14,5 km/h.</p>",
+  "resposta": "<p><b>a)</b> R. Tendência de manutenção ou alteração não significativa da concentração de lactato sanguíneo (equilíbrio entre produção e remoção), em relação ao repouso.</p><p><b>b)</b> Tendência de aumento da concentração de lactato sanguíneo e subsequente equilíbrio (estabilização) entre produção e remoção, em concentração significativamente superior ao repouso.</p><p><b>c)</b> Tendência de aumento da concentração de lactato sanguíneo e subsequente equilíbrio (estabilização) entre produção e remoção (com comportamento semelhante ao item acima), mas em nível maior de concentração de lactato que na velocidade anterior.</p><p><b>d)</b> Tendência de aumento contínuo da concentração de lactato sanguíneo, sem estabilização e desequilíbrio entre a maior produção e a sua remoção. Nessa carga, o desequilíbrio metabólico levará à significativa queda do pH sanguíneo.</p>",
+  "introHtml": "<p>Em um Teste Cardiopulmonar de Exercício, em esteira rolante, um corredor de rua amador teve frequência cardíaca (FC) determinada como sendo de 150 bpm, para seu Limiar Ventilatório (LV) I, e de 165 bpm, para o LV II. Considere que, ao treinar nesse mesmo ergômetro, a velocidade onde há estabilização da FC em torno de 150 bpm é 10 km/h e, para 165 bpm, é 13 km/h. Para este corredor, nas velocidades abaixo, descreva, de forma geral, a tendência de comportamento esperado da curva de lactato sanguíneo (controlado por coleta seriada, a partir do repouso), durante treino contínuo em esteira, justificando também, objetivamente, em qual(is) delas se espera queda significativa de pH sanguíneo:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "10 km/h.",
+    "r": "<p>R. Tendência de manutenção ou alteração não significativa da concentração de lactato sanguíneo (equilíbrio entre produção e remoção), em relação ao repouso.</p>"
+   },
+   {
+    "l": "b",
+    "t": "11,5 km/h.",
+    "r": "<p>Tendência de aumento da concentração de lactato sanguíneo e subsequente equilíbrio (estabilização) entre produção e remoção, em concentração significativamente superior ao repouso.</p>"
+   },
+   {
+    "l": "c",
+    "t": "13 km/h.",
+    "r": "<p>Tendência de aumento da concentração de lactato sanguíneo e subsequente equilíbrio (estabilização) entre produção e remoção (com comportamento semelhante ao item acima), mas em nível maior de concentração de lactato que na velocidade anterior.</p>"
+   },
+   {
+    "l": "d",
+    "t": "14,5 km/h.",
+    "r": "<p>Tendência de aumento contínuo da concentração de lactato sanguíneo, sem estabilização e desequilíbrio entre a maior produção e a sua remoção. Nessa carga, o desequilíbrio metabólico levará à significativa queda do pH sanguíneo.</p>"
+   }
+  ],
+  "figs": [
+   {
+    "src": "img/wass-2-9.png",
+    "cap": "📖 Wasserman · <b>Fig. 2.9</b> (Cap. 2 · pp. 9–61) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> aumento do lactato arterial vs VO₂ (ativos × sedentários × cardiopatas)<br><b>Legenda original do livro:</b> <i>Pattern of increase in arterial lactate in active and sedentary healthy subjects and patients with heart disease as related to increasing exercise oxygen uptake V̇O2. Lactate (LAC) concentration rises from approximately the same resting value to approximately the same concentration at maximal exercise in each of the three groups. The fitter the subject for aerobic work, the higher the V̇O2 before lactate starts to increase significantly above resting levels. (Modified from Wasserman K. Coupling of external to cellular respiration during exercise: the wisdom of the body revisited. Am J Physiol.</i>"
+   },
+   {
+    "src": "img/wass-2-10.png",
+    "cap": "📖 Wasserman · <b>Fig. 2.10</b> (Cap. 2 · pp. 9–61) · <i>ilustrativa — não é o anexo original da prova</i>",
+    "capFull": "<b>O que a figura mostra:</b> lactato e bicarbonato vs tempo em cargas moderada/pesada/muito pesada<br><b>Legenda original do livro:</b> <i>Arterial lactate increase and bicarbonate decrease with time for moderate, heavy, and very heavy exercise intensities for a normal subject. Bicarbonate changes in an opposite direction to lactate, in a quantitatively similar manner.</i>"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "area": "Fisiologia · termorregulação e sexos",
+  "aberta": true,
+  "stem": "Comparando-se, de um modo geral, as respostas adaptativas, de homens e mulheres, a exercícios realizados em situações extremas de temperatura ambiente, responda as seguintes perguntas: a) Em ambientes frios, qual a principal característica das mulheres que lhes dá vantagem protetiva em relação aos homens? Justifique sucintamente. b) Numa maratona, em ambiente com temperatura elevada e alta umidade relativa do ar, mulheres tendem a ter vantagem ou desvantagem? Justifique sucintamente. c) Em ambientes frios, a relação entre superfície externa e massa corporal tende a beneficiar qual sexo? Justifique sucintamente.",
+  "stemHtml": "<p>Comparando-se, de um modo geral, as respostas adaptativas, de homens e mulheres, a exercícios realizados em situações extremas de temperatura ambiente, responda as seguintes perguntas:<br>a) Em ambientes frios, qual a principal característica das mulheres que lhes dá vantagem protetiva em relação aos homens? Justifique sucintamente.<br>b) Numa maratona, em ambiente com temperatura elevada e alta umidade relativa do ar, mulheres tendem a ter vantagem ou desvantagem? Justifique sucintamente.<br>c) Em ambientes frios, a relação entre superfície externa e massa corporal tende a beneficiar qual sexo? Justifique sucintamente.</p>",
+  "resposta": "<p><b>a)</b> Maior percentual de gordura corporal, que atua como importante isolante térmico.</p><p><b>b)</b> Vantagem. Nessa condição ambiental, pela umidade alta do ar, há maior dificuldade do suor evaporar, para perda de calor corporal, com essa sudorese perdendo eficiência. Como as glândulas sudoríparas das mulheres tendem a produzir menos suor, essa perda líquida menor tende a dar uma pequena vantagem a elas, pois pode comprometer menos o equilíbrio hidroeletrolítico durante o exercício.</p><p><b>c)</b> Homens. Porque mulheres têm maior superfície corporal proporcionalmente à sua respectiva massa, o que representa maior exposição ao ambiente frio e, em consequência, maior chance de perda de calor para o meio externo, dificultando o controle térmico do corpo.</p><ul><li>--</li></ul>",
+  "introHtml": "<p>Comparando-se, de um modo geral, as respostas adaptativas, de homens e mulheres, a exercícios realizados em situações extremas de temperatura ambiente, responda as seguintes perguntas:</p>",
+  "subs": [
+   {
+    "l": "a",
+    "t": "Em ambientes frios, qual a principal característica das mulheres que lhes dá vantagem protetiva em relação aos homens? Justifique sucintamente.",
+    "r": "<p>Maior percentual de gordura corporal, que atua como importante isolante térmico.</p>"
+   },
+   {
+    "l": "b",
+    "t": "Numa maratona, em ambiente com temperatura elevada e alta umidade relativa do ar, mulheres tendem a ter vantagem ou desvantagem? Justifique sucintamente.",
+    "r": "<p>Vantagem. Nessa condição ambiental, pela umidade alta do ar, há maior dificuldade do suor evaporar, para perda de calor corporal, com essa sudorese perdendo eficiência. Como as glândulas sudoríparas das mulheres tendem a produzir menos suor, essa perda líquida menor tende a dar uma pequena vantagem a elas, pois pode comprometer menos o equilíbrio hidroeletrolítico durante o exercício.</p>"
+   },
+   {
+    "l": "c",
+    "t": "Em ambientes frios, a relação entre superfície externa e massa corporal tende a beneficiar qual sexo? Justifique sucintamente.",
+    "r": "<p>Homens. Porque mulheres têm maior superfície corporal proporcionalmente à sua respectiva massa, o que representa maior exposição ao ambiente frio e, em consequência, maior chance de perda de calor para o meio externo, dificultando o controle térmico do corpo.</p><ul><li>--</li></ul>"
+   }
+  ]
+ }
+]
