@@ -1,0 +1,4495 @@
+{
+ "_leiame": "Ativos injetáveis extraídos dos catálogos Essentia e Ortomolecular. Cada ativo é uma ficha-stub: preencha mecanismo, indicacoes, evidencia, doses, complicacoes, regulatorio e artigos[] conforme a pesquisa avança. Mude status para \"em pesquisa\" ou \"consolidado\". Depois rode _gen_ativos.py para reconstruir a página.",
+ "grupos": [
+  {
+   "id": "vit-b",
+   "nome": "Complexo B &amp; vitaminas hidrossolúveis",
+   "ativos": [
+    {
+     "nome": "Ácido Fólico",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Ácido Fólico (0,5%) 10mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Biotina",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "Biotina (0,5%) 10mg/2mL",
+      "Biotina 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B6 – Piridoxina HCI",
+     "vias": "EV / IM / SC / ID / SC (exclusivo)",
+     "apresentacoes": [
+      "Vit B6 – Piridoxina HCI 100mg",
+      "Vit B6 – Piridoxina HCI 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B12 – Metilcobalamina",
+     "vias": "EV / IM / SC (exclusivo)",
+     "apresentacoes": [
+      "Vit B12 – Metilcobalamina 1mg",
+      "Vit B12 – Metilcobalamina 1mg/2mL",
+      "Vit B12 – Metilcobalamina 500mcg/10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B5 – D-Pantenol",
+     "vias": "EV / IM / EV / IM / SC / EV / IM / SC / ID / IM / SC / ID",
+     "apresentacoes": [
+      "Vit B5 – D-Pantenol 10mg/2mL",
+      "Vit B5 – D-Pantenol 50mg",
+      "Vit B5 – D-Pantenol 80mg/2mL",
+      "Vit B5 – D-pantenol 15mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Coenzimáticos Vit B1 – Tiamina HCl",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Coenzimáticos Vit B1 – Tiamina HCl 6mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B2 – Riboflavina-5-Fosfato",
+     "vias": "EV / IM / EV / IM / SC / EV / IM / SC / ID / IM / SC / ID",
+     "apresentacoes": [
+      "Vit B2 – Riboflavina-5-Fosfato 1,25mg",
+      "Vit B2 – Riboflavina-5-Fosfato 4mg",
+      "Vit B2 – Riboflavina-5-Fosfato 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Metilfolato",
+     "vias": "EV / IM / EV / IM / SC",
+     "apresentacoes": [
+      "Metilfolato (0,125%) 2,5mg/2mL",
+      "Metilfolato 2,5mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo B – com B1 /",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Complexo B – com B1 /1mL Vit B1 – Tiamina HCl 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B3 – Nicotinamida",
+     "vias": "EV / IM / EV / IM / SC / EV / IM / SC / ID / IM / SC / ID",
+     "apresentacoes": [
+      "Vit B3 – Nicotinamida 10mg",
+      "Vit B3 – Nicotinamida 15mg",
+      "Vit B3 – Nicotinamida 30mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B6 – Piridoxina HCl",
+     "vias": "EV / IM / SC / IM / SC / ID",
+     "apresentacoes": [
+      "Vit B6 – Piridoxina HCl 1,25mg",
+      "Vit B6 – Piridoxina HCl 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo B – sem B1/",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Complexo B – sem B1/2mL Vit B2 – Riboflavina-5-Fosfato 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo B – com B12 e P5F/",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Complexo B – com B12 e P5F/2mL Vit B2 – Riboflavina-5-Fosfato 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B6 (Piridoxina HCl)",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Vit B6 (Piridoxina HCl) 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Hidroxocobalamina",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Hidroxocobalamina (0,05%) 1mg/2mL",
+      "Hidroxocobalamina 1mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Cofator da metionina sintase (homocisteína → metionina) e da metilmalonil-CoA mutase. A falta trava a síntese de DNA (anemia megaloblástica) e a manutenção da mielina (degeneração combinada subaguda da medula).",
+     "indicacoes": "Anemia perniciosa, gastrectomia/bariátrica, veganismo, metformina e IBP crônicos: respaldo alto. Neuropatia com B12 baixa-normal e ácido metilmalônico elevado: razoável. B12 em 'soro energético' sem dosagem prévia: comercial.",
+     "evidencia": "B12 sérica normal não exclui deficiência. O ácido metilmalônico é o marcador que decide e se eleva antes de qualquer alteração no hemograma.",
+     "doses": "Sem neuropatia: 1.000 mcg IM/dia por 7 dias, depois semanal por 4 semanas, depois mensal. Com neuropatia: 1.000 mcg em dias alternados por 2 semanas até estabilizar e então mensal.",
+     "complicacoes": "Hipocalemia e trombocitose nos primeiros dias de resposta em anemia grave: dosar potássio e repor. Erupção acneiforme. Reação ao conservante (anafilaxia rara): adrenalina IM. Nunca repor folato isolado com B12 baixa — acelera a lesão medular.",
+     "regulatorio": "Registro ANVISA para deficiência; uso 'revitalizante' é off-label. WADA: não proibida por nenhuma via — a restrição é apenas de volume (M2.2), que a via IM não infringe.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Metiladores Vit B12 – Metilcobalamina",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Metiladores Vit B12 – Metilcobalamina 2,5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "NAD+/NADH – Nicotinamida Adenina Dinucleotídeo",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "NAD+/NADH – Nicotinamida Adenina Dinucleotídeo (0,5%) 10mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "NMN – ß-Mononucleotídeo de Nicotinamida",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "NMN – ß-Mononucleotídeo de Nicotinamida (10%) 100mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B1 – Tiamina HCl",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Vitamina B1 – Tiamina HCl (10%) 100mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B2 – Riboflavina-5-Fosfato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Vitamina B2 – Riboflavina-5-Fosfato (1%) 10mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B3 – Nicotinamida",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Vitamina B3 – Nicotinamida (1,5%) 30mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B5 – D-Pantenol",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "Vitamina B5 – D-Pantenol (2%) 40mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B6 – Piridoxina Cloridrato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Vitamina B6 – Piridoxina Cloridrato (2%) 100mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B12 – Metilcobalamina",
+     "vias": "EV / IM / SC / IM / SC",
+     "apresentacoes": [
+      "Vitamina B12 – Metilcobalamina (0,05%) 500mcg/1mL",
+      "Vitamina B12 – Metilcobalamina (0,25%) 2500mcg/1mL",
+      "Vitamina B12 – Metilcobalamina (2,5%) 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B12 – Hidroxocobalamina",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Vitamina B12 – Hidroxocobalamina (0,05%) 1mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitaminas B12 – Mix /",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Vitaminas B12 – Mix /1mL Metilcobalamina 2mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Adenosilcobalamina",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Adenosilcobalamina 2mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo B",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofatores enzimáticos: B1 (piruvato desidrogenase, transcetolase), B2/FAD, B3/NAD, B5/CoA, B6/PLP em transaminações e síntese de neurotransmissores. Não 'geram energia' — só corrigem gargalos quando há carência real.",
+     "indicacoes": "Carência comprovada, alcoolismo, pós-bariátrica, uso crônico de metformina/IBP: respaldo alto. Neuropatia dolorosa com B1/B6/B12: evidência fraca a moderada. 'Energia e disposição' em não carente: sem evidência.",
+     "evidencia": "A ampola traz 100 mg de B6. Três sessões por semana durante dois meses somam 2,4 g — faixa já descrita como neurotóxica. Some o B6 acumulado.",
+     "doses": "Reposição: 1 ampola IM ou EV 1–3x/semana por 2–4 semanas, com reavaliação laboratorial. Teto prático de B6: 50 mg/dia em uso crônico. Não repetir Citoneurin por meses seguidos.",
+     "complicacoes": "Neuropatia sensitiva por B6 acumulada (ataxia, parestesias, dose-dependente, só parcialmente reversível): suspender já. Dor e nódulo IM: alternar o lado. Anafilaxia à tiamina EV: adrenalina 0,5 mg IM. Urina amarelo-fluorescente pela B2 é benigna.",
+     "regulatorio": "Registro ANVISA para reposição vitamínica; uso 'revitalizante' é off-label. CFM veda publicidade de soro vitamínico como terapia antienvelhecimento. WADA: não proibido, mas vale o limite de volume M2.2.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "NADH",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B1",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Como pirofosfato de tiamina, é cofator da piruvato desidrogenase, da alfa-cetoglutarato desidrogenase e da transcetolase. Sem ela o piruvato desvia para lactato e o ciclo de Krebs trava — daí acidose láctica e lesão de corpos mamilares.",
+     "indicacoes": "Wernicke suspeito ou confirmado: respaldo alto. Profilaxia em etilista, hiperêmese, pós-bariátrica e síndrome de realimentação: respaldo alto. Beribéri e acidose láctica inexplicada: reposição empírica justificada. 'Energia' em não carente: sem evidência.",
+     "evidencia": "Na dúvida entre intoxicação alcoólica e Wernicke, trate como Wernicke: a tríade clássica aparece em menos de 20% dos casos e a janela terapêutica é curta.",
+     "doses": "Wernicke: 500 mg EV 8/8 h por 2 dias e depois 250 mg/dia por 5 dias (esquema britânico, o mais aceito); a EFNS admite mínimo de 200 mg 3x/dia. Profilaxia de risco: 200–300 mg/dia por 3–5 dias.",
+     "complicacoes": "Reação anafilactoide com bolus EV rápido (raro): parar, adrenalina 0,5 mg IM, expansão volêmica. Dor local na IM. Não há toxicidade por excesso — o erro grave na prática é subdosar no Wernicke, nunca superdosar.",
+     "regulatorio": "Registro ANVISA. As doses altas do protocolo de Wernicke são off-label pela bula brasileira, mas amparadas por diretriz internacional. WADA: não proibida; observar o limite de 100 mL/12 h.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B2",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B3",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B6",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B9",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina B12",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofator da metionina sintase (homocisteína → metionina) e da metilmalonil-CoA mutase. A falta trava a síntese de DNA (anemia megaloblástica) e a manutenção da mielina (degeneração combinada subaguda da medula).",
+     "indicacoes": "Anemia perniciosa, gastrectomia/bariátrica, veganismo, metformina e IBP crônicos: respaldo alto. Neuropatia com B12 baixa-normal e ácido metilmalônico elevado: razoável. B12 em 'soro energético' sem dosagem prévia: comercial.",
+     "evidencia": "B12 sérica normal não exclui deficiência. O ácido metilmalônico é o marcador que decide e se eleva antes de qualquer alteração no hemograma.",
+     "doses": "Sem neuropatia: 1.000 mcg IM/dia por 7 dias, depois semanal por 4 semanas, depois mensal. Com neuropatia: 1.000 mcg em dias alternados por 2 semanas até estabilizar e então mensal.",
+     "complicacoes": "Hipocalemia e trombocitose nos primeiros dias de resposta em anemia grave: dosar potássio e repor. Erupção acneiforme. Reação ao conservante (anafilaxia rara): adrenalina IM. Nunca repor folato isolado com B12 baixa — acelera a lesão medular.",
+     "regulatorio": "Registro ANVISA para deficiência; uso 'revitalizante' é off-label. WADA: não proibida por nenhuma via — a restrição é apenas de volume (M2.2), que a via IM não infringe.",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "vit-c",
+   "nome": "Vitamina C &amp; derivados",
+   "ativos": [
+    {
+     "nome": "Vitamina C – Ácido ascórbico",
+     "vias": "EV (exclusivo) / EV / IM / SC / ID",
+     "apresentacoes": [
+      "Vitamina C – Ácido Ascórbico (20%) 1g/5mL",
+      "Vitamina C – Ácido Ascórbico (20%) 400mg/2mL",
+      "Vitamina C – Ácido Ascórbico (40%) 10g/25mL (frasco)",
+      "Vitamina C – Ácido Ascórbico (50%) 5g/10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit C – Ácido Ascórbico",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vit C – Ácido Ascórbico 250mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ascorbato de sódio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Em dose baixa é antioxidante e cofator de hidroxilases (colágeno, carnitina, catecolaminas). Acima de 10–15 g EV atinge nível plasmático milimolar e inverte o papel: gera peróxido de hidrogênio extracelular.",
+     "indicacoes": "Escorbuto/deficiência: respaldo alto. Sepse: CITRIS-ALI, VITAMINS e LOVIT negativos (LOVIT com sinal de dano). Oncologia: apenas fase I/II, sem desfecho de sobrevida. 'Imunidade', 'detox' e pós-treino: comercial, sem evidência.",
+     "evidencia": "Avise paciente e laboratório: por até 24 h o glicosímetro superestima a glicemia. Diabético em insulina já teve hipoglicemia grave por causa disso.",
+     "doses": "Bem-estar: 7,5–15 g. Protocolo Riordan: escalonar 15 → 25 → 50 → 75 g (até 1,5 g/kg), 2x/semana. Dosar G6PD antes de qualquer dose ≥15 g — sem esse exame, não infunda.",
+     "complicacoes": "Hemólise se deficiência de G6PD: suspender, hidratar, transfundir. Nefropatia por oxalato e litíase — evitar se ClCr<30 ou diálise. Falsa hiperglicemia no glicosímetro, com risco de insulina indevida. Flebite química: trocar o acesso. Sobrecarga de sódio na IC.",
+     "regulatorio": "Registro ANVISA existe, mas só para deficiência — alta dose é off-label. CFM veda promessa terapêutica e exige consentimento. WADA: substância livre, porém infusão >100 mL/12 h é proibida (M2.2).",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "vit-lipo",
+   "nome": "Vitaminas lipossolúveis (A, D, E, K)",
+   "ativos": [
+    {
+     "nome": "Urucum Complex /",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Urucum Complex /1mL – veículo oleoso Tocotrienóis 70% 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "GeranilGeraniol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "GeranilGeraniol 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina A – Palmitato de Retinol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina A – Palmitato de Retinol 25.000UI/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina ADEK2",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina ADEK2 300.000UI/1mL – veículo oleoso Vit A – Palmitato de Retinol 20.000UI",
+      "Vitamina ADEK2 600.000UI/1mL – veículo oleoso Vit A – Palmitato de Retinol 20.000UI"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit D3 – Colecalciferol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vit D3 – Colecalciferol 300.000UI",
+      "Vit D3 – Colecalciferol 600.000UI"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit E – Tocoferóis",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vit E – Tocoferóis 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit K2 – Menaquinona-7",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vit K2 – Menaquinona-7 1300mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina D3 – Colecalciferol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina D3 – Colecalciferol 300.000UI/1mL – veículo oleoso",
+      "Vitamina D3 – Colecalciferol 600.000UI/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina DK2",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina DK2 600.000UI/1mL – veículo oleoso Vit D3 – Colecalciferol 600.000UI"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit K2 – Menaquinona 7",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vit K2 – Menaquinona 7 1000mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina E – Acetato DL-Alfa Tocoferol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina E – Acetato DL-Alfa Tocoferol (20%) 200UI/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina K2 – Menaquinona-7",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Vitamina K2 – Menaquinona-7 (0,1%) 1mg/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "ADEK",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina A",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina D",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "O colecalciferol é hidroxilado no fígado a 25(OH)D e no rim a 1,25(OH)2D, que atua em receptor nuclear regulando a absorção intestinal de cálcio e fósforo e a remodelação óssea. Depósito lipofílico com meia-vida longa.",
+     "indicacoes": "Só se justifica em má absorção grave e comprovada (bariátrica disabsortiva, fibrose cística, colestase). Para todos os demais cenários, o colecalciferol oral semanal tem respaldo igual ou superior, com maior segurança.",
+     "evidencia": "Antes de indicar D injetável, pergunte por que a via oral falhou. Na esmagadora maioria dos casos o problema é adesão, não absorção.",
+     "doses": "Preferir via oral: 50.000 UI/semana por 6–8 semanas e redosar 25(OH)D. Megadose anual de 500.000 UI aumentou quedas e fraturas no ensaio de Sanders (JAMA, 2010) — esse esquema não deve ser repetido.",
+     "complicacoes": "Hipercalcemia e hipercalciúria por acúmulo: náusea, poliúria, confusão, nefrocalcinose e lesão renal. Tratar com suspensão, hidratação com SF, corticoide e, se grave, calcitonina ou bisfosfonato. Nódulo/granuloma oleoso no local da IM.",
+     "regulatorio": "Não há apresentação injetável de vitamina D registrada para humanos no Brasil: o uso é off-label com produto importado ou manipulado. Empregar produto veterinário é infração ética grave. WADA: não proibida.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina E",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina K2 MK7",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina K2 MK7 + Vitamina D3",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vitamina K3 (Menadiona)",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "minerais",
+   "nome": "Minerais &amp; oligoelementos",
+   "ativos": [
+    {
+     "nome": "Acetil Taurato de Magnésio",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Acetil Taurato de Magnésio 500mg/4mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Bicarbonato de Sódio",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Bicarbonato de Sódio (8,4%) 420mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Boro",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Boro 0,66mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Sulfato de Magnésio",
+     "vias": "EV (exclusivo) / EV / IM / EV / IM / SC / ID",
+     "apresentacoes": [
+      "Sulfato de Magnésio (10%) 1g/10mL",
+      "Sulfato de Magnésio (10%) 200mg/2mL",
+      "Sulfato de Magnésio (10%) 500mg/5mL",
+      "Sulfato de Magnésio 100mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofator de centenas de enzimas ATP-dependentes; bloqueia canais de cálcio e o receptor NMDA, estabiliza a membrana e prolonga o período refratário — base do efeito em torsades, broncoespasmo e eclâmpsia.",
+     "indicacoes": "Eclâmpsia/pré-eclâmpsia grave e torsades de pointes: respaldo alto. Asma grave refratária (2 g EV): respaldo moderado. Hipomagnesemia sintomática: alto. Cãibras, enxaqueca e 'relaxamento' em soroterapia: evidência fraca a nula.",
+     "evidencia": "O reflexo patelar é o seu monitor de toxicidade à beira do leito e é gratuito. Se sumiu, pare a infusão antes de pedir a magnesemia.",
+     "doses": "Reposição: 1–2 g por sessão. Hipomagnesemia grave: 4–8 g em 24 h. Asma: 2 g em 20 min. Eclâmpsia: 4–6 g de ataque e 1–2 g/h. Reduzir 50% da dose se ClCr <30 mL/min.",
+     "complicacoes": "Toxicidade progressiva: perda do reflexo patelar (~7–10 mEq/L), depressão respiratória (10–13 mEq/L), bloqueio e parada em níveis maiores. Antídoto: gluconato de cálcio 1 g (10 mL a 10%) EV em 3 min, com suporte ventilatório. Hipotensão: reduzir velocidade e expandir.",
+     "regulatorio": "Registro ANVISA. Uso em soroterapia de bem-estar é off-label. WADA: não proibido, mas a regra dos 100 mL/12 h se aplica — 1 g em 100 mL fica exatamente no limite.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Sulfato de Manganês",
+     "vias": "EV (exclusivo) / EV / IM",
+     "apresentacoes": [
+      "Sulfato de Manganês (0,01%) 150mcg/2mL",
+      "Sulfato de Manganês (1%) 20mg/2mL",
+      "Sulfato de Manganês 0,8mg",
+      "Sulfato de Manganês 250mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citrato de Sódio",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Citrato de Sódio (30%) 1,5g/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cloreto de Cálcio",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Cloreto de Cálcio (10%) 100mg/1mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cloreto de Cromo",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Cloreto de Cromo (0,005%) 100mcg /2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cloreto de Magnésio",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Cloreto de Magnésio (10%) 500mg/5mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vit B6 – Piridoxal-5-fosfato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Vit B6 – Piridoxal-5-fosfato 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Piridoxal 5-fosfato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Piridoxal 5-fosfato 6mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo B – com Prolina e Silicio /",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Complexo B – com Prolina e Silicio /5mL L-Prolina 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Monometilsilanetriol – Silício",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Monometilsilanetriol – Silício 150mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Selênio",
+     "vias": "EV (exclusivo) / IM / SC / ID",
+     "apresentacoes": [
+      "Selênio (0,004%) 80mcg/2mL",
+      "Selênio 50mcg",
+      "Selênio 80mcg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Incorporado como selenocisteína nas glutationa peroxidases e nas desiodinases tireoidianas; sem ele caem a defesa contra peróxidos e a conversão periférica de T4 em T3.",
+     "indicacoes": "Nutrição parenteral prolongada, intestino curto e cardiomiopatia de Keshan: respaldo alto. Sepse em altas doses: SISPCT negativo e REDOXS com sinal de dano. Hashimoto: os dados são de selênio oral, não EV.",
+     "evidencia": "Nunca coloque selenito e vitamina C na mesma bolsa: você inativa os dois e ainda infunde um precipitado no paciente.",
+     "doses": "Reposição em parenteral: 20–60 mcg/dia, até 100 mcg no catabólico. As doses de 1.000 mcg/dia testadas em sepse não têm respaldo e foram retiradas das diretrizes.",
+     "complicacoes": "Selenose: hálito de alho, queda de cabelo, unhas quebradiças, náusea, irritabilidade e neuropatia — suspender, com regressão em semanas. Margem terapêutica estreita: não somar EV com suplemento oral sem dosar.",
+     "regulatorio": "Registro ANVISA no contexto de nutrição parenteral. Uso avulso em soroterapia é off-label. WADA: não proibido; vale o limite de volume da M2.2.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Sulfato de Zinco",
+     "vias": "EV (exclusivo) / EV / IM / IM / SC / ID",
+     "apresentacoes": [
+      "Sulfato de Zinco (1%) 20mg/2mL",
+      "Sulfato de Zinco 10mg",
+      "Sulfato de Zinco 25mg",
+      "Sulfato de Zinco 5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Cofator estrutural e catalítico de mais de 300 enzimas e dos dedos de zinco; essencial para timulina, proliferação linfocitária e cicatrização. Compete com o cobre pela metalotioneína intestinal.",
+     "indicacoes": "Deficiência documentada (zinco baixo, acrodermatite, fístula intestinal, grande queimado, diarreia crônica) e nutrição parenteral: respaldo alto. Diarreia infantil, mas por via oral: respaldo alto. 'Imunidade' EV em pessoa nutrida: sem evidência.",
+     "evidencia": "Zinco sérico cai na inflamação por redistribuição hepática. Dosar zinco com PCR alta produz falso diagnóstico de carência e tratamento desnecessário.",
+     "doses": "Adulto estável: 2,5–5 mg de zinco elementar/dia EV. Estado catabólico ou perdas intestinais altas: 10–12 mg/dia. Cursos prolongados exigem dosar cobre e ceruloplasmina periodicamente.",
+     "complicacoes": "Deficiência de cobre em uso crônico: anemia, neutropenia e mieloneuropatia por vezes irreversível — suspender e repor cobre. Náusea e gosto metálico com infusão rápida. Hiperzincemia aguda: parar, hidratar, suporte; quelação é excepcional.",
+     "regulatorio": "Registro ANVISA para uso em nutrição parenteral. Emprego avulso em 'soro de imunidade' é off-label. WADA: não proibido, mas o limite de volume da M2.2 se aplica.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Folinato de Cálcio",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Folinato de Cálcio 500mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ácido Cítrico",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Ácido Cítrico (0,73%)"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citrato Trissódico /",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Citrato Trissódico (2,2%)/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ferro Carboximaltose",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Ferro Carboximaltose (2,5%) 250mg/10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Fosfato de Potássio 2mEq/",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Fosfato de Potássio (9,3%) 2mEq/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "HMB – Hidroximetilbutirato de cálcio",
+     "vias": "EV / IM / SC / IM / SC / ID",
+     "apresentacoes": [
+      "HMB – Hidroximetilbutirato de Cálcio 50mg",
+      "HMB – Hidroximetilbutirato de cálcio (2,5%) 50mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Leucovorina – Folinato de cálcio",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Leucovorina – Folinato de cálcio (1,25%) 50mg/4mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Piridoxal-5-fosfato",
+     "vias": "EV / IM / EV / IM / SC",
+     "apresentacoes": [
+      "Piridoxal-5-Fosfato (2%) 20mg/1mL",
+      "Piridoxal-5-fosfato 10mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Minerais sem Zinco /",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Minerais sem Zinco /2mL Cloreto de Cromo 200mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Sulfato de Cobre",
+     "vias": "EV (exclusivo) / EV / ID",
+     "apresentacoes": [
+      "Sulfato de Cobre (0,025%) 0,5mg/2mL",
+      "Sulfato de Cobre 0,5mg",
+      "Sulfato de Cobre 0,7mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Minerais /",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Minerais /2mL Cloreto de Cromo 200mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Monometilsilanetriol",
+     "vias": "IM (exclusivo) / IM / SC / ID",
+     "apresentacoes": [
+      "Monometilsilanetriol (0,5%) 10mg/2mL",
+      "Monometilsilanetriol 25mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Picolinato de Cromo",
+     "vias": "IM (exclusivo) / IM / SC / IM / SC / ID",
+     "apresentacoes": [
+      "Picolinato de Cromo (0,005%) 100mcg/2mL",
+      "Picolinato de Cromo 100mcg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Zinco",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Zinco 5mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofator estrutural e catalítico de mais de 300 enzimas e dos dedos de zinco; essencial para timulina, proliferação linfocitária e cicatrização. Compete com o cobre pela metalotioneína intestinal.",
+     "indicacoes": "Deficiência documentada (zinco baixo, acrodermatite, fístula intestinal, grande queimado, diarreia crônica) e nutrição parenteral: respaldo alto. Diarreia infantil, mas por via oral: respaldo alto. 'Imunidade' EV em pessoa nutrida: sem evidência.",
+     "evidencia": "Zinco sérico cai na inflamação por redistribuição hepática. Dosar zinco com PCR alta produz falso diagnóstico de carência e tratamento desnecessário.",
+     "doses": "Adulto estável: 2,5–5 mg de zinco elementar/dia EV. Estado catabólico ou perdas intestinais altas: 10–12 mg/dia. Cursos prolongados exigem dosar cobre e ceruloplasmina periodicamente.",
+     "complicacoes": "Deficiência de cobre em uso crônico: anemia, neutropenia e mieloneuropatia por vezes irreversível — suspender e repor cobre. Náusea e gosto metálico com infusão rápida. Hiperzincemia aguda: parar, hidratar, suporte; quelação é excepcional.",
+     "regulatorio": "Registro ANVISA para uso em nutrição parenteral. Emprego avulso em 'soro de imunidade' é off-label. WADA: não proibido, mas o limite de volume da M2.2 se aplica.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cromo",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Cromo 0,02mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vanádio – Vanadil Sulfato",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Vanádio – Vanadil Sulfato (0,005%) 50mcg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cobre",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Tripeptídeo endógeno que quela Cu2+ e o entrega ao tecido; estimula síntese de colágeno I/III, decorina e glicosaminoglicanos, modula metaloproteinases e favorece remodelação da matriz e angiogênese.",
+     "indicacoes": "Evidência razoável apenas TÓPICA (rugas finas, firmeza, cicatrização). Para uso injetável/intradérmico não há ensaio controlado — é extrapolação. Alegação capilar é fraca. Nível: tópico = moderado; injetável = ausente.",
+     "evidencia": "Se está azul e veio de fora, é cobre livre em excesso ou insumo bruto. Cor intensa demais na reconstituição é sinal de má qualidade, não de potência.",
+     "doses": "Não existe posologia injetável validada — qualquer número citado em curso comercial é convenção, não dado. A via com dose definida é a tópica (concentração do cosmético, 1-2x/dia).",
+     "complicacoes": "Eritema, edema e prurido no sítio; hiperpigmentação pós-inflamatória (fotoproteção, clareador, corticoide tópico curto); risco teórico de sobrecarga de cobre em doença de Wilson (contraindicado); granuloma de corpo estranho por veículo manipulado.",
+     "regulatorio": "GHK-Cu injetável sem registro ANVISA em nenhuma categoria (nota da Agência, jul/2026). Uso tópico cosmético é regular. ANVISA proíbe farmácia manipular injetável para estética. WADA: cai em S0 se injetado.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "EDTA de Cálcio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Gluconato de Cálcio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Repõe cálcio ionizado, essencial ao acoplamento excitação-contração e à cascata de coagulação. Como antídoto, estabiliza o potencial de membrana do miócito na hipercalemia e antagoniza o efeito do magnésio.",
+     "indicacoes": "Hipocalcemia sintomática (Chvostek, Trousseau, tetania, laringoespasmo), toxicidade por magnésio, hipercalemia com alteração eletrocardiográfica e intoxicação por bloqueador de canal de cálcio: respaldo alto.",
+     "evidencia": "Cálcio e bicarbonato na mesma via formam carbonato de cálcio e obstruem o acesso. Lave a linha com soro fisiológico entre os dois, sempre.",
+     "doses": "Hipocalcemia sintomática: 1–2 g em 10–20 min, seguidos de infusão de manutenção. Toxicidade por magnésio: 1 g em 3 min. Hipercalemia com ECG alterado: 1–2 g, repetível em 5 min.",
+     "complicacoes": "Bradicardia e assistolia com push rápido: parar e monitorar. Extravasamento causa necrose e calcinose cutânea — interromper, aspirar, elevar o membro e avaliar abordagem cirúrgica. Em digitalizado, infundir lentamente e bem diluído.",
+     "regulatorio": "Registro ANVISA. WADA: não proibido. Uso em coquetéis estéticos sem indicação clínica é off-label, desnecessário e adiciona risco de parada por push rápido.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Magnésio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofator de centenas de enzimas ATP-dependentes; bloqueia canais de cálcio e o receptor NMDA, estabiliza a membrana e prolonga o período refratário — base do efeito em torsades, broncoespasmo e eclâmpsia.",
+     "indicacoes": "Eclâmpsia/pré-eclâmpsia grave e torsades de pointes: respaldo alto. Asma grave refratária (2 g EV): respaldo moderado. Hipomagnesemia sintomática: alto. Cãibras, enxaqueca e 'relaxamento' em soroterapia: evidência fraca a nula.",
+     "evidencia": "O reflexo patelar é o seu monitor de toxicidade à beira do leito e é gratuito. Se sumiu, pare a infusão antes de pedir a magnesemia.",
+     "doses": "Reposição: 1–2 g por sessão. Hipomagnesemia grave: 4–8 g em 24 h. Asma: 2 g em 20 min. Eclâmpsia: 4–6 g de ataque e 1–2 g/h. Reduzir 50% da dose se ClCr <30 mL/min.",
+     "complicacoes": "Toxicidade progressiva: perda do reflexo patelar (~7–10 mEq/L), depressão respiratória (10–13 mEq/L), bloqueio e parada em níveis maiores. Antídoto: gluconato de cálcio 1 g (10 mL a 10%) EV em 3 min, com suporte ventilatório. Hipotensão: reduzir velocidade e expandir.",
+     "regulatorio": "Registro ANVISA. Uso em soroterapia de bem-estar é off-label. WADA: não proibido, mas a regra dos 100 mL/12 h se aplica — 1 g em 100 mL fica exatamente no limite.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Manganês",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vanádio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "aa-ramificados",
+   "nome": "Aminoácidos ramificados &amp; HMB",
+   "ativos": [
+    {
+     "nome": "L-Valina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Valina 10mg",
+      "L-Valina 41,5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Isoleucina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Isoleucina 10mg",
+      "L-Isoleucina 37mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "BCAA /",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "BCAA /2mL L-Leucina HCl 24mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Leucina",
+     "vias": "EV (exclusivo) / EV / IM",
+     "apresentacoes": [
+      "L-Leucina (1,5%) 150mg/10mL",
+      "L-Leucina 24mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "BCAA + HMB",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "BCAA + HMB + Lidocaína",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "BCAAs: +Lidocaína",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "HMB",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Isoleucina + L-Valina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "aa-outros",
+   "nome": "Outros aminoácidos &amp; derivados",
+   "ativos": [
+    {
+     "nome": "Acetil L-Carnitina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Acetil L-Carnitina (40%) 800mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Carnitina",
+     "vias": "EV (exclusivo) / EV / IM / EV / IM / SC / EV / IM / SC / ID / IM (exclusivo) / IM / SC / ID / SC (exclusivo)",
+     "apresentacoes": [
+      "L-Carnitina (30%) 600mg/2mL",
+      "L-Carnitina 150mg",
+      "L-Carnitina 250mg",
+      "L-Carnitina 300mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Transporta ácidos graxos de cadeia longa pela membrana mitocondrial interna (lançadeira CPT1/CPT2) e tampona o acil-CoA excedente. A concentração muscular é ~100x a plasmática e não sobe apenas por elevar o plasma.",
+     "indicacoes": "Deficiência primária e deficiência secundária no dialítico: respaldo alto, com indicação em bula. Acidemias orgânicas e toxicidade por valproato: respaldo alto. Uso ergogênico agudo EV: sem evidência — não eleva a carnitina muscular.",
+     "evidencia": "Elevar carnitina muscular exige insulina alta: 2 g por via oral com ~80 g de carboidrato, repetido por semanas. Infusão isolada simplesmente não entra no músculo.",
+     "doses": "Dialítico: 10–20 mg/kg EV ao final de cada sessão. Ataque na deficiência: 50 mg/kg. Protocolos 'esportivos' de 2–4 g em bolsa de 500 mL não têm respaldo e violam a regra de volume.",
+     "complicacoes": "Odor corporal de peixe (trimetilaminúria): reduzir a dose. Náusea, cólica e diarreia. Redução do limiar convulsivo em epiléptico. Hipertensão e cãibra no dialítico. Preocupação de longo prazo com TMAO e risco cardiovascular.",
+     "regulatorio": "Registro ANVISA para deficiência de carnitina; uso ergogênico é off-label. WADA: a substância não é proibida, mas infusão >100 mL/12 h é — os casos de doping com carnitina foram violação de volume, não de substância.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Alanil Glutamina",
+     "vias": "EV (exclusivo) / EV / IM",
+     "apresentacoes": [
+      "Alanil Glutamina (10%) 1g/10mL",
+      "Alanil Glutamina (6%) 120mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Alfa-GPC – Alfa-glicerilfosfatidilcolina – 98% de GPC",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Alfa-GPC – Alfa-glicerilfosfatidilcolina – 98% de GPC (15%) 150mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Aminoácidos /",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Aminoácidos (3,8%) /10mL Glicina 74mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Fornecem nitrogênio e aminoácidos essenciais direto na circulação, poupando proteína endógena. Não estimulam síntese muscular além do que a via oral faz: o gatilho é a leucinemia, e a boca chega ao mesmo lugar.",
+     "indicacoes": "Nutrição parenteral quando o trato digestivo é inviável: respaldo alto. Hepatopatia (ramificados) e nefropatia: formulações específicas. 'Soro anticatabólico ou de recuperação' em atleta saudável: sem evidência e proibido por volume.",
+     "evidencia": "Se o intestino funciona, use o intestino. Aminoácido EV em quem come é caro, arriscado e, no atleta federado, é violação antidopagem certa.",
+     "doses": "Adulto estável: 1,2–1,5 g/kg/dia. Crítico ou grande queimado: 2,0–2,5 g/kg/dia. Progredir em 2–3 dias e nunca iniciar em dose plena se houver risco de síndrome de realimentação.",
+     "complicacoes": "Síndrome de realimentação (queda de fósforo, potássio e magnésio, arritmia, ICC): repor eletrólitos e tiamina antes e durante, avançando devagar. Azotemia e hiperamonemia: reduzir oferta. Acidose hiperclorêmica pelos cloridratos. Sepse de cateter: hemocultura pareada e retirada.",
+     "regulatorio": "Registro ANVISA para nutrição parenteral, com prescrição e manipulação sob resolução sanitária específica. Uso estético ou esportivo é desvio de finalidade. WADA: bolsa de 250–500 mL viola frontalmente a M2.2.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ácido Aspártico",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Ácido Aspártico 9mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Ornitina HCl",
+     "vias": "EV (exclusivo) / EV / IM / EV / IM / SC",
+     "apresentacoes": [
+      "L-Ornitina HCl (15%) 300mg/2mL",
+      "L-Ornitina HCl 150mg",
+      "L-Ornitina HCl 30mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Lisina HCl",
+     "vias": "EV (exclusivo) / EV / IM",
+     "apresentacoes": [
+      "L-Lisina HCl 31mg",
+      "L-Lisina HCl 36mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Prolina",
+     "vias": "EV (exclusivo) / EV / IM / SC / ID / IM (exclusivo)",
+     "apresentacoes": [
+      "L-Prolina (25%) 500mg/2mL",
+      "L-Prolina 10mg",
+      "L-Prolina 250mg",
+      "L-Prolina 330mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Serina",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Serina 12mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Metionina",
+     "vias": "EV (exclusivo) / EV / IM / EV / IM / SC / EV / IM / SC / ID / SC (exclusivo)",
+     "apresentacoes": [
+      "L-Metionina (5%) 100mg/2mL",
+      "L-Metionina 100mg",
+      "L-Metionina 17,5mg",
+      "L-Metionina 25mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Arginina HCl",
+     "vias": "EV (exclusivo) / EV / IM / IM / SC",
+     "apresentacoes": [
+      "L-Arginina HCl (20%) 400mg",
+      "L-Arginina HCl 1000mg",
+      "L-Arginina HCl 80mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Triptofano",
+     "vias": "EV (exclusivo) / EV / IM",
+     "apresentacoes": [
+      "L-Triptofano (1%) 100mg/10mL",
+      "L-Triptofano 9mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Aminoácidos Essenciais /",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Aminoácidos Essenciais (5%) /5mL L-Leucina 49mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Treonina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Treonina 28mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Fenilalanina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Fenilalanina (1%) 20mg/2mL",
+      "L-Fenilalanina 32,5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Beta-Alanina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Beta-Alanina (37,5%) 750mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cloreto Colina",
+     "vias": "SC (exclusivo)",
+     "apresentacoes": [
+      "Cloreto Colina 150mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Inositol",
+     "vias": "EV (exclusivo) / EV / IM / SC / IM (exclusivo) / SC (exclusivo)",
+     "apresentacoes": [
+      "Inositol (10%) 1g/10mL",
+      "Inositol (10%) 200mg/2mL",
+      "Inositol (5%) 100mg",
+      "Inositol 150mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cloreto de Colina",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Cloreto de Colina (25%) 500mg/2mL",
+      "Cloreto de Colina 330mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Complexo de Aminoácidos, Minerais e Vitaminas /",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Complexo de Aminoácidos, Minerais e Vitaminas /5mL HMB – Hidroximetilbutirato de cálcio 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DL-Fenilalanina",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "DL-Fenilalanina (1,25%) 125mg/10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "GABA – Ácido gama-aminobutírico",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "GABA – Ácido gama-aminobutírico (1,25%) 25mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Glicina",
+     "vias": "EV / IM / SC / IM (exclusivo)",
+     "apresentacoes": [
+      "Glicina (3,75%) 75mg/2mL",
+      "Glicina 200mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Hidroxitriptofano",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Hidroxitriptofano (0,2%) 4mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Taurina",
+     "vias": "EV (exclusivo) / EV / IM / SC / EV / IM / SC / ID / IM (exclusivo)",
+     "apresentacoes": [
+      "Taurina (5%) 100mg/2mL",
+      "Taurina (5%) 500mg/10mL",
+      "Taurina 375mg",
+      "Taurina 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Estabiliza membranas, modula o cálcio no retículo sarcoplasmático, conjuga sais biliares e atua como osmólito celular e agonista de receptores GABA-A e de glicina.",
+     "indicacoes": "Deficiência em parenteral prolongada (neonatal, hepatopatia colestática): respaldo razoável. Insuficiência cardíaca e desempenho: dados são orais (1–6 g/dia), fracos e não transferíveis à via EV. Taurina EV isolada: comercial.",
+     "evidencia": "Quando o insumo não tem bula, você é a bula. Exija laudo de pureza, esterilidade e endotoxina do lote antes de infundir qualquer coisa manipulada.",
+     "doses": "Não existe dose EV validada em adultos. As doses citadas em protocolos comerciais (500–2.000 mg) são extrapolação de estudos orais, sem farmacocinética endovenosa publicada.",
+     "complicacoes": "Dados escassos: náusea e hipotensão leve. O risco real é o insumo — febre, calafrio e tremor pós-infusão devem ser tratados como pirogenia por endotoxina até prova em contrário, com suspensão e cultura.",
+     "regulatorio": "Sem registro ANVISA para uso EV isolado em humanos. Prescrever é assumir integralmente o risco de um manipulado sem bula. WADA: não proibida; o limite de volume se aplica.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Arginina Cloridrato",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "L-Arginina Cloridrato (50%) 1g/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Baiba – ácido L-β-aminoisobutírico",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Baiba – ácido L-β-aminoisobutírico (10%) 100mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Carnosina",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "L-Carnosina (25%) 500mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Citrulina",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "L-Citrulina (2%) 200mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Lisina Cloridrato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "L-Lisina Cloridrato (15%) 300mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Theanina",
+     "vias": "EV / IM / SC / IM (exclusivo)",
+     "apresentacoes": [
+      "L-Theanina (2,5%) 50mg/2mL",
+      "L-Theanina 100mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Lisina HCI",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "L-Lisina HCI 250mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "N-Acetil L-Tirosina",
+     "vias": "EV / IM / IM (exclusivo)",
+     "apresentacoes": [
+      "N-Acetil L-Tirosina (1%) 20mg/2mL",
+      "N-Acetil L-Tirosina 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "SAME – S-Adenosil-L-Metionina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "SAME – S-Adenosil-L-Metionina (10%) 200mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "5-OH-Triptofano",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Beta Alanina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Colina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "GABA",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Inositol + L-Taurina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Acetil-Carnitina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Arginina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L- Fenilalanina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Glicina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Glutamina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Lisina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Tripeptídeo endógeno que quela Cu2+ e o entrega ao tecido; estimula síntese de colágeno I/III, decorina e glicosaminoglicanos, modula metaloproteinases e favorece remodelação da matriz e angiogênese.",
+     "indicacoes": "Evidência razoável apenas TÓPICA (rugas finas, firmeza, cicatrização). Para uso injetável/intradérmico não há ensaio controlado — é extrapolação. Alegação capilar é fraca. Nível: tópico = moderado; injetável = ausente.",
+     "evidencia": "Se está azul e veio de fora, é cobre livre em excesso ou insumo bruto. Cor intensa demais na reconstituição é sinal de má qualidade, não de potência.",
+     "doses": "Não existe posologia injetável validada — qualquer número citado em curso comercial é convenção, não dado. A via com dose definida é a tópica (concentração do cosmético, 1-2x/dia).",
+     "complicacoes": "Eritema, edema e prurido no sítio; hiperpigmentação pós-inflamatória (fotoproteção, clareador, corticoide tópico curto); risco teórico de sobrecarga de cobre em doença de Wilson (contraindicado); granuloma de corpo estranho por veículo manipulado.",
+     "regulatorio": "GHK-Cu injetável sem registro ANVISA em nenhuma categoria (nota da Agência, jul/2026). Uso tópico cosmético é regular. ANVISA proíbe farmácia manipular injetável para estética. WADA: cai em S0 se injetado.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Taurina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Tirosina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Pool de Aminoácidos",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "SAMe",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "mito",
+   "nome": "Mitocondriais &amp; energéticos",
+   "ativos": [
+    {
+     "nome": "Adenosina Trifosfato",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Adenosina Trifosfato 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Pirroloquinolina Quinona",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Pirroloquinolina Quinona 2mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "ATP – Adenosina Trifosfato",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "ATP – Adenosina Trifosfato (1%) 20mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Azul de Metileno",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Azul de Metileno (2%) 40mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Coenzima Q10",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Coenzima Q10 (5%) 100mg/2mL – veículo oleoso"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "D-Ribose",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "D-Ribose (25%) 500mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "PQQ – Pirroloquinolina Quinona",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "PQQ – Pirroloquinolina Quinona (0,25%) 2,5mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DCA",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "PQQ + Lidocaína",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "PQQ",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "antiox",
+   "nome": "Antioxidantes &amp; detox",
+   "ativos": [
+    {
+     "nome": "Ácido Lipoico",
+     "vias": "EV (exclusivo) / EV / IM / SC / ID",
+     "apresentacoes": [
+      "Ácido Lipoico (0,5%) 10mg/2mL",
+      "Ácido Lipoico (3%) 300mg/10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DMPS – Ácido Dimercaptopropanosulfato",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "DMPS – Ácido Dimercaptopropanosulfato (2%) 100mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DMSO – Dimetilsulfóxido /",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "DMSO – Dimetilsulfóxido (99,9%) /5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "EDTA Cálcico",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "EDTA Cálcico (15%) 750mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "EDTA Sódico",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "EDTA Sódico (15%) 750mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "L-Glutathion",
+     "vias": "EV / IM / EV / IM / SC / ID",
+     "apresentacoes": [
+      "L-Glutathion (12%) 600mg/5mL",
+      "L-Glutathion (5%) 100mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "MSM – Metilsulfonilmetano",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "MSM – Metilsulfonilmetano (15%) 750mg/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "NAC – N-Acetil Cisteína",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "NAC – N-Acetil Cisteína (15%) 300mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Baicalina",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "Nanomicelas de Baicalina (0,5%) 5mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Coenzima Q10",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Nanomicelas de Coenzima Q10 (0,25%) 10mg/4mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Curcuminoides",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Nanomicelas de Curcuminoides (0,1%) 2mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Luteolina",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Nanomicelas de Luteolina (0,25%) 5mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Quercetina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Nanomicelas de Quercetina (0,75%) 15mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Resveratrol",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Nanomicelas de Resveratrol (1%) 10mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Tocoferóis",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Nanomicelas de Tocoferóis (1%) 10mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nanomicelas de Troxerrutina",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "Nanomicelas de Troxerrutina (1,5%) 30mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Peróxido de Hidrogênio",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Peróxido de Hidrogênio (3%) 75mg/2,5mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ácido Alfa Lipóico",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Cofator da piruvato e da alfa-cetoglutarato desidrogenase; regenera vitaminas C e E e a glutationa e aumenta a translocação de GLUT4 — daí o efeito na neuropatia diabética e o risco de hipoglicemia.",
+     "indicacoes": "Polineuropatia diabética sintomática é a melhor evidência do grupo: ALADIN III, SYDNEY 2 e NATHAN 1 mostram ganho com 600 mg/dia (modesto e sobre sintoma). Antienvelhecimento, emagrecimento e 'detox': comercial.",
+     "evidencia": "Se a bolsa escurece ou muda de tom, o produto degradou pela luz. ALA exposto perde potência em poucas horas — a cobertura da bolsa não é frescura.",
+     "doses": "600 mg/dia EV por 3 semanas (ciclo dos ensaios clínicos), seguido de 600 mg/dia por via oral. Não há respaldo para doses acima de 1.200 mg/dia nem para uso indefinido.",
+     "complicacoes": "Hipoglicemia: corrigir com glicose e reduzir o hipoglicemiante. Síndrome autoimune insulínica (Hirata) — hipoglicemia por anticorpo anti-insulina, ligada ao HLA-DRB1*04:06: suspender, corticoide se grave. Náusea, gosto metálico e cefaleia se infusão rápida.",
+     "regulatorio": "A apresentação injetável tem histórico de registro no Brasil, mas disponibilidade irregular: confirme o registro do lote antes de usar. Fora da neuropatia diabética é off-label. WADA: não proibido.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Catalase",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Curcumina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DMSO",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "EDTA de Sódio",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "MSM",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "N-Acetil-Cisteina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ácido Alfa Lipóico 300mg 30 cáp. gastrorresisentes",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "neuro",
+   "nome": "Neuro &amp; cognição",
+   "ativos": [
+    {
+     "nome": "Pentoxifilina",
+     "vias": "SC (exclusivo) / SC / ID",
+     "apresentacoes": [
+      "Pentoxifilina (2%) 40mg/2mL",
+      "Pentoxifilina 40mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citicolina Sódica",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Citicolina Sódica (25%) 250mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DMAE Bitartarato",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "DMAE Bitartarato (3%) 60mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Melatonina",
+     "vias": "EV / IM / SC / ID",
+     "apresentacoes": [
+      "Melatonina (0,5%) 10mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ocitocina",
+     "vias": "EV / IM",
+     "apresentacoes": [
+      "Ocitocina 10UI/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Piracetam",
+     "vias": "EV / IM / SC",
+     "apresentacoes": [
+      "Piracetam (25%) 500mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Vimpocetina",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Vimpocetina (0,25%) 5mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Alfa GPC",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "DMAE",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ocitocina (Cognição Social) 10ml",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "perf",
+   "nome": "Estimulantes &amp; performance",
+   "ativos": [
+    {
+     "nome": "Cafeína Benzoica",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Cafeína Benzoica (5%) 100mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cafeína",
+     "vias": "IM (exclusivo) / SC (exclusivo)",
+     "apresentacoes": [
+      "Cafeína 50mg",
+      "Cafeína 60mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citrus sinensis L. Osbeck Moro",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Citrus sinensis L. Osbeck Moro (2%) 20mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citrus sinensis complex – com Cafeína /",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Citrus sinensis complex – com Cafeína /2,5mL Citrus sinensis L. Osbeck Moro 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Citrus sinensis complex – com Teacrina /",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Citrus sinensis complex – com Teacrina /2,5mL Citrus sinensis L. Osbeck Moro 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Teacrina",
+     "vias": "IM (exclusivo) / IM / SC / ID",
+     "apresentacoes": [
+      "Teacrina (2,5%) 50mg/2mL",
+      "Teacrina 25mg"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Crisina",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Crisina (0,005%) 100mcg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ioimbina HCl",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "Ioimbina HCl (0,5%) 5mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "SAC – Siloxanetriol Alginato de Cafeína",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "SAC – Siloxanetriol Alginato de Cafeína (1%) 20mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Teacrina Complex /",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Teacrina Complex /5mL Teacrina 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Morusil",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "androgenos",
+   "nome": "Androgênios &amp; anabólicos",
+   "ativos": [
+    {
+     "nome": "Nandrolona Decanoato*",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Nandrolona Decanoato* (1,25%) 25mg/2mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Nandrolona Decanoato* (2,5%) 50mg/2mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda."
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Base*",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Base* (2,5%) 25mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Testosterona Base* (5%) 100mg/2mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Testosterona Base* (5%) 50mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda."
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Cipionato*",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Cipionato* (10%) 100mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda."
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Propionato*",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Propionato* (10%) 100mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Testosterona Propionato* (2,5%) 25mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Testosterona Propionato* (5%) 50mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda."
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Undecanoato*",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Undecanoato* (10%) 100mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda.",
+      "Testosterona Undecanoato* (30%) 300mg/1mL – veículo oleoso * Substâncias da Portaria 344/98 - Máx. 5 frascos por receita, com receituário de controle especial. Produção programada conforme demanda."
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona propionato",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona propionato (5%) 50mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Cipionato",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Cipionato (10%) 100mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Undecanoato",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Testosterona Undecanoato (10%) 100mg/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Nandrolona Decanoato",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Base",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Testosterona Undecilato",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Cipionato de Testosterona",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Éster oleoso hidrolisado no músculo/tecido liberando testosterona, que ativa o receptor androgênico (anabolismo, eritropoese, libido) e é aromatizada a estradiol. Meia-vida ~8 dias; suprime LH/FSH e a espermatogênese.",
+     "indicacoes": "Hipogonadismo masculino confirmado (2 dosagens matinais baixas + sintomas): evidência boa para libido, humor, massa magra e DMO. NÃO indicado para T normal, 'baixa vitalidade', antienvelhecimento, estética ou desempenho.",
+     "evidencia": "Aspirar sempre antes de injetar óleo. A embolia oleosa pulmonar (POME) dá tosse, gosto metálico e sensação de morte iminente na hora — reconhecer evita conduta errada.",
+     "doses": "Reposição: 50-100 mg/semana ou 100-200 mg a cada 14 dias. Alvo: testosterona total no terço médio da faixa (cerca de 400-700 ng/dL) no vale. Doses suprafisiológicas não têm indicação clínica.",
+     "complicacoes": "Eritrocitose (Ht >54%: reduzir dose, encurtar intervalo com dose menor, flebotomia); acne e ginecomastia (ajustar dose antes de bloquear estradiol); infertilidade e atrofia testicular (associar hCG e avisar antes); apneia; dor no sítio.",
+     "regulatorio": "Registro ANVISA; anabolizante da lista C5 da Portaria 344/98 (receita de controle especial em 2 vias). CFM 2.333/2023 VEDA prescrever com fim estético, de ganho de massa ou de desempenho. WADA S1.1, proibida sempre.",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "mod-horm",
+   "nome": "Moduladores hormonais",
+   "ativos": [
+    {
+     "nome": "Anastrozol",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Anastrozol (0,1%) 1mg/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Inibe competitivamente o citocromo P450 aromatase, bloqueando a conversão periférica de androgênios em estrogênios; reduz estradiol em 70-80% e eleva LH/FSH e testosterona por retirada do feedback estrogênico.",
+     "indicacoes": "Câncer de mama hormônio-dependente em pós-menopausa — evidência robusta. Em homens sob reposição: apenas ginecomastia sintomática com estradiol comprovadamente elevado. Uso profilático de rotina é ERRO: não há evidência e há dano ósseo.",
+     "evidencia": "Estradiol baixo destrói mais libido do que estradiol alto. O paciente que 'perdeu tesão depois que começou o anastrozol' está com E2 no chão, não com dose baixa de testosterona.",
+     "doses": "Oncológico: 1 mg/dia. Off-label masculino: 0,5-1 mg 2-3x/semana, pela menor dose eficaz e pelo menor tempo, com meta de estradiol na faixa normal masculina (não zerado).",
+     "complicacoes": "Estradiol excessivamente baixo: artralgia, rigidez, perda de libido, disfunção erétil, dislipidemia e perda de massa óssea (reverter reduzindo/suspendendo; densitometria em uso prolongado); fadiga; elevação de transaminases.",
+     "regulatorio": "Registro ANVISA para oncologia; uso masculino é off-label. WADA S4.1 (inibidores de aromatase), proibido em todos os momentos, para ambos os sexos — é substância especificada, mas continua sendo violação.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Furosemida",
+     "vias": "IM (exclusivo) / IM / SC / ID",
+     "apresentacoes": [
+      "Furosemida (0,5%) 10mg/2mL",
+      "Furosemida 2,5mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Dutasterida",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "Dutasterida (0,05%) 0,5mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Finasterida",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Finasterida (0,05%) 1mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "gonado",
+   "nome": "Gonadotrofinas &amp; fertilidade",
+   "ativos": [
+    {
+     "nome": "HCG – Gonadotrofina Coriônica Humana",
+     "vias": "SC (exclusivo)",
+     "apresentacoes": [
+      "HCG – Gonadotrofina Coriônica Humana 150 UI/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "HCG + SOLUÇÃO FISIOLÓGICA 0,9%/1ML",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "HCG",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "hormonios",
+   "nome": "Outros hormônios",
+   "ativos": [
+    {
+     "nome": "IGF",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "IGF (1%)"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "BFGF",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "BFGF (1%)"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "VEGF",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "VEGF (1%)"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Progesterona Base",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Progesterona Base (5%) 50mg/1mL – veículo oleoso"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Tri-iodotironina",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Tri-iodotironina (0,001%) 20mcg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "incretinas",
+   "nome": "Incretinas (GLP-1 / GIP)",
+   "ativos": [
+    {
+     "nome": "9 Tirzepatida",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "peptideos",
+   "nome": "Peptídeos",
+   "ativos": [
+    {
+     "nome": "Copper Peptídeo /",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "Copper Peptídeo (1%) /2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Timomodulina",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Timomodulina (2,5%) 50mg/2mL"
+     ],
+     "fonte": "Essentia + Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Tripeptídeo-41 – Lipoxyn",
+     "vias": "SC (exclusivo)",
+     "apresentacoes": [
+      "Tripeptídeo-41 – Lipoxyn (1,2%) 24mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "anest",
+   "nome": "Anestésicos &amp; adjuvantes",
+   "ativos": [
+    {
+     "nome": "Lidocaína HCI",
+     "vias": "SC (exclusivo)",
+     "apresentacoes": [
+      "Lidocaína HCI 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Lidocaína HCl",
+     "vias": "IM (exclusivo) / IM / SC",
+     "apresentacoes": [
+      "Lidocaína HCl (1%) 20mg/2mL",
+      "Lidocaína HCl 10mg"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Dextrose",
+     "vias": "EV (exclusivo)",
+     "apresentacoes": [
+      "Dextrose (2,45%)"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Dextrose acima de 10% causa lesão osmótica local e inflamação reparativa com liberação de fatores de crescimento. Em 5% (D5W) não esclerosa: age sobre canais TRPV1, dessensibilizando fibras C — efeito neurogênico analgésico.",
+     "indicacoes": "OA de joelho: evidência moderada, com metanálises positivas contra soro fisiológico. Epicondilite lateral: moderada. Tendinopatia patelar e de Aquiles: fraca a moderada. Sacroilíaca: fraca. É a mais bem evidenciada das terapias não convencionais.",
+     "evidencia": "Explique a dor pós-injeção ANTES, não depois. E proíba AINE por 7 dias: quem toma anti-inflamatório apaga exatamente o mecanismo que você quis provocar.",
+     "doses": "12,5-25% para entese e articulação; 5% para perineural. 3 a 6 sessões, com 2-6 semanas de intervalo. Sem dose máxima acumulada; somar a carga total de glicose no diabético descompensado.",
+     "complicacoes": "Dor intensa por 24-72h, esperada e parte do mecanismo: analgesia SEM AINE (o anti-inflamatório anula o efeito). Rigidez transitória: calor e mobilização. Hiperglicemia leve no diabético. Injeção intravascular: aspirar sempre. Lesão nervosa se técnica cega em sítio de risco.",
+     "regulatorio": "A glicose hipertônica tem registro ANVISA como solução parenteral; o uso proloterápico é OFF-LABEL. Não há resolução do CFM proibindo e o procedimento não consta no rol da ANS. WADA: permitido.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Glicose /",
+     "vias": "EV (escleroterapia)",
+     "apresentacoes": [
+      "Glicose (75%) /10mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Lidocaína Cloridrato",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Lidocaína Cloridrato (2%) 20mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Lidocaína HCI 1%/",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Lidocaína HCI 1%/5mL"
+     ],
+     "fonte": "Essentia",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Procaína Benzoica",
+     "vias": "IM (exclusivo)",
+     "apresentacoes": [
+      "Procaína Benzoica (2%) 40mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Procaína Cloridrato",
+     "vias": "IM / SC / ID",
+     "apresentacoes": [
+      "Procaína Cloridrato (2%) 40mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Procaína /",
+     "vias": "IM / SC",
+     "apresentacoes": [
+      "Procaína (1%) /2mL (frasco)"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Procaína",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Lidocaína 2%",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "consolidado",
+     "mecanismo": "Bloqueia canais de sódio voltagem-dependentes pela face intracelular, impedindo a despolarização do axônio. pKa 7,9, início em 1-3 min, duração 60-120 min (até 240 min com vasoconstritor).",
+     "indicacoes": "Anestesia de pele e trajeto (todos os procedimentos). Bloqueio diagnóstico: alívio > 80% confirma o gerador de dor — evidência forte como ferramenta. Ponto-gatilho: moderada. Diluição de corticoide. Uso intra-articular puro: desaconselhado.",
+     "evidencia": "Aspiração antes de cada injeção e regra do 'nunca injete contra resistência ou contra dor lancinante' — resistência alta é intratendíneo; dor em choque é intraneural.",
+     "doses": "Máximo 4,5 mg/kg sem vasoconstritor (~300 mg, ou 30 mL a 1%) e 7 mg/kg com vasoconstritor (~500 mg). Reduzir 30-50% em idoso, hepatopata e insuficiência cardíaca.",
+     "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
+     "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Procaína 2%",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "osteo",
+   "nome": "Osteoarticular &amp; tecido conectivo",
+   "ativos": [
+    {
+     "nome": "Acetonido de Triancinolona",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "Acetonido de Triancinolona (0,25%) 2,5mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Condroitina Sulfato",
+     "vias": "IM / SC / ID / IA",
+     "apresentacoes": [
+      "Condroitina Sulfato (5%) 100mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Hialuronato de sódio",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "Hialuronato de sódio (0,06%) 1,2mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "N-Acetil D-Glucosamina",
+     "vias": "EV / IM/ IA",
+     "apresentacoes": [
+      "N-Acetil D-Glucosamina (4%) 40mg/1mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Colchicina",
+     "vias": "",
+     "apresentacoes": [],
+     "fonte": "Ortomolecular",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "estetica",
+   "nome": "Estética &amp; dermatológicos injetáveis",
+   "ativos": [
+    {
+     "nome": "Ácido Kójico",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "Ácido Kójico (1%) 20mg"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "TGP-2",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "TGP-2 (1%) 20mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Ácido Tranexâmico",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "Ácido Tranexâmico (0,4%) 8mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Benzopirona – Cumarina",
+     "vias": "SC / ID",
+     "apresentacoes": [
+      "Benzopirona – Cumarina (0,05%) 1mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Desoxicolato de Sódio",
+     "vias": "SC (exclusivo)",
+     "apresentacoes": [
+      "Desoxicolato de Sódio (3%) 60mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    },
+    {
+     "nome": "Minoxidil",
+     "vias": "ID (exclusivo)",
+     "apresentacoes": [
+      "Minoxidil (0,5%) 10mg/2mL"
+     ],
+     "fonte": "Essentia",
+     "status": "aguardando",
+     "mecanismo": "",
+     "indicacoes": "",
+     "evidencia": "",
+     "doses": "",
+     "complicacoes": "",
+     "regulatorio": "",
+     "artigos": [],
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "imuno",
+   "nome": "Imunomodulação",
+   "ativos": []
+  },
+  {
+   "id": "diversos",
+   "nome": "Diversos &amp; a classificar",
+   "ativos": []
+  }
+ ]
+}
