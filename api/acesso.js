@@ -47,19 +47,24 @@ export default async function handler(req, res) {
   const email = campo(b, 'email');
   const tel = campo(b, 'telefone');
 
-  const cookies = [
-    `mde_gate=${TOKEN}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=7776000`
-  ];
+  const ANO = 31536000, TRIM = 7776000;
 
-  // --- caminho do dono: PIN, sem cadastro ---
-  if (PIN && pin && pin === PIN) {
-    cookies.push(`mde_role=owner; Secure; SameSite=Lax; Path=/; Max-Age=7776000`);
-    res.setHeader('Set-Cookie', cookies);
+  // --- caminho do dono: PIN, sem cadastro. Sessão de 1 ano. ---
+  // Compara sem espaços em volta e tolera o PIN colado com espaço.
+  if (PIN && pin && pin.replace(/\s/g, '') === PIN.replace(/\s/g, '')) {
+    res.setHeader('Set-Cookie', [
+      `mde_gate=${TOKEN}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${ANO}`,
+      `mde_role=owner; Secure; SameSite=Lax; Path=/; Max-Age=${ANO}`
+    ]);
     res.statusCode = 302; res.setHeader('Location', '/'); return res.end();
   }
   if (pin) { // PIN informado e errado
     res.statusCode = 302; res.setHeader('Location', '/cadastro.html?e=pin'); return res.end();
   }
+
+  const cookies = [
+    `mde_gate=${TOKEN}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${TRIM}`
+  ];
 
   // --- caminho do visitante: cadastro obrigatório ---
   const emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email);
