@@ -174,7 +174,7 @@ Acervo grande e atual, alimenta o campo `regulatorio` de **todas** as classes.
 - `CURSO — Vigilância Sanitária Injetáveis`
 - `Nota Técnica nº 172/2025 SEI-GIMED-GGFIS-DIRE4-ANVISA`
 - `RDC 67/2007` — audiência pública, manipulação de estéreis (vários documentos e transcrições)
-- `Resolução RDC nº 14, de 28 de março de 2014`
+- ~~`Resolução RDC nº 14, de 28 de março de 2014`~~ — **conferido e descartado:** trata de matérias estranhas em alimentos e bebidas, não tem relação com injetáveis
 - `CDH debate tratamentos médicos injetáveis e atuação da Anvisa` (30/06/2026 — vídeo + transcrição)
 - `06-26 Monólogo — processo de manipulação de medicamentos estéreis e injetáveis`
 - Série de ~18 transcrições de reuniões regulatórias (fev–jul/2026) sobre manipulação, IFAs, rotulagem nominal, produção por lote
