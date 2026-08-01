@@ -149,6 +149,12 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
   <p class="sub">O sistema de constru&ccedil;&atilde;o do curso. Cada m&oacute;dulo &eacute; uma pasta; dentro dela, as aulas com promessa,
   conte&uacute;do, material entregue e o que <b>j&aacute; existe no Engrama</b> para sustentar cada uma.</p>
   <div class="marca"><b>Nome ainda em aberto.</b> A base &eacute; a antiga &laquo;%(ant)s&raquo;. As propostas de nome est&atilde;o em <code>MENTORIA-NOMES.md</code>.</div>
+  <a class="pasta" href="Carreira.html" style="--c:#c0872e;display:block;margin-bottom:20px">
+    <span class="pi">&#128225;</span>
+    <span class="pn">Carreira &amp; Conte&uacute;do</span>
+    <span class="pa" style="height:auto">A opera&ccedil;&atilde;o de presen&ccedil;a: pilares, pauta de reels, p&uacute;blicos, concorrentes e radar de not&iacute;cias.</span>
+    <span class="pm"><b>4</b> reels j&aacute; roteirizados &middot; esperando c&acirc;mera</span>
+  </a>
   <div class="barra">%(bar)s</div><div class="legenda">%(leg)s
     <span style="margin-left:auto">%(tota)d aulas &middot; %(nm)d m&oacute;dulos</span></div>
   <div class="pastas">%(pastas)s</div>

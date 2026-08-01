@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carreira &amp; Conteúdo · Mentoria · ENGRAMA</title>
+<style>
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--line:#e7e6e2;--card:#fff;--red:#c2453a;
+--sans:'Satoshi',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
+.topnav{display:flex;flex-wrap:wrap;gap:15px;align-items:center;padding:13px 22px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px}
+.topnav a{color:var(--soft);text-decoration:none}.topnav a:hover{color:var(--ink)}
+.topnav a.on{color:var(--ink);font-weight:700}
+.topnav .sp{margin-left:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 22px 90px}
+.trilha{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#a7a69f;margin-bottom:10px}
+.trilha a{color:var(--gold);text-decoration:none}
+h1{font-weight:900;font-size:38px;margin:0 0 6px;letter-spacing:-.025em}
+.sub{color:var(--soft);font-size:15px;margin:0 0 16px;max-width:62em}
+.barra{display:flex;gap:2px;height:8px;border-radius:5px;overflow:hidden;margin:12px 0 6px;background:#e7e6e2}
+.barra i{display:block;height:100%}
+.legenda{display:flex;gap:15px;font-family:var(--mono);font-size:11px;color:var(--soft);flex-wrap:wrap;margin-bottom:16px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.aviso{background:#fbeeec;border:1px solid #eecfc9;border-left:4px solid var(--red);border-radius:9px;padding:10px 14px;font-size:12.5px;margin-bottom:18px;color:#7a3228}
+#q{width:100%;font-family:var(--sans);font-size:15px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);outline:none}
+#q:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(192,135,46,.13)}
+.find{position:sticky;top:0;z-index:20;background:var(--bg);padding:11px 0 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.fb{font-family:var(--mono);font-size:11px;padding:5px 11px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--soft);cursor:pointer}
+.fb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty{display:none;padding:30px;text-align:center;color:#a7a69f;font-family:var(--mono);font-size:13px}
+.foot{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;color:#a7a69f;line-height:1.7}
+.pastas{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:11px}
+.pasta{position:relative;display:block;text-decoration:none;color:inherit;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:16px 17px 14px;overflow:hidden;transition:.15s}
+.pasta:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08);border-color:var(--c)}
+.pasta::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.pi{font-size:24px;display:block;margin-bottom:8px}
+.pn{display:block;font-size:15.5px;font-weight:800;line-height:1.28;margin-bottom:5px}
+.pa{display:block;font-family:var(--mono);font-size:10px;color:#b8b7af;line-height:1.45;margin-bottom:11px;
+  height:2.9em;overflow:hidden}
+.pb{display:block;height:5px;background:#eeede8;border-radius:3px;overflow:hidden;margin-bottom:7px}
+.pb i{display:block;height:100%;background:var(--c)}
+.pm{font-family:var(--mono);font-size:10px;color:#a7a69f}
+.pm b{color:var(--ink)}
+.tit{display:flex;align-items:center;gap:13px;margin-bottom:4px}
+.tit .ic{font-size:32px}
+.irmas{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+.irma{font-family:var(--mono);font-size:11px;padding:6px 11px;border:1px solid var(--line);border-radius:16px;
+  background:var(--card);color:var(--soft);text-decoration:none}
+.irma:hover{border-color:var(--c);color:var(--ink)}
+.irma b{color:#a7a69f;font-weight:600}
+@media(max-width:640px){h1{font-size:30px}.pastas{grid-template-columns:1fr}}
+
+.secao{margin-top:34px}
+.secao h2{font-size:21px;font-weight:900;margin:0 0 4px;letter-spacing:-.02em}
+.secao .sd{color:var(--soft);font-size:13.5px;margin:0 0 14px;max-width:56em}
+.pil{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.p{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:11px;padding:14px 16px}
+.p h3{margin:0 0 6px;font-size:15px;font-weight:800}
+.p .d{font-size:12.5px;color:#3a3a36;line-height:1.5;margin-bottom:8px}
+.p .pv{font-family:var(--mono);font-size:10px;color:var(--c);line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;align-items:start}
+.c{border:1px solid var(--line);border-radius:11px;background:var(--card);border-left:4px solid var(--s);overflow:hidden}
+.c header{padding:12px 14px 8px}
+.c .nn{font-family:var(--mono);font-size:10px;color:#a7a69f}
+.c h3{margin:3px 0 7px;font-size:15px;font-weight:800;line-height:1.3}
+.c .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.c .pl{font-family:var(--mono);font-size:9.5px;color:var(--soft);background:#f2f1ed;border-radius:9px;padding:1px 8px}
+.c .st{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--s);
+  border:1px solid currentColor;border-radius:9px;padding:1px 6px;margin-left:auto}
+.c .corpo{padding:0 14px 12px}
+.cp{padding:7px 0;border-top:1px solid #f3f2ee}
+.rot{display:block;font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:#a7a69f;margin-bottom:3px}
+.gan{font-size:13.5px;line-height:1.45;color:var(--ink);font-weight:600;font-style:italic}
+.val{font-size:12.5px;line-height:1.5;color:#3a3a36}
+.anc{font-family:var(--mono);font-size:10px;color:#8a4b8f}
+.pub{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.pb2{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.pb2 h3{margin:0 0 5px;font-size:14.5px;font-weight:800}
+.pb2 .dor{font-size:12.5px;color:#3a3a36;line-height:1.5;margin-bottom:7px}
+.pb2 .og{font-family:var(--mono);font-size:9.5px;color:#a7a69f}
+.vazio2{background:#faf9f6;border:1px dashed #ddd9cf;border-radius:11px;padding:22px;text-align:center;
+  font-size:13px;color:#a7a69f;line-height:1.6}
+@media(max-width:640px){.cards,.pil,.pub{grid-template-columns:1fr}}
+</style></head><body>
+<nav class="topnav"><a href="index.html">&#129504; ENGRAMA</a><a href="Esporte.html">Medicina do Esporte</a><a href="Injetaveis.html">&#128137; Injet&aacute;veis</a><a href="Mentoria.html" class="on">&#127891; Mentoria</a><a href="Consciencia.html">&#128173; Consci&ecirc;ncia</a><span class="sp"></span></nav>
+<div class="wrap">
+  <div class="trilha"><a href="index.html">Engrama</a> &middot; <a href="Mentoria.html">Mentoria</a> &middot; Carreira &amp; Conte&uacute;do</div>
+  <div class="tit"><span class="ic">&#128225;</span><h1>Carreira &amp; Conte&uacute;do</h1></div>
+  <p class="sub">A opera&ccedil;&atilde;o que transforma o que voc&ecirc; j&aacute; sabe em presen&ccedil;a. Cada pauta nasce ancorada
+  em algo que <b>j&aacute; existe no Engrama</b> &mdash; por isso ela n&atilde;o depende de inspira&ccedil;&atilde;o.</p>
+
+  <div class="barra"><i style="background:#3f7d5f;width:0%"></i><i style="background:#2f6f8f;width:0%"></i><i style="background:#b3841f;width:57%"></i><i style="background:#a7a69f;width:43%"></i></div><div class="legenda"><span><span class="dot" style="background:#b3841f"></span><b>4</b> roteirizado</span><span><span class="dot" style="background:#a7a69f"></span><b>3</b> ideia</span>
+    <span style="margin-left:auto">7 pautas</span></div>
+
+  <div class="secao">
+    <h2>Pilares</h2>
+    <p class="sd">Todo conte&uacute;do sai de um destes quatro. Se n&atilde;o couber em nenhum, provavelmente n&atilde;o &eacute; seu.</p>
+    <div class="pil"><div class="p" style="--c:#c2453a"><h3>Precisão sobre alarme</h3><div class="d">Pegar o dado que virou manchete e mostrar o que ele realmente diz. Risco relativo × absoluto, dose, população.</div><div class="pv">É o que você já faz melhor — os 4 reels escritos são todos deste pilar.</div></div><div class="p" style="--c:#8a4b8f"><h3>A via importa</h3><div class="d">Por que injetável não é 'oral mais forte'. Farmacocinética como argumento clínico.</div><div class="pv">Ficha de Vitamina C + Padayatty 2004 já sustentam uma série inteira.</div></div><div class="p" style="--c:#a06a2c"><h3>O que a regra permite</h3><div class="d">RDC 67, Nota Técnica 172/2025, off-label, consentimento. O que o médico pode fazer sem se expor.</div><div class="pv">Regulatório já escrito nas 260 fichas.</div></div><div class="p" style="--c:#3f7d5f"><h3>Bastidor da prática</h3><div class="d">O caso real, anonimizado, que ensina algo. Sem promessa, sem antes-e-depois.</div><div class="pv">Raiz Consciência é a fonte.</div></div></div>
+  </div>
+
+  <div class="secao">
+    <h2>Pauta</h2>
+    <p class="sd">O funil: <b>ideia</b> &rarr; <b>roteirizado</b> &rarr; <b>gravado</b> &rarr; <b>publicado</b>.
+    Os quatro roteirizados vieram prontos do seu documento no Drive &mdash; est&atilde;o s&oacute; esperando a c&acirc;mera.</p>
+    <div class="cards"><article class="c" data-s="roteirizado" style="--s:#b3841f"><header><span class="nn">&#127909; #1</span><h3>Risco relativo vs. risco absoluto</h3><div class="meta"><span class="pl">Precisão sobre alarme</span><span class="st">roteirizado</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;Te mostraram que testosterona aumenta o risco de cardiomiopatia em 9 vezes. O que não te mostraram é o que esse número significa.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">Circulation 2025, &gt;60.000 participantes, 11 anos. Risco absoluto 1,18% × 0,13% — NNH ≈ 95 em 11 anos. E o estudo não tem NENHUM dado de dose.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · Androgênios · segurança cardiovascular</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">Drive · Reels a serem gravados</span></div></div></article><article class="c" data-s="roteirizado" style="--s:#b3841f"><header><span class="nn">&#127909; #3</span><h3>As 4 limitações do estudo dinamarquês</h3><div class="meta"><span class="pl">Precisão sobre alarme</span><span class="st">roteirizado</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;O estudo que todo mundo cita como prova definitiva tem quatro limitações que ninguém menciona.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">Sem dado de dose · coorte de sancionados por antidoping, não de pacientes em TRH · tabagismo/álcool/drogas não controlados (os próprios autores admitem) · nenhum dado sobre compostos associados.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · Androgênios</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">Drive · Reels a serem gravados</span></div></div></article><article class="c" data-s="roteirizado" style="--s:#b3841f"><header><span class="nn">&#127909; #4</span><h3>Knapp 2008 — dose suprafisiológica bem tolerada</h3><div class="meta"><span class="pl">Precisão sobre alarme</span><span class="st">roteirizado</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;Se testosterona em dose suprafisiológica fosse inerentemente perigosa, esse ensaio não teria os resultados que tem.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">300 mg/semana de enantato IM, 16 semanas, homens com HIV e perda de peso. Ganho de massa magra, melhora de qualidade de vida, sem eventos adversos graves.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · Androgênios · Drive [2008] Efeitos da testosterona em homens com perda de peso associada ao HIV</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">Drive · Reels a serem gravados</span></div></div></article><article class="c" data-s="roteirizado" style="--s:#b3841f"><header><span class="nn">&#127909; #9</span><h3>Abuso não é terapêutica</h3><div class="meta"><span class="pl">Precisão sobre alarme</span><span class="st">roteirizado</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;Toda vez que um atleta jovem morre, alguém usa isso para atacar a reposição hormonal. E toda vez, estão discutindo o problema errado.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">TRH: 100–200 mg/semana com laboratório, ECG, hematócrito, seguimento. Fisiculturismo: 2.000–3.000 mg/semana, procedência desconhecida, sem médico. Chamar os dois de 'uso de testosterona' é distorção.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · Androgênios</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">Drive · Reels a serem gravados</span></div></div></article><article class="c" data-s="ideia" style="--s:#a7a69f"><header><span class="nn">&#127909; #2</span><h3>(vago — reel 2 não está no documento)</h3><div class="meta"><span class="pl">Precisão sobre alarme</span><span class="st">ideia</span></div></header><div class="corpo"><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">A numeração do documento vai até 9 mas só 4 estão escritos. Faltam 2, 5, 6, 7 e 8 — ou existem em outro arquivo.</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">lacuna identificada na varredura do Drive</span></div></div></article><article class="c" data-s="ideia" style="--s:#a7a69f"><header><span class="nn">&#127909; #10</span><h3>Por que injetar — a curva que ninguém mostra</h3><div class="meta"><span class="pl">A via importa</span><span class="st">ideia</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;A mesma dose de vitamina C, pela boca e pela veia, dá dois resultados que não se parecem.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">1,25 g: 134,8 µmol/L oral × 885 µmol/L EV. Por via oral o corpo trava em 70–85 µmol/L por mais que você tome.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · Vitamina C (ficha consolidada)</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">gerado a partir da ficha consolidada</span></div></div></article><article class="c" data-s="ideia" style="--s:#a7a69f"><header><span class="nn">&#127909; #11</span><h3>O que a ANVISA disse em julho e quase ninguém leu</h3><div class="meta"><span class="pl">O que a regra permite</span><span class="st">ideia</span></div></header><div class="corpo"><div class="cp"><span class="rot">Gancho</span><div class="gan">&ldquo;Saiu uma nota técnica em julho de 2025 que muda como a sua clínica deve receber injetável manipulado.&rdquo;</div></div><div class="cp"><span class="rot">O dado que sustenta</span><span class="val">NT 172/2025: dispensação direta não é proibida, mas a recomendação de restrição é justamente para as vias parenterais. E fornecimento direto frequente pode ser lido como estoque prévio — que é vedado.</span></div><div class="cp"><span class="rot">Onde está no Engrama</span><span class="anc">Injetáveis · campo Regulatório das 260 fichas</span></div><div class="cp"><span class="rot">Origem</span><span class="val" style="font-family:var(--mono);font-size:10px;color:#a7a69f">gerado a partir do regulatório transversal</span></div></div></article></div>
+  </div>
+
+  <div class="secao">
+    <h2>P&uacute;blicos</h2>
+    <p class="sd">Os tr&ecirc;s que voc&ecirc; j&aacute; segmentou nos Roteiros de Lan&ccedil;amento. Toda pauta deve saber para qual dos tr&ecirc;s fala.</p>
+    <div class="pub"><div class="pb2"><h3>Recém-formados</h3><div class="dor">Não sabe por onde começar nem em que se especializar.</div><div class="og">Drive · Roteiro de Lançamentos — Público 1</div></div><div class="pb2"><h3>Início de carreira sem crescimento</h3><div class="dor">Atende, mas o consultório não deslancha e o ticket não sobe.</div><div class="og">Drive · Roteiro de Lançamentos — Público 2</div></div><div class="pb2"><h3>Abertura de clínica</h3><div class="dor">Quer sair do emprego e montar a própria estrutura.</div><div class="og">Drive · Roteiro de Lançamentos — Público 3</div></div></div>
+  </div>
+
+  <div class="secao">
+    <h2>Concorrentes</h2>
+    <p class="sd">Quem ocupa o espa&ccedil;o &mdash; o que dizem, com que frequ&ecirc;ncia, e o que <b>n&atilde;o</b> dizem.</p>
+    <div class="vazio2">Nenhum concorrente mapeado ainda.<br>Me passe 3 a 5 perfis que voc&ecirc; considera refer&ecirc;ncia ou concorr&ecirc;ncia &mdash; eu monto a an&aacute;lise de posicionamento, frequ&ecirc;ncia e temas.</div>
+  </div>
+
+  <div class="secao">
+    <h2>Radar</h2>
+    <p class="sd">O que saiu esta semana e pode virar pauta amanh&atilde;.</p>
+    <div class="vazio2">Radar vazio.<br>Aqui entram as not&iacute;cias e publica&ccedil;&otilde;es que viram pauta &mdash; um estudo que saiu, uma decis&atilde;o da ANVISA, uma pol&ecirc;mica.</div>
+  </div>
+
+  <div class="foot">ENGRAMA &middot; Mentoria &middot; Carreira &amp; Conte&uacute;do<br>
+  Para editar: <code>_carreira.json</code>, depois <code>python _gen_carreira.py</code></div>
+</div>
+<script src="/theme.js" defer></script><script src="/pomodoro.js" defer></script><script src="/annotations.js" defer></script><script src="/guestui.js" defer></script><script src="/cerebro-db.js" defer></script><script src="/cerebro-ui.js" defer></script>
+</body></html>
