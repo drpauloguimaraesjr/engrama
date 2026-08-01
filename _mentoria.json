@@ -1,0 +1,209 @@
+{
+ "_leiame": "Sistema de construção da mentoria. Cada módulo tem aulas; cada aula tem promessa, conteúdo, âncoras (o que já existe no ENGRAMA), material entregável, avaliação e status de produção. Status: rascunho → roteirizado → gravado → publicado. Depois rode _gen_mentoria.py.",
+ "marca": {
+  "nome_provisorio": "Mentoria",
+  "nome_anterior": "Mentoria de Modulação Fisiológica",
+  "nota": "Nome definitivo pendente. Ver propostas em MENTORIA-NOMES.md."
+ },
+ "modulos": [
+  {
+   "id": "fundamentos",
+   "nome": "Fundamentos",
+   "promessa": "O aluno para de decorar protocolo e passa a raciocinar por fisiologia.",
+   "aulas": [
+    {
+     "titulo": "O que é modular — e o que não é",
+     "objetivo": "Separar modulação de reposição, de doping e de estética. Definir o escopo do que se ensina.",
+     "conteudo": ["Definição operacional", "Fronteira com a reposição hormonal", "Fronteira com o doping", "O que a mentoria NÃO ensina"],
+     "ancoras": [],
+     "material": ["Mapa de escopo em 1 página"],
+     "avaliacao": "O aluno classifica 10 casos como modulação, reposição, doping ou estética.",
+     "duracao": "45 min",
+     "status": "rascunho",
+     "notas": "Aula de abertura. Define o contrato ético do curso inteiro."
+    },
+    {
+     "titulo": "Bioenergética aplicada",
+     "objetivo": "Ler um paciente pelos três sistemas energéticos antes de pensar em qualquer ativo.",
+     "conteudo": ["ATP-CP, glicolítico, oxidativo", "Substrato por intensidade e duração", "Onde a intervenção realmente atua"],
+     "ancoras": ["Esporte · TEME-Bioenergetica-Mnemonicos-A3.pdf", "Esporte · Aula 11 — Bioquímica e integração"],
+     "material": ["Pôster de bioenergética (já pronto)"],
+     "avaliacao": "Dado um caso, o aluno aponta o sistema limitante.",
+     "duracao": "60 min",
+     "status": "rascunho",
+     "notas": "Material já existe na raiz Medicina do Esporte — reaproveitar, não refazer."
+    }
+   ]
+  },
+  {
+   "id": "avaliacao",
+   "nome": "Avaliação",
+   "promessa": "O aluno pede o exame certo e para de pedir o que não muda conduta.",
+   "aulas": [
+    {
+     "titulo": "Anamnese que muda conduta",
+     "objetivo": "Extrair em 15 minutos o que realmente decide o plano.",
+     "conteudo": ["Roteiro dirigido", "Sinais de alerta", "O que o paciente não conta espontaneamente"],
+     "ancoras": ["Consciência · registros de primeira consulta"],
+     "material": ["Roteiro de anamnese imprimível"],
+     "avaliacao": "Simulação com caso da Consciência.",
+     "duracao": "60 min",
+     "status": "rascunho",
+     "notas": "Esta aula se alimenta direto das transcrições reais. É o diferencial."
+    },
+    {
+     "titulo": "Painel laboratorial — o que pedir e por quê",
+     "objetivo": "Justificar cada exame do painel por decisão clínica que ele altera.",
+     "conteudo": ["Painel mínimo", "Exames que só geram ansiedade", "Reavaliação: quando repetir"],
+     "ancoras": ["Drive · Guia Exames Sangue Vitaminas"],
+     "material": ["Tabela: exame → decisão que ele muda"],
+     "avaliacao": "O aluno corta 5 exames de um painel inflado e justifica.",
+     "duracao": "75 min",
+     "status": "rascunho",
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "injetaveis",
+   "nome": "Injetáveis",
+   "promessa": "O aluno domina a decisão de via — e sabe defendê-la com farmacocinética.",
+   "aulas": [
+    {
+     "titulo": "Por que injetar — o argumento da via",
+     "objetivo": "Sustentar a escolha parenteral com dado, não com convicção.",
+     "conteudo": ["Curva oral × EV", "Onde a via muda o desfecho e onde não muda", "Como responder ao colega cético"],
+     "ancoras": ["Injetáveis · Vitamina C (ficha consolidada)", "Drive · Padayatty 2004 Ann Intern Med", "Drive · Suplementação de vitaminas IM versus oral", "Drive · Ferro oral versus IM em atletas (2006)"],
+     "material": ["Slide único com a tabela oral × EV"],
+     "avaliacao": "O aluno defende a via em 2 minutos, com número.",
+     "duracao": "60 min",
+     "status": "roteirizado",
+     "notas": "Aula-âncora da mentoria. A ficha de Vitamina C já tem tudo o que ela precisa."
+    },
+    {
+     "titulo": "As classes na prática",
+     "objetivo": "Navegar as 19 classes e saber onde há evidência e onde não há.",
+     "conteudo": ["Mapa das classes", "Onde a literatura existe", "Onde é deserto — e como dizer isso ao paciente"],
+     "ancoras": ["Injetáveis · as 19 classes", "INJETAVEIS-FONTES-DRIVE.md", "INJETAVEIS-BUSCA-PUBMED.md"],
+     "material": ["Mapa das 19 classes com semáforo de evidência"],
+     "avaliacao": "O aluno aponta, para 5 ativos, se há ou não literatura parenteral.",
+     "duracao": "90 min",
+     "status": "rascunho",
+     "notas": "Depende do avanço das fichas. Hoje 31 de 260 consolidadas."
+    }
+   ]
+  },
+  {
+   "id": "hormonal",
+   "nome": "Eixo hormonal",
+   "promessa": "O aluno conduz reposição com segurança cardiovascular documentada.",
+   "aulas": [
+    {
+     "titulo": "Testosterona: a controvérsia cardiovascular",
+     "objetivo": "Apresentar os dois lados e chegar a uma conduta defensável.",
+     "conteudo": ["A série de estudos de 2013 a 2024", "Posicionamento das sociedades", "Como documentar a decisão no prontuário"],
+     "ancoras": ["Drive · pasta Endocrinologia e Hormônios (~45 artigos)", "Drive · Posicionamento da Sociedade de Andrologia 2024"],
+     "material": ["Linha do tempo da controvérsia"],
+     "avaliacao": "O aluno escreve o parágrafo de consentimento.",
+     "duracao": "90 min",
+     "status": "rascunho",
+     "notas": "É a classe mais bem embasada do acervo. Dá aula sozinha."
+    },
+    {
+     "titulo": "Pellets e implantes",
+     "objetivo": "Entender liberação, área de superfície e o que dá errado.",
+     "conteudo": ["Farmacocinética dos pellets", "Área de superfície × dose", "Extrusão, infecção, complicações"],
+     "ancoras": ["Drive · PK/PD de pellets (1990)", "Drive · Taxa de liberação e duração (2004)", "Drive · Baixas taxas de complicação (2021)"],
+     "material": ["Ficha técnica do procedimento"],
+     "avaliacao": "O aluno calcula a dose por área de superfície.",
+     "duracao": "75 min",
+     "status": "rascunho",
+     "notas": "Há literatura desde 1944 no Drive."
+    }
+   ]
+  },
+  {
+   "id": "metabolico",
+   "nome": "Metabólico",
+   "promessa": "O aluno usa incretina com indicação, alvo e critério de parada.",
+   "aulas": [
+    {
+     "titulo": "GLP-1 e GIP na prática",
+     "objetivo": "Indicar, escalonar e saber quando suspender.",
+     "conteudo": ["Semaglutida e tirzepatida", "Desfecho cardiovascular", "Segurança pancreática e biliar", "O que fazer com a massa magra"],
+     "ancoras": ["Injetáveis · classe Incretinas", "Drive · Nota Técnica ANVISA Tirzepatida e Semaglutida", "Drive · Semaglutida e desfechos CV na obesidade (2023)"],
+     "material": ["Fluxo de escalonamento"],
+     "avaliacao": "O aluno define alvo e critério de parada para um caso.",
+     "duracao": "75 min",
+     "status": "rascunho",
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "regulatorio",
+   "nome": "Regulatório & segurança",
+   "promessa": "O aluno pratica sem se expor — e sabe exatamente onde está a linha.",
+   "aulas": [
+    {
+     "titulo": "RDC 67 e a Nota Técnica 172/2025",
+     "objetivo": "Saber o que pode, o que não pode e como documentar.",
+     "conteudo": ["Boas Práticas de Manipulação de Estéreis (Anexo IV)", "Dispensação direta × via institucional", "O risco do 'estoque prévio'", "Registro que protege"],
+     "ancoras": ["Injetáveis · campo Regulatório das 260 fichas", "Drive · NT 172/2025 SEI/GIMED/GGFIS/DIRE4/ANVISA", "Drive · CURSO Vigilância Sanitária Injetáveis"],
+     "material": ["Checklist de conformidade da clínica"],
+     "avaliacao": "O aluno audita a própria rotina com o checklist.",
+     "duracao": "90 min",
+     "status": "roteirizado",
+     "notas": "O texto regulatório já está escrito nas 260 fichas. A aula é a leitura dele."
+    },
+    {
+     "titulo": "Consentimento e limites do CFM",
+     "objetivo": "Escrever um termo que informa de verdade.",
+     "conteudo": ["Off-label: como se comunica", "Promessa terapêutica: o que é vedado", "Termo de consentimento na prática"],
+     "ancoras": [],
+     "material": ["Modelo de termo"],
+     "avaliacao": "O aluno redige o termo de um ativo off-label.",
+     "duracao": "60 min",
+     "status": "rascunho",
+     "notas": ""
+    }
+   ]
+  },
+  {
+   "id": "clinica",
+   "nome": "Prática clínica",
+   "promessa": "O aluno sai com protocolo próprio, seguimento e critério de parada.",
+   "aulas": [
+    {
+     "titulo": "Construindo o protocolo do aluno",
+     "objetivo": "Sair da aula com um protocolo escrito e defensável.",
+     "conteudo": ["Da queixa ao plano", "Seguimento: o que medir e quando", "Quando parar — o critério que quase ninguém escreve"],
+     "ancoras": ["Consciência · casos reais"],
+     "material": ["Template de protocolo"],
+     "avaliacao": "Entrega do protocolo, revisado em grupo.",
+     "duracao": "120 min",
+     "status": "rascunho",
+     "notas": "Aula de fechamento clínico. Usa casos da raiz Consciência."
+    }
+   ]
+  },
+  {
+   "id": "negocio",
+   "nome": "Consultório & negócio",
+   "promessa": "O aluno cobra pelo que entrega e sustenta a operação.",
+   "aulas": [
+    {
+     "titulo": "Precificação e recorrência",
+     "objetivo": "Definir preço por valor entregue, não por hora.",
+     "conteudo": ["Ticket médio e recorrência", "Volume × margem", "O erro de competir por preço"],
+     "ancoras": ["Drive · transcrições de mentoria empresarial (fev–jul 2026)"],
+     "material": ["Planilha de precificação"],
+     "avaliacao": "O aluno remonta a própria tabela.",
+     "duracao": "90 min",
+     "status": "rascunho",
+     "notas": "Há muita transcrição de mentoria de gestão no Drive para alimentar isto."
+    }
+   ]
+  }
+ ]
+}

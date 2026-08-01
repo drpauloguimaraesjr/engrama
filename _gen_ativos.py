@@ -7,14 +7,9 @@
 Fonte: _injetaveis_ativos.json
 """
 import io, json, re, html, os, unicodedata
+from _engrama_ui import e, norm, CSS as CSS_COMUM, nav, SCRIPTS
 
 A = json.load(io.open('_injetaveis_ativos.json', encoding='utf-8'))
-
-def e(s): return html.escape(str(s or ''), quote=False)
-def norm(s):
-    s = unicodedata.normalize('NFD', s or '')
-    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()
-    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 ST = {'consolidado': ('consolidado', '#3f7d5f'), 'em pesquisa': ('em pesquisa', '#b3841f'),
       'aguardando': ('aguardando', '#a7a69f')}
@@ -34,48 +29,8 @@ VISU = {
  'estetica':('&#128132;','#8a4b8f'), 'imuno':('&#128737;','#3f7d5f'), 'diversos':('&#128230;','#6a6a62'),
 }
 
-CSS_COMUM = """
-@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
-:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--line:#e7e6e2;--card:#fff;--red:#c2453a;
---sans:'Satoshi',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
-.topnav{display:flex;flex-wrap:wrap;gap:15px;align-items:center;padding:13px 22px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px}
-.topnav a{color:var(--soft);text-decoration:none}.topnav a:hover{color:var(--ink)}
-.topnav a.on{color:var(--ink);font-weight:700}
-.topnav .sp{margin-left:auto}
-.wrap{max-width:1180px;margin:0 auto;padding:26px 22px 90px}
-.trilha{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#a7a69f;margin-bottom:10px}
-.trilha a{color:var(--gold);text-decoration:none}
-h1{font-weight:900;font-size:38px;margin:0 0 6px;letter-spacing:-.025em}
-.sub{color:var(--soft);font-size:15px;margin:0 0 16px;max-width:62em}
-.barra{display:flex;gap:2px;height:8px;border-radius:5px;overflow:hidden;margin:12px 0 6px;background:#e7e6e2}
-.barra i{display:block;height:100%}
-.legenda{display:flex;gap:15px;font-family:var(--mono);font-size:11px;color:var(--soft);flex-wrap:wrap;margin-bottom:16px}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
-.aviso{background:#fbeeec;border:1px solid #eecfc9;border-left:4px solid var(--red);border-radius:9px;padding:10px 14px;font-size:12.5px;margin-bottom:18px;color:#7a3228}
-#q{width:100%;font-family:var(--sans);font-size:15px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);outline:none}
-#q:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(192,135,46,.13)}
-.find{position:sticky;top:0;z-index:20;background:var(--bg);padding:11px 0 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
-.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
-.fb{font-family:var(--mono);font-size:11px;padding:5px 11px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--soft);cursor:pointer}
-.fb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.empty{display:none;padding:30px;text-align:center;color:#a7a69f;font-family:var(--mono);font-size:13px}
-.foot{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;color:#a7a69f;line-height:1.7}
-"""
 
-NAV = ('<nav class="topnav">'
-       '<a href="index.html">&#129504; ENGRAMA</a>'
-       '<a href="Esporte.html">Medicina do Esporte</a>'
-       '<a href="Injetaveis.html"%s>&#128137; Injet&aacute;veis</a>'
-       '<span class="sp"></span>%s'
-       '</nav>')
 
-SCRIPTS = ('<script src="/theme.js" defer></script>'
-           '<script src="/pomodoro.js" defer></script>'
-           '<script src="/annotations.js" defer></script>'
-           '<script src="/cerebro-db.js" defer></script>'
-           '<script src="/cerebro-ui.js" defer></script>')
 
 # ══════════ PÁGINA POR CLASSE ══════════
 def pagina_classe(g, vizinhos):
@@ -194,7 +149,7 @@ def pagina_classe(g, vizinhos):
 })();
 </script>
 %(scripts)s
-</body></html>""" % dict(css=CSS_COMUM, nav=NAV % (' class="on"', ''), nome=g['nome'],
+</body></html>""" % dict(css=CSS_COMUM, nav=nav('injetaveis'), nome=g['nome'],
         nome_txt=re.sub(r'&[a-z]+;','&',g['nome']), ico=ico, cor=cor, n=len(ats),
         cons=cons, pesq=pesq, agua=agua, pc=pc, pp=pp, pa=100-pc-pp,
         cards=cards, irmas=irmas, gid=g['id'], scripts=SCRIPTS))
@@ -264,7 +219,7 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
   Fontes dos cat&aacute;logos: Essentia Injet&aacute;veis e Tabela Ortomolecular.</div>
 </div>
 %(scripts)s
-</body></html>""" % dict(css=CSS_COMUM, nav=NAV % (' class="on"', ''), pastas=pastas,
+</body></html>""" % dict(css=CSS_COMUM, nav=nav('injetaveis'), pastas=pastas,
         tot=tot, ng=len(grupos), cons=CONS, pesq=PESQ, agua=AGUA,
         pc=round(100*CONS/max(tot,1)), pp=round(100*PESQ/max(tot,1)),
         pa=100-round(100*CONS/max(tot,1))-round(100*PESQ/max(tot,1)), scripts=SCRIPTS))

@@ -17,7 +17,7 @@ main{flex:1;display:flex;align-items:center;justify-content:center;padding:30px 
 h1{font-weight:900;font-size:clamp(38px,7vw,66px);margin:0 0 8px;letter-spacing:-.035em;line-height:1}
 .lede{color:var(--soft);font-size:16.5px;margin:0 0 34px;max-width:44em}
 .lede b{color:var(--ink)}
-.raizes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.raizes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .raiz{position:relative;display:block;text-decoration:none;color:inherit;background:var(--card);
   border:1px solid var(--line);border-radius:18px;padding:28px 28px 24px;overflow:hidden;
   transition:transform .16s,box-shadow .16s,border-color .16s}
@@ -29,6 +29,7 @@ h1{font-weight:900;font-size:clamp(38px,7vw,66px);margin:0 0 8px;letter-spacing:
 .nums{display:flex;gap:20px;flex-wrap:wrap;padding-top:14px;border-top:1px solid #f2f1ed}
 .num b{display:block;font-size:20px;font-weight:900;color:var(--c);line-height:1}
 .num span{font-family:var(--mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;color:#a7a69f}
+.cad{font-size:14px;vertical-align:middle;opacity:.5}
 .entrar{position:absolute;right:24px;bottom:22px;font-family:var(--mono);font-size:11px;color:var(--c);opacity:0;transition:.16s}
 .raiz:hover .entrar{opacity:1}
 .rodape{padding:0 26px 26px;font-family:var(--mono);font-size:10.5px;color:#b8b7af;text-align:center}
@@ -42,7 +43,7 @@ h1{font-weight:900;font-size:clamp(38px,7vw,66px);margin:0 0 8px;letter-spacing:
 
 <main><div class="centro">
   <h1>Engrama</h1>
-  <p class="lede">O tra&ccedil;o que a mem&oacute;ria deixa. Duas ra&iacute;zes de conhecimento &mdash; <b>escolha por onde entrar</b>.</p>
+  <p class="lede">O tra&ccedil;o que a mem&oacute;ria deixa. Quatro ra&iacute;zes &mdash; duas de <b>conhecimento</b>, uma de <b>ensino</b> e uma de <b>pr&aacute;tica</b>.</p>
 
   <div class="raizes">
 
@@ -70,12 +71,37 @@ h1{font-weight:900;font-size:clamp(38px,7vw,66px);margin:0 0 8px;letter-spacing:
       <span class="entrar">entrar &rarr;</span>
     </a>
 
+    <a class="raiz" href="Mentoria.html" style="--c:#3f7d5f">
+      <span class="ico">&#127891;</span>
+      <h2>Mentoria</h2>
+      <p class="desc">O sistema de constru&ccedil;&atilde;o do curso &mdash; m&oacute;dulos, aulas, promessa de cada uma e o material que j&aacute; existe para sustent&aacute;-las.</p>
+      <div class="nums">
+        <span class="num"><b>8</b><span>m&oacute;dulos</span></span>
+        <span class="num"><b>13</b><span>aulas</span></span>
+        <span class="num"><b>2</b><span>roteirizadas</span></span>
+      </div>
+      <span class="entrar">entrar &rarr;</span>
+    </a>
+
+    <a class="raiz" href="Consciencia.html" style="--c:#a06a2c">
+      <span class="ico">&#128173;</span>
+      <h2>Consci&ecirc;ncia <span class="cad">&#128274;</span></h2>
+      <p class="desc">O que a pr&aacute;tica ensina. O destilado das consultas, sob c&oacute;digo &mdash; cada registro aponta para a aula que ele sustenta.</p>
+      <div class="nums">
+        <span class="num"><b>8</b><span>registros</span></span>
+        <span class="num"><b>0</b><span>destilados</span></span>
+        <span class="num"><b>&#128274;</b><span>privada</span></span>
+      </div>
+      <span class="entrar">entrar &rarr;</span>
+    </a>
+
   </div>
 </div></main>
 
 <div class="rodape">Dr. Paulo Guimar&atilde;es &middot; acervo pessoal e privado</div>
 
 <script src="/theme.js" defer></script>
+<script src="/guestui.js" defer></script>
 <script src="/cerebro-db.js" defer></script>
 <script src="/cerebro-ui.js" defer></script>
 </body></html>
