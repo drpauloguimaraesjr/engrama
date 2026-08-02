@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conformidade do produto · Mentoria · ENGRAMA</title>
+<style>
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--line:#e7e6e2;--card:#fff;--red:#c2453a;
+--sans:'Satoshi',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
+.topnav{display:flex;flex-wrap:wrap;gap:15px;align-items:center;padding:13px 22px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px}
+.topnav a{color:var(--soft);text-decoration:none}.topnav a:hover{color:var(--ink)}
+.topnav a.on{color:var(--ink);font-weight:700}
+.topnav .sp{margin-left:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 22px 90px}
+.trilha{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#a7a69f;margin-bottom:10px}
+.trilha a{color:var(--gold);text-decoration:none}
+h1{font-weight:900;font-size:38px;margin:0 0 6px;letter-spacing:-.025em}
+.sub{color:var(--soft);font-size:15px;margin:0 0 16px;max-width:62em}
+.barra{display:flex;gap:2px;height:8px;border-radius:5px;overflow:hidden;margin:12px 0 6px;background:#e7e6e2}
+.barra i{display:block;height:100%}
+.legenda{display:flex;gap:15px;font-family:var(--mono);font-size:11px;color:var(--soft);flex-wrap:wrap;margin-bottom:16px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.aviso{background:#fbeeec;border:1px solid #eecfc9;border-left:4px solid var(--red);border-radius:9px;padding:10px 14px;font-size:12.5px;margin-bottom:18px;color:#7a3228}
+#q{width:100%;font-family:var(--sans);font-size:15px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);outline:none}
+#q:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(192,135,46,.13)}
+.find{position:sticky;top:0;z-index:20;background:var(--bg);padding:11px 0 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.fb{font-family:var(--mono);font-size:11px;padding:5px 11px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--soft);cursor:pointer}
+.fb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty{display:none;padding:30px;text-align:center;color:#a7a69f;font-family:var(--mono);font-size:13px}
+.foot{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;color:#a7a69f;line-height:1.7}
+.pastas{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:11px}
+.pasta{position:relative;display:block;text-decoration:none;color:inherit;background:var(--card);
+  border:1px solid var(--line);border-radius:13px;padding:16px 17px 14px;overflow:hidden;transition:.15s}
+.pasta:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08);border-color:var(--c)}
+.pasta::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.pi{font-size:24px;display:block;margin-bottom:8px}
+.pn{display:block;font-size:15.5px;font-weight:800;line-height:1.28;margin-bottom:5px}
+.pa{display:block;font-family:var(--mono);font-size:10px;color:#b8b7af;line-height:1.45;margin-bottom:11px;
+  height:2.9em;overflow:hidden}
+.pb{display:block;height:5px;background:#eeede8;border-radius:3px;overflow:hidden;margin-bottom:7px}
+.pb i{display:block;height:100%;background:var(--c)}
+.pm{font-family:var(--mono);font-size:10px;color:#a7a69f}
+.pm b{color:var(--ink)}
+.tit{display:flex;align-items:center;gap:13px;margin-bottom:4px}
+.tit .ic{font-size:32px}
+.irmas{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+.irma{font-family:var(--mono);font-size:11px;padding:6px 11px;border:1px solid var(--line);border-radius:16px;
+  background:var(--card);color:var(--soft);text-decoration:none}
+.irma:hover{border-color:var(--c);color:var(--ink)}
+.irma b{color:#a7a69f;font-weight:600}
+@media(max-width:640px){h1{font-size:30px}.pastas{grid-template-columns:1fr}}
+
+.aulas{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;align-items:start}
+.aula{border:1px solid var(--line);border-radius:11px;background:var(--card);border-left:4px solid var(--c);overflow:hidden}
+.aula header{padding:12px 14px 9px}
+.aula h3{margin:0 0 6px;font-size:15.5px;font-weight:800;line-height:1.3}
+.aula .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.aula .du{font-family:var(--mono);font-size:9.5px;color:#2f6f8f;background:#eaf2f6;border-radius:9px;padding:1px 7px}
+.aula .st{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--s);
+  border:1px solid currentColor;border-radius:9px;padding:1px 6px;margin-left:auto}
+.corpo{padding:0 14px 12px}
+.cp{padding:7px 0;border-top:1px solid #f3f2ee}
+.rot{display:block;font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:#a7a69f;margin-bottom:3px}
+.val{font-size:12.5px;line-height:1.5;color:#3a3a36}
+.obj{font-size:13px;line-height:1.5;color:var(--ink);font-weight:500}
+ul.li{margin:0;padding-left:17px}
+ul.li li{font-size:12.5px;line-height:1.5;color:#3a3a36;margin-bottom:2px}
+ul.anc li{font-family:var(--mono);font-size:10.5px;color:var(--soft)}
+.promessa{background:#f3f6f4;border-left:4px solid #3f7d5f;border-radius:9px;padding:11px 15px;
+  font-size:14px;color:#2c4a3a;margin-bottom:18px}
+.promessa b{display:block;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.1em;color:#5a8f6b;margin-bottom:3px;font-weight:700}
+.conv{background:#eef2f6;border:1px solid #d6e0e8;border-left:4px solid #2f6f8f;border-radius:9px;
+  padding:11px 15px;font-size:12.5px;color:#2b4a5e;margin-bottom:18px;line-height:1.55}
+.conv b{display:block;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.1em;color:#2f6f8f;margin-bottom:3px;font-weight:700}
+.marca{background:#fdf8ef;border:1px solid #f0e4cd;border-radius:9px;padding:11px 15px;font-size:12.5px;
+  color:#7a5c22;margin-bottom:18px}
+@media(max-width:640px){.aulas{grid-template-columns:1fr}}
+</style></head><body>
+<nav class="topnav"><a href="index.html">&#129504; ENGRAMA</a><a href="Esporte.html">Medicina do Esporte</a><a href="Injetaveis.html">&#128137; Injet&aacute;veis</a><a href="Mentoria.html" class="on">&#127891; Mentoria</a><a href="Editor.html">&#9998; Editor</a><a href="Consciencia.html">&#128173; Consci&ecirc;ncia</a><span class="sp"></span></nav>
+<div class="wrap" style="--c:#2f6f8f">
+  <div class="trilha"><a href="index.html">Engrama</a> &middot; <a href="Mentoria.html">Mentoria</a> &middot; Conformidade do produto</div>
+  <div class="tit"><span class="ic">&#129514;</span><h1>Conformidade do produto</h1></div>
+  <div class="promessa"><b>A promessa deste módulo</b>O aluno sabe de onde vem o que ele injeta — e consegue auditar o próprio fornecedor.</div><div class="conv"><b>Aula com convidada</b>Farmacêutica convidada. É o eixo que um consultor de licenciamento não cobre: a RDC 67 é norma de FARMÁCIA.</div>
+  <p class="sub">3 aulas.</p>
+  <div class="barra"><i style="background:#3f7d5f;width:0%"></i><i style="background:#2f6f8f;width:0%"></i><i style="background:#b3841f;width:0%"></i><i style="background:#a7a69f;width:100%"></i></div><div class="legenda"><span><span class="dot" style="background:#a7a69f"></span><b>3</b> rascunho</span></div>
+  <div class="aulas"><article class="aula" data-s="rascunho"><header><h3>O que a farmácia pode e não pode te entregar</h3><div class="meta"><span class="du">75 min</span><span class="st" style="--s:#a7a69f">rascunho</span></div></header><div class="corpo"><div class="cp"><span class="rot">Objetivo</span><span class="obj">Saber, antes de comprar, se aquela preparação pode legalmente chegar até você — e por qual caminho.</span></div><div class="cp"><span class="rot">Conteúdo</span><ul class="li"><li>RDC 67/2007 e o Anexo IV: Boas Práticas de Manipulação de Produtos Estéreis (BPMPE)</li><li>Manipulação sob demanda × produção para estoque: por que a segunda é vedada</li><li>NT 172/2025 (18/07/2025): dispensação direta ao paciente não tem vedação expressa, MAS a Anvisa recomenda restrição justamente para EV, IM e SC</li><li>O caminho institucional do item 5.10: contrato, requisição por profissional habilitado, rótulo com a instituição, arquivo por 1 ano</li><li>Por que lote de 1–2 unidades pode não atingir o mínimo validado de esterilidade</li><li>O que mudou de 2024 para cá — e por que orientação de curso antigo hoje expõe quem seguir</li></ul></div><div class="cp"><span class="rot">Já existe no Engrama</span><ul class="li anc"><li>Injetáveis · campo Regulatório das 260 fichas</li><li>Artigos · NT 172/2025 ANVISA</li><li>Drive · ~18 transcrições regulatórias fev–jul 2026</li><li>Drive · CDH Senado 30/06/2026</li></ul></div><div class="cp"><span class="rot">Material entregue</span><ul class="li"><li>Fluxograma: esta preparação pode chegar até mim? por qual via?</li></ul></div><div class="cp"><span class="rot">Como sei que aprendeu</span><span class="val">O aluno recebe 4 cenários de aquisição e classifica cada um em conforme, zona cinzenta ou vedado, citando o dispositivo.</span></div><div class="cp"><span class="rot">Notas</span><span class="val">Aula-chave do diferencial. O concorrente ensinou em ago/2024 que clínica pode pedir preparação sem nome de paciente — a NT 172/2025 apertou exatamente isso 11 meses depois.</span></div></div></article><article class="aula" data-s="rascunho"><header><h3>Auditando o seu fornecedor</h3><div class="meta"><span class="du">75 min</span><span class="st" style="--s:#a7a69f">rascunho</span></div></header><div class="corpo"><div class="cp"><span class="rot">Objetivo</span><span class="obj">Entrar numa farmácia de manipulação e saber o que perguntar, o que pedir por escrito e o que é sinal de alarme.</span></div><div class="cp"><span class="rot">Conteúdo</span><ul class="li"><li>Área limpa e classificação ISO: o que precisa existir para estéril</li><li>Validação de processo, media fill, teste de esterilidade</li><li>Endotoxina bacteriana: por que produto estéril pode ainda ser pirogênico</li><li>Laudo de matéria-prima: pureza, identidade, procedência do IFA</li><li>Beyond-use date × prazo de validade: não são a mesma coisa</li><li>Documentos que você tem direito de exigir — e guardar</li></ul></div><div class="cp"><span class="rot">Já existe no Engrama</span><ul class="li anc"><li>Injetáveis · fichas com alerta de veículo</li><li>Artigos · E-Ferol (a toxicidade era do polissorbato)</li></ul></div><div class="cp"><span class="rot">Material entregue</span><ul class="li"><li>Checklist de auditoria de fornecedor, 1 página</li><li>Modelo de solicitação de laudo por lote</li></ul></div><div class="cp"><span class="rot">Como sei que aprendeu</span><span class="val">O aluno audita a própria farmácia com o checklist e traz o resultado.</span></div><div class="cp"><span class="rot">Notas</span><span class="val">Nenhum médico sabe fazer isto. É onde a exposição está hoje e é entrega prática imediata.</span></div></div></article><article class="aula" data-s="rascunho"><header><h3>O veículo, o excipiente e o que eles fazem</h3><div class="meta"><span class="du">60 min</span><span class="st" style="--s:#a7a69f">rascunho</span></div></header><div class="corpo"><div class="cp"><span class="rot">Objetivo</span><span class="obj">Parar de olhar só para o princípio ativo.</span></div><div class="cp"><span class="rot">Conteúdo</span><ul class="li"><li>E-Ferol 1984: 39 óbitos de prematuros — a toxicidade era do polissorbato 80/20, não da vitamina E</li><li>Surfactante em formulação micelar: hipersensibilidade e liberação de histamina</li><li>pH, osmolaridade e tonicidade: flebite química e precipitação</li><li>Óleo × água, e por que oleosa é IM exclusiva</li><li>Perguntar 'qual é o excipiente?' antes de infundir qualquer lipossolúvel</li></ul></div><div class="cp"><span class="rot">Já existe no Engrama</span><ul class="li anc"><li>Injetáveis · Nanomicelas de Tocoferóis (desaconselhado)</li><li>Injetáveis · as 7 nanomicelas da classe Antioxidantes</li><li>Artigos · Alade 1986, polissorbato e toxicidade do E-Ferol</li></ul></div><div class="cp"><span class="rot">Material entregue</span><ul class="li"><li>Tabela: ativo · veículo · risco do veículo</li></ul></div><div class="cp"><span class="rot">Como sei que aprendeu</span><span class="val">Dado um rótulo de manipulado, o aluno identifica o excipiente de risco.</span></div><div class="cp"><span class="rot">Notas</span><span class="val">Conecta a farmacêutica com o clínico. Vale para as 7 nanomicelas do acervo.</span></div></div></article></div>
+  <div class="irmas"><a class="irma" href="Ment-fundamentos.html">&#129513; Fundamentos <b>3</b></a><a class="irma" href="Ment-oquecaiu.html">&#128201; O que caiu <b>2</b></a><a class="irma" href="Ment-avaliacao.html">&#128300; Avaliação <b>2</b></a><a class="irma" href="Ment-injetaveis.html">&#128137; Injetáveis <b>2</b></a><a class="irma" href="Ment-hormonal.html">&#9794; Eixo hormonal <b>2</b></a><a class="irma" href="Ment-metabolico.html">&#128293; Metabólico <b>1</b></a><a class="irma" href="Ment-regulatorio.html">&#9878; Conformidade do estabelecimento <b>2</b></a><a class="irma" href="Ment-clinica.html">&#129658; Prática clínica <b>1</b></a><a class="irma" href="Ment-negocio.html">&#128188; Consultório &amp; negócio <b>1</b></a></div>
+  <div class="foot">ENGRAMA &middot; Mentoria &middot; Conformidade do produto<br>
+  Para editar: <code>_mentoria.json</code> &rarr; <code>esteril</code>, depois <code>python _gen_mentoria.py</code></div>
+</div>
+<script src="/theme.js" defer></script><script src="/pomodoro.js" defer></script><script src="/annotations.js" defer></script><script src="/guestui.js" defer></script><script src="/cerebro-db.js" defer></script><script src="/cerebro-ui.js" defer></script>
+</body></html>

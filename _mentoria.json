@@ -14,9 +14,16 @@
     {
      "titulo": "O que é modular — e o que não é",
      "objetivo": "Separar modulação de reposição, de doping e de estética. Definir o escopo do que se ensina.",
-     "conteudo": ["Definição operacional", "Fronteira com a reposição hormonal", "Fronteira com o doping", "O que a mentoria NÃO ensina"],
+     "conteudo": [
+      "Definição operacional",
+      "Fronteira com a reposição hormonal",
+      "Fronteira com o doping",
+      "O que a mentoria NÃO ensina"
+     ],
      "ancoras": [],
-     "material": ["Mapa de escopo em 1 página"],
+     "material": [
+      "Mapa de escopo em 1 página"
+     ],
      "avaliacao": "O aluno classifica 10 casos como modulação, reposição, doping ou estética.",
      "duracao": "45 min",
      "status": "rascunho",
@@ -40,7 +47,10 @@
       "Hwang SY et al. ATESS. Intensive Care Med. 2020;46:2015-25",
       "Lamas GA et al. TACT2. JAMA. 2024. PMID 39141382"
      ],
-     "material": ["Cartão da régua, 1 página, para o consultório", "Parágrafo-modelo de consentimento por faixa"],
+     "material": [
+      "Cartão da régua, 1 página, para o consultório",
+      "Parágrafo-modelo de consentimento por faixa"
+     ],
      "avaliacao": "O aluno recebe 10 ativos do acervo sem selo e atribui a faixa, justificando com o desenho do estudo — não com a conclusão do abstract.",
      "duracao": "75 min",
      "status": "roteirizado",
@@ -49,13 +59,76 @@
     {
      "titulo": "Bioenergética aplicada",
      "objetivo": "Ler um paciente pelos três sistemas energéticos antes de pensar em qualquer ativo.",
-     "conteudo": ["ATP-CP, glicolítico, oxidativo", "Substrato por intensidade e duração", "Onde a intervenção realmente atua"],
-     "ancoras": ["Esporte · TEME-Bioenergetica-Mnemonicos-A3.pdf", "Esporte · Aula 11 — Bioquímica e integração"],
-     "material": ["Pôster de bioenergética (já pronto)"],
+     "conteudo": [
+      "ATP-CP, glicolítico, oxidativo",
+      "Substrato por intensidade e duração",
+      "Onde a intervenção realmente atua"
+     ],
+     "ancoras": [
+      "Esporte · TEME-Bioenergetica-Mnemonicos-A3.pdf",
+      "Esporte · Aula 11 — Bioquímica e integração"
+     ],
+     "material": [
+      "Pôster de bioenergética (já pronto)"
+     ],
      "avaliacao": "Dado um caso, o aluno aponta o sistema limitante.",
      "duracao": "60 min",
      "status": "rascunho",
      "notas": "Material já existe na raiz Medicina do Esporte — reaproveitar, não refazer."
+    }
+   ]
+  },
+  {
+   "id": "oquecaiu",
+   "nome": "O que caiu",
+   "promessa": "O aluno conhece os ensaios que derrubaram condutas — e por isso não repete o que já falhou.",
+   "aulas": [
+    {
+     "titulo": "Os grandes negativos",
+     "objetivo": "Saber, de cor, quais ensaios encerraram quais indicações — e conseguir citar o desenho, não só a conclusão.",
+     "conteudo": [
+      "TACT (2013) → TACT2 (JAMA 2024, n≈1.000): reduziu chumbo em >60% e não mexeu em nenhum desfecho cardiovascular",
+      "ATESS (Intensive Care Med 2020, n=111): ΔSOFA p=0,96 — sem ganho APESAR de os níveis séricos subirem",
+      "CITRIS-ALI, VITAMINS e LOVIT: vitamina C em sepse, o LOVIT com sinal de dano",
+      "PRESERVE (NEJM 2018, n=5.177): NAC não previne nefropatia por contraste",
+      "E-Ferol (1984): 39 óbitos — e a lição é sobre veículo",
+      "Xu 2026: tiamina em sepse melhora desfecho intermediário e não mexe em mortalidade"
+     ],
+     "ancoras": [
+      "Artigos · 4 vereditos negativos catalogados",
+      "Injetáveis · fichas EDTA sódico, Vitamina C, NAC",
+      "Fanaroff JAMA 2019"
+     ],
+     "material": [
+      "Cartão: o que caiu, quando e por quê"
+     ],
+     "avaliacao": "O aluno explica por que o TACT2 vale mais que o TACT, citando desenho e população.",
+     "duracao": "90 min",
+     "status": "roteirizado",
+     "notas": "Aula que o concorrente não tem e dificilmente terá: ensinar o que falhou enfraquece quem vende protocolo."
+    },
+    {
+     "titulo": "Corrigir o nível não é mudar o desfecho",
+     "objetivo": "Separar marcador de desfecho — e parar de tratar exame.",
+     "conteudo": [
+      "A frase sai do ATESS: os níveis séricos subiram e a função orgânica não mudou",
+      "Desfecho intermediário × desfecho duro: lactato, SOFA e TSR não são mortalidade",
+      "Quando repor funciona: o subgrupo deficiente de Xu 2026 (OR 0,18) — e por que isso é o princípio, não a exceção",
+      "Zinco sérico na inflamação, B12 normal com MMA alto: o marcador que engana",
+      "Como explicar ao paciente que o exame melhorou e a conduta não muda"
+     ],
+     "ancoras": [
+      "Artigos · ATESS",
+      "Artigos · Xu 2026",
+      "Injetáveis · fichas Zinco e Vitamina B12"
+     ],
+     "material": [
+      "Slide único com a curva do ATESS"
+     ],
+     "avaliacao": "O aluno recebe 5 pares marcador/desfecho e diz qual justifica intervenção.",
+     "duracao": "60 min",
+     "status": "rascunho",
+     "notas": "Provavelmente a aula mais valiosa do curso inteiro. Vale para metade do catálogo."
     }
    ]
   },
@@ -67,9 +140,17 @@
     {
      "titulo": "Anamnese que muda conduta",
      "objetivo": "Extrair em 15 minutos o que realmente decide o plano.",
-     "conteudo": ["Roteiro dirigido", "Sinais de alerta", "O que o paciente não conta espontaneamente"],
-     "ancoras": ["Consciência · registros de primeira consulta"],
-     "material": ["Roteiro de anamnese imprimível"],
+     "conteudo": [
+      "Roteiro dirigido",
+      "Sinais de alerta",
+      "O que o paciente não conta espontaneamente"
+     ],
+     "ancoras": [
+      "Consciência · registros de primeira consulta"
+     ],
+     "material": [
+      "Roteiro de anamnese imprimível"
+     ],
      "avaliacao": "Simulação com caso da Consciência.",
      "duracao": "60 min",
      "status": "rascunho",
@@ -78,9 +159,17 @@
     {
      "titulo": "Painel laboratorial — o que pedir e por quê",
      "objetivo": "Justificar cada exame do painel por decisão clínica que ele altera.",
-     "conteudo": ["Painel mínimo", "Exames que só geram ansiedade", "Reavaliação: quando repetir"],
-     "ancoras": ["Drive · Guia Exames Sangue Vitaminas"],
-     "material": ["Tabela: exame → decisão que ele muda"],
+     "conteudo": [
+      "Painel mínimo",
+      "Exames que só geram ansiedade",
+      "Reavaliação: quando repetir"
+     ],
+     "ancoras": [
+      "Drive · Guia Exames Sangue Vitaminas"
+     ],
+     "material": [
+      "Tabela: exame → decisão que ele muda"
+     ],
      "avaliacao": "O aluno corta 5 exames de um painel inflado e justifica.",
      "duracao": "75 min",
      "status": "rascunho",
@@ -96,9 +185,20 @@
     {
      "titulo": "Por que injetar — o argumento da via",
      "objetivo": "Sustentar a escolha parenteral com dado, não com convicção.",
-     "conteudo": ["Curva oral × EV", "Onde a via muda o desfecho e onde não muda", "Como responder ao colega cético"],
-     "ancoras": ["Injetáveis · Vitamina C (ficha consolidada)", "Drive · Padayatty 2004 Ann Intern Med", "Drive · Suplementação de vitaminas IM versus oral", "Drive · Ferro oral versus IM em atletas (2006)"],
-     "material": ["Slide único com a tabela oral × EV"],
+     "conteudo": [
+      "Curva oral × EV",
+      "Onde a via muda o desfecho e onde não muda",
+      "Como responder ao colega cético"
+     ],
+     "ancoras": [
+      "Injetáveis · Vitamina C (ficha consolidada)",
+      "Drive · Padayatty 2004 Ann Intern Med",
+      "Drive · Suplementação de vitaminas IM versus oral",
+      "Drive · Ferro oral versus IM em atletas (2006)"
+     ],
+     "material": [
+      "Slide único com a tabela oral × EV"
+     ],
      "avaliacao": "O aluno defende a via em 2 minutos, com número.",
      "duracao": "60 min",
      "status": "roteirizado",
@@ -107,13 +207,103 @@
     {
      "titulo": "As classes na prática",
      "objetivo": "Navegar as 19 classes e saber onde há evidência e onde não há.",
-     "conteudo": ["Mapa das classes", "Onde a literatura existe", "Onde é deserto — e como dizer isso ao paciente"],
-     "ancoras": ["Injetáveis · as 19 classes", "INJETAVEIS-FONTES-DRIVE.md", "INJETAVEIS-BUSCA-PUBMED.md"],
-     "material": ["Mapa das 19 classes com semáforo de evidência"],
+     "conteudo": [
+      "Mapa das classes",
+      "Onde a literatura existe",
+      "Onde é deserto — e como dizer isso ao paciente"
+     ],
+     "ancoras": [
+      "Injetáveis · as 19 classes",
+      "INJETAVEIS-FONTES-DRIVE.md",
+      "INJETAVEIS-BUSCA-PUBMED.md"
+     ],
+     "material": [
+      "Mapa das 19 classes com semáforo de evidência"
+     ],
      "avaliacao": "O aluno aponta, para 5 ativos, se há ou não literatura parenteral.",
      "duracao": "90 min",
      "status": "rascunho",
      "notas": "Depende do avanço das fichas. Hoje 31 de 260 consolidadas."
+    }
+   ]
+  },
+  {
+   "id": "esteril",
+   "nome": "Conformidade do produto",
+   "promessa": "O aluno sabe de onde vem o que ele injeta — e consegue auditar o próprio fornecedor.",
+   "convidada": "Farmacêutica convidada. É o eixo que um consultor de licenciamento não cobre: a RDC 67 é norma de FARMÁCIA.",
+   "aulas": [
+    {
+     "titulo": "O que a farmácia pode e não pode te entregar",
+     "objetivo": "Saber, antes de comprar, se aquela preparação pode legalmente chegar até você — e por qual caminho.",
+     "conteudo": [
+      "RDC 67/2007 e o Anexo IV: Boas Práticas de Manipulação de Produtos Estéreis (BPMPE)",
+      "Manipulação sob demanda × produção para estoque: por que a segunda é vedada",
+      "NT 172/2025 (18/07/2025): dispensação direta ao paciente não tem vedação expressa, MAS a Anvisa recomenda restrição justamente para EV, IM e SC",
+      "O caminho institucional do item 5.10: contrato, requisição por profissional habilitado, rótulo com a instituição, arquivo por 1 ano",
+      "Por que lote de 1–2 unidades pode não atingir o mínimo validado de esterilidade",
+      "O que mudou de 2024 para cá — e por que orientação de curso antigo hoje expõe quem seguir"
+     ],
+     "ancoras": [
+      "Injetáveis · campo Regulatório das 260 fichas",
+      "Artigos · NT 172/2025 ANVISA",
+      "Drive · ~18 transcrições regulatórias fev–jul 2026",
+      "Drive · CDH Senado 30/06/2026"
+     ],
+     "material": [
+      "Fluxograma: esta preparação pode chegar até mim? por qual via?"
+     ],
+     "avaliacao": "O aluno recebe 4 cenários de aquisição e classifica cada um em conforme, zona cinzenta ou vedado, citando o dispositivo.",
+     "duracao": "75 min",
+     "status": "rascunho",
+     "notas": "Aula-chave do diferencial. O concorrente ensinou em ago/2024 que clínica pode pedir preparação sem nome de paciente — a NT 172/2025 apertou exatamente isso 11 meses depois."
+    },
+    {
+     "titulo": "Auditando o seu fornecedor",
+     "objetivo": "Entrar numa farmácia de manipulação e saber o que perguntar, o que pedir por escrito e o que é sinal de alarme.",
+     "conteudo": [
+      "Área limpa e classificação ISO: o que precisa existir para estéril",
+      "Validação de processo, media fill, teste de esterilidade",
+      "Endotoxina bacteriana: por que produto estéril pode ainda ser pirogênico",
+      "Laudo de matéria-prima: pureza, identidade, procedência do IFA",
+      "Beyond-use date × prazo de validade: não são a mesma coisa",
+      "Documentos que você tem direito de exigir — e guardar"
+     ],
+     "ancoras": [
+      "Injetáveis · fichas com alerta de veículo",
+      "Artigos · E-Ferol (a toxicidade era do polissorbato)"
+     ],
+     "material": [
+      "Checklist de auditoria de fornecedor, 1 página",
+      "Modelo de solicitação de laudo por lote"
+     ],
+     "avaliacao": "O aluno audita a própria farmácia com o checklist e traz o resultado.",
+     "duracao": "75 min",
+     "status": "rascunho",
+     "notas": "Nenhum médico sabe fazer isto. É onde a exposição está hoje e é entrega prática imediata."
+    },
+    {
+     "titulo": "O veículo, o excipiente e o que eles fazem",
+     "objetivo": "Parar de olhar só para o princípio ativo.",
+     "conteudo": [
+      "E-Ferol 1984: 39 óbitos de prematuros — a toxicidade era do polissorbato 80/20, não da vitamina E",
+      "Surfactante em formulação micelar: hipersensibilidade e liberação de histamina",
+      "pH, osmolaridade e tonicidade: flebite química e precipitação",
+      "Óleo × água, e por que oleosa é IM exclusiva",
+      "Perguntar 'qual é o excipiente?' antes de infundir qualquer lipossolúvel"
+     ],
+     "ancoras": [
+      "Injetáveis · Nanomicelas de Tocoferóis (desaconselhado)",
+      "Injetáveis · as 7 nanomicelas da classe Antioxidantes",
+      "Artigos · Alade 1986, polissorbato e toxicidade do E-Ferol"
+     ],
+     "material": [
+      "Tabela: ativo · veículo · risco do veículo"
+     ],
+     "avaliacao": "Dado um rótulo de manipulado, o aluno identifica o excipiente de risco.",
+     "duracao": "60 min",
+     "status": "rascunho",
+     "notas": "Conecta a farmacêutica com o clínico. Vale para as 7 nanomicelas do acervo."
     }
    ]
   },
@@ -125,9 +315,18 @@
     {
      "titulo": "Testosterona: a controvérsia cardiovascular",
      "objetivo": "Apresentar os dois lados e chegar a uma conduta defensável.",
-     "conteudo": ["A série de estudos de 2013 a 2024", "Posicionamento das sociedades", "Como documentar a decisão no prontuário"],
-     "ancoras": ["Drive · pasta Endocrinologia e Hormônios (~45 artigos)", "Drive · Posicionamento da Sociedade de Andrologia 2024"],
-     "material": ["Linha do tempo da controvérsia"],
+     "conteudo": [
+      "A série de estudos de 2013 a 2024",
+      "Posicionamento das sociedades",
+      "Como documentar a decisão no prontuário"
+     ],
+     "ancoras": [
+      "Drive · pasta Endocrinologia e Hormônios (~45 artigos)",
+      "Drive · Posicionamento da Sociedade de Andrologia 2024"
+     ],
+     "material": [
+      "Linha do tempo da controvérsia"
+     ],
      "avaliacao": "O aluno escreve o parágrafo de consentimento.",
      "duracao": "90 min",
      "status": "rascunho",
@@ -136,9 +335,19 @@
     {
      "titulo": "Pellets e implantes",
      "objetivo": "Entender liberação, área de superfície e o que dá errado.",
-     "conteudo": ["Farmacocinética dos pellets", "Área de superfície × dose", "Extrusão, infecção, complicações"],
-     "ancoras": ["Drive · PK/PD de pellets (1990)", "Drive · Taxa de liberação e duração (2004)", "Drive · Baixas taxas de complicação (2021)"],
-     "material": ["Ficha técnica do procedimento"],
+     "conteudo": [
+      "Farmacocinética dos pellets",
+      "Área de superfície × dose",
+      "Extrusão, infecção, complicações"
+     ],
+     "ancoras": [
+      "Drive · PK/PD de pellets (1990)",
+      "Drive · Taxa de liberação e duração (2004)",
+      "Drive · Baixas taxas de complicação (2021)"
+     ],
+     "material": [
+      "Ficha técnica do procedimento"
+     ],
      "avaliacao": "O aluno calcula a dose por área de superfície.",
      "duracao": "75 min",
      "status": "rascunho",
@@ -154,9 +363,20 @@
     {
      "titulo": "GLP-1 e GIP na prática",
      "objetivo": "Indicar, escalonar e saber quando suspender.",
-     "conteudo": ["Semaglutida e tirzepatida", "Desfecho cardiovascular", "Segurança pancreática e biliar", "O que fazer com a massa magra"],
-     "ancoras": ["Injetáveis · classe Incretinas", "Drive · Nota Técnica ANVISA Tirzepatida e Semaglutida", "Drive · Semaglutida e desfechos CV na obesidade (2023)"],
-     "material": ["Fluxo de escalonamento"],
+     "conteudo": [
+      "Semaglutida e tirzepatida",
+      "Desfecho cardiovascular",
+      "Segurança pancreática e biliar",
+      "O que fazer com a massa magra"
+     ],
+     "ancoras": [
+      "Injetáveis · classe Incretinas",
+      "Drive · Nota Técnica ANVISA Tirzepatida e Semaglutida",
+      "Drive · Semaglutida e desfechos CV na obesidade (2023)"
+     ],
+     "material": [
+      "Fluxo de escalonamento"
+     ],
      "avaliacao": "O aluno define alvo e critério de parada para um caso.",
      "duracao": "75 min",
      "status": "rascunho",
@@ -166,15 +386,26 @@
   },
   {
    "id": "regulatorio",
-   "nome": "Regulatório & segurança",
-   "promessa": "O aluno pratica sem se expor — e sabe exatamente onde está a linha.",
+   "nome": "Conformidade do estabelecimento",
+   "promessa": "O aluno mantém a clínica em conformidade e sabe receber uma fiscalização.",
    "aulas": [
     {
      "titulo": "RDC 67 e a Nota Técnica 172/2025",
      "objetivo": "Saber o que pode, o que não pode e como documentar.",
-     "conteudo": ["Boas Práticas de Manipulação de Estéreis (Anexo IV)", "Dispensação direta × via institucional", "O risco do 'estoque prévio'", "Registro que protege"],
-     "ancoras": ["Injetáveis · campo Regulatório das 260 fichas", "Drive · NT 172/2025 SEI/GIMED/GGFIS/DIRE4/ANVISA", "Drive · CURSO Vigilância Sanitária Injetáveis"],
-     "material": ["Checklist de conformidade da clínica"],
+     "conteudo": [
+      "Boas Práticas de Manipulação de Estéreis (Anexo IV)",
+      "Dispensação direta × via institucional",
+      "O risco do 'estoque prévio'",
+      "Registro que protege"
+     ],
+     "ancoras": [
+      "Injetáveis · campo Regulatório das 260 fichas",
+      "Drive · NT 172/2025 SEI/GIMED/GGFIS/DIRE4/ANVISA",
+      "Drive · CURSO Vigilância Sanitária Injetáveis"
+     ],
+     "material": [
+      "Checklist de conformidade da clínica"
+     ],
      "avaliacao": "O aluno audita a própria rotina com o checklist.",
      "duracao": "90 min",
      "status": "roteirizado",
@@ -183,9 +414,15 @@
     {
      "titulo": "Consentimento e limites do CFM",
      "objetivo": "Escrever um termo que informa de verdade.",
-     "conteudo": ["Off-label: como se comunica", "Promessa terapêutica: o que é vedado", "Termo de consentimento na prática"],
+     "conteudo": [
+      "Off-label: como se comunica",
+      "Promessa terapêutica: o que é vedado",
+      "Termo de consentimento na prática"
+     ],
      "ancoras": [],
-     "material": ["Modelo de termo"],
+     "material": [
+      "Modelo de termo"
+     ],
      "avaliacao": "O aluno redige o termo de um ativo off-label.",
      "duracao": "60 min",
      "status": "rascunho",
@@ -201,9 +438,17 @@
     {
      "titulo": "Construindo o protocolo do aluno",
      "objetivo": "Sair da aula com um protocolo escrito e defensável.",
-     "conteudo": ["Da queixa ao plano", "Seguimento: o que medir e quando", "Quando parar — o critério que quase ninguém escreve"],
-     "ancoras": ["Consciência · casos reais"],
-     "material": ["Template de protocolo"],
+     "conteudo": [
+      "Da queixa ao plano",
+      "Seguimento: o que medir e quando",
+      "Quando parar — o critério que quase ninguém escreve"
+     ],
+     "ancoras": [
+      "Consciência · casos reais"
+     ],
+     "material": [
+      "Template de protocolo"
+     ],
      "avaliacao": "Entrega do protocolo, revisado em grupo.",
      "duracao": "120 min",
      "status": "rascunho",
@@ -219,9 +464,17 @@
     {
      "titulo": "Precificação e recorrência",
      "objetivo": "Definir preço por valor entregue, não por hora.",
-     "conteudo": ["Ticket médio e recorrência", "Volume × margem", "O erro de competir por preço"],
-     "ancoras": ["Drive · transcrições de mentoria empresarial (fev–jul 2026)"],
-     "material": ["Planilha de precificação"],
+     "conteudo": [
+      "Ticket médio e recorrência",
+      "Volume × margem",
+      "O erro de competir por preço"
+     ],
+     "ancoras": [
+      "Drive · transcrições de mentoria empresarial (fev–jul 2026)"
+     ],
+     "material": [
+      "Planilha de precificação"
+     ],
      "avaliacao": "O aluno remonta a própria tabela.",
      "duracao": "90 min",
      "status": "rascunho",

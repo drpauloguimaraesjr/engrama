@@ -20,6 +20,7 @@ VISU = {
  'injetaveis': ('&#128137;', '#8a4b8f'), 'hormonal': ('&#9794;', '#c2453a'),
  'metabolico': ('&#128293;', '#b5623a'), 'regulatorio': ('&#9878;', '#a06a2c'),
  'clinica': ('&#129658;', '#3f7d5f'), 'negocio': ('&#128188;', '#6a6a62'),
+ 'oquecaiu': ('&#128201;', '#c2453a'), 'esteril': ('&#129514;', '#2f6f8f'),
 }
 
 EXTRA_CSS = """
@@ -43,6 +44,10 @@ ul.anc li{font-family:var(--mono);font-size:10.5px;color:var(--soft)}
   font-size:14px;color:#2c4a3a;margin-bottom:18px}
 .promessa b{display:block;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;
   letter-spacing:.1em;color:#5a8f6b;margin-bottom:3px;font-weight:700}
+.conv{background:#eef2f6;border:1px solid #d6e0e8;border-left:4px solid #2f6f8f;border-radius:9px;
+  padding:11px 15px;font-size:12.5px;color:#2b4a5e;margin-bottom:18px;line-height:1.55}
+.conv b{display:block;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.1em;color:#2f6f8f;margin-bottom:3px;font-weight:700}
 .marca{background:#fdf8ef;border:1px solid #f0e4cd;border-radius:9px;padding:11px 15px;font-size:12.5px;
   color:#7a5c22;margin-bottom:18px}
 @media(max-width:640px){.aulas{grid-template-columns:1fr}}
@@ -99,7 +104,7 @@ def pagina_modulo(m, vizinhos):
 <div class="wrap" style="--c:%(cor)s">
   <div class="trilha"><a href="index.html">Engrama</a> &middot; <a href="Mentoria.html">Mentoria</a> &middot; %(nome)s</div>
   <div class="tit"><span class="ic">%(ico)s</span><h1>%(nome)s</h1></div>
-  <div class="promessa"><b>A promessa deste módulo</b>%(prom)s</div>
+  <div class="promessa"><b>A promessa deste módulo</b>%(prom)s</div>%(conv)s
   <p class="sub">%(n)d aulas.</p>
   <div class="barra">%(bar)s</div><div class="legenda">%(leg)s</div>
   <div class="aulas">%(cards)s</div>
@@ -110,6 +115,7 @@ def pagina_modulo(m, vizinhos):
 %(scripts)s
 </body></html>""" % dict(css=CSS, extra=EXTRA_CSS, nav=nav('mentoria'), nome=e(m['nome']),
                          ico=ico, cor=cor, prom=e(m['promessa']), n=len(aulas),
+                         conv=('<div class="conv"><b>Aula com convidada</b>%s</div>' % e(m['convidada'])) if m.get('convidada') else '',
                          bar=bar, leg=leg, cards=cards, irmas=irmas, mid=m['id'], scripts=SCRIPTS))
 
 
