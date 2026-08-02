@@ -252,6 +252,11 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 .ctx{display:block;margin-top:11px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;
   line-height:1.55;color:#6a6a62}
 .ctx b{color:var(--ink)}
+.catlink{display:block;margin-top:14px;padding:13px 17px;background:var(--card);
+  border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:11px;text-decoration:none;
+  color:var(--soft);font-size:13px;line-height:1.5;transition:.15s}
+.catlink:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.catlink b{color:var(--ink)}
 .selos{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;min-height:17px}
 .sel{font-family:var(--mono);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
   color:#fff;background:var(--n);border-radius:4px;padding:1px 6px}
@@ -288,6 +293,9 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
   O que n&atilde;o se admite &eacute; <b>n&atilde;o saber</b> de que cor o selo &eacute;.</span></div>
 
   <div class="pastas">%(pastas)s</div>
+
+  <a class="catlink" href="Artigos.html">&#128218; <b>Cat&aacute;logo de artigos</b> &mdash; um registro por artigo, com desenho, n, PICO,
+  resultado e limita&ccedil;&atilde;o. &Eacute; a camada de evid&ecirc;ncia por tr&aacute;s das fichas. &rarr;</a>
 
   <div class="foot">ENGRAMA &middot; raiz de Injet&aacute;veis &middot; Dr. Paulo Guimar&atilde;es<br>
   Fontes dos cat&aacute;logos: Essentia Injet&aacute;veis e Tabela Ortomolecular.</div>
