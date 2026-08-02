@@ -23,6 +23,30 @@
      "notas": "Aula de abertura. Define o contrato ético do curso inteiro."
     },
     {
+     "titulo": "A régua da evidência — e por que a base da pirâmide é enorme",
+     "objetivo": "Classificar qualquer ativo pelo que existe PARA A VIA que ele vai usar, e comunicar isso ao paciente sem se desculpar nem exagerar.",
+     "conteudo": [
+      "As 8 faixas da régua: fase III + · fase III − · ECR pequeno · diretriz · uso consagrado · pré-clínico · sem dado · desaconselhado",
+      "Por que fase III NEGATIVO é selo próprio: TACT2 (JAMA 2024) e ATESS (Intensive Care Med 2020) rendem mais aula que qualquer positivo pequeno",
+      "O dado que desarma a culpa: Fanaroff, JAMA 2019 — 8,5% das recomendações ACC/AHA e 14,2% das ESC têm nível A. E a proporção CAIU em dez anos",
+      "Quando o ECR é ineticável: a EFNS diz isso explicitamente sobre Wernicke — a diretriz é Nível C e nunca vai deixar de ser",
+      "A frase do ATESS: corrigir o nível sérico não é mudar o desfecho",
+      "Como escrever isso no consentimento sem assustar e sem enganar"
+     ],
+     "ancoras": [
+      "Injetáveis · a régua aparece em todas as 19 classes",
+      "Injetáveis · 6 ativos fase III + e 4 fase III − já classificados",
+      "Fanaroff AC et al. JAMA. 2019;321(11):1069-80. PMID 30874755",
+      "Hwang SY et al. ATESS. Intensive Care Med. 2020;46:2015-25",
+      "Lamas GA et al. TACT2. JAMA. 2024. PMID 39141382"
+     ],
+     "material": ["Cartão da régua, 1 página, para o consultório", "Parágrafo-modelo de consentimento por faixa"],
+     "avaliacao": "O aluno recebe 10 ativos do acervo sem selo e atribui a faixa, justificando com o desenho do estudo — não com a conclusão do abstract.",
+     "duracao": "75 min",
+     "status": "roteirizado",
+     "notas": "Aula que sustenta o curso inteiro: sem ela, o aluno lê 'pré-clínico' como reprovação em vez de como informação. O material já existe pronto na raiz de Injetáveis."
+    },
+    {
      "titulo": "Bioenergética aplicada",
      "objetivo": "Ler um paciente pelos três sistemas energéticos antes de pensar em qualquer ativo.",
      "conteudo": ["ATP-CP, glicolítico, oxidativo", "Substrato por intensidade e duração", "Onde a intervenção realmente atua"],

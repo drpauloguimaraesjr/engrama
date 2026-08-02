@@ -249,6 +249,9 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 .regua b{color:var(--ink)}
 .leg2{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
 .leg2 .sel{cursor:default}
+.ctx{display:block;margin-top:11px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;
+  line-height:1.55;color:#6a6a62}
+.ctx b{color:var(--ink)}
 .selos{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;min-height:17px}
 .sel{font-family:var(--mono);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
   color:#fff;background:var(--n);border-radius:4px;padding:1px 6px}
@@ -276,7 +279,13 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
   O selo de cada ficha responde a uma pergunta s&oacute;: <i>o que existe para a VIA PARENTERAL, em humanos?</i>
   Um ensaio de fase III com desfecho <b>negativo</b> continua sendo fase III &mdash; e costuma render aula melhor
   que um positivo pequeno. Por isso positivo e negativo s&atilde;o selos separados.
-  <span class="leg2">%(legenda)s</span></div>
+  <span class="leg2">%(legenda)s</span>
+  <span class="ctx">E antes de olhar para a base desta pir&acirc;mide com desconforto: ela &eacute; assim
+  <b>em toda a medicina</b>. Fanaroff <i>et al.</i>, JAMA 2019;321(11):1069-80 &mdash; das 2.930 recomenda&ccedil;&otilde;es
+  das diretrizes ACC/AHA, apenas <b>8,5%%</b> t&ecirc;m n&iacute;vel de evid&ecirc;ncia A; nas 3.399 da ESC, <b>14,2%%</b>.
+  Em dez anos essa propor&ccedil;&atilde;o <b>caiu</b> (ACC/AHA 11,7%% &rarr; 9,0%%; ESC 17,6%% &rarr; 15,1%%): o n&uacute;mero de
+  recomenda&ccedil;&otilde;es cresce mais r&aacute;pido que o de ensaios. O selo cinza n&atilde;o &eacute; vergonha &mdash; &eacute; a regra.
+  O que n&atilde;o se admite &eacute; <b>n&atilde;o saber</b> de que cor o selo &eacute;.</span></div>
 
   <div class="pastas">%(pastas)s</div>
 
