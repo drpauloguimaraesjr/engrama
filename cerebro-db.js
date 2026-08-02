@@ -195,7 +195,10 @@
       var auth = Auth.getAuth(app);
       var dbf = FS.getFirestore(app);
       window.__cerebroAuth = auth;
-      window.__cerebroFS = { db: dbf, doc: FS.doc, setDoc: FS.setDoc, deleteDoc: FS.deleteDoc, collection: FS.collection, getDocs: FS.getDocs };
+      window.__cerebroFS = { db: dbf, doc: FS.doc, setDoc: FS.setDoc, deleteDoc: FS.deleteDoc,
+        collection: FS.collection, getDocs: FS.getDocs,
+        // usados pelo Editor.html (usuarios/{uid}/textos)
+        getDoc: FS.getDoc, serverTimestamp: FS.serverTimestamp };
       Auth.onAuthStateChanged(auth, function (u) {
         window.__cerebroUser = u || null;
         if (u) { puxaDaNuvem(); sincroniza(); }

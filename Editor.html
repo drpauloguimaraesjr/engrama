@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Editor · ENGRAMA</title>
+<style>
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+:root{--bg:#f6f6f4;--ink:#1c1c1a;--soft:#57564e;--gold:#c0872e;--line:#e7e6e2;--card:#fff;--red:#c2453a;
+--verde:#3f7d5f;--sans:'Satoshi',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+/* display:grid/flex vence o atributo hidden — sem isto, editor e login aparecem juntos */
+[hidden]{display:none !important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;
+  display:flex;flex-direction:column}
+.topnav{display:flex;flex-wrap:wrap;gap:15px;align-items:center;padding:11px 20px;
+  border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;flex:0 0 auto}
+.topnav a{color:var(--soft);text-decoration:none}.topnav a:hover{color:var(--ink)}
+.topnav a.on{color:var(--ink);font-weight:700}
+.topnav .sp{margin-left:auto}
+#estado{font-family:var(--mono);font-size:10.5px;color:#a7a69f}
+#estado.ok{color:var(--verde)}#estado.erro{color:var(--red)}#estado.salvando{color:var(--gold)}
+
+main{flex:1;display:grid;grid-template-columns:250px 1fr;min-height:0}
+aside{border-right:1px solid var(--line);background:#fbfbf9;display:flex;flex-direction:column;min-height:0}
+.abar{padding:11px 13px;border-bottom:1px solid var(--line);display:flex;gap:6px;align-items:center}
+.abar b{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#a7a69f}
+button{font-family:var(--sans);cursor:pointer;border-radius:8px;border:1px solid var(--line);
+  background:var(--card);color:var(--soft);font-size:12px;padding:5px 10px}
+button:hover{border-color:var(--gold);color:var(--ink)}
+button.pri{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+button.pri:hover{background:#000;color:#fff}
+#lista{flex:1;overflow-y:auto;padding:7px}
+.doc{display:block;width:100%;text-align:left;border:1px solid transparent;background:transparent;
+  border-radius:9px;padding:9px 10px;margin-bottom:2px;cursor:pointer}
+.doc:hover{background:#f2f1ed}
+.doc.on{background:var(--card);border-color:var(--line);box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.doc .t{display:block;font-size:13px;font-weight:700;line-height:1.3;color:var(--ink);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.doc .m{display:block;font-family:var(--mono);font-size:9.5px;color:#a7a69f;margin-top:2px}
+.vazio{padding:24px 14px;text-align:center;font-size:12.5px;color:#a7a69f;line-height:1.6}
+
+section.ed{display:flex;flex-direction:column;min-height:0}
+.ebar{padding:9px 16px;border-bottom:1px solid var(--line);display:flex;gap:9px;align-items:center;
+  background:var(--card);flex-wrap:wrap}
+#titulo{flex:1;min-width:180px;font-family:var(--sans);font-size:16px;font-weight:800;border:0;
+  background:transparent;color:var(--ink);outline:none;padding:3px 0}
+#titulo::placeholder{color:#c9c8c1}
+.cnt{font-family:var(--mono);font-size:10px;color:#a7a69f;white-space:nowrap}
+#corpo{flex:1;width:100%;border:0;outline:none;resize:none;padding:26px clamp(16px,6vw,90px) 90px;
+  font-family:var(--sans);font-size:16.5px;line-height:1.75;color:#26261f;background:var(--bg)}
+#corpo::placeholder{color:#c9c8c1}
+.login{margin:auto;text-align:center;max-width:30em;padding:40px 24px}
+.login h1{font-size:30px;font-weight:900;margin:0 0 8px;letter-spacing:-.02em}
+.login p{color:var(--soft);font-size:14.5px;margin:0 0 20px}
+.aviso{background:#fdf8ef;border:1px solid #f0e4cd;border-radius:9px;padding:11px 15px;
+  font-size:12.5px;color:#7a5c22;margin:16px 0;text-align:left;line-height:1.6}
+@media(max-width:760px){main{grid-template-columns:1fr}aside{display:none}aside.abre{display:flex}}
+</style></head><body>
+
+<nav class="topnav">
+  <a href="index.html">&#129504; ENGRAMA</a>
+  <a href="Mentoria.html">Mentoria</a>
+  <a href="Carreira.html">Carreira</a>
+  <a href="Editor.html" class="on">&#9998; Editor</a>
+  <span class="sp"></span>
+  <span id="estado">iniciando…</span>
+</nav>
+
+<main id="app" hidden>
+  <aside id="aside">
+    <div class="abar">
+      <b>Textos</b>
+      <span style="margin-left:auto"></span>
+      <button class="pri" id="novo">+ novo</button>
+    </div>
+    <div id="lista"></div>
+  </aside>
+
+  <section class="ed">
+    <div class="ebar">
+      <input id="titulo" placeholder="Sem título" autocomplete="off">
+      <span class="cnt" id="cnt">—</span>
+      <button id="baixar" title="Baixar como .md">&#8681; .md</button>
+      <button id="apagar" title="Apagar este texto">&#128465;</button>
+    </div>
+    <textarea id="corpo" placeholder="Escreva aqui.
+
+Salva sozinho no Firestore, em usuarios/{seu uid}/textos — só você lê." spellcheck="true"></textarea>
+  </section>
+</main>
+
+<div class="login" id="login" hidden>
+  <h1>Editor</h1>
+  <p>Os textos ficam no Firestore, na sua gaveta privada. Para abrir, entre com o Google.</p>
+  <button class="pri" id="entrar" style="font-size:15px;padding:11px 22px">Entrar com Google</button>
+  <div class="aviso" id="aviso1"><b>Primeira vez?</b> O banco está vazio — ninguém nunca entrou.
+  Este login cria a sua conta e passa a sincronizar também o Cérebro (revisões e respostas),
+  que hoje está preso na fila local do navegador.</div>
+</div>
+
+<script src="/theme.js" defer></script>
+<script src="/guestui.js" defer></script>
+<script src="/cerebro-db.js" defer></script>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var estado=$('estado'), app=$('app'), login=$('login');
+  var lista=$('lista'), titulo=$('titulo'), corpo=$('corpo'), cnt=$('cnt');
+  var docs=[], atual=null, timer=null, sujo=false;
+
+  function msg(t,c){ estado.textContent=t; estado.className=c||''; }
+  function FS(){ return window.__cerebroFS; }
+  function uid(){ return window.__cerebroUser && window.__cerebroUser.uid; }
+  function col(){ var f=FS(); return f.collection(f.db,'usuarios',uid(),'textos'); }
+  function ref(id){ var f=FS(); return f.doc(f.db,'usuarios',uid(),'textos',id); }
+
+  function conta(s){
+    var t=(s||'').trim();
+    var p = t ? t.split(/\s+/).length : 0;
+    return p.toLocaleString('pt-BR')+' palavras · '+(s||'').length.toLocaleString('pt-BR')+' caracteres';
+  }
+  function quando(ts){
+    try{ var d = ts && ts.toDate ? ts.toDate() : (ts?new Date(ts):null);
+      return d ? d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '
+        +d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}) : '—'; }catch(e){ return '—'; }
+  }
+
+  function pinta(){
+    if(!docs.length){
+      lista.innerHTML='<div class="vazio">Nenhum texto ainda.<br>Clique em <b>+ novo</b>.</div>';
+      return;
+    }
+    lista.innerHTML='';
+    docs.forEach(function(d){
+      var b=document.createElement('button');
+      b.className='doc'+(atual&&atual.id===d.id?' on':'');
+      b.innerHTML='<span class="t"></span><span class="m"></span>';
+      b.querySelector('.t').textContent=d.titulo||'Sem título';
+      b.querySelector('.m').textContent=quando(d.mexido)+' · '+(d.palavras||0)+' pal.';
+      b.onclick=function(){ abre(d.id); };
+      lista.appendChild(b);
+    });
+  }
+
+  async function carrega(){
+    var f=FS();
+    var snap=await f.getDocs(col());
+    docs=[];
+    snap.forEach(function(s){ var v=s.data()||{}; docs.push({
+      id:s.id, titulo:v.titulo||'', palavras:v.palavras||0, mexido:v.atualizado||v.criado||null }); });
+    docs.sort(function(a,b){
+      var A=a.mexido&&a.mexido.toMillis?a.mexido.toMillis():0;
+      var B=b.mexido&&b.mexido.toMillis?b.mexido.toMillis():0; return B-A; });
+    pinta();
+  }
+
+  async function abre(id){
+    if(sujo) await salva(true);
+    var f=FS();
+    var s=await f.getDoc(ref(id));
+    if(!s.exists()){ await carrega(); return; }
+    var v=s.data()||{};
+    atual={id:id};
+    titulo.value=v.titulo||'';
+    corpo.value=v.corpo||'';
+    cnt.textContent=conta(corpo.value);
+    sujo=false; msg('aberto','ok'); pinta();
+    corpo.focus();
+  }
+
+  async function novo(){
+    if(sujo) await salva(true);
+    var f=FS();
+    var id='t'+Date.now().toString(36);
+    await f.setDoc(ref(id),{titulo:'',corpo:'',palavras:0,
+      criado:f.serverTimestamp(),atualizado:f.serverTimestamp()});
+    atual={id:id}; titulo.value=''; corpo.value=''; cnt.textContent=conta('');
+    sujo=false; await carrega(); titulo.focus();
+  }
+
+  async function salva(silencioso){
+    if(!atual||!uid()) return;
+    var f=FS();
+    var txt=corpo.value;
+    var pal=txt.trim()?txt.trim().split(/\s+/).length:0;
+    try{
+      msg('salvando…','salvando');
+      await f.setDoc(ref(atual.id),{titulo:titulo.value,corpo:txt,palavras:pal,
+        atualizado:f.serverTimestamp()},{merge:true});
+      sujo=false;
+      if(!silencioso) msg('salvo '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}),'ok');
+      await carrega();
+    }catch(e){ msg('erro ao salvar — texto preservado aqui','erro'); }
+  }
+
+  function agenda(){
+    sujo=true; msg('editando…');
+    cnt.textContent=conta(corpo.value);
+    clearTimeout(timer); timer=setTimeout(function(){ salva(); },1200);
+  }
+
+  corpo.addEventListener('input',agenda);
+  titulo.addEventListener('input',agenda);
+  document.addEventListener('keydown',function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key==='s'){ e.preventDefault(); salva(); }
+  });
+  window.addEventListener('beforeunload',function(e){ if(sujo){ e.preventDefault(); e.returnValue=''; } });
+
+  $('novo').onclick=novo;
+  $('baixar').onclick=function(){
+    if(!atual) return;
+    var nome=(titulo.value||'sem-titulo').replace(/[^\wÀ-ɏ -]/g,'').trim()||'sem-titulo';
+    var b=new Blob(['# '+(titulo.value||'Sem título')+'\n\n'+corpo.value],{type:'text/markdown'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=nome+'.md'; a.click();
+  };
+  $('apagar').onclick=async function(){
+    if(!atual) return;
+    if(!confirm('Apagar "'+(titulo.value||'Sem título')+'"? Não tem como desfazer.')) return;
+    var f=FS(); await f.deleteDoc(ref(atual.id));
+    atual=null; titulo.value=''; corpo.value=''; cnt.textContent='—'; sujo=false;
+    await carrega(); msg('apagado','ok');
+  };
+  $('entrar').onclick=function(){
+    if(window.cerebroDB&&window.cerebroDB.entrar) window.cerebroDB.entrar();
+    else msg('camada do Cérebro não carregou','erro');
+  };
+
+  async function pronto(){
+    if(uid()&&FS()&&FS().getDoc){
+      login.hidden=true; app.hidden=false;
+      msg('conectado · '+(window.__cerebroUser.email||''),'ok');
+      await carrega();
+      if(docs.length) abre(docs[0].id);
+    }else{
+      app.hidden=true; login.hidden=false;
+      msg('fora','');
+    }
+  }
+  window.addEventListener('cerebro:auth',pronto);
+  setTimeout(function(){
+    if(!FS()){ msg('Firebase não carregou — sem rede?','erro'); login.hidden=false; }
+    else pronto();
+  },1500);
+})();
+</script>
+</body></html>

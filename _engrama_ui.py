@@ -79,6 +79,7 @@ ABAS = [
     ('esporte',    'Esporte.html',     'Medicina do Esporte'),
     ('injetaveis', 'Injetaveis.html',  '&#128137; Injet&aacute;veis'),
     ('mentoria',   'Mentoria.html',    '&#127891; Mentoria'),
+    ('editor',     'Editor.html',      '&#9998; Editor'),
     ('consciencia','Consciencia.html', '&#128173; Consci&ecirc;ncia'),
 ]
 
