@@ -127,7 +127,9 @@
       "Radkowski P et al. The role of vitamins in sepsis: a narrative review. Nutrients. 2025;17:3330.",
       "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men. (Drive.)"
      ],
-     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas."
+     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas.",
+     "nivel": "guia",
+     "nivel_nota": "EFNS 2010, Nível C. ECR ineticável nesta indicação."
     },
     {
      "nome": "Vit B2 – Riboflavina-5-Fosfato",
@@ -196,7 +198,9 @@
       "Radkowski P et al. The role of vitamins in sepsis: a narrative review. Nutrients. 2025;17:3330.",
       "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men. (Drive.)"
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "guia",
+     "nivel_nota": "Segue a régua da tiamina, mas a fração de B1 do complexo não alcança a dose da diretriz."
     },
     {
      "nome": "Vit B3 – Nicotinamida",
@@ -265,7 +269,9 @@
       "Radkowski P et al. The role of vitamins in sepsis: a narrative review. Nutrients. 2025;17:3330.",
       "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men. (Drive.)"
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "guia",
+     "nivel_nota": "Reposição. O risco desta apresentação é de omissão, não de dose."
     },
     {
      "nome": "Complexo B – com B12 e P5F/",
@@ -400,7 +406,9 @@
       "Radkowski P et al. The role of vitamins in sepsis: a narrative review. Nutrients. 2025;17:3330.",
       "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men. (Drive.)"
      ],
-     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas."
+     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas.",
+     "nivel": "guia",
+     "nivel_nota": "EFNS 2010 recomenda 200 mg 3×/dia EV em Nível C. Não há — e não haverá — ECR: a diretriz registra que ensaio controlado em doença com alta mortalidade e terapia estabelecida é ineticável."
     },
     {
      "nome": "Vitamina B2 – Riboflavina-5-Fosfato",
@@ -598,7 +606,9 @@
       "Radkowski P et al. The role of vitamins in sepsis: a narrative review. Nutrients. 2025;17:3330.",
       "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men. (Drive.)"
      ],
-     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas."
+     "notas": "DIAGNÓSTICO — a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL, mas o quanto ela falha DEPENDE DA CAUSA: no alcoolismo a tríade completa aparece em apenas 16% dos casos; na anorexia nervosa, em 8 de 12 (Oudman 2018). Ou seja — no etilista, esperar a tríade é perder o diagnóstico. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia (Nível B). \nPrimeiros sinais na doença inflamatória intestinal, por frequência: náusea e vômito (13/31), diplopia (10), visão borrada (10), perda auditiva (4) — sintoma ocular precoce, e ressecção intestinal esteve entre as causas em 12 dos 31. \nESCALA DO SUBDIAGNÓSTICO (autópsias): prevalência de 1,3% no geral e 9,3% em etilistas; a WE foi suspeitada em vida em cerca de 1/3 dos etilistas e em apenas 6% dos não etilistas.",
+     "nivel": "guia",
+     "nivel_nota": "EFNS 2010, Nível C, 200 mg 3×/dia EV. Smith 2021 revisou n=138 sem ECR."
     },
     {
      "nome": "Vitamina B2",
@@ -707,7 +717,9 @@
       "Efeito do ácido ascórbico IV em pacientes em hemodiálise com anemia EPO-hiporresponsiva (2006) — Drive.",
       "Revisão de altas doses de vitamina C intravenosa como agente anticâncer (2014) — Drive."
      ],
-     "notas": "Apresentações de 20% a 50% — conferir sempre a concentração antes de calcular a dose: 1 g/5 mL e 5 g/10 mL são frascos muito diferentes. Diluir; não infundir puro."
+     "notas": "Apresentações de 20% a 50% — conferir sempre a concentração antes de calcular a dose: 1 g/5 mL e 5 g/10 mL são frascos muito diferentes. Diluir; não infundir puro.",
+     "nivel": "f3-",
+     "nivel_nota": "CITRIS-ALI, VITAMINS e LOVIT — ensaios de porte em sepse, todos NEGATIVOS, o LOVIT com sinal de dano. Em oncologia só há fase I/II. A farmacocinética de Padayatty 2004 sustenta a VIA, não o desfecho."
     },
     {
      "nome": "Vit C – Ácido Ascórbico",
@@ -732,7 +744,9 @@
       "Efeito do ácido ascórbico IV em pacientes em hemodiálise com anemia EPO-hiporresponsiva (2006) — Drive.",
       "Revisão de altas doses de vitamina C intravenosa como agente anticâncer (2014) — Drive."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "250 mg IM é dose de REPOSIÇÃO, não farmacológica — não entra na faixa discutida em oncologia. Sem ensaio de desfecho para esta apresentação."
     },
     {
      "nome": "Ascorbato de sódio",
@@ -755,7 +769,9 @@
       "Efeito do ácido ascórbico IV em pacientes em hemodiálise com anemia EPO-hiporresponsiva (2006) — Drive.",
       "Revisão de altas doses de vitamina C intravenosa como agente anticâncer (2014) — Drive."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3-",
+     "nivel_nota": "CITRIS-ALI, VITAMINS e LOVIT negativos em sepse. Oncologia em fase I/II."
     }
    ]
   },
@@ -1150,7 +1166,9 @@
      "complicacoes": "Toxicidade progressiva: perda do reflexo patelar (~7–10 mEq/L), depressão respiratória (10–13 mEq/L), bloqueio e parada em níveis maiores. Antídoto: gluconato de cálcio 1 g (10 mL a 10%) EV em 3 min, com suporte ventilatório. Hipotensão: reduzir velocidade e expandir.",
      "regulatorio": "Registro ANVISA. Uso em soroterapia de bem-estar é off-label. WADA: não proibido, mas a regra dos 100 mL/12 h se aplica — 1 g em 100 mL fica exatamente no limite.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "Magpie Trial (Lancet 2002, n=10.141): sulfato de magnésio EV reduziu à metade o risco de eclâmpsia. É um dos fase III parenterais mais sólidos da medicina. Vale para a indicação obstétrica e para torsades — não para \"modulação\"."
     },
     {
      "nome": "Sulfato de Manganês",
@@ -1668,7 +1686,9 @@
      "complicacoes": "Bradicardia e assistolia com push rápido: parar e monitorar. Extravasamento causa necrose e calcinose cutânea — interromper, aspirar, elevar o membro e avaliar abordagem cirúrgica. Em digitalizado, infundir lentamente e bem diluído.",
      "regulatorio": "Registro ANVISA. WADA: não proibido. Uso em coquetéis estéticos sem indicação clínica é off-label, desnecessário e adiciona risco de parada por push rápido.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "Padrão de cuidado em hipercalemia e hipocalcemia sintomática, firmado por uso e bula — sem ECR moderno de desfecho."
     },
     {
      "nome": "Magnésio",
@@ -1683,7 +1703,9 @@
      "complicacoes": "Toxicidade progressiva: perda do reflexo patelar (~7–10 mEq/L), depressão respiratória (10–13 mEq/L), bloqueio e parada em níveis maiores. Antídoto: gluconato de cálcio 1 g (10 mL a 10%) EV em 3 min, com suporte ventilatório. Hipotensão: reduzir velocidade e expandir.",
      "regulatorio": "Registro ANVISA. Uso em soroterapia de bem-estar é off-label. WADA: não proibido, mas a regra dos 100 mL/12 h se aplica — 1 g em 100 mL fica exatamente no limite.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "Magpie Trial (Lancet 2002, n=10.141) na eclâmpsia. A força é da indicação obstétrica."
     },
     {
      "nome": "Manganês",
@@ -2922,7 +2944,9 @@
       "Foster TS. Efficacy and safety of α-lipoic acid supplementation in the treatment of symptomatic diabetic neuropathy. Diabetes Educ. 2007;33(1):111-17. doi:10.1177/0145721706297450",
       "Mijnhout GS et al. Alpha lipoic acid for symptomatic peripheral neuropathy in patients with diabetes: a meta-analysis of RCTs. Int J Endocrinol. 2012;2012:456279."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "ALADIN I, ALADIN III, SYDNEY, NATHAN II — meta-análise Ziegler 2004, n=1.258, 600 mg/dia EV × 3 semanas, desfecho positivo em TSS e NIS."
     },
     {
      "nome": "DMPS – Ácido Dimercaptopropanosulfato",
@@ -2942,7 +2966,9 @@
       "Kosnett MJ. The role of chelation in the treatment of arsenic and mercury poisoning. J Med Toxicol. 2013;9(4):347-54. PMID 24178900 — ausência de ECR em humanos.",
       "Unithiol (DMPS). In: Poisoning & Drug Overdose, 7e — posologia 3–5 mg/kg a cada 4 h EV em 20 min."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Funciona em modelo animal e não redistribui mercúrio ao SNC (vantagem sobre o BAL), mas NÃO há ECR duplo-cego em humanos, nem na intoxicação aguda nem na crônica."
     },
     {
      "nome": "DMSO – Dimetilsulfóxido /",
@@ -2963,7 +2989,9 @@
       "Retrospective analysis of intravenous DMSO toxicity in transplant patients. Biol Blood Marrow Transplant. 2013 — toxicidade proporcional à carga infundida.",
       "Causes of death during the intravenous infusion of dimethylsulphoxide and hydrogen peroxide in the course of alternative medicine therapy. 2023 (relato forense)."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "nao",
+     "nivel_nota": "A bula do RIMSO-50 diz NOT FOR INTRAMUSCULAR OR INTRAVENOUS INJECTION. Em dose alta EV: arritmia fatal, hemorragia alveolar, leucoencefalopatia."
     },
     {
      "nome": "EDTA Cálcico",
@@ -2983,7 +3011,9 @@
       "Calcium Disodium Versenate (edetate calcium disodium) — bula FDA (NDA 8-922): 50 mg/kg/dia; BAL antes do EDTA na encefalopatia; via IM se edema cerebral.",
       "CDC/AAP — manejo da intoxicação por chumbo na infância: quelação se plumbemia >70 µg/dL."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "Indicação clássica com bula e recomendação CDC/AAP, firmada por décadas de uso — não por ECR moderno de desfecho duro."
     },
     {
      "nome": "EDTA Sódico",
@@ -3003,7 +3033,9 @@
       "Lamas GA et al. Edetate disodium-based chelation for patients with a previous myocardial infarction and diabetes: TACT2 randomized clinical trial. JAMA. 2024. PMID 39141382 — n≈1.000, 88 sítios; chumbo −60%, desfecho primário NEGATIVO.",
       "Lamas GA et al. Effect of disodium EDTA chelation regimen on cardiovascular events in patients with previous myocardial infarction: TACT randomized trial. JAMA. 2013;309(12):1241-50 — n=1.708, sinal positivo NÃO replicado."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3-",
+     "nivel_nota": "TACT (JAMA 2013, n=1.708) positivo → TACT2 (JAMA 2024, n≈1.000) NÃO replicou: chumbo −60% e nenhum desfecho cardiovascular. A indicação CV não se sustenta."
     },
     {
      "nome": "L-Glutathion",
@@ -3023,7 +3055,9 @@
      "artigos": [
       "Hauser RA, Lyons KE, McClain T, Carter S, Perlmutter D. Randomized, double-blind, pilot evaluation of intravenous glutathione in Parkinson's disease. Mov Disord. 2009;24(7):979-83. PMID 19230029 — n=21, 1.400 mg EV 3×/sem × 4 sem, desfecho primário NEGATIVO."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "ecr",
+     "nivel_nota": "Único ECR publicado (Hauser 2009, Mov Disord) tem n=21 e foi NEGATIVO no desfecho primário. Piloto sem poder para excluir efeito pequeno."
     },
     {
      "nome": "MSM – Metilsulfonilmetano",
@@ -3043,7 +3077,9 @@
       "Butawan M, Benjamin RL, Bloomer RJ. Methylsulfonylmethane: applications and safety of a novel dietary supplement. Nutrients. 2017;9(3):290 — revisão; base humana oral.",
       "Kim LS et al. Efficacy of methylsulfonylmethane (MSM) in osteoarthritis pain of the knee: a pilot clinical trial. Osteoarthritis Cartilage. 2006;14(3):286-94 — oral."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Toda a base humana é ORAL. Por via injetável, as alegações vêm de documento de patente — não de literatura revisada por pares."
     },
     {
      "nome": "NAC – N-Acetil Cisteína",
@@ -3064,7 +3100,9 @@
       "Acetadote (acetylcysteine) injection — bula FDA (NDA 21-539): 17% de reação anafilactoide nas 2 h.",
       "SNAP 12-hour acetylcysteine regimen — análise secundária: menos reação anafilactoide sem perda de proteção hepática."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "Regime EV de 21 h no paracetamol é padrão de cuidado com bula. Fora dessa indicação (nefroproteção), PRESERVE n=5.177 foi negativo."
     },
     {
      "nome": "Nanomicelas de Baicalina",
@@ -3085,7 +3123,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Sem ensaio humano parenteral."
     },
     {
      "nome": "Nanomicelas de Coenzima Q10",
@@ -3104,7 +3144,9 @@
      "artigos": [
       "Vitetta L, Leong A, Zhou J, Dal Forno S, Hall S, Rutolo D. The plasma bioavailability of coenzyme Q10 absorbed from the gut and the oral mucosa. J Funct Biomater. 2018;9(4):73 — n=11, absorção variável e independente da forma; lipossoma com a PIOR resposta. (Já no Drive.)"
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "O dado do próprio acervo (Vitetta 2018) mostra a formulação LIPOSSOMAL com a PIOR biodisponibilidade das três testadas. Sem ensaio EV."
     },
     {
      "nome": "Nanomicelas de Curcuminoides",
@@ -3125,7 +3167,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Injetável em fase pré-clínica: in vitro e modelo animal. A literatura humana de micela é ORAL e mede biodisponibilidade."
     },
     {
      "nome": "Nanomicelas de Luteolina",
@@ -3146,7 +3190,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Sem ensaio humano parenteral."
     },
     {
      "nome": "Nanomicelas de Quercetina",
@@ -3167,7 +3213,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Sem ensaio humano parenteral."
     },
     {
      "nome": "Nanomicelas de Resveratrol",
@@ -3188,7 +3236,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Injetável testado in vitro contra linhagens tumorais; sem humano."
     },
     {
      "nome": "Nanomicelas de Tocoferóis",
@@ -3209,7 +3259,9 @@
       "Alade SL et al. Polysorbate 80 and E-Ferol toxicity. Pediatrics. 1986. PMID 3960626 — efeitos reproduzidos pelo veículo.",
       "E-Ferol: what happened and what now? Pediatrics. 1984;74(6):1114."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "nao",
+     "nivel_nota": "E-Ferol (1984): 39 óbitos de prematuros. A toxicidade era do polissorbato do veículo, não da vitamina. Lição para toda a classe."
     },
     {
      "nome": "Nanomicelas de Troxerrutina",
@@ -3230,7 +3282,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Sem ensaio humano parenteral."
     },
     {
      "nome": "Peróxido de Hidrogênio",
@@ -3250,7 +3304,9 @@
       "FDA — alerta ao consumidor contra uso interno de peróxido de hidrogênio de alta concentração (2006).",
       "Causes of death during the intravenous infusion of dimethylsulphoxide and hydrogen peroxide in the course of alternative medicine therapy. 2023 — óbito por embolia gasosa coronariana e cerebral."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "nao",
+     "nivel_nota": "Sem indicação aprovada em qualquer agência. Óbito forense por embolia gasosa coronariana e cerebral. Ficha existe para desaconselhar."
     },
     {
      "nome": "Ácido Alfa Lipóico",
@@ -3275,7 +3331,9 @@
       "Foster TS. Efficacy and safety of α-lipoic acid supplementation in the treatment of symptomatic diabetic neuropathy. Diabetes Educ. 2007;33(1):111-17. doi:10.1177/0145721706297450",
       "Mijnhout GS et al. Alpha lipoic acid for symptomatic peripheral neuropathy in patients with diabetes: a meta-analysis of RCTs. Int J Endocrinol. 2012;2012:456279."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "ALADIN I, ALADIN III, SYDNEY, NATHAN II — meta-análise Ziegler 2004, n=1.258, EV, positivo."
     },
     {
      "nome": "Catalase",
@@ -3292,7 +3350,9 @@
      "artigos": [
       "Sem literatura clínica humana por via parenteral recuperada na busca de 02/08/2026. Lacuna registrada deliberadamente."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "zero",
+     "nivel_nota": "Sem literatura clínica humana parenteral. Proteína de 240 kDa: meia-vida curta, imunogênica, não penetra a célula."
     },
     {
      "nome": "Curcumina",
@@ -3311,7 +3371,9 @@
       "Development and in vitro cytotoxicity evaluation of individual and combined injectable solutions of curcumin and resveratrol against lung cancer cells. Antioxidants. 2025;14(8):983 — in vitro; hemólise <10%.",
       "Comparative pharmacokinetics and safety of a micellar chrysin-quercetin-rutin formulation: a randomized crossover trial — ORAL, exposição >2×."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Humano só por via oral; parenteral em desenvolvimento."
     },
     {
      "nome": "DMSO",
@@ -3330,7 +3392,9 @@
       "Retrospective analysis of intravenous DMSO toxicity in transplant patients. Biol Blood Marrow Transplant. 2013 — toxicidade proporcional à carga infundida.",
       "Causes of death during the intravenous infusion of dimethylsulphoxide and hydrogen peroxide in the course of alternative medicine therapy. 2023 (relato forense)."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "nao",
+     "nivel_nota": "Aprovado só por via intravesical; a bula veda uso IV/IM."
     },
     {
      "nome": "EDTA de Sódio",
@@ -3348,7 +3412,9 @@
       "Lamas GA et al. Edetate disodium-based chelation for patients with a previous myocardial infarction and diabetes: TACT2 randomized clinical trial. JAMA. 2024. PMID 39141382 — n≈1.000, 88 sítios; chumbo −60%, desfecho primário NEGATIVO.",
       "Lamas GA et al. Effect of disodium EDTA chelation regimen on cardiovascular events in patients with previous myocardial infarction: TACT randomized trial. JAMA. 2013;309(12):1241-50 — n=1.708, sinal positivo NÃO replicado."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3-",
+     "nivel_nota": "TACT2 (JAMA 2024) negativo em todos os desfechos."
     },
     {
      "nome": "MSM",
@@ -3366,7 +3432,9 @@
       "Butawan M, Benjamin RL, Bloomer RJ. Methylsulfonylmethane: applications and safety of a novel dietary supplement. Nutrients. 2017;9(3):290 — revisão; base humana oral.",
       "Kim LS et al. Efficacy of methylsulfonylmethane (MSM) in osteoarthritis pain of the knee: a pilot clinical trial. Osteoarthritis Cartilage. 2006;14(3):286-94 — oral."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Base humana oral; sem ensaio parenteral."
     },
     {
      "nome": "N-Acetil-Cisteina",
@@ -3385,7 +3453,9 @@
       "Acetadote (acetylcysteine) injection — bula FDA (NDA 21-539): 17% de reação anafilactoide nas 2 h.",
       "SNAP 12-hour acetylcysteine regimen — análise secundária: menos reação anafilactoide sem perda de proteção hepática."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "f3+",
+     "nivel_nota": "Padrão de cuidado no paracetamol, com bula FDA."
     },
     {
      "nome": "Ácido Alfa Lipóico 300mg 30 cáp. gastrorresisentes",
@@ -3410,7 +3480,9 @@
       "Foster TS. Efficacy and safety of α-lipoic acid supplementation in the treatment of symptomatic diabetic neuropathy. Diabetes Educ. 2007;33(1):111-17. doi:10.1177/0145721706297450",
       "Mijnhout GS et al. Alpha lipoic acid for symptomatic peripheral neuropathy in patients with diabetes: a meta-analysis of RCTs. Int J Endocrinol. 2012;2012:456279."
      ],
-     "notas": ""
+     "notas": "",
+     "nivel": "pre",
+     "nivel_nota": "Apresentação ORAL. Os ensaios de fase III do ativo são endovenosos; as meta-análises da via oral mostram efeito menor e heterogêneo."
     }
    ]
   },
@@ -4302,7 +4374,9 @@
      "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
      "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "Anestésico local com registro há décadas; uso consagrado com bula."
     },
     {
      "nome": "Lidocaína HCl",
@@ -4320,7 +4394,9 @@
      "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
      "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "Anestésico local com registro há décadas; uso consagrado com bula."
     },
     {
      "nome": "Dextrose",
@@ -4337,7 +4413,9 @@
      "complicacoes": "Dor intensa por 24-72h, esperada e parte do mecanismo: analgesia SEM AINE (o anti-inflamatório anula o efeito). Rigidez transitória: calor e mobilização. Hiperglicemia leve no diabético. Injeção intravascular: aspirar sempre. Lesão nervosa se técnica cega em sítio de risco.",
      "regulatorio": "A glicose hipertônica tem registro ANVISA como solução parenteral; o uso proloterápico é OFF-LABEL. Não há resolução do CFM proibindo e o procedimento não consta no rol da ANS. WADA: permitido.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "ecr",
+     "nivel_nota": "Proloterapia com dextrose tem ECRs, mas pequenos, heterogêneos em concentração, volume e protocolo — sem ensaio de porte que padronize a técnica."
     },
     {
      "nome": "Glicose /",
@@ -4371,7 +4449,9 @@
      "complicacoes": "LAST: gosto metálico, zumbido, agitação, convulsão e arritmia — PARAR a injeção, O2, benzodiazepínico para a convulsão e EMULSÃO LIPÍDICA 20% 1,5 mL/kg em bolus seguida de 0,25 mL/kg/min; não usar lidocaína como antiarrítmico. Ter o frasco de lipídio na sala.",
      "regulatorio": "Registro ANVISA como medicamento anestésico local. WADA: PERMITIDA — anestésicos locais não constam na lista proibida (exceto cocaína). Uso intra-articular é off-label.",
      "artigos": [],
-     "notas": ""
+     "notas": "",
+     "nivel": "obs",
+     "nivel_nota": "Anestésico local com registro há décadas; uso consagrado com bula."
     },
     {
      "nome": "Lidocaína HCI 1%/",

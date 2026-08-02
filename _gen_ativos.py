@@ -13,6 +13,16 @@ A = json.load(io.open('_injetaveis_ativos.json', encoding='utf-8'))
 
 ST = {'consolidado': ('consolidado', '#3f7d5f'), 'em pesquisa': ('em pesquisa', '#b3841f'),
       'aguardando': ('aguardando', '#a7a69f')}
+
+# nível de evidência PARA A VIA PARENTERAL, em humanos. Ver _niveis.py.
+NIV = {
+ 'f3+':  ('fase III +', '#2f7d4f'), 'f3-':  ('fase III &minus;', '#c2453a'),
+ 'ecr':  ('ECR pequeno', '#2f6f8f'), 'guia': ('diretriz', '#a06a2c'),
+ 'obs':  ('uso consagrado', '#7a6a52'), 'pre':  ('pr&eacute;-cl&iacute;nico', '#8a8a80'),
+ 'zero': ('sem dado parenteral', '#a7a69f'), 'nao':  ('desaconselhado', '#8c2f26'),
+ '?':    ('n&iacute;vel a definir', '#c9c8c1'),
+}
+NORD = {'f3+': 0, 'f3-': 1, 'ecr': 2, 'guia': 3, 'obs': 4, 'pre': 5, 'zero': 6, 'nao': 7, '?': 8}
 SORD = {'consolidado': 0, 'em pesquisa': 1, 'aguardando': 2}
 CAMPOS = [('mecanismo','Mecanismo'), ('indicacoes','Indicações'), ('doses','Doses'),
           ('complicacoes','Complicações'), ('regulatorio','Regulatório'),
@@ -34,7 +44,10 @@ VISU = {
 
 # ══════════ PÁGINA POR CLASSE ══════════
 def pagina_classe(g, vizinhos):
-    ats = sorted(g['ativos'], key=lambda x: (SORD[x['status']], norm(x['nome'])))
+    # consolidadas primeiro; dentro delas, do fase III ao deserto
+    ats = sorted(g['ativos'], key=lambda x: (SORD[x['status']],
+                                             NORD.get(x.get('nivel') or '?', 8),
+                                             norm(x['nome'])))
     ico, cor = VISU.get(g['id'], ('&#128230;', '#6a6a62'))
     cons = sum(1 for a in ats if a['status'] == 'consolidado')
     pesq = sum(1 for a in ats if a['status'] == 'em pesquisa')
@@ -49,6 +62,14 @@ def pagina_classe(g, vizinhos):
         if at.get('vias'): meta += '<span class="via">%s</span>' % e(at['vias'])
         if at.get('fonte'): meta += '<span class="fo">%s</span>' % e(at['fonte'])
         corpo = ''
+        # selo de nível vem primeiro: é o que decide como o ativo vira aula
+        if at['status'] == 'consolidado':
+            nv = at.get('nivel') or '?'
+            nrot, ncor = NIV[nv]
+            corpo += ('<div class="cp nvbox"><span class="nv" style="--n:%s">%s</span>%s</div>'
+                      % (ncor, nrot,
+                         ('<span class="nvn">%s</span>' % e(at['nivel_nota'])) if at.get('nivel_nota')
+                         else '<span class="nvn" style="font-style:italic">a classificar — ficha escrita antes desta régua</span>'))
         for k, rot in CAMPOS:
             if at.get(k): corpo += '<div class="cp"><span class="rot">%s</span><span class="val">%s</span></div>' % (rot, e(at[k]))
         if at.get('apresentacoes'):
@@ -58,10 +79,12 @@ def pagina_classe(g, vizinhos):
             corpo += ('<div class="cp"><span class="rot">Artigos</span><span class="val">%s</span></div>'
                       % '<br>'.join(e(x) for x in at['artigos']))
         if not corpo: corpo = '<div class="vazio">sem conte&uacute;do ainda &mdash; aguardando pesquisa</div>'
-        cards += ('<article class="at" data-s="%s"><header><h3>%s</h3>'
+        cards += ('<article class="at" data-s="%s" data-n="%s"><header><h3>%s</h3>'
                   '<div class="meta">%s<span class="st" style="--s:%s">%s</span></div></header>'
                   '<div class="corpo">%s</div></article>'
-                  % (at['status'].replace(' ','-'), e(at['nome']), meta, stc, st, corpo))
+                  % (at['status'].replace(' ','-'),
+                     (at.get('nivel') or '?') if at['status'] == 'consolidado' else '',
+                     e(at['nome']), meta, stc, st, corpo))
 
     irmas = ''.join('<a class="irma" href="Inj-%s.html">%s %s <b>%d</b></a>'
                     % (v['id'], VISU.get(v['id'],('&#128230;',''))[0], v['nome'], len(v['ativos']))
@@ -85,6 +108,10 @@ def pagina_classe(g, vizinhos):
 .val{font-size:12px;line-height:1.48;color:#3a3a36}
 .val.ap{font-family:var(--mono);font-size:10.5px;color:var(--soft)}
 .vazio{font-size:11.5px;color:#b8b7af;font-style:italic;padding:7px 0 2px;border-top:1px solid #f3f2ee}
+.nvbox{border-top:0!important;padding-top:9px}
+.nv{display:inline-block;font-family:var(--mono);font-size:9.5px;font-weight:700;text-transform:uppercase;
+  letter-spacing:.06em;color:#fff;background:var(--n);border-radius:5px;padding:2px 8px;margin-bottom:5px}
+.nvn{display:block;font-size:11.5px;line-height:1.45;color:#57564e}
 .tit{display:flex;align-items:center;gap:13px;margin-bottom:4px}
 .tit .ic{font-size:32px}
 .irmas{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
@@ -114,7 +141,10 @@ def pagina_classe(g, vizinhos):
     <div class="filtros">
       <button class="fb on" data-f="todos">todos</button>
       <button class="fb" data-f="consolidado">consolidados</button>
-      <button class="fb" data-f="em-pesquisa">em pesquisa</button>
+      <button class="fb" data-f="n:f3+" style="border-color:#2f7d4f;color:#2f7d4f">fase III &#43;</button>
+      <button class="fb" data-f="n:f3-" style="border-color:#c2453a;color:#c2453a">fase III &minus;</button>
+      <button class="fb" data-f="n:nao" style="border-color:#8c2f26;color:#8c2f26">desaconselhados</button>
+      <button class="fb" data-f="n:pre">pr&eacute;-cl&iacute;nico</button>
       <button class="fb" data-f="aguardando">aguardando</button>
     </div>
   </div>
@@ -134,7 +164,11 @@ def pagina_classe(g, vizinhos):
   function run(){
     var t=n(q.value.trim()), c=0;
     as.forEach(function(a){
-      var ok=(st==='todos'||a.getAttribute('data-s')===st)&&(!t||n(a.textContent).indexOf(t)>=0);
+      var ok;
+      if(st==='todos') ok=true;
+      else if(st.indexOf('n:')===0) ok=(a.getAttribute('data-n')===st.slice(2));
+      else ok=(a.getAttribute('data-s')===st);
+      if(ok&&t) ok=n(a.textContent).indexOf(t)>=0;
       a.style.display=ok?'':'none'; if(ok)c++;
     });
     empty.style.display=c?'none':'block';
@@ -168,13 +202,28 @@ for g in grupos:
     n = len(g['ativos'])
     pct = round(100*c/max(n,1))
     amostra = ' &middot; '.join(e(a['nome'])[:26] for a in g['ativos'][:3])
+    f3p = sum(1 for a in g['ativos'] if a.get('nivel') == 'f3+')
+    f3n = sum(1 for a in g['ativos'] if a.get('nivel') == 'f3-')
+    nao = sum(1 for a in g['ativos'] if a.get('nivel') == 'nao')
+    selos = ''
+    if f3p: selos += '<span class="sel" style="--n:#2f7d4f">%d fase III &#43;</span>' % f3p
+    if f3n: selos += '<span class="sel" style="--n:#c2453a">%d fase III &minus;</span>' % f3n
+    if nao: selos += '<span class="sel" style="--n:#8c2f26">%d desaconselhado%s</span>' % (nao, 's' if nao > 1 else '')
     pastas += ('<a class="pasta" href="Inj-%s.html" style="--c:%s">'
                '<span class="pi">%s</span>'
                '<span class="pn">%s</span>'
                '<span class="pa">%s</span>'
                '<span class="pb"><i style="width:%d%%"></i></span>'
                '<span class="pm"><b>%d</b> ativos &middot; %d consolidados</span>'
-               '</a>' % (g['id'], cor, ico, g['nome'], amostra, pct, n, c))
+               '<span class="selos">%s</span>'
+               '</a>' % (g['id'], cor, ico, g['nome'], amostra, pct, n, c, selos))
+
+_cn = {}
+for _g in grupos:
+    for _a in _g['ativos']:
+        if _a.get('nivel'): _cn[_a['nivel']] = _cn.get(_a['nivel'], 0) + 1
+LEGENDA = ''.join('<span class="sel" style="--n:%s">%s &middot; %d</span>' % (NIV[k][1], NIV[k][0], _cn[k])
+                  for k in ('f3+','f3-','ecr','guia','obs','pre','zero','nao','?') if _cn.get(k))
 
 indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -193,6 +242,16 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 .pb i{display:block;height:100%%;background:var(--c)}
 .pm{font-family:var(--mono);font-size:10px;color:#a7a69f}
 .pm b{color:var(--ink)}
+.regua{background:#f7f6f2;border:1px solid var(--line);border-left:4px solid var(--gold);
+  border-radius:9px;padding:12px 16px;font-size:12.5px;color:#57564e;margin-bottom:18px;line-height:1.55}
+.regua .rt{display:block;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.1em;color:var(--gold);margin-bottom:4px;font-weight:700}
+.regua b{color:var(--ink)}
+.leg2{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.leg2 .sel{cursor:default}
+.selos{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;min-height:17px}
+.sel{font-family:var(--mono);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#fff;background:var(--n);border-radius:4px;padding:1px 6px}
 @media(max-width:640px){h1{font-size:30px}.pastas{grid-template-columns:1fr}}
 </style></head><body>
 %(nav)s
@@ -213,6 +272,12 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 
   <div class="aviso"><b>Material de mentoria — não é bula.</b> Muitos destes ativos são manipulados e de uso off-label. Confirme registro, via e dose antes de qualquer prescrição.</div>
 
+  <div class="regua"><span class="rt">A r&eacute;gua do n&iacute;vel de evid&ecirc;ncia</span>
+  O selo de cada ficha responde a uma pergunta s&oacute;: <i>o que existe para a VIA PARENTERAL, em humanos?</i>
+  Um ensaio de fase III com desfecho <b>negativo</b> continua sendo fase III &mdash; e costuma render aula melhor
+  que um positivo pequeno. Por isso positivo e negativo s&atilde;o selos separados.
+  <span class="leg2">%(legenda)s</span></div>
+
   <div class="pastas">%(pastas)s</div>
 
   <div class="foot">ENGRAMA &middot; raiz de Injet&aacute;veis &middot; Dr. Paulo Guimar&atilde;es<br>
@@ -220,7 +285,7 @@ indice = ("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 </div>
 %(scripts)s
 </body></html>""" % dict(css=CSS_COMUM, nav=nav('injetaveis'), pastas=pastas,
-        tot=tot, ng=len(grupos), cons=CONS, pesq=PESQ, agua=AGUA,
+        tot=tot, ng=len(grupos), cons=CONS, pesq=PESQ, agua=AGUA, legenda=LEGENDA,
         pc=round(100*CONS/max(tot,1)), pp=round(100*PESQ/max(tot,1)),
         pa=100-round(100*CONS/max(tot,1))-round(100*PESQ/max(tot,1)), scripts=SCRIPTS))
 
