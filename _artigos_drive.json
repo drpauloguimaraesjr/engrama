@@ -1,0 +1,329 @@
+{
+ "_leiame": "Índice dos artigos que moram no Google Drive do Dr. Paulo. O PDF NÃO é copiado para o sistema: aqui fica só o metadado, que é o que se busca. Gerado por _indexa_artigos.py.",
+ "raiz_drive": "G:\\Meu Drive\\dev",
+ "pastas": [
+  {
+   "pasta": "artigos vitamina b1",
+   "classe_id": "vit-b",
+   "classe": "Complexo B & hidrossolúveis",
+   "caminho": "G:\\Meu Drive\\dev\\artigos vitamina b1",
+   "total": 15,
+   "pdfs": 15,
+   "duplicatas": 0,
+   "artigos": [
+    {
+     "arquivo": "Eshak_2018_Thiamine_cardiovascular.pdf",
+     "titulo": "Thiamine deﬁciency and cardiovascular disorders",
+     "doi": "10.1016/j.numecd.2018.06.013",
+     "ano": "2018",
+     "paginas": 8,
+     "kb": 369,
+     "hash": "221682eceb1bfab1"
+    },
+    {
+     "arquivo": "Galvin_2010_EFNS_guidelines_WE.pdf",
+     "titulo": "EFNS GUIDELINES/CME ARTICLE",
+     "doi": "10.1111/j.1468-1331.2010.03153.x",
+     "ano": "2010",
+     "paginas": 11,
+     "kb": 119,
+     "hash": "f8a2ed06c704a0ea"
+    },
+    {
+     "arquivo": "GilMartinez_2022_Vitamins_dementia.pdf",
+     "titulo": "Santander Ballestín, S. Vitamin",
+     "doi": "10.3390/nu14051033",
+     "ano": "2022",
+     "paginas": 23,
+     "kb": 823,
+     "hash": "814ffe478e1609f4"
+    },
+    {
+     "arquivo": "Goyal_2024_PPN_gastrectomy_colectomy.pdf",
+     "titulo": "Role of Peripheral Parenteral Nutrition Composition on",
+     "doi": "10.5005/jp-journals-10071-24800",
+     "ano": "2024",
+     "paginas": 8,
+     "kb": 635,
+     "hash": "9822854cd214d5a4"
+    },
+    {
+     "arquivo": "Hwang_2020_VitC_thiamine_septic_shock.pdf",
+     "titulo": "Combination therapy of vitamin C",
+     "doi": "10.1007/s00134-020-06191-3",
+     "ano": "2025",
+     "paginas": 11,
+     "kb": 904,
+     "hash": "c9437f4dccb8e804"
+    },
+    {
+     "arquivo": "Oudman_2018_WE_anorexia_prevention.pdf",
+     "titulo": "Preventing Wernicke Encephalopathy in Anorexia Nervosa: a systematic review",
+     "doi": "10.1111/pcn.12735",
+     "ano": "",
+     "paginas": 14,
+     "kb": 536,
+     "hash": "854cf32721ba4064"
+    },
+    {
+     "arquivo": "Oudman_2019_Wernicke_hyperemesis.pdf",
+     "titulo": "Wernicke’s encephalopathy in hyperemesis gravidarum: A systematic",
+     "doi": "10.1016/j.ejogrb.2019.03.006",
+     "ano": "2019",
+     "paginas": 10,
+     "kb": 995,
+     "hash": "ebeea924fd59f753"
+    },
+    {
+     "arquivo": "Oudman_2020_WE_schizophrenia.pdf",
+     "titulo": "International Journal of Psychiatry in Clinical Practice",
+     "doi": "10.1080/13651501.2020.1819333",
+     "ano": "2020",
+     "paginas": 6,
+     "kb": 1093,
+     "hash": "ba63ad7095910a18"
+    },
+    {
+     "arquivo": "Oudman_2021_WE_no_alcohol.pdf",
+     "titulo": "Journal of the Neurological Sciences 426 (2021) 117482",
+     "doi": "10.1016/j.jns.2021.117482",
+     "ano": "2021",
+     "paginas": 6,
+     "kb": 435,
+     "hash": "33a3a6e7f9bcda9d"
+    },
+    {
+     "arquivo": "Oudman_2021_Wernicke_IBD.pdf",
+     "titulo": "Wernicke’s encephalopathy in Crohn’s disease and ulcerative colitis",
+     "doi": "10.1016/j.nut.2021.111182",
+     "ano": "2021",
+     "paginas": 7,
+     "kb": 546,
+     "hash": "96219f2cf1f3684a"
+    },
+    {
+     "arquivo": "Radkowski_2025_Vitamins_sepsis.pdf",
+     "titulo": "A.; Charasna, J.; Pilaczy´nska-",
+     "doi": "10.3390/nu17213330",
+     "ano": "2025",
+     "paginas": 14,
+     "kb": 565,
+     "hash": "7949a62b00d1cd09"
+    },
+    {
+     "arquivo": "Serra_2025_Thiamine_diabetes_review.pdf",
+     "titulo": "Ritorto, G.; Ussia, S.; Altomare, C.;",
+     "doi": "10.3390/ijms26093932",
+     "ano": "2025",
+     "paginas": 17,
+     "kb": 4347,
+     "hash": "bd6dcba1bd3924f7"
+    },
+    {
+     "arquivo": "Smith_2020_Thiamine_dosing_alcohol_WE.pdf",
+     "titulo": "Journal of Pharmacy Technology",
+     "doi": "10.1177/8755122520962859",
+     "ano": "2021",
+     "paginas": 7,
+     "kb": 380,
+     "hash": "da4936f50612ecb9"
+    },
+    {
+     "arquivo": "Vine_2024_DKAT_thiamine_DKA_protocol.pdf",
+     "titulo": "Thiamine as adjunctive therapy for",
+     "doi": "10.1136/bmjopen-2023-077586",
+     "ano": "2024",
+     "paginas": 8,
+     "kb": 997,
+     "hash": "c32198112aa334ca"
+    },
+    {
+     "arquivo": "Xu_2026_Thiamine_sepsis_meta.pdf",
+     "titulo": "Efficacy of thiamine (vitamin B1) in sepsis and septic shock: A",
+     "doi": "10.1016/j.clinsp.2026.100901",
+     "ano": "",
+     "paginas": 8,
+     "kb": 3504,
+     "hash": "d77cf24707bf2cf2"
+    }
+   ]
+  },
+  {
+   "pasta": "artigos acido alfa lipoico",
+   "classe_id": "antiox",
+   "classe": "Antioxidantes & detox",
+   "caminho": "G:\\Meu Drive\\dev\\artigos acido alfa lipoico",
+   "total": 17,
+   "pdfs": 15,
+   "duplicatas": 1,
+   "artigos": [
+    {
+     "arquivo": "1-s2.0-S0753332225006742-main.pdf",
+     "titulo": "Therapeutic applications of alpha-lipoic acid: A review of clinical and",
+     "doi": "10.1016/j.biopha.2025.118480",
+     "ano": "2024",
+     "paginas": 16,
+     "kb": 4463,
+     "hash": "b3b3334190c8694d"
+    },
+    {
+     "arquivo": "1-s2.0-S1871402126000019-main.pdf",
+     "titulo": "Effectiveness of alpha lipoic acid supplementation on biochemical, clinical,",
+     "doi": "10.1016/j.dsx.2026.103374",
+     "ano": "",
+     "paginas": 23,
+     "kb": 11056,
+     "hash": "3b162cf7b6b352d3"
+    },
+    {
+     "arquivo": "1664-2821-95-1-36623.pdf",
+     "titulo": "Int. J. Vitam. Nutr. Res. 2025; 95(1): 36623",
+     "doi": "10.31083/IJVNR36623",
+     "ano": "2025",
+     "paginas": 11,
+     "kb": 1923,
+     "hash": "2de848c0407a6eab"
+    },
+    {
+     "arquivo": "66941-243840-1-PB.pdf",
+     "titulo": "Address for correspondence: Sadegh Jafarnejad, Research Center for Biochemistry and Nutrition in Metabolic Diseases,",
+     "doi": "10.5603/AH.a2021.0001",
+     "ano": "2021",
+     "paginas": 10,
+     "kb": 379,
+     "hash": "27f5ea9b6b931600"
+    },
+    {
+     "arquivo": "Clinical Nutrition_20260802.zip",
+     "tipo": "zip",
+     "nota": "não é PDF — não indexado"
+    },
+    {
+     "arquivo": "Yunusoğlu2553.pdf",
+     "titulo": "IN PHARMACEUTICAL SCIENCES",
+     "doi": "10.56782/pps.456",
+     "ano": "2025",
+     "paginas": 20,
+     "kb": 636,
+     "hash": "514c28ee726ed78b"
+    },
+    {
+     "arquivo": "antioxidants-09-01011-v2.pdf",
+     "titulo": "Safety Evaluation of α-Lipoic Acid Supplementation:",
+     "doi": "10.3390/antiox9101011",
+     "ano": "",
+     "paginas": 33,
+     "kb": 2467,
+     "hash": "c1a914412852b968"
+    },
+    {
+     "arquivo": "antioxidants-13-01228.pdf",
+     "titulo": "Alpha-Lipoic Acid: Biological",
+     "doi": "10.3390/antiox13101228",
+     "ano": "2024",
+     "paginas": 28,
+     "kb": 1189,
+     "hash": "025df4a89211e441"
+    },
+    {
+     "arquivo": "download (1).pdf",
+     "titulo": "Efficacy of Alpha Lipoic Acid Supplementation",
+     "doi": "10.1590/S1677-5538.IBJU.2024.0614",
+     "ano": "2025",
+     "paginas": 18,
+     "kb": 8749,
+     "hash": "a11b591d3428ddb5"
+    },
+    {
+     "arquivo": "download.pdf",
+     "titulo": "Efficacy of Alpha Lipoic Acid Supplementation",
+     "doi": "10.1590/S1677-5538.IBJU.2024.0614",
+     "ano": "2025",
+     "paginas": 18,
+     "kb": 8749,
+     "hash": "a11b591d3428ddb5",
+     "duplicata_de": "download (1).pdf"
+    },
+    {
+     "arquivo": "ec-22-0322.pdf",
+     "titulo": "Efficacy and safety of oral alpha-lipoic acid",
+     "doi": "10.1530/EC-22-0322",
+     "ano": "2021",
+     "paginas": 14,
+     "kb": 1523,
+     "hash": "aa15097940144959"
+    },
+    {
+     "arquivo": "fcvm-10-1272837.pdf",
+     "titulo": "Local Health Authority Naples 1 Center, Italy",
+     "doi": "10.3389/fcvm.2023.1272837",
+     "ano": "2023",
+     "paginas": 13,
+     "kb": 2041,
+     "hash": "508a277ba6b3afaf"
+    },
+    {
+     "arquivo": "nutrients-15-03634-v2.pdf",
+     "titulo": "Chen, C.; Sung, J.-Y. Effects of Oral",
+     "doi": "10.3390/nu15163634",
+     "ano": "2023",
+     "paginas": 14,
+     "kb": 2573,
+     "hash": "2ed90bb51e40d135"
+    },
+    {
+     "arquivo": "ojsadmin,+MS30100_Format.pdf",
+     "titulo": "J Pharm Pharm Sci (www.cspsCanada.org) 21(1s), 192s – 199s, 2018",
+     "doi": "",
+     "ano": "2018",
+     "paginas": 8,
+     "kb": 1098,
+     "hash": "7e22091201f81ba7"
+    },
+    {
+     "arquivo": "qdae161.222.pdf",
+     "titulo": "25th World Meeting on Sexual Medicine",
+     "doi": "",
+     "ano": "2026",
+     "paginas": 2,
+     "kb": 205,
+     "hash": "848ff190d9eb6db1"
+    },
+    {
+     "arquivo": "s41598-021-04397-z.pdf",
+     "titulo": "Scientific Reports | (2022) 12:271",
+     "doi": "10.1038/s41598-021-04397-z",
+     "ano": "2022",
+     "paginas": 12,
+     "kb": 1151,
+     "hash": "fc641078e0a69e81"
+    },
+    {
+     "arquivo": "ácido alphalipoico.md",
+     "tipo": "md",
+     "nota": "não é PDF — não indexado"
+    }
+   ]
+  },
+  {
+   "pasta": "vitamina d",
+   "classe_id": "vit-lipo",
+   "classe": "Vitaminas lipossolúveis",
+   "caminho": "G:\\Meu Drive\\dev\\vitamina d",
+   "total": 1,
+   "pdfs": 1,
+   "duplicatas": 0,
+   "artigos": [
+    {
+     "arquivo": "Sufficient-levels-of-25-hydroxyvitamin-D-and-prote.pdf",
+     "titulo": "Sufﬁcient levels of 25-hydroxyvitamin D and protein intake required",
+     "doi": "10.1016/j.clnu.2017.01.005",
+     "ano": "2017",
+     "paginas": 7,
+     "kb": 302,
+     "hash": "bae9c01351c00ad2"
+    }
+   ]
+  }
+ ]
+}
