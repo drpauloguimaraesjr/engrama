@@ -4,11 +4,12 @@ const path = require('path');
 const { initializeApp, cert } = require('firebase-admin/app');
 const { getAuth } = require('firebase-admin/auth');
 
+const KEY = 'engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json';
 const CAMINHOS = [
   process.env.ENGRAMA_KEY,
-  path.join('G:', 'Meu Drive', 'dev', 'engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json'),
-  path.join(process.env.USERPROFILE || '', '.secrets',
-            'engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json'),
+  path.join(process.env.USERPROFILE || '', 'firebase', KEY),
+  path.join(process.env.USERPROFILE || '', '.secrets', KEY),
+  path.join('G:', 'Meu Drive', 'dev', KEY),
 ].filter(Boolean);
 
 const p = CAMINHOS.find(x => fsn.existsSync(x));

@@ -10,11 +10,12 @@ const fs = require('fs');
 const { initializeApp, cert } = require('firebase-admin/app');
 const { getFirestore, FieldValue } = require('firebase-admin/firestore');
 
+const KEY = 'engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json';
 const CAMINHOS = [
   process.env.ENGRAMA_KEY,
-  'G:\\Meu Drive\\dev\\engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json',
-  require('path').join(process.env.USERPROFILE || '', '.secrets',
-                       'engrama-65782-firebase-adminsdk-fbsvc-04a9fe3288.json'),
+  require('path').join(process.env.USERPROFILE || '', 'firebase', KEY),  // local — o certo
+  require('path').join(process.env.USERPROFILE || '', '.secrets', KEY),
+  'G:\\Meu Drive\\dev\\' + KEY,                                          // legado sincronizado
 ].filter(Boolean);
 
 function credencial() {

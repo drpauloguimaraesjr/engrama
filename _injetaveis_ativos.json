@@ -104,15 +104,21 @@
       "Coenzimáticos Vit B1 – Tiamina HCl 6mg"
      ],
      "fonte": "Essentia",
-     "status": "aguardando",
-     "mecanismo": "",
-     "indicacoes": "",
-     "evidencia": "",
-     "doses": "",
-     "complicacoes": "",
+     "status": "consolidado",
+     "mecanismo": "Tiamina → pirofosfato de tiamina (TPP), cofator da piruvato-desidrogenase, da alfa-cetoglutarato-desidrogenase e da transcetolase. Sem TPP o piruvato não entra no ciclo de Krebs: o metabolismo desvia para lactato e o SNC, que depende de glicose e tem reserva de tiamina de apenas 2–3 semanas, é o primeiro a falhar. O magnésio é cofator obrigatório da conversão tiamina → TPP: em hipomagnesemia, repor tiamina sem repor magnésio não corrige o defeito.",
+     "indicacoes": "Encefalopatia de Wernicke suspeita ou manifesta — indicação central e urgência médica. Profilaxia parenteral em todo paciente de risco admitido na emergência (EFNS, GPP). Pós-cirurgia bariátrica: acompanhar status de tiamina por pelo menos 6 meses (Nível B) com reposição parenteral (GPP). Outros cenários de risco além do álcool: hiperêmese gravídica, anorexia, doença inflamatória intestinal, nutrição parenteral, gastrectomia, quimioterapia.",
+     "evidencia": "O ARGUMENTO DA VIA AQUI É O MAIS FORTE DE TODO O ACERVO, e é mecanístico, não estatístico: o próprio álcool REDUZ a absorção intestinal de tiamina. Prescrever tiamina oral a etilista é administrar por uma via que a doença de base bloqueou. Os relatos de caso confirmam — pacientes em 200–400 mg/dia VO evoluíram com melhora apenas parcial e nistagmo residual. EFNS 2010 (Eur J Neurol): tiamina indicada na WE suspeita ou manifesta, 200 mg 3×/dia, PREFERENCIALMENTE ENDOVENOSA, e SEMPRE ANTES DE QUALQUER CARBOIDRATO (Nível C). Segurança global da tiamina classificada como muito boa (Nível B). Smith 2021 (J Pharm Technol): revisão de 6 publicações, n=138, doses de 100 a 1.500 mg EV e até 300 mg IM — TODOS melhoraram e NÃO houve diferença aparente de desfecho entre as doses. Leitura honesta: a heterogeneidade dos estudos impede consenso sobre a dose ótima; o que está estabelecido é o piso (≥100 mg parenteral) e a via. Britânicos (British Association for Psychopharmacology e Royal College of Physicians) são mais agressivos: >500 mg/dia parenteral por 3–5 dias na WE confirmada.",
+     "doses": "EFNS: 200 mg 3×/dia EV (600 mg/dia) na WE suspeita ou manifesta. Bula clássica: 100 mg EV seguidos de 50–100 mg IM até o paciente voltar à dieta. Guias britânicos: >500 mg/dia parenteral por 3–5 dias. REGRA QUE SALVA VIDA: tiamina ANTES de qualquer carboidrato. Infundir glicose em paciente depletado consome a tiamina residual e PRECIPITA a encefalopatia. Repor magnésio junto — sem ele a tiamina não vira TPP. Dosar tiamina total no sangue IMEDIATAMENTE ANTES da primeira dose (GPP); depois de administrar, o exame perde o valor.",
+     "complicacoes": "Segurança muito boa (EFNS, Nível B); eventos adversos mínimos na revisão de Smith (n=138). O medo histórico de anafilaxia por tiamina EV é desproporcional ao risco real e faz mais mal que bem quando atrasa a dose. Ainda assim: infundir diluída e lentamente, com o paciente monitorado. Sem teto de toxicidade relevante — é hidrossolúvel, o excesso é excretado. O erro grave desta molécula não é dar demais: é dar de menos, dar tarde, dar por via oral, ou dar glicose antes.",
      "regulatorio": "Base legal da manipulação: Leis 5.991/1973 e 13.021/2014 e RDC 67/2007 — o Anexo IV traz as Boas Práticas de Manipulação de Produtos Estéreis (BPMPE). Toda manipulação é sob demanda, a partir de prescrição individualizada ou requisição formal; produção para estoque é expressamente vedada. Nota Técnica 172/2025/SEI/GIMED/GGFIS/DIRE4/ANVISA (proc. 25351.925853/2025-63, 18/07/2025): a dispensação direta de injetável manipulado ao paciente não tem vedação expressa, mas a Anvisa recomenda restrição justamente para as vias parenterais (EV, IM, SC) pela complexidade técnica e pelo risco do uso domiciliar — e adverte que fornecimento direto e frequente pode configurar indício de estoque prévio. O caminho previsto é o institucional (item 5.10 do Anexo IV): contrato, requisição por profissional habilitado, rótulo identificando a instituição e arquivo da documentação por 1 ano. A norma também lembra que lotes de 1–2 unidades podem não atingir os mínimos validados de esterilidade. Consequência prática: aplicação supervisionada por profissional habilitado, registro da requisição, da viabilidade técnica e das medidas de mitigação de risco.",
-     "artigos": [],
-     "notas": ""
+     "artigos": [
+      "Galvin R, Bråthen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(11):1408-18. doi:10.1111/j.1468-1331.2010.03153.x — recomendação de 200 mg 3×/dia EV, antes de qualquer carboidrato.",
+      "Smith H, McCoy M, Varughese K, Reinert JP. Thiamine dosing for the treatment of alcohol-induced Wernicke's encephalopathy: a review of the literature. J Pharm Technol. 2021;37(2):107-113. doi:10.1177/8755122520962859 — 6 publicações, n=138; 100 a 1.500 mg EV sem diferença de desfecho.",
+      "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men — comparação direta IM × oral. (Drive.)",
+      "[2023] A importância da tiamina (vitamina B1) em humanos. (Drive.)",
+      "[2015] Deficiência de tiamina em pessoas com obesidade. (Drive.)"
+     ],
+     "notas": "Diagnóstico: a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL — a maioria não a apresenta completa. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia o diagnóstico (Nível B). A escala do subdiagnóstico, em série de autópsias: prevalência de 1,3% no geral e 9,3% em etilistas — e a WE foi suspeitada em vida em apenas cerca de 1/3 dos etilistas e em 6% dos não etilistas. É doença que se perde por não pensar nela."
     },
     {
      "nome": "Vit B2 – Riboflavina-5-Fosfato",
@@ -158,14 +164,20 @@
       "Complexo B – com B1 /1mL Vit B1 – Tiamina HCl 5mg"
      ],
      "fonte": "Essentia",
-     "status": "aguardando",
-     "mecanismo": "",
-     "indicacoes": "",
-     "evidencia": "",
-     "doses": "",
-     "complicacoes": "",
+     "status": "consolidado",
+     "mecanismo": "Tiamina → pirofosfato de tiamina (TPP), cofator da piruvato-desidrogenase, da alfa-cetoglutarato-desidrogenase e da transcetolase. Sem TPP o piruvato não entra no ciclo de Krebs: o metabolismo desvia para lactato e o SNC, que depende de glicose e tem reserva de tiamina de apenas 2–3 semanas, é o primeiro a falhar. O magnésio é cofator obrigatório da conversão tiamina → TPP: em hipomagnesemia, repor tiamina sem repor magnésio não corrige o defeito.",
+     "indicacoes": "Reposição de complexo B com tiamina incluída. Para Wernicke suspeita, NÃO usar complexo: use tiamina isolada em dose alta — a fração de B1 do complexo é insuficiente.",
+     "evidencia": "A escolha entre 'com B1' e 'sem B1' é a decisão clínica desta ficha. Complexo B com B1 serve à reposição de manutenção. Na emergência neurológica a dose necessária (200 mg 3×/dia, EFNS) não é alcançável por complexo multivitamínico. Ver a ficha de Vitamina B1 – Tiamina HCl para a evidência completa.",
+     "doses": "Reposição, conforme a formulação. Não substitui tiamina isolada na WE.",
+     "complicacoes": "Reação ao veículo e à piridoxina em uso prolongado — B6 em dose alta e crônica causa neuropatia sensitiva, que é o efeito adverso relevante dos complexos.",
      "regulatorio": "Base legal da manipulação: Leis 5.991/1973 e 13.021/2014 e RDC 67/2007 — o Anexo IV traz as Boas Práticas de Manipulação de Produtos Estéreis (BPMPE). Toda manipulação é sob demanda, a partir de prescrição individualizada ou requisição formal; produção para estoque é expressamente vedada. Nota Técnica 172/2025/SEI/GIMED/GGFIS/DIRE4/ANVISA (proc. 25351.925853/2025-63, 18/07/2025): a dispensação direta de injetável manipulado ao paciente não tem vedação expressa, mas a Anvisa recomenda restrição justamente para as vias parenterais (EV, IM, SC) pela complexidade técnica e pelo risco do uso domiciliar — e adverte que fornecimento direto e frequente pode configurar indício de estoque prévio. O caminho previsto é o institucional (item 5.10 do Anexo IV): contrato, requisição por profissional habilitado, rótulo identificando a instituição e arquivo da documentação por 1 ano. A norma também lembra que lotes de 1–2 unidades podem não atingir os mínimos validados de esterilidade. Consequência prática: aplicação supervisionada por profissional habilitado, registro da requisição, da viabilidade técnica e das medidas de mitigação de risco.",
-     "artigos": [],
+     "artigos": [
+      "Galvin R, Bråthen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(11):1408-18. doi:10.1111/j.1468-1331.2010.03153.x — recomendação de 200 mg 3×/dia EV, antes de qualquer carboidrato.",
+      "Smith H, McCoy M, Varughese K, Reinert JP. Thiamine dosing for the treatment of alcohol-induced Wernicke's encephalopathy: a review of the literature. J Pharm Technol. 2021;37(2):107-113. doi:10.1177/8755122520962859 — 6 publicações, n=138; 100 a 1.500 mg EV sem diferença de desfecho.",
+      "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men — comparação direta IM × oral. (Drive.)",
+      "[2023] A importância da tiamina (vitamina B1) em humanos. (Drive.)",
+      "[2015] Deficiência de tiamina em pessoas com obesidade. (Drive.)"
+     ],
      "notas": ""
     },
     {
@@ -212,14 +224,20 @@
       "Complexo B – sem B1/2mL Vit B2 – Riboflavina-5-Fosfato 10mg"
      ],
      "fonte": "Essentia",
-     "status": "aguardando",
-     "mecanismo": "",
-     "indicacoes": "",
-     "evidencia": "",
-     "doses": "",
-     "complicacoes": "",
+     "status": "consolidado",
+     "mecanismo": "Complexo B formulado SEM tiamina. Existe para quem já recebe B1 isolada em dose alta, evitando duplicidade — ou por incompatibilidade de formulação.",
+     "indicacoes": "Reposição das demais vitaminas do complexo quando a B1 é administrada à parte.",
+     "evidencia": "ARMADILHA DE PRESCRIÇÃO: se este for o único complexo em uso e ninguém prescrever B1 separada, o paciente de risco fica SEM tiamina. Conferir sempre se há B1 isolada na prescrição antes de escolher a versão 'sem B1'.",
+     "doses": "Conforme a formulação.",
+     "complicacoes": "Mesma advertência de B6 em uso crônico. E o risco específico desta apresentação: falsa sensação de cobertura vitamínica em paciente que precisa de tiamina.",
      "regulatorio": "Base legal da manipulação: Leis 5.991/1973 e 13.021/2014 e RDC 67/2007 — o Anexo IV traz as Boas Práticas de Manipulação de Produtos Estéreis (BPMPE). Toda manipulação é sob demanda, a partir de prescrição individualizada ou requisição formal; produção para estoque é expressamente vedada. Nota Técnica 172/2025/SEI/GIMED/GGFIS/DIRE4/ANVISA (proc. 25351.925853/2025-63, 18/07/2025): a dispensação direta de injetável manipulado ao paciente não tem vedação expressa, mas a Anvisa recomenda restrição justamente para as vias parenterais (EV, IM, SC) pela complexidade técnica e pelo risco do uso domiciliar — e adverte que fornecimento direto e frequente pode configurar indício de estoque prévio. O caminho previsto é o institucional (item 5.10 do Anexo IV): contrato, requisição por profissional habilitado, rótulo identificando a instituição e arquivo da documentação por 1 ano. A norma também lembra que lotes de 1–2 unidades podem não atingir os mínimos validados de esterilidade. Consequência prática: aplicação supervisionada por profissional habilitado, registro da requisição, da viabilidade técnica e das medidas de mitigação de risco.",
-     "artigos": [],
+     "artigos": [
+      "Galvin R, Bråthen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(11):1408-18. doi:10.1111/j.1468-1331.2010.03153.x — recomendação de 200 mg 3×/dia EV, antes de qualquer carboidrato.",
+      "Smith H, McCoy M, Varughese K, Reinert JP. Thiamine dosing for the treatment of alcohol-induced Wernicke's encephalopathy: a review of the literature. J Pharm Technol. 2021;37(2):107-113. doi:10.1177/8755122520962859 — 6 publicações, n=138; 100 a 1.500 mg EV sem diferença de desfecho.",
+      "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men — comparação direta IM × oral. (Drive.)",
+      "[2023] A importância da tiamina (vitamina B1) em humanos. (Drive.)",
+      "[2015] Deficiência de tiamina em pessoas com obesidade. (Drive.)"
+     ],
      "notas": ""
     },
     {
@@ -332,15 +350,21 @@
       "Vitamina B1 – Tiamina HCl (10%) 100mg/1mL"
      ],
      "fonte": "Essentia",
-     "status": "aguardando",
-     "mecanismo": "",
-     "indicacoes": "",
-     "evidencia": "",
-     "doses": "",
-     "complicacoes": "",
+     "status": "consolidado",
+     "mecanismo": "Tiamina → pirofosfato de tiamina (TPP), cofator da piruvato-desidrogenase, da alfa-cetoglutarato-desidrogenase e da transcetolase. Sem TPP o piruvato não entra no ciclo de Krebs: o metabolismo desvia para lactato e o SNC, que depende de glicose e tem reserva de tiamina de apenas 2–3 semanas, é o primeiro a falhar. O magnésio é cofator obrigatório da conversão tiamina → TPP: em hipomagnesemia, repor tiamina sem repor magnésio não corrige o defeito.",
+     "indicacoes": "Encefalopatia de Wernicke suspeita ou manifesta — indicação central e urgência médica. Profilaxia parenteral em todo paciente de risco admitido na emergência (EFNS, GPP). Pós-cirurgia bariátrica: acompanhar status de tiamina por pelo menos 6 meses (Nível B) com reposição parenteral (GPP). Outros cenários de risco além do álcool: hiperêmese gravídica, anorexia, doença inflamatória intestinal, nutrição parenteral, gastrectomia, quimioterapia.",
+     "evidencia": "O ARGUMENTO DA VIA AQUI É O MAIS FORTE DE TODO O ACERVO, e é mecanístico, não estatístico: o próprio álcool REDUZ a absorção intestinal de tiamina. Prescrever tiamina oral a etilista é administrar por uma via que a doença de base bloqueou. Os relatos de caso confirmam — pacientes em 200–400 mg/dia VO evoluíram com melhora apenas parcial e nistagmo residual. EFNS 2010 (Eur J Neurol): tiamina indicada na WE suspeita ou manifesta, 200 mg 3×/dia, PREFERENCIALMENTE ENDOVENOSA, e SEMPRE ANTES DE QUALQUER CARBOIDRATO (Nível C). Segurança global da tiamina classificada como muito boa (Nível B). Smith 2021 (J Pharm Technol): revisão de 6 publicações, n=138, doses de 100 a 1.500 mg EV e até 300 mg IM — TODOS melhoraram e NÃO houve diferença aparente de desfecho entre as doses. Leitura honesta: a heterogeneidade dos estudos impede consenso sobre a dose ótima; o que está estabelecido é o piso (≥100 mg parenteral) e a via. Britânicos (British Association for Psychopharmacology e Royal College of Physicians) são mais agressivos: >500 mg/dia parenteral por 3–5 dias na WE confirmada.",
+     "doses": "EFNS: 200 mg 3×/dia EV (600 mg/dia) na WE suspeita ou manifesta. Bula clássica: 100 mg EV seguidos de 50–100 mg IM até o paciente voltar à dieta. Guias britânicos: >500 mg/dia parenteral por 3–5 dias. REGRA QUE SALVA VIDA: tiamina ANTES de qualquer carboidrato. Infundir glicose em paciente depletado consome a tiamina residual e PRECIPITA a encefalopatia. Repor magnésio junto — sem ele a tiamina não vira TPP. Dosar tiamina total no sangue IMEDIATAMENTE ANTES da primeira dose (GPP); depois de administrar, o exame perde o valor.",
+     "complicacoes": "Segurança muito boa (EFNS, Nível B); eventos adversos mínimos na revisão de Smith (n=138). O medo histórico de anafilaxia por tiamina EV é desproporcional ao risco real e faz mais mal que bem quando atrasa a dose. Ainda assim: infundir diluída e lentamente, com o paciente monitorado. Sem teto de toxicidade relevante — é hidrossolúvel, o excesso é excretado. O erro grave desta molécula não é dar demais: é dar de menos, dar tarde, dar por via oral, ou dar glicose antes.",
      "regulatorio": "Base legal da manipulação: Leis 5.991/1973 e 13.021/2014 e RDC 67/2007 — o Anexo IV traz as Boas Práticas de Manipulação de Produtos Estéreis (BPMPE). Toda manipulação é sob demanda, a partir de prescrição individualizada ou requisição formal; produção para estoque é expressamente vedada. Nota Técnica 172/2025/SEI/GIMED/GGFIS/DIRE4/ANVISA (proc. 25351.925853/2025-63, 18/07/2025): a dispensação direta de injetável manipulado ao paciente não tem vedação expressa, mas a Anvisa recomenda restrição justamente para as vias parenterais (EV, IM, SC) pela complexidade técnica e pelo risco do uso domiciliar — e adverte que fornecimento direto e frequente pode configurar indício de estoque prévio. O caminho previsto é o institucional (item 5.10 do Anexo IV): contrato, requisição por profissional habilitado, rótulo identificando a instituição e arquivo da documentação por 1 ano. A norma também lembra que lotes de 1–2 unidades podem não atingir os mínimos validados de esterilidade. Consequência prática: aplicação supervisionada por profissional habilitado, registro da requisição, da viabilidade técnica e das medidas de mitigação de risco.",
-     "artigos": [],
-     "notas": ""
+     "artigos": [
+      "Galvin R, Bråthen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(11):1408-18. doi:10.1111/j.1468-1331.2010.03153.x — recomendação de 200 mg 3×/dia EV, antes de qualquer carboidrato.",
+      "Smith H, McCoy M, Varughese K, Reinert JP. Thiamine dosing for the treatment of alcohol-induced Wernicke's encephalopathy: a review of the literature. J Pharm Technol. 2021;37(2):107-113. doi:10.1177/8755122520962859 — 6 publicações, n=138; 100 a 1.500 mg EV sem diferença de desfecho.",
+      "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men — comparação direta IM × oral. (Drive.)",
+      "[2023] A importância da tiamina (vitamina B1) em humanos. (Drive.)",
+      "[2015] Deficiência de tiamina em pessoas com obesidade. (Drive.)"
+     ],
+     "notas": "Diagnóstico: a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL — a maioria não a apresenta completa. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia o diagnóstico (Nível B). A escala do subdiagnóstico, em série de autópsias: prevalência de 1,3% no geral e 9,3% em etilistas — e a WE foi suspeitada em vida em apenas cerca de 1/3 dos etilistas e em 6% dos não etilistas. É doença que se perde por não pensar nela."
     },
     {
      "nome": "Vitamina B2 – Riboflavina-5-Fosfato",
@@ -516,14 +540,20 @@
      "apresentacoes": [],
      "fonte": "Ortomolecular",
      "status": "consolidado",
-     "mecanismo": "Como pirofosfato de tiamina, é cofator da piruvato desidrogenase, da alfa-cetoglutarato desidrogenase e da transcetolase. Sem ela o piruvato desvia para lactato e o ciclo de Krebs trava — daí acidose láctica e lesão de corpos mamilares.",
-     "indicacoes": "Wernicke suspeito ou confirmado: respaldo alto. Profilaxia em etilista, hiperêmese, pós-bariátrica e síndrome de realimentação: respaldo alto. Beribéri e acidose láctica inexplicada: reposição empírica justificada. 'Energia' em não carente: sem evidência.",
-     "evidencia": "Na dúvida entre intoxicação alcoólica e Wernicke, trate como Wernicke: a tríade clássica aparece em menos de 20% dos casos e a janela terapêutica é curta.",
-     "doses": "Wernicke: 500 mg EV 8/8 h por 2 dias e depois 250 mg/dia por 5 dias (esquema britânico, o mais aceito); a EFNS admite mínimo de 200 mg 3x/dia. Profilaxia de risco: 200–300 mg/dia por 3–5 dias.",
-     "complicacoes": "Reação anafilactoide com bolus EV rápido (raro): parar, adrenalina 0,5 mg IM, expansão volêmica. Dor local na IM. Não há toxicidade por excesso — o erro grave na prática é subdosar no Wernicke, nunca superdosar.",
+     "mecanismo": "Tiamina → pirofosfato de tiamina (TPP), cofator da piruvato-desidrogenase, da alfa-cetoglutarato-desidrogenase e da transcetolase. Sem TPP o piruvato não entra no ciclo de Krebs: o metabolismo desvia para lactato e o SNC, que depende de glicose e tem reserva de tiamina de apenas 2–3 semanas, é o primeiro a falhar. O magnésio é cofator obrigatório da conversão tiamina → TPP: em hipomagnesemia, repor tiamina sem repor magnésio não corrige o defeito.",
+     "indicacoes": "Encefalopatia de Wernicke suspeita ou manifesta — indicação central e urgência médica. Profilaxia parenteral em todo paciente de risco admitido na emergência (EFNS, GPP). Pós-cirurgia bariátrica: acompanhar status de tiamina por pelo menos 6 meses (Nível B) com reposição parenteral (GPP). Outros cenários de risco além do álcool: hiperêmese gravídica, anorexia, doença inflamatória intestinal, nutrição parenteral, gastrectomia, quimioterapia.",
+     "evidencia": "O ARGUMENTO DA VIA AQUI É O MAIS FORTE DE TODO O ACERVO, e é mecanístico, não estatístico: o próprio álcool REDUZ a absorção intestinal de tiamina. Prescrever tiamina oral a etilista é administrar por uma via que a doença de base bloqueou. Os relatos de caso confirmam — pacientes em 200–400 mg/dia VO evoluíram com melhora apenas parcial e nistagmo residual. EFNS 2010 (Eur J Neurol): tiamina indicada na WE suspeita ou manifesta, 200 mg 3×/dia, PREFERENCIALMENTE ENDOVENOSA, e SEMPRE ANTES DE QUALQUER CARBOIDRATO (Nível C). Segurança global da tiamina classificada como muito boa (Nível B). Smith 2021 (J Pharm Technol): revisão de 6 publicações, n=138, doses de 100 a 1.500 mg EV e até 300 mg IM — TODOS melhoraram e NÃO houve diferença aparente de desfecho entre as doses. Leitura honesta: a heterogeneidade dos estudos impede consenso sobre a dose ótima; o que está estabelecido é o piso (≥100 mg parenteral) e a via. Britânicos (British Association for Psychopharmacology e Royal College of Physicians) são mais agressivos: >500 mg/dia parenteral por 3–5 dias na WE confirmada.",
+     "doses": "EFNS: 200 mg 3×/dia EV (600 mg/dia) na WE suspeita ou manifesta. Bula clássica: 100 mg EV seguidos de 50–100 mg IM até o paciente voltar à dieta. Guias britânicos: >500 mg/dia parenteral por 3–5 dias. REGRA QUE SALVA VIDA: tiamina ANTES de qualquer carboidrato. Infundir glicose em paciente depletado consome a tiamina residual e PRECIPITA a encefalopatia. Repor magnésio junto — sem ele a tiamina não vira TPP. Dosar tiamina total no sangue IMEDIATAMENTE ANTES da primeira dose (GPP); depois de administrar, o exame perde o valor.",
+     "complicacoes": "Segurança muito boa (EFNS, Nível B); eventos adversos mínimos na revisão de Smith (n=138). O medo histórico de anafilaxia por tiamina EV é desproporcional ao risco real e faz mais mal que bem quando atrasa a dose. Ainda assim: infundir diluída e lentamente, com o paciente monitorado. Sem teto de toxicidade relevante — é hidrossolúvel, o excesso é excretado. O erro grave desta molécula não é dar demais: é dar de menos, dar tarde, dar por via oral, ou dar glicose antes.",
      "regulatorio": "Registro ANVISA. As doses altas do protocolo de Wernicke são off-label pela bula brasileira, mas amparadas por diretriz internacional. WADA: não proibida; observar o limite de 100 mL/12 h.",
-     "artigos": [],
-     "notas": ""
+     "artigos": [
+      "Galvin R, Bråthen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(11):1408-18. doi:10.1111/j.1468-1331.2010.03153.x — recomendação de 200 mg 3×/dia EV, antes de qualquer carboidrato.",
+      "Smith H, McCoy M, Varughese K, Reinert JP. Thiamine dosing for the treatment of alcohol-induced Wernicke's encephalopathy: a review of the literature. J Pharm Technol. 2021;37(2):107-113. doi:10.1177/8755122520962859 — 6 publicações, n=138; 100 a 1.500 mg EV sem diferença de desfecho.",
+      "Plasma thiamine concentrations after intramuscular and oral multiple dosage regimens in healthy men — comparação direta IM × oral. (Drive.)",
+      "[2023] A importância da tiamina (vitamina B1) em humanos. (Drive.)",
+      "[2015] Deficiência de tiamina em pessoas com obesidade. (Drive.)"
+     ],
+     "notas": "Diagnóstico: a tríade clássica (confusão, ataxia, oftalmoplegia) é POUCO CONFIÁVEL — a maioria não a apresenta completa. EFNS, em etilista, exige 2 de 4: (i) deficiência dietética, (ii) sinais oculares, (iii) disfunção cerebelar, (iv) alteração do estado mental ou déficit leve de memória (Nível B). RM apoia o diagnóstico (Nível B). A escala do subdiagnóstico, em série de autópsias: prevalência de 1,3% no geral e 9,3% em etilistas — e a WE foi suspeitada em vida em apenas cerca de 1/3 dos etilistas e em 6% dos não etilistas. É doença que se perde por não pensar nela."
     },
     {
      "nome": "Vitamina B2",
