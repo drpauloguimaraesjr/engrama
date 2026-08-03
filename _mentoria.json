@@ -76,7 +76,8 @@
      "status": "rascunho",
      "notas": "Material já existe na raiz Medicina do Esporte — reaproveitar, não refazer."
     }
-   ]
+   ],
+   "bloco": "Dia 1 · manhã"
   },
   {
    "id": "oquecaiu",
@@ -130,7 +131,9 @@
      "status": "rascunho",
      "notas": "Provavelmente a aula mais valiosa do curso inteiro. Vale para metade do catálogo."
     }
-   ]
+   ],
+   "bloco": "Dia 1 · manhã",
+   "diferencial": "O concorrente não tem uma linha sobre ensaio negativo em 15 gravações."
   },
   {
    "id": "avaliacao",
@@ -175,7 +178,8 @@
      "status": "rascunho",
      "notas": ""
     }
-   ]
+   ],
+   "bloco": "Dia 1 · tarde"
   },
   {
    "id": "injetaveis",
@@ -225,7 +229,9 @@
      "status": "rascunho",
      "notas": "Depende do avanço das fichas. Hoje 31 de 260 consolidadas."
     }
-   ]
+   ],
+   "bloco": "Dia 1 · tarde",
+   "diferencial": "A decisão da via sustentada por farmacocinética, não por convicção."
   },
   {
    "id": "esteril",
@@ -305,7 +311,9 @@
      "status": "rascunho",
      "notas": "Conecta a farmacêutica com o clínico. Vale para as 7 nanomicelas do acervo."
     }
-   ]
+   ],
+   "bloco": "Dia 2 · manhã",
+   "diferencial": "Farmacêutica convidada. O regulatório dele é do estabelecimento; este é do produto."
   },
   {
    "id": "hormonal",
@@ -353,7 +361,8 @@
      "status": "rascunho",
      "notas": "Há literatura desde 1944 no Drive."
     }
-   ]
+   ],
+   "bloco": "Dia 2 · manhã"
   },
   {
    "id": "metabolico",
@@ -382,7 +391,8 @@
      "status": "rascunho",
      "notas": ""
     }
-   ]
+   ],
+   "bloco": "Dia 2 · tarde"
   },
   {
    "id": "regulatorio",
@@ -428,7 +438,8 @@
      "status": "rascunho",
      "notas": ""
     }
-   ]
+   ],
+   "bloco": "Dia 2 · tarde"
   },
   {
    "id": "clinica",
@@ -453,6 +464,84 @@
      "duracao": "120 min",
      "status": "rascunho",
      "notas": "Aula de fechamento clínico. Usa casos da raiz Consciência."
+    }
+   ],
+   "bloco": "Acompanhamento"
+  },
+  {
+   "id": "ia",
+   "nome": "IA e o conhecimento que não apodrece",
+   "bloco": "Acompanhamento",
+   "promessa": "O aluno sai com a própria base de conhecimento montada — e nunca mais depende de um PDF de curso que envelhece.",
+   "diferencial": "Nenhum concorrente tem isto, e não é questão de vontade: exige saber construir. É a vantagem mais difícil de copiar.",
+   "aulas": [
+    {
+     "titulo": "O problema real: todo curso apodrece",
+     "objetivo": "Entender por que material de curso envelhece e o que fazer a respeito.",
+     "conteudo": [
+      "O caso concreto: orientação de agosto/2024 sobre origem de magistral virou risco depois da NT 172/2025",
+      "Meia-vida da evidência: o TACT (2013) durou 11 anos até o TACT2 derrubá-lo",
+      "Por que PDF e slide são o formato errado para conhecimento que muda",
+      "A alternativa: base viva, versionada, com data e fonte em cada afirmação"
+     ],
+     "ancoras": [
+      "Injetáveis · 260 fichas versionadas em git",
+      "Artigos · catálogo com veredito e limitação",
+      "A régua de evidência aplicada ficha a ficha"
+     ],
+     "material": [
+      "Comparação lado a lado: PDF de curso × base viva"
+     ],
+     "avaliacao": "O aluno aponta 3 coisas que aprendeu em algum curso e que hoje estão desatualizadas.",
+     "duracao": "45 min",
+     "status": "rascunho",
+     "notas": "Abre o módulo justificando por que ele existe. Usa o caso real sem citar nome de concorrente."
+    },
+    {
+     "titulo": "IA que não inventa: fazer a máquina trabalhar com a SUA fonte",
+     "objetivo": "Usar IA sobre a própria biblioteca em vez de perguntar ao vazio.",
+     "conteudo": [
+      "Por que perguntar direto ao modelo produz referência falsa — e por que isso é fatal em medicina",
+      "A diferença entre gerar e destilar: a IA lê o PDF que VOCÊ escolheu",
+      "Fluxo real: pasta de artigos → índice com DOI → ficha com PICO e veredito",
+      "Verificação adversarial: usar a IA para tentar derrubar a própria conclusão",
+      "O que NÃO delegar: o veredito de evidência e a decisão clínica"
+     ],
+     "ancoras": [
+      "_indexa_artigos.py · 31 PDFs do Drive indexados com DOI",
+      "_artigos.json · 23 artigos com desenho, n e limitação",
+      "O erro de prefixo que sobrescreveu 4 fichas de B12 — e como o histórico salvou"
+     ],
+     "material": [
+      "Fluxo em 1 página: da pasta do Drive à ficha pronta"
+     ],
+     "avaliacao": "O aluno pega 3 PDFs próprios e produz 1 ficha com desenho, n e limitação.",
+     "duracao": "90 min",
+     "status": "rascunho",
+     "notas": "Mostrar o erro real do B12 é o que dá credibilidade: IA erra, e o sistema tem que pegar o erro."
+    },
+    {
+     "titulo": "Monte a sua base — mão na massa",
+     "objetivo": "Sair do encontro com a estrutura da própria base rodando.",
+     "conteudo": [
+      "Escolher o recorte: não comece por 260 ativos, comece por 10",
+      "Os 6 campos que toda ficha precisa: mecanismo, indicação, evidência, dose, complicação, regulatório",
+      "A régua de evidência aplicada ao que VOCÊ usa",
+      "Versionamento: por que ter histórico importa mais do que parece",
+      "Rotina de manutenção: 1 pasta nova de artigos = 1 lote de fichas"
+     ],
+     "ancoras": [
+      "Injetáveis · a estrutura completa como referência",
+      "Carreira · a base alimenta a pauta de conteúdo sozinha"
+     ],
+     "material": [
+      "Template da base",
+      "Roteiro de manutenção mensal"
+     ],
+     "avaliacao": "O aluno apresenta a própria base com 10 ativos preenchidos ao final dos 2 meses.",
+     "duracao": "120 min",
+     "status": "rascunho",
+     "notas": "Aula de acompanhamento, não de intensivo — precisa de tempo entre encontros para o aluno executar."
     }
    ]
   },
@@ -480,7 +569,34 @@
      "status": "rascunho",
      "notas": "Há muita transcrição de mentoria de gestão no Drive para alimentar isto."
     }
-   ]
+   ],
+   "bloco": "Acompanhamento"
   }
- ]
+ ],
+ "curso": {
+  "nome_provisorio": "Mentoria",
+  "promessa": "Você sai sabendo o que pode defender em público, o que usa sabendo que é diretriz, o que não usa — e de onde vem tudo o que entra na veia do seu paciente.",
+  "publico": "Médico que já prescreve injetável ou vai começar, e que não quer depender de protocolo emprestado.",
+  "formato": "2 dias intensivos ao vivo + 4 encontros quinzenais de acompanhamento (2 meses)",
+  "carga": "16 h de intensivo + 8 h de acompanhamento",
+  "posicionamento": "Não é 'o outro curso de injetáveis'. É o curso que te deixa em pé quando perguntarem — do colega cético ao fiscal.",
+  "entregaveis": [
+   "Acervo consultável de 260 ativos com selo de evidência (acesso permanente, atualizado)",
+   "Catálogo de artigos com PICO e veredito",
+   "Protocolos prontos — cada item com o selo de evidência ao lado",
+   "Checklist de auditoria do fornecedor",
+   "Cartão da régua de evidência para o consultório",
+   "Parágrafos-modelo de consentimento por faixa de evidência",
+   "Template e fluxo para o aluno construir a própria base de conhecimento"
+  ],
+  "diferenciais": [
+   "O único curso que ensina os ensaios que DERRUBARAM condutas",
+   "Régua de 8 níveis por via parenteral, ficha por ficha — não 'tenho algum artigo'",
+   "Conformidade do PRODUTO com farmacêutica, não só do estabelecimento",
+   "Literatura de 2025–2026 e a crise regulatória do magistral",
+   "Acervo vivo: o aluno leva acesso, não um PDF que envelhece",
+   "Módulo de IA aplicada: o aluno monta a própria base viva e sai com ela rodando"
+  ],
+  "nota": "Nome definitivo pendente — ver MENTORIA-NOMES.md."
+ }
 }
