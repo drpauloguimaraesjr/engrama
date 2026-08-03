@@ -139,3 +139,92 @@ Aí a base de 260 fichas trabalha a nosso favor: ele tem protocolos, nós temos 
    frustra. A saída honesta: protocolo **com o selo de evidência ao lado de cada item**.
 3. **Casos clínicos ocupando metade do tempo.** É o que fecha a percepção de valor.
 4. **Assumir a camada de negócio.** Ela não é acessório — é o que sustenta R$ 8 mil.
+
+---
+
+# 7. A gravação que revela o negócio: neurocomunicação e vendas
+
+> Vital Araújo (parceiro do Gabriel no Núcleo GA), 3h32, dada **para quem acabou de fazer
+> o curso de injetáveis**. Termina vendendo o PNL Med por R$ 7.997.
+
+## 7.1 Não é um curso. É uma escada.
+
+O curso de injetáveis (R$ 8 mil) é a **porta de entrada**. Esta aula é a **subida**: mesmo público,
+segundo produto, R$ 7.997. Vital abre dizendo que atende no núcleo do Gabriel, cita o Gabriel
+dezenas de vezes, e os depoimentos ao vivo são de alunos que fizeram os dois.
+
+Competir com "um curso melhor de injetáveis" ataca o degrau, não a escada.
+
+## 7.2 O mesmo truque retórico, em outro domínio
+
+Ele sustenta a cientificidade assim: *"se você pesquisa no PubMed persuasion, você vai encontrar
+8.047 artigos"*. E *"existem 25 mil artigos de coaching no PubMed"*.
+
+**Contagem de resultado de busca não é evidência.** "Coaching" no PubMed captura coaching esportivo,
+health coaching, coaching de enfermagem — qualquer coisa com a palavra. É o mesmo movimento do
+*"100% tem algum artigo"* do Gabriel, aplicado à comunicação.
+
+E é exatamente o que a nossa régua desmonta. A diferença entre "há 8 mil artigos" e "há uma
+meta-análise de 4 ECRs com n=1.258" é a diferença entre o curso deles e o nosso.
+
+## 7.3 O que ele traz de bom — e é bom de verdade
+
+Nada disso é charlatanice, e convém reconhecer:
+
+- **Fases da ação de Gollwitzer**: intenção → planejamento → execução. A tese de que 99% dos médicos
+  pula a intenção e vai direto ao plano é clinicamente correta e útil.
+- **Emoção como preditor de comportamento em saúde** acima da cognição — literatura real.
+- **Efeito placebo como componente modificável do cuidado**, não artefato de pesquisa — também real.
+- Diferenciar **introspecção** (traço) de **timidez** (preparo emocional) é uma distinção correta
+  e bem feita.
+
+O problema não é a ciência que ele cita. É o grau de firmeza que ele atribui a ela.
+
+## 7.4 Duas coisas que não passam
+
+**A aritmética da oferta.** Ele anuncia: *"R$ 7.997,00 à vista ou em 10 vezes sem juros"* e depois,
+respondendo a uma aluna: *"Divide em 10 vezes sem juros. São R$ 10.799,00."*
+
+10 × 1.079,90 = 10.799 — **35% acima do valor à vista**. Isso não é parcelamento sem juros.
+Ou foi lapso, ou a promessa é falsa. A própria síntese automática do Plaud marcou a inconsistência.
+
+**A autoridade emprestada.** Ele descreve, com todas as letras, ter montado o consultório para que
+*"todo aquele aparato me emprestasse autoridade que eu ainda não tinha"* — com três meses de
+pós-graduação. O lustre de cristal existe para que *"parte da minha consulta, inconscientemente,
+estivesse justificada"*.
+
+Isso é fabricar percepção de competência **antes** da competência. É uma escolha, e ela tem nome.
+
+## 7.5 A bifurcação — e é uma decisão, não um detalhe
+
+Boa parte do conteúdo é comunicação clínica legítima: acolher, escutar, construir intenção antes
+de prescrever, não tirar cinco hábitos de uma vez. Isso melhora desfecho e deve ser ensinado.
+
+Outra parte é engenharia de conversão: ambientar para elevar valor percebido, usar placebo
+deliberadamente, "ganhar a intenção" antes de apresentar o plano — com a venda como alvo declarado.
+
+As duas coisas usam as mesmas ferramentas. **O que separa é para onde aponta.**
+
+Existe uma posição coerente e vendável: **ensinar a ciência da comunicação e recusar a autoridade
+fabricada.** Ela combina com tudo o que o ENGRAMA já é — a régua de evidência, o selo
+"desaconselhado", a ficha que diz "não há dado parenteral". O curso que diz a verdade sobre a
+molécula é o mesmo que diz a verdade sobre o consultório.
+
+Isso não é postura moral: é posicionamento. Quem já comprou o discurso do faturamento tem onde
+comprá-lo. Quem desconfia dele não tem onde ir.
+
+## 7.6 O que copiar — mecânica, não conteúdo
+
+A aula é, ela mesma, uma aula de funil. A estrutura funciona:
+
+1. **Promessa específica** logo no início ("resultados na segunda-feira")
+2. **Ameaça de mercado** com dado (815 mil médicos em 2030 — do CFM)
+3. **Prova científica** (artigos na tela, com DOI)
+4. **História pessoal** como estudo de caso, incluindo as dificuldades
+5. **Oferta** com fases, bônus e escassez real (dinâmicas limitam vagas)
+6. **Depoimentos ao vivo**, não gravados — o mais forte de tudo
+7. **Q&A longo**, sem hora para acabar, que vira prova social
+
+E o mais importante: **o segundo produto**. Um curso de injetáveis que não tem para onde subir
+deixa dinheiro na mesa e deixa o aluno órfão. Vale desenhar o degrau seguinte desde já —
+mesmo que seja mentoria de acompanhamento em vez de outro curso.
