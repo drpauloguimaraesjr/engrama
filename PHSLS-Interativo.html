@@ -109,6 +109,13 @@
   .hidden{display:none!important}
   @media(max-width:820px){.app{grid-template-columns:1fr}aside{position:static;height:auto}main{padding:30px 22px 70px}}
 .switch{display:flex;gap:0;border-bottom:2px solid var(--ink);margin:0;position:sticky;top:0;background:var(--paper);z-index:30;padding-top:14px;flex-wrap:wrap}.switch a{font-family:var(--jb,var(--code));font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--mono);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-2px}.switch a:hover{color:var(--ink)}.switch a.on{color:var(--ink);border-bottom-color:var(--gold);font-weight:500}
+
+.resumoes{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 26px}
+.rz{display:inline-flex;align-items:center;gap:6px;font-family:'IBM Plex Mono',ui-monospace,monospace;
+  font-size:11px;padding:7px 12px;border:1px solid #e7e6e2;border-radius:16px;background:#fff;
+  color:#57564e;text-decoration:none;transition:.14s}
+.rz:hover{border-color:#c0872e;color:#1c1c1a;transform:translateY(-1px)}
+.rz b{font-family:'Satoshi',system-ui,sans-serif;font-weight:800;color:#1c1c1a}
 </style>
 <style id="sw-retratil">
 .switch>a[href="TEME-Provas.html"],.gswitch>a[href="TEME-Provas.html"],.topnav>a[href="TEME-Provas.html"]{order:-1}
@@ -424,7 +431,12 @@ function renderLearn(){
         <div class="sec-head"><div class="sec-num">${String(i+1).padStart(2,'0')}</div>
         <div><div class="sec-kick">${s.kick}</div><h3 class="sec">${s.title}</h3></div></div>
         ${s.html}
-      </section>`).join('');
+      </section>
+
+  <div class="sec-h">Resum&otilde;es dos m&oacute;dulos</div>
+  <p class="sec-lead">A vers&atilde;o condensada de cada m&oacute;dulo do PHSLS.</p>
+  <div class="resumoes"><a class="rz" href="Modulo-1-Bases-APH.dc.html" target="_blank" rel="noopener">&#128209; <b>Bases do APH Esportivo</b></a><a class="rz" href="Modulo-2-Concussao.dc.html" target="_blank" rel="noopener">&#128209; <b>Concussão Cerebral no Esporte</b></a><a class="rz" href="Modulo-3-Ambientes-Extremos.dc.html" target="_blank" rel="noopener">&#128209; <b>APH em Ambientes Extremos</b></a><a class="rz" href="Modulo-4-Afogamento.dc.html" target="_blank" rel="noopener">&#128209; <b>Afogamento em Eventos Esportivos</b></a></div>
+`).join('');
   wireFlow();
 }
 
